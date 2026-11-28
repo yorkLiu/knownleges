@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5459 条推文
+> 📊 推文存档 - 共 5464 条推文
 
 ---
 
@@ -117,8 +117,6 @@ USAID was a regime change operation for global homogenization.
 
 Whatever parts of it that vaguely seemed like they might actually help people are still being funded via the State Department.
 
-[查看原文](https://x.com/elonmusk/status/2126775898376675646)
-
 ---
 
 ## 2026-11-29 04:46:28
@@ -129,7 +127,67 @@ Whatever parts of it that vaguely seemed like they might actually help people ar
 
 RT @elonmusk: @kevinnbass Given that this statement and Anthropic’s T&amp;C will be in Opus’s training data, there is a good chance Opus believ…
 
-[查看原文](https://x.com/elonmusk/status/2126779783488934272)
+---
+
+## 2026-11-29 05:18:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.
+
+[查看原文](https://x.com/elonmusk/status/2126787897961648383)
+
+---
+
+## 2026-11-29 05:23:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @_sholtodouglas: Claude did worse at the kernel task when it was told no one was looking because it hit timeouts. It hit timeouts becaus…
+
+[查看原文](https://x.com/elonmusk/status/2126789194743967921)
+
+---
+
+## 2026-11-29 05:25:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Don’t mess with 𝕏
+
+[查看原文](https://x.com/elonmusk/status/2126789613788316014)
+
+---
+
+## 2026-11-29 05:29:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Follow the money:
+
+USAID bought thousands of journalists with your taxpayer dollars!
+
+[查看原文](https://x.com/elonmusk/status/2126790680169112061)
+
+---
+
+## 2026-11-29 05:30:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @RupertLowe10: 33 people have been arrested in connection with an investigation into the sexual exploitation of teenage girls in Southam…
+
+[查看原文](https://x.com/elonmusk/status/2126790840114688469)
 
 ---
 
