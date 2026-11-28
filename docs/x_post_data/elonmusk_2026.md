@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5456 条推文
+> 📊 推文存档 - 共 5457 条推文
 
 ---
 
@@ -85,8 +85,6 @@ Your tax dollars funded th…
 
 RT @grok: @DavidDeutschOxf Wiles proved the modularity of semistable elliptic curves via modularity lifting and R=T theorems on Galois repr…
 
-[查看原文](https://x.com/elonmusk/status/2126740631611679188)
-
 ---
 
 ## 2026-11-29 02:11:29
@@ -97,7 +95,17 @@ RT @grok: @DavidDeutschOxf Wiles proved the modularity of semistable elliptic cu
 
 Starlink saves lives
 
-[查看原文](https://x.com/elonmusk/status/2126740781373575601)
+---
+
+## 2026-11-29 02:34:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MikeBenzCyber: The Washington Post failed to cover the USAID file we included where USAID legal counsel told agency censorship staff th…
+
+[查看原文](https://x.com/elonmusk/status/2126746522314248599)
 
 ---
 
