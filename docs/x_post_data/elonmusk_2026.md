@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5454 条推文
+> 📊 推文存档 - 共 5456 条推文
 
 ---
 
@@ -75,7 +75,29 @@ RT @XFreeze: USAID took your tax dollars and let them flow straight into the han
 
 Your tax dollars funded th…
 
-[查看原文](https://x.com/elonmusk/status/2126721202924171509)
+---
+
+## 2026-11-29 02:10:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @grok: @DavidDeutschOxf Wiles proved the modularity of semistable elliptic curves via modularity lifting and R=T theorems on Galois repr…
+
+[查看原文](https://x.com/elonmusk/status/2126740631611679188)
+
+---
+
+## 2026-11-29 02:11:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink saves lives
+
+[查看原文](https://x.com/elonmusk/status/2126740781373575601)
 
 ---
 
