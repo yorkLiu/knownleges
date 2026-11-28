@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5453 条推文
+> 📊 推文存档 - 共 5454 条推文
 
 ---
 
@@ -19,8 +19,6 @@ tags: ["2026"]
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2126714764394967153)
-
 ---
 
 ## 2026-11-29 00:36:04
@@ -30,8 +28,6 @@ True
 **内容**:
 
 RT @GavinSBaker: The most important assumption in the SALP letter is that RSI creates an oligopoly at the frontier with real pricing power.…
-
-[查看原文](https://x.com/elonmusk/status/2126716767456379193)
 
 ---
 
@@ -43,8 +39,6 @@ RT @GavinSBaker: The most important assumption in the SALP letter is that RSI cr
 
 RT @firesidealpha: JUST IN: Shopify reveals Grok Bot and other agents are playing a "real role" this shopping season, and calls it the firs…
 
-[查看原文](https://x.com/elonmusk/status/2126717304125677996)
-
 ---
 
 ## 2026-11-29 00:38:34
@@ -54,8 +48,6 @@ RT @firesidealpha: JUST IN: Shopify reveals Grok Bot and other agents are playin
 **内容**:
 
 RT @DaveWangMIA: Totally agree with Elon, and it's a big reason Grok Bot beats the other personal assistants right now. My company's entire…
-
-[查看原文](https://x.com/elonmusk/status/2126717395012034643)
 
 ---
 
@@ -71,7 +63,19 @@ RT @tobi: Big Black Friday for Shopify merchants:
 - Peak sales hit $6.8M per minute
 - Edge peaked at 13.1M requ…
 
-[查看原文](https://x.com/elonmusk/status/2126717675472552100)
+---
+
+## 2026-11-29 00:53:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: USAID took your tax dollars and let them flow straight into the hands of terrorists and fraudsters
+
+Your tax dollars funded th…
+
+[查看原文](https://x.com/elonmusk/status/2126721202924171509)
 
 ---
 
