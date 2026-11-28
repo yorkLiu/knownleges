@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5457 条推文
+> 📊 推文存档 - 共 5459 条推文
 
 ---
 
@@ -105,7 +105,31 @@ Starlink saves lives
 
 RT @MikeBenzCyber: The Washington Post failed to cover the USAID file we included where USAID legal counsel told agency censorship staff th…
 
-[查看原文](https://x.com/elonmusk/status/2126746522314248599)
+---
+
+## 2026-11-29 04:31:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID was a regime change operation for global homogenization.
+
+Whatever parts of it that vaguely seemed like they might actually help people are still being funded via the State Department.
+
+[查看原文](https://x.com/elonmusk/status/2126775898376675646)
+
+---
+
+## 2026-11-29 04:46:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @kevinnbass Given that this statement and Anthropic’s T&amp;C will be in Opus’s training data, there is a good chance Opus believ…
+
+[查看原文](https://x.com/elonmusk/status/2126779783488934272)
 
 ---
 
