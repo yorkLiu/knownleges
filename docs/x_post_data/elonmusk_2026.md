@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5464 条推文
+> 📊 推文存档 - 共 5465 条推文
 
 ---
 
@@ -137,8 +137,6 @@ RT @elonmusk: @kevinnbass Given that this statement and Anthropic’s T&amp;C wi
 
 Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.
 
-[查看原文](https://x.com/elonmusk/status/2126787897961648383)
-
 ---
 
 ## 2026-11-29 05:23:52
@@ -149,8 +147,6 @@ Someone should make “KarenBench” for AI/SI. How much of a Karen is any given
 
 RT @_sholtodouglas: Claude did worse at the kernel task when it was told no one was looking because it hit timeouts. It hit timeouts becaus…
 
-[查看原文](https://x.com/elonmusk/status/2126789194743967921)
-
 ---
 
 ## 2026-11-29 05:25:32
@@ -160,8 +156,6 @@ RT @_sholtodouglas: Claude did worse at the kernel task when it was told no one 
 **内容**:
 
 Don’t mess with 𝕏
-
-[查看原文](https://x.com/elonmusk/status/2126789613788316014)
 
 ---
 
@@ -175,8 +169,6 @@ Follow the money:
 
 USAID bought thousands of journalists with your taxpayer dollars!
 
-[查看原文](https://x.com/elonmusk/status/2126790680169112061)
-
 ---
 
 ## 2026-11-29 05:30:24
@@ -187,7 +179,17 @@ USAID bought thousands of journalists with your taxpayer dollars!
 
 RT @RupertLowe10: 33 people have been arrested in connection with an investigation into the sexual exploitation of teenage girls in Southam…
 
-[查看原文](https://x.com/elonmusk/status/2126790840114688469)
+---
+
+## 2026-11-29 06:16:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Sassygal1971: White people who apologize for the actions of their ancestors to appease the people who hate them are the biggest cowards…
+
+[查看原文](https://x.com/elonmusk/status/2126802335175266336)
 
 ---
 
