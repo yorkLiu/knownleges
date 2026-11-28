@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5465 条推文
+> 📊 推文存档 - 共 5469 条推文
 
 ---
 
@@ -189,7 +189,57 @@ RT @RupertLowe10: 33 people have been arrested in connection with an investigati
 
 RT @Sassygal1971: White people who apologize for the actions of their ancestors to appease the people who hate them are the biggest cowards…
 
-[查看原文](https://x.com/elonmusk/status/2126802335175266336)
+---
+
+## 2026-11-29 06:20:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+There is a purpose to hall monitors
+
+[查看原文](https://x.com/elonmusk/status/2126803467662426393)
+
+---
+
+## 2026-11-29 06:32:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jk_rowling: The horrifying plight of actual women and girls in Afghanistan. Meanwhile 'UN Free and Equal' is busy defending the right o…
+
+[查看原文](https://x.com/elonmusk/status/2126806430523027576)
+
+---
+
+## 2026-11-29 06:44:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArthurMacwaters: “USAID? The nice sounding agency that helps people?”
+
+reality: https://t.co/WizdNFKJt2
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQO2sLWtf0sysN_JPqpf2LwRgBmAMgAAKpGWsbLOVZVH7EfoRYpIEwAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2126809382759583940)
+
+---
+
+## 2026-11-29 06:46:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Exactly
+
+[查看原文](https://x.com/elonmusk/status/2126809937158255086)
 
 ---
 
