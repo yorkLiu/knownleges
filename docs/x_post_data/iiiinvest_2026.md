@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @iiiinvest
 
-> 📊 推文存档 - 共 309 条推文
+> 📊 推文存档 - 共 310 条推文
 
 ---
 
@@ -35,9 +35,21 @@ tags: ["2026"]
 
 用嘴体现认知我不会，Talk is cheap！ https://t.co/NCbwPJNe3P
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQLWsKP5bMghK9SUT8sUpGOIJGWkxSAALrFGsbLOVRVGiE7uJvRjFrAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/iiiinvest/status/2126499635380605162)
+## 2026-11-28 23:17:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我太懂空头了
+
+作为1200做空美光，280做空半导体SOXL的老空头，我太懂空头心理了。
+
+空头可以说是世界上最见风使舵的一群人，他们对做空并没有信仰，一旦苗头不对，立刻平仓成为上涨力量。
+
+[查看原文](https://x.com/iiiinvest/status/2126696977144647808)
 
 ---
 
