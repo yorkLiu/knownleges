@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 868 条推文
+> 📊 推文存档 - 共 869 条推文
 
 ---
 
@@ -101,9 +101,17 @@ https://t.co/EXkurTbzop
 別抱任何幻想
 改國籍 https://t.co/qMFNLbSg2O
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQOmsKybTpbMEAAV9BYfsEK3WY9qQzxgACzRhrGyzlWVSGwaP2WkAAAeYBAAMCAAN5AAM9BA.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2126649673201176843)
+## 2026-11-28 20:54:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我認為沈伯洋雖然沒有當台北市長，但這次是民進黨綠營大勝，等我回韓國直播一次叨逼叨。
+
+[查看原文](https://x.com/dianzhuXS/status/2126661050401710333)
 
 ---
 
