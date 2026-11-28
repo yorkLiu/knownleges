@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5469 条推文
+> 📊 推文存档 - 共 5473 条推文
 
 ---
 
@@ -199,8 +199,6 @@ RT @Sassygal1971: White people who apologize for the actions of their ancestors 
 
 There is a purpose to hall monitors
 
-[查看原文](https://x.com/elonmusk/status/2126803467662426393)
-
 ---
 
 ## 2026-11-29 06:32:21
@@ -210,8 +208,6 @@ There is a purpose to hall monitors
 **内容**:
 
 RT @jk_rowling: The horrifying plight of actual women and girls in Afghanistan. Meanwhile 'UN Free and Equal' is busy defending the right o…
-
-[查看原文](https://x.com/elonmusk/status/2126806430523027576)
 
 ---
 
@@ -225,10 +221,6 @@ RT @ArthurMacwaters: “USAID? The nice sounding agency that helps people?”
 
 reality: https://t.co/WizdNFKJt2
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQO2sLWtf0sysN_JPqpf2LwRgBmAMgAAKpGWsbLOVZVH7EfoRYpIEwAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2126809382759583940)
-
 ---
 
 ## 2026-11-29 06:46:17
@@ -239,7 +231,59 @@ reality: https://t.co/WizdNFKJt2
 
 Exactly
 
-[查看原文](https://x.com/elonmusk/status/2126809937158255086)
+---
+
+## 2026-11-29 07:00:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Working as intended
+Who’s intention?
+Never mind …
+
+[查看原文](https://x.com/elonmusk/status/2126813465587138885)
+
+---
+
+## 2026-11-29 07:00:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: LinkedIn is unbearably cringe. https://t.co/Dj0kaw6yT4
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQPGsLYhwMBMyQ-VLCDrpqgIO24saDAAJFE2sbLOVhVHHKQ5Mt5PjYAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2126813600233017626)
+
+---
+
+## 2026-11-29 07:01:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MollySOShea: Philip Johnston (@PhilipJohnston), CEO of Starcloud, says @elonmusk is underselling SpaceX’s potential:
+
+“I think they mig…
+
+[查看原文](https://x.com/elonmusk/status/2126813685230211481)
+
+---
+
+## 2026-11-29 07:01:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink helps connect schools
+
+[查看原文](https://x.com/elonmusk/status/2126813848846123230)
 
 ---
 
