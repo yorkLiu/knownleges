@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5512 条推文
+> 📊 推文存档 - 共 5526 条推文
 
 ---
 
@@ -39,7 +39,179 @@ What USAID was actually doing …
 
 RT @jsolomonReports: Nonprofits behind anti-Musk protest received millions in taxpayer funding: report https://t.co/UpKjnjMkIQ
 
-[查看原文](https://x.com/elonmusk/status/2127091961295241715)
+---
+
+## 2026-11-30 01:27:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: ELON MUSK: "Doesn't it seem weird that the legacy media all says the same thing at the same time using the same phrases. They…
+
+[查看原文](https://x.com/elonmusk/status/2127092207714972143)
+
+---
+
+## 2026-11-30 01:28:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING SpaceX has confirmed that the Washington Post’s Starlink-Iran story is fake news.
+
+The Pentagon also confirmed it has…
+
+[查看原文](https://x.com/elonmusk/status/2127092395250466878)
+
+---
+
+## 2026-11-30 01:28:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: ELON MUSK: "What I've learned is that legacy media propaganda is very effective at making you believe things that aren't true.…
+
+[查看原文](https://x.com/elonmusk/status/2127092461512351966)
+
+---
+
+## 2026-11-30 01:30:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Washington Post should get a fiction award
+
+[查看原文](https://x.com/elonmusk/status/2127092753850925069)
+
+---
+
+## 2026-11-30 01:30:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as milita…
+
+[查看原文](https://x.com/elonmusk/status/2127092817872695657)
+
+---
+
+## 2026-11-30 01:32:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Exactly
+
+[查看原文](https://x.com/elonmusk/status/2127093237349482827)
+
+---
+
+## 2026-11-30 01:34:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Seriously
+
+[查看原文](https://x.com/elonmusk/status/2127093853056598064)
+
+---
+
+## 2026-11-30 01:37:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+What is not obvious from these ludicrous projects is that they were actually very successful as money laundering operations and graft!
+
+That’s why the fraudsters are so upset about cutting seemingly nonsensical programs.
+
+[查看原文](https://x.com/elonmusk/status/2127094606915379304)
+
+---
+
+## 2026-11-30 01:37:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @spencerpratt: USAID spent $75M of your own money selling you on the Ukraine war. And it worked. Lotta people still have the Ukraine fla…
+
+[查看原文](https://x.com/elonmusk/status/2127094700360552757)
+
+---
+
+## 2026-11-30 01:41:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jk_rowling: This disgracefully homophobic message tells young, same-sex attracted girls they're bad and wrong for not wanting to sleep…
+
+[查看原文](https://x.com/elonmusk/status/2127095657101983773)
+
+---
+
+## 2026-11-30 01:52:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID is proud of their regime change machinations that have resulted in millions of deaths!
+
+[查看原文](https://x.com/elonmusk/status/2127098385580630403)
+
+---
+
+## 2026-11-30 01:53:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID funded the coronavirus research that killed millions of people and shut down the world!
+
+[查看原文](https://x.com/elonmusk/status/2127098674518040653)
+
+---
+
+## 2026-11-30 01:56:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WallStreetApes: INSANE 🚨 In just 4 years under Joe Biden, Democrats sent $166 BILLION to foreign countries through USAID
+
+Here are the…
+
+[查看原文](https://x.com/elonmusk/status/2127099293706121333)
+
+---
+
+## 2026-11-30 01:57:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Very measurable
+
+[查看原文](https://x.com/elonmusk/status/2127099655733563424)
 
 ---
 
