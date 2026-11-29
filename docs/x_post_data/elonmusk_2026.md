@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5474 条推文
+> 📊 推文存档 - 共 5475 条推文
 
 ---
 
@@ -285,7 +285,21 @@ Starlink helps connect schools
 
 The Russians reached orbit first, but only Americans have walked on the Moon
 
-[查看原文](https://x.com/elonmusk/status/2126893489006797243)
+---
+
+## 2026-11-29 12:36:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @C_3C_3: Listen to these statements…
+
+Who do you believe?
+
+It’s very clear Kamala has no clue what she’s talking about and Elon is cutti…
+
+[查看原文](https://x.com/elonmusk/status/2126898101495496891)
 
 ---
 
