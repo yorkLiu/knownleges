@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 679 条推文
+> 📊 推文存档 - 共 680 条推文
 
 ---
 
@@ -37,7 +37,21 @@ My original thesis was around CPO; with US NASDAQ for faster capital raise + M&a
 
 I believe Institutions saw a similar vision
 
-[查看原文](https://x.com/aleabitoreddit/status/2126907956880941430)
+---
+
+## 2026-11-29 15:56:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+People can make fun of the crash across the AI trade all they want. From $AXTI to $AAOI. Or others like Sharon to Kioxia. 
+
+However: I hold the view that AI is not a speculative bubble.. but the most consequential technology in human existence that doesn't end in 2027. 
+
+My
+
+[查看原文](https://x.com/aleabitoreddit/status/2126948381755138312)
 
 ---
 

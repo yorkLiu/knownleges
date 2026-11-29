@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5484 条推文
+> 📊 推文存档 - 共 5492 条推文
 
 ---
 
@@ -361,8 +361,6 @@ I am a very strong critic of many Islamic practice…
 
 USAID was a scam. Anything that seemed even remotely good was transferred to the State Department.
 
-[查看原文](https://x.com/elonmusk/status/2126931585404486025)
-
 ---
 
 ## 2026-11-29 14:50:17
@@ -372,8 +370,6 @@ USAID was a scam. Anything that seemed even remotely good was transferred to the
 **内容**:
 
 🎯
-
-[查看原文](https://x.com/elonmusk/status/2126931738324832577)
 
 ---
 
@@ -385,8 +381,6 @@ USAID was a scam. Anything that seemed even remotely good was transferred to the
 
 USAID is responsible for a vast number of deaths due to their regime change operations, particularly in Ukraine
 
-[查看原文](https://x.com/elonmusk/status/2126932015484432756)
-
 ---
 
 ## 2026-11-29 14:51:44
@@ -397,7 +391,113 @@ USAID is responsible for a vast number of deaths due to their regime change oper
 
 RT @BasedMikeLee: You can’t hate USAID enough
 
-[查看原文](https://x.com/elonmusk/status/2126932101731602540)
+---
+
+## 2026-11-29 15:43:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BasedMikeLee: USAID:
+
+It did a few good things to hide a whole lot of horrible things.
+
+It was a slush fund for the far left.
+
+[查看原文](https://x.com/elonmusk/status/2126945169513578881)
+
+---
+
+## 2026-11-29 15:44:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2126945287792975923)
+
+---
+
+## 2026-11-29 15:46:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Elon Musk literally took death threats to stop America going bankrupt
+
+February 26, 2025, Trump's first Cabinet meeting
+
+"If t…
+
+[查看原文](https://x.com/elonmusk/status/2126945949939376288)
+
+---
+
+## 2026-11-29 15:46:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EricLDaugh: 🚨 The USAID files proving billions flooded overseas to subvert the will of the people in America is EXACTLY why Elon Musk w…
+
+[查看原文](https://x.com/elonmusk/status/2126945987440558537)
+
+---
+
+## 2026-11-29 15:47:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DataRepublican: 🚨🚨 USAID FILES: LYING FOR "DEMOCRACY?" 🚨
+
+We've seen @MikeBenzCyber get bashed all day for releasing the USAID files. T…
+
+[查看原文](https://x.com/elonmusk/status/2126946140792947101)
+
+---
+
+## 2026-11-29 15:47:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @RichardGrenell: This is what @anneapplebaum advocated for….
+
+[查看原文](https://x.com/elonmusk/status/2126946192798134546)
+
+---
+
+## 2026-11-29 15:48:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Throwback to 2008 ❤️
+
+Elon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facil…
+
+[查看原文](https://x.com/elonmusk/status/2126946336893448262)
+
+---
+
+## 2026-11-29 15:48:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @xenocosmography: Legacy media isn't even pretending there's anything other than propaganda going on here. They're positively proud that…
+
+[查看原文](https://x.com/elonmusk/status/2126946485178904810)
 
 ---
 
