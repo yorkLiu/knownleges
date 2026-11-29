@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5548 条推文
+> 📊 推文存档 - 共 5549 条推文
 
 ---
 
@@ -424,7 +424,17 @@ OUTSOURCED THE DOUBT. Music in Suno, directed…
 
 What is this, Self-Awareness Day? 😂
 
-[查看原文](https://x.com/elonmusk/status/2127147791193342189)
+---
+
+## 2026-11-30 05:44:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EricLDaugh: 🚨 BREAKING OVERNIGHT: Elon Musk is amplifying shocking video of Biden USAID chief Samantha Power admitting American tax dol…
+
+[查看原文](https://x.com/elonmusk/status/2127156892028039246)
 
 ---
 
