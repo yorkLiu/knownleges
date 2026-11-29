@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5547 条推文
+> 📊 推文存档 - 共 5548 条推文
 
 ---
 
@@ -382,8 +382,6 @@ RT @KanekoaTheGreat: Ben Hu, the Wuhan Institute of Virology scientist US offici
 
 RT @KnowsPascal: I have always been of the opinion that unpopularity earned by doing what is right is not unpopularity at all, but glory.…
 
-[查看原文](https://x.com/elonmusk/status/2127139815753986436)
-
 ---
 
 ## 2026-11-30 04:37:16
@@ -394,8 +392,6 @@ RT @KnowsPascal: I have always been of the opinion that unpopularity earned by d
 
 RT @elonmusk: @KnowsPascal I sometimes wonder if part of the reason late-stage Rome was sacked was because they couldn’t get a permit in ti…
 
-[查看原文](https://x.com/elonmusk/status/2127139853993451731)
-
 ---
 
 ## 2026-11-30 04:41:59
@@ -405,8 +401,6 @@ RT @elonmusk: @KnowsPascal I sometimes wonder if part of the reason late-stage R
 **内容**:
 
 Made with Grok Imagine
-
-[查看原文](https://x.com/elonmusk/status/2127141042663076324)
 
 ---
 
@@ -420,7 +414,17 @@ RT @sappyalien: I wrote a song about letting AI think for us. Then I let AI make
 
 OUTSOURCED THE DOUBT. Music in Suno, directed…
 
-[查看原文](https://x.com/elonmusk/status/2127144441072758796)
+---
+
+## 2026-11-30 05:08:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+What is this, Self-Awareness Day? 😂
+
+[查看原文](https://x.com/elonmusk/status/2127147791193342189)
 
 ---
 
