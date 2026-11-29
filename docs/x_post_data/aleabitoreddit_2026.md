@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 680 条推文
+> 📊 推文存档 - 共 681 条推文
 
 ---
 
@@ -51,7 +51,21 @@ However: I hold the view that AI is not a speculative bubble.. but the most cons
 
 My
 
-[查看原文](https://x.com/aleabitoreddit/status/2126948381755138312)
+---
+
+## 2026-11-29 17:34:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+It's disappointing to see so much rage-bait and AI negative sentiment recently... that it's actually making me defend $IREN. 
+
+I was an Iren / $CRWV bear for the longest period, but I will defend Iren at $13 and their long-term fundamental trajectory: 
+
+- Elevated CDS spreads or
+
+[查看原文](https://x.com/aleabitoreddit/status/2126973178006347908)
 
 ---
 

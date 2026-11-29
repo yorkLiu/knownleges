@@ -16,11 +16,11 @@ title: 推文数据
 || [@xiaomustock](./xiaomustock_2026.md) | 520 |   | 459 | [查看](./xiaomustock_2026.md) |
 || [@elonmusk](./elonmusk_2026.md) | 5505 | ✅ | 1375 | [查看](./elonmusk_2026.md) |
 || [@karpathy](./karpathy_2026.md) | 51 |   | 19 | [查看](./karpathy_2026.md) |
-|| [@aleabitoreddit](./aleabitoreddit_2026.md) | 680 | ✅ | 564 | [查看](./aleabitoreddit_2026.md) |
+|| [@aleabitoreddit](./aleabitoreddit_2026.md) | 681 | ✅ | 564 | [查看](./aleabitoreddit_2026.md) |
 || [@dianzhuXS](./dianzhuXS_2026.md) | 872 | ✅ | 278 | [查看](./dianzhuXS_2026.md) |
 || [@Mimiwftt](./Mimiwftt_2026.md) | 483 |   | 161 | [查看](./Mimiwftt_2026.md) |
 || [@akohika1233](./akohika1233_2026.md) | 57 |   | 26 | [查看](./akohika1233_2026.md) |
-|| [@iiiinvest](./iiiinvest_2026.md) | 311 | ✅ | 21 | [查看](./iiiinvest_2026.md) |
+|| [@iiiinvest](./iiiinvest_2026.md) | 312 | ✅ | 21 | [查看](./iiiinvest_2026.md) |
 ---
 
 ## 📅 [日期归档](./tags/index.md)
