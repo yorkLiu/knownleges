@@ -7,7 +7,25 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 677 条推文
+> 📊 推文存档 - 共 678 条推文
+
+---
+
+## 2026-11-29 10:08:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Leopold 旗下 Situational Awareness 基于 AI 递归自我改进（RSI）对现货算力租赁价格的预测
+
+即便最终只达到其预测水平的三分之一, $NBIS, $IREN, Sharon AI, Coreweave, SpaceX, 乃至整个 Neocloud 行业的前景都可能发生翻天覆地的变化
+
+- https://t.co/xURmZV85ZR
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQPmsLjbRgowIIrENzdi13FuccZPuIAAJaE2sbLOVhVP10t65mgph_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2126860868759830666)
 
 ---
 
