@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5511 条推文
+> 📊 推文存档 - 共 5512 条推文
 
 ---
 
@@ -19,8 +19,6 @@ tags: ["2026"]
 
 Yes
 
-[查看原文](https://x.com/elonmusk/status/2127080139070816269)
-
 ---
 
 ## 2026-11-30 00:50:21
@@ -31,7 +29,17 @@ Yes
 
 What USAID was actually doing …
 
-[查看原文](https://x.com/elonmusk/status/2127082747734704311)
+---
+
+## 2026-11-30 01:26:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jsolomonReports: Nonprofits behind anti-Musk protest received millions in taxpayer funding: report https://t.co/UpKjnjMkIQ
+
+[查看原文](https://x.com/elonmusk/status/2127091961295241715)
 
 ---
 
