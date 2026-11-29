@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5532 条推文
+> 📊 推文存档 - 共 5534 条推文
 
 ---
 
@@ -198,8 +198,6 @@ RT @cb_doge: BREAKING: United Airlines now has Starlink installed on 735 aircraf
 • 53% of daily flights with Starlink
 • 48% of its fleet…
 
-[查看原文](https://x.com/elonmusk/status/2127099941311201643)
-
 ---
 
 ## 2026-11-30 02:02:00
@@ -209,8 +207,6 @@ RT @cb_doge: BREAKING: United Airlines now has Starlink installed on 735 aircraf
 **内容**:
 
 If people can’t buy food, because their Google account randomly got suspended, it’s a four-alarm fire!
-
-[查看原文](https://x.com/elonmusk/status/2127100782973702443)
 
 ---
 
@@ -228,8 +224,6 @@ USAID paid the Media $270 million.
 
 6,200 Jour…
 
-[查看原文](https://x.com/elonmusk/status/2127100997885636771)
-
 ---
 
 ## 2026-11-30 02:03:10
@@ -239,8 +233,6 @@ USAID paid the Media $270 million.
 **内容**:
 
 RT @adamcarolla: Does it ever go any other way
-
-[查看原文](https://x.com/elonmusk/status/2127101074834120868)
 
 ---
 
@@ -254,8 +246,6 @@ RT @cb_doge: Throwback to when Elon Musk changed his 𝕏 profile to troll USAID
 
 He called out USAID for offering free circumcisions world…
 
-[查看原文](https://x.com/elonmusk/status/2127101207500009953)
-
 ---
 
 ## 2026-11-30 02:07:27
@@ -268,7 +258,33 @@ RT @elonmusk: @rob2628 It’s probably not the overall meta, but I will try Tram
 
 Will play with an early beta version of Groktimus and…
 
-[查看原文](https://x.com/elonmusk/status/2127102152858562669)
+---
+
+## 2026-11-30 02:32:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️
+
+This will provide almost a gigawatt of additional power. https://t.co/vjHX5syMsp
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQQmsMdjI4k6TuvH6NM31MIJOPtsUiAAIUE2sbtxhoVBkmgUoTvul-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127108500866126131)
+
+---
+
+## 2026-11-30 02:33:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID funded COVID research that killed millions of people!
+
+[查看原文](https://x.com/elonmusk/status/2127108781956087910)
 
 ---
 
