@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5537 条推文
+> 📊 推文存档 - 共 5538 条推文
 
 ---
 
@@ -290,8 +290,6 @@ USAID funded COVID research that killed millions of people!
 
 Fair points
 
-[查看原文](https://x.com/elonmusk/status/2127117166172377465)
-
 ---
 
 ## 2026-11-30 03:15:06
@@ -301,8 +299,6 @@ Fair points
 **内容**:
 
 Yup
-
-[查看原文](https://x.com/elonmusk/status/2127119177911537985)
 
 ---
 
@@ -314,7 +310,17 @@ Yup
 
 USAID funded Coronavirus research that killed millions of people!
 
-[查看原文](https://x.com/elonmusk/status/2127121430496108900)
+---
+
+## 2026-11-30 04:03:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: ELON MUSK: “A lot of people believe that the earth can't sustain this level of human population, which is utterly untrue. It m…
+
+[查看原文](https://x.com/elonmusk/status/2127131441402184078)
 
 ---
 
