@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5538 条推文
+> 📊 推文存档 - 共 5543 条推文
 
 ---
 
@@ -320,7 +320,69 @@ USAID funded Coronavirus research that killed millions of people!
 
 RT @cb_doge: ELON MUSK: “A lot of people believe that the earth can't sustain this level of human population, which is utterly untrue. It m…
 
-[查看原文](https://x.com/elonmusk/status/2127131441402184078)
+---
+
+## 2026-11-30 04:24:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+😂 https://t.co/29mLhGfLQn
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQQ2sMjMMDZIzIPoUUXdxpmuZnRk-7AAIhE2sbtxhoVF9reFrcWmRCAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127136700820238827)
+
+---
+
+## 2026-11-30 04:26:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Nice of Bill Nix to write me this letter
+
+[查看原文](https://x.com/elonmusk/status/2127137074759217313)
+
+---
+
+## 2026-11-30 04:28:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Even Back to the Future didn’t do this trick
+
+[查看原文](https://x.com/elonmusk/status/2127137766521647351)
+
+---
+
+## 2026-11-30 04:33:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+We are fixing a bug in the 𝕏 software that caused video dwell time on iOS to be double-counted. 
+
+This should reduce the amount of video slop you see. Sorry for the inconvenience.
+
+[查看原文](https://x.com/elonmusk/status/2127138886363279411)
+
+---
+
+## 2026-11-30 04:35:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KanekoaTheGreat: Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick w…
+
+[查看原文](https://x.com/elonmusk/status/2127139390552252469)
 
 ---
 
