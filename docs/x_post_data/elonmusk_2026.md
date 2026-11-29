@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5475 条推文
+> 📊 推文存档 - 共 5477 条推文
 
 ---
 
@@ -299,7 +299,29 @@ Who do you believe?
 
 It’s very clear Kamala has no clue what she’s talking about and Elon is cutti…
 
-[查看原文](https://x.com/elonmusk/status/2126898101495496891)
+---
+
+## 2026-11-29 13:07:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NanLee1124: MIKE BENZ, 2025: “The craziest part of the leaked Samantha Power call was her complaining that USAID has no transparency—ut…
+
+[查看原文](https://x.com/elonmusk/status/2126905968520990949)
+
+---
+
+## 2026-11-29 13:14:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+That’s what she said
+
+[查看原文](https://x.com/elonmusk/status/2126907506936946723)
 
 ---
 

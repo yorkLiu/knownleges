@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 678 条推文
+> 📊 推文存档 - 共 679 条推文
 
 ---
 
@@ -23,9 +23,21 @@ Leopold 旗下 Situational Awareness 基于 AI 递归自我改进（RSI）对现
 
 - https://t.co/xURmZV85ZR
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQPmsLjbRgowIIrENzdi13FuccZPuIAAJaE2sbLOVhVP10t65mgph_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2126860868759830666)
+## 2026-11-29 13:15:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:
+
+My original thesis was around CPO; with US NASDAQ for faster capital raise + M&amp;A to grow into $LITE. 
+
+I believe Institutions saw a similar vision
+
+[查看原文](https://x.com/aleabitoreddit/status/2126907956880941430)
 
 ---
 
