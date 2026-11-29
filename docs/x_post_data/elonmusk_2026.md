@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5492 条推文
+> 📊 推文存档 - 共 5497 条推文
 
 ---
 
@@ -405,8 +405,6 @@ It did a few good things to hide a whole lot of horrible things.
 
 It was a slush fund for the far left.
 
-[查看原文](https://x.com/elonmusk/status/2126945169513578881)
-
 ---
 
 ## 2026-11-29 15:44:07
@@ -416,8 +414,6 @@ It was a slush fund for the far left.
 **内容**:
 
 True
-
-[查看原文](https://x.com/elonmusk/status/2126945287792975923)
 
 ---
 
@@ -433,8 +429,6 @@ February 26, 2025, Trump's first Cabinet meeting
 
 "If t…
 
-[查看原文](https://x.com/elonmusk/status/2126945949939376288)
-
 ---
 
 ## 2026-11-29 15:46:54
@@ -444,8 +438,6 @@ February 26, 2025, Trump's first Cabinet meeting
 **内容**:
 
 RT @EricLDaugh: 🚨 The USAID files proving billions flooded overseas to subvert the will of the people in America is EXACTLY why Elon Musk w…
-
-[查看原文](https://x.com/elonmusk/status/2126945987440558537)
 
 ---
 
@@ -459,8 +451,6 @@ RT @DataRepublican: 🚨🚨 USAID FILES: LYING FOR "DEMOCRACY?" 🚨
 
 We've seen @MikeBenzCyber get bashed all day for releasing the USAID files. T…
 
-[查看原文](https://x.com/elonmusk/status/2126946140792947101)
-
 ---
 
 ## 2026-11-29 15:47:43
@@ -470,8 +460,6 @@ We've seen @MikeBenzCyber get bashed all day for releasing the USAID files. T…
 **内容**:
 
 RT @RichardGrenell: This is what @anneapplebaum advocated for….
-
-[查看原文](https://x.com/elonmusk/status/2126946192798134546)
 
 ---
 
@@ -485,8 +473,6 @@ RT @XFreeze: Throwback to 2008 ❤️
 
 Elon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facil…
 
-[查看原文](https://x.com/elonmusk/status/2126946336893448262)
-
 ---
 
 ## 2026-11-29 15:48:53
@@ -497,7 +483,65 @@ Elon Musk with his sister Tosca and two of his kids in their karate uniforms at 
 
 RT @xenocosmography: Legacy media isn't even pretending there's anything other than propaganda going on here. They're positively proud that…
 
-[查看原文](https://x.com/elonmusk/status/2126946485178904810)
+---
+
+## 2026-11-29 16:24:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes
+
+[查看原文](https://x.com/elonmusk/status/2126955523807588700)
+
+---
+
+## 2026-11-29 16:27:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @zerohedge: Obama's AG Demands A 'DEI-Infused Nation' And Revenge On Anyone Who 'Bent The Knee' To Trump https://t.co/CnNC4CQI6v
+
+[查看原文](https://x.com/elonmusk/status/2126956244984369270)
+
+---
+
+## 2026-11-29 16:27:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @xenocosmography: USAID was just communism. People who think communism is great still love it. Those who don't, don't. https://t.co/z23h…
+
+[查看原文](https://x.com/elonmusk/status/2126956311023866271)
+
+---
+
+## 2026-11-29 16:28:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @realJoeHoft: BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://t.co/GD0…
+
+[查看原文](https://x.com/elonmusk/status/2126956416321847692)
+
+---
+
+## 2026-11-29 16:32:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes
+
+[查看原文](https://x.com/elonmusk/status/2126957524444389667)
 
 ---
 
