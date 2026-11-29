@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5534 条推文
+> 📊 推文存档 - 共 5537 条推文
 
 ---
 
@@ -270,10 +270,6 @@ Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️
 
 This will provide almost a gigawatt of additional power. https://t.co/vjHX5syMsp
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQQmsMdjI4k6TuvH6NM31MIJOPtsUiAAIUE2sbtxhoVBkmgUoTvul-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2127108500866126131)
-
 ---
 
 ## 2026-11-30 02:33:48
@@ -284,7 +280,41 @@ This will provide almost a gigawatt of additional power. https://t.co/vjHX5syMsp
 
 USAID funded COVID research that killed millions of people!
 
-[查看原文](https://x.com/elonmusk/status/2127108781956087910)
+---
+
+## 2026-11-30 03:07:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Fair points
+
+[查看原文](https://x.com/elonmusk/status/2127117166172377465)
+
+---
+
+## 2026-11-30 03:15:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yup
+
+[查看原文](https://x.com/elonmusk/status/2127119177911537985)
+
+---
+
+## 2026-11-30 03:24:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID funded Coronavirus research that killed millions of people!
+
+[查看原文](https://x.com/elonmusk/status/2127121430496108900)
 
 ---
 
