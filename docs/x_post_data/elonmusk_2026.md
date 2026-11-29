@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5549 条推文
+> 📊 推文存档 - 共 5552 条推文
 
 ---
 
@@ -434,7 +434,48 @@ What is this, Self-Awareness Day? 😂
 
 RT @EricLDaugh: 🚨 BREAKING OVERNIGHT: Elon Musk is amplifying shocking video of Biden USAID chief Samantha Power admitting American tax dol…
 
-[查看原文](https://x.com/elonmusk/status/2127156892028039246)
+---
+
+## 2026-11-30 07:18:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Eric_Schmitt: Wanna know how USAID — the biggest money laundering scam in U.S. history — worked?
+
+Tens of billions of taxpayer dollars…
+
+[查看原文](https://x.com/elonmusk/status/2127180400048877841)
+
+---
+
+## 2026-11-30 07:26:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @nickshirleyy: USAID funded 6,000+ journalists, 700+ media outlets, and 270+ media NGOs in 2023 ALONE.
+
+They gave:
+- $2.6 million to the…
+
+[查看原文](https://x.com/elonmusk/status/2127182547973276112)
+
+---
+
+## 2026-11-30 07:31:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @thewakeninq: Joe Rogan just DESTROYED Bono, the Gates-funded salesman for USAID.
+
+Bono, crying for USAID: "300,000 people have already…
+
+[查看原文](https://x.com/elonmusk/status/2127183712102109313)
 
 ---
 
