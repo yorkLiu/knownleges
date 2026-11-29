@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5505 条推文
+> 📊 推文存档 - 共 5509 条推文
 
 ---
 
@@ -543,8 +543,6 @@ Yes
 
 Tesla Model Y is the best-selling car on Earth
 
-[查看原文](https://x.com/elonmusk/status/2126959524456079404)
-
 ---
 
 ## 2026-11-29 16:44:34
@@ -557,8 +555,6 @@ RT @cremieuxrecueil: There are several cohorts in which around 1% of people do t
 
 In Atlanta, 0.2% of the cit…
 
-[查看原文](https://x.com/elonmusk/status/2126960498440618367)
-
 ---
 
 ## 2026-11-29 16:45:25
@@ -568,8 +564,6 @@ In Atlanta, 0.2% of the cit…
 **内容**:
 
 USAID was a ball of worms
-
-[查看原文](https://x.com/elonmusk/status/2126960710957814163)
 
 ---
 
@@ -581,10 +575,6 @@ USAID was a ball of worms
 
 RT @samsheffer: never leaving this app https://t.co/vQc6NHqBs0
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQQGsL7Ck6gFF8hR8ECGgZCBDszVRcAAIjFWsbLOVhVGIlMyy2gffKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2126962138845528497)
-
 ---
 
 ## 2026-11-29 16:57:37
@@ -594,8 +584,6 @@ RT @samsheffer: never leaving this app https://t.co/vQc6NHqBs0
 **内容**:
 
 Cool
-
-[查看原文](https://x.com/elonmusk/status/2126963783973077475)
 
 ---
 
@@ -607,8 +595,6 @@ Cool
 
 Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee
 
-[查看原文](https://x.com/elonmusk/status/2126964230603612423)
-
 ---
 
 ## 2026-11-29 17:01:01
@@ -618,8 +604,6 @@ Give Grok @Bot your hardest jobs, as though you had hired an exceptional employe
 **内容**:
 
 RT @elonmusk: Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee
-
-[查看原文](https://x.com/elonmusk/status/2126964637975433431)
 
 ---
 
@@ -635,7 +619,62 @@ RT @poteto: your prompts should feel a little delusional
 • delete half the codebase without breaking anything
 • tu…
 
-[查看原文](https://x.com/elonmusk/status/2126964696859193489)
+---
+
+## 2026-11-29 23:29:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: USAID was one of the Biggest Money Laundering Schemes in History.
+
+• $1.5M for DEI programs in Serbia
+• $70K for a DEI musical…
+
+[查看原文](https://x.com/elonmusk/status/2127062302830801030)
+
+---
+
+## 2026-11-29 23:33:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @adamcarolla: All the causes quickly turn into scams
+
+[查看原文](https://x.com/elonmusk/status/2127063487121600788)
+
+---
+
+## 2026-11-29 23:36:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SeanParnellASW: The Department has no record of any Central Command report to the Office of the Secretary of War on this subject.
+
+We i…
+
+[查看原文](https://x.com/elonmusk/status/2127064191810863317)
+
+---
+
+## 2026-11-29 23:38:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ocak_naufal: Yeah, Ani is back. :)
+
+https://t.co/eQLOIq6Hk9
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQQWsMSpvOtgd6nqiAHLoHknaV52pVAAIoEmsbtxhgVLQETFmy5iMPAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127064790053105968)
 
 ---
 
