@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5480 条推文
+> 📊 推文存档 - 共 5484 条推文
 
 ---
 
@@ -329,8 +329,6 @@ That’s what she said
 
 RT @TeslaLarry: A former Pentagon chief digital and artificial intelligence policy analyst told Fox Business viewers this week that a milli…
 
-[查看原文](https://x.com/elonmusk/status/2126924531055092147)
-
 ---
 
 ## 2026-11-29 14:22:14
@@ -340,8 +338,6 @@ RT @TeslaLarry: A former Pentagon chief digital and artificial intelligence poli
 **内容**:
 
 Money-laundering
-
-[查看原文](https://x.com/elonmusk/status/2126924681093554195)
 
 ---
 
@@ -355,7 +351,53 @@ RT @JohnCleese: I'm wondering how long it will take for them to come round to ar
 
 I am a very strong critic of many Islamic practice…
 
-[查看原文](https://x.com/elonmusk/status/2126926358819598417)
+---
+
+## 2026-11-29 14:49:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID was a scam. Anything that seemed even remotely good was transferred to the State Department.
+
+[查看原文](https://x.com/elonmusk/status/2126931585404486025)
+
+---
+
+## 2026-11-29 14:50:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+🎯
+
+[查看原文](https://x.com/elonmusk/status/2126931738324832577)
+
+---
+
+## 2026-11-29 14:51:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID is responsible for a vast number of deaths due to their regime change operations, particularly in Ukraine
+
+[查看原文](https://x.com/elonmusk/status/2126932015484432756)
+
+---
+
+## 2026-11-29 14:51:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BasedMikeLee: You can’t hate USAID enough
+
+[查看原文](https://x.com/elonmusk/status/2126932101731602540)
 
 ---
 
