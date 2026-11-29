@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5497 条推文
+> 📊 推文存档 - 共 5505 条推文
 
 ---
 
@@ -493,8 +493,6 @@ RT @xenocosmography: Legacy media isn't even pretending there's anything other t
 
 Yes
 
-[查看原文](https://x.com/elonmusk/status/2126955523807588700)
-
 ---
 
 ## 2026-11-29 16:27:40
@@ -504,8 +502,6 @@ Yes
 **内容**:
 
 RT @zerohedge: Obama's AG Demands A 'DEI-Infused Nation' And Revenge On Anyone Who 'Bent The Knee' To Trump https://t.co/CnNC4CQI6v
-
-[查看原文](https://x.com/elonmusk/status/2126956244984369270)
 
 ---
 
@@ -517,8 +513,6 @@ RT @zerohedge: Obama's AG Demands A 'DEI-Infused Nation' And Revenge On Anyone W
 
 RT @xenocosmography: USAID was just communism. People who think communism is great still love it. Those who don't, don't. https://t.co/z23h…
 
-[查看原文](https://x.com/elonmusk/status/2126956311023866271)
-
 ---
 
 ## 2026-11-29 16:28:21
@@ -528,8 +522,6 @@ RT @xenocosmography: USAID was just communism. People who think communism is gre
 **内容**:
 
 RT @realJoeHoft: BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://t.co/GD0…
-
-[查看原文](https://x.com/elonmusk/status/2126956416321847692)
 
 ---
 
@@ -541,7 +533,109 @@ RT @realJoeHoft: BREAKING: USAID Laundered Nearly $1 Trillion to George Soros an
 
 Yes
 
-[查看原文](https://x.com/elonmusk/status/2126957524444389667)
+---
+
+## 2026-11-29 16:40:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla Model Y is the best-selling car on Earth
+
+[查看原文](https://x.com/elonmusk/status/2126959524456079404)
+
+---
+
+## 2026-11-29 16:44:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cremieuxrecueil: There are several cohorts in which around 1% of people do the majority of all the crimes.
+
+In Atlanta, 0.2% of the cit…
+
+[查看原文](https://x.com/elonmusk/status/2126960498440618367)
+
+---
+
+## 2026-11-29 16:45:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID was a ball of worms
+
+[查看原文](https://x.com/elonmusk/status/2126960710957814163)
+
+---
+
+## 2026-11-29 16:51:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @samsheffer: never leaving this app https://t.co/vQc6NHqBs0
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQQGsL7Ck6gFF8hR8ECGgZCBDszVRcAAIjFWsbLOVhVGIlMyy2gffKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2126962138845528497)
+
+---
+
+## 2026-11-29 16:57:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cool
+
+[查看原文](https://x.com/elonmusk/status/2126963783973077475)
+
+---
+
+## 2026-11-29 16:59:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee
+
+[查看原文](https://x.com/elonmusk/status/2126964230603612423)
+
+---
+
+## 2026-11-29 17:01:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee
+
+[查看原文](https://x.com/elonmusk/status/2126964637975433431)
+
+---
+
+## 2026-11-29 17:01:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @poteto: your prompts should feel a little delusional
+
+• make this 100x faster
+• delete half the codebase without breaking anything
+• tu…
+
+[查看原文](https://x.com/elonmusk/status/2126964696859193489)
 
 ---
 
