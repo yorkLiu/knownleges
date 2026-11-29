@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5477 条推文
+> 📊 推文存档 - 共 5480 条推文
 
 ---
 
@@ -309,8 +309,6 @@ It’s very clear Kamala has no clue what she’s talking about and Elon is cutt
 
 RT @NanLee1124: MIKE BENZ, 2025: “The craziest part of the leaked Samantha Power call was her complaining that USAID has no transparency—ut…
 
-[查看原文](https://x.com/elonmusk/status/2126905968520990949)
-
 ---
 
 ## 2026-11-29 13:14:00
@@ -321,7 +319,43 @@ RT @NanLee1124: MIKE BENZ, 2025: “The craziest part of the leaked Samantha Pow
 
 That’s what she said
 
-[查看原文](https://x.com/elonmusk/status/2126907506936946723)
+---
+
+## 2026-11-29 14:21:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TeslaLarry: A former Pentagon chief digital and artificial intelligence policy analyst told Fox Business viewers this week that a milli…
+
+[查看原文](https://x.com/elonmusk/status/2126924531055092147)
+
+---
+
+## 2026-11-29 14:22:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Money-laundering
+
+[查看原文](https://x.com/elonmusk/status/2126924681093554195)
+
+---
+
+## 2026-11-29 14:28:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: I'm wondering how long it will take for them to come round to arrest me
+
+I am a very strong critic of many Islamic practice…
+
+[查看原文](https://x.com/elonmusk/status/2126926358819598417)
 
 ---
 
