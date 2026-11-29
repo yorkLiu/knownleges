@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 871 条推文
+> 📊 推文存档 - 共 872 条推文
 
 ---
 
@@ -44,9 +44,28 @@ tags: ["2026"]
 
 機場飯也很讚👍 https://t.co/bu7tkYf8uc
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQP2sLlPerERys3-fjqAhJG_aj_vstAAJqE2sbLOVhVLXii7ipCS0qAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2126868234481877439)
+## 2026-11-29 11:03:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+有很多人在說
+習近平是滅共的天選之人
+因為牠可以亡黨亡國
+我覺得說些話的
+還是太善良
+以現在的基本盤群體意識
+共黨提拔幹部的政治生態
+牠死了再上來的那一個
+只能是更流氓更沒底線
+到時候你們就會發現
+一堆的「天選之人」
+像狗尿苔一樣爭著冒頭
+
+[查看原文](https://x.com/dianzhuXS/status/2126874605252173920)
 
 ---
 
