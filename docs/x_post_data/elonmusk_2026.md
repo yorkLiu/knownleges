@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5526 条推文
+> 📊 推文存档 - 共 5532 条推文
 
 ---
 
@@ -49,8 +49,6 @@ RT @jsolomonReports: Nonprofits behind anti-Musk protest received millions in ta
 
 RT @cb_doge: ELON MUSK: "Doesn't it seem weird that the legacy media all says the same thing at the same time using the same phrases. They…
 
-[查看原文](https://x.com/elonmusk/status/2127092207714972143)
-
 ---
 
 ## 2026-11-30 01:28:41
@@ -63,8 +61,6 @@ RT @cb_doge: BREAKING SpaceX has confirmed that the Washington Post’s Starlink
 
 The Pentagon also confirmed it has…
 
-[查看原文](https://x.com/elonmusk/status/2127092395250466878)
-
 ---
 
 ## 2026-11-30 01:28:56
@@ -74,8 +70,6 @@ The Pentagon also confirmed it has…
 **内容**:
 
 RT @cb_doge: ELON MUSK: "What I've learned is that legacy media propaganda is very effective at making you believe things that aren't true.…
-
-[查看原文](https://x.com/elonmusk/status/2127092461512351966)
 
 ---
 
@@ -87,8 +81,6 @@ RT @cb_doge: ELON MUSK: "What I've learned is that legacy media propaganda is ve
 
 Washington Post should get a fiction award
 
-[查看原文](https://x.com/elonmusk/status/2127092753850925069)
-
 ---
 
 ## 2026-11-30 01:30:21
@@ -98,8 +90,6 @@ Washington Post should get a fiction award
 **内容**:
 
 RT @SpaceX: This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as milita…
-
-[查看原文](https://x.com/elonmusk/status/2127092817872695657)
 
 ---
 
@@ -111,8 +101,6 @@ RT @SpaceX: This “story” is patently false. The same week Iran threatens Sta
 
 Exactly
 
-[查看原文](https://x.com/elonmusk/status/2127093237349482827)
-
 ---
 
 ## 2026-11-30 01:34:28
@@ -122,8 +110,6 @@ Exactly
 **内容**:
 
 Seriously
-
-[查看原文](https://x.com/elonmusk/status/2127093853056598064)
 
 ---
 
@@ -137,8 +123,6 @@ What is not obvious from these ludicrous projects is that they were actually ver
 
 That’s why the fraudsters are so upset about cutting seemingly nonsensical programs.
 
-[查看原文](https://x.com/elonmusk/status/2127094606915379304)
-
 ---
 
 ## 2026-11-30 01:37:50
@@ -148,8 +132,6 @@ That’s why the fraudsters are so upset about cutting seemingly nonsensical pro
 **内容**:
 
 RT @spencerpratt: USAID spent $75M of your own money selling you on the Ukraine war. And it worked. Lotta people still have the Ukraine fla…
-
-[查看原文](https://x.com/elonmusk/status/2127094700360552757)
 
 ---
 
@@ -161,8 +143,6 @@ RT @spencerpratt: USAID spent $75M of your own money selling you on the Ukraine 
 
 RT @jk_rowling: This disgracefully homophobic message tells young, same-sex attracted girls they're bad and wrong for not wanting to sleep…
 
-[查看原文](https://x.com/elonmusk/status/2127095657101983773)
-
 ---
 
 ## 2026-11-30 01:52:29
@@ -173,8 +153,6 @@ RT @jk_rowling: This disgracefully homophobic message tells young, same-sex attr
 
 USAID is proud of their regime change machinations that have resulted in millions of deaths!
 
-[查看原文](https://x.com/elonmusk/status/2127098385580630403)
-
 ---
 
 ## 2026-11-30 01:53:38
@@ -184,8 +162,6 @@ USAID is proud of their regime change machinations that have resulted in million
 **内容**:
 
 USAID funded the coronavirus research that killed millions of people and shut down the world!
-
-[查看原文](https://x.com/elonmusk/status/2127098674518040653)
 
 ---
 
@@ -199,8 +175,6 @@ RT @WallStreetApes: INSANE 🚨 In just 4 years under Joe Biden, Democrats sent 
 
 Here are the…
 
-[查看原文](https://x.com/elonmusk/status/2127099293706121333)
-
 ---
 
 ## 2026-11-30 01:57:32
@@ -211,7 +185,90 @@ Here are the…
 
 Very measurable
 
-[查看原文](https://x.com/elonmusk/status/2127099655733563424)
+---
+
+## 2026-11-30 01:58:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: United Airlines now has Starlink installed on 735 aircraft!
+
+• 53% of daily flights with Starlink
+• 48% of its fleet…
+
+[查看原文](https://x.com/elonmusk/status/2127099941311201643)
+
+---
+
+## 2026-11-30 02:02:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+If people can’t buy food, because their Google account randomly got suspended, it’s a four-alarm fire!
+
+[查看原文](https://x.com/elonmusk/status/2127100782973702443)
+
+---
+
+## 2026-11-30 02:02:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @C_3C_3: After Elon exposed USAID his Media coverage was 96% negative.
+
+We now know why…
+
+USAID paid the Media $270 million.
+
+6,200 Jour…
+
+[查看原文](https://x.com/elonmusk/status/2127100997885636771)
+
+---
+
+## 2026-11-30 02:03:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @adamcarolla: Does it ever go any other way
+
+[查看原文](https://x.com/elonmusk/status/2127101074834120868)
+
+---
+
+## 2026-11-30 02:03:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Throwback to when Elon Musk changed his 𝕏 profile to troll USAID. 🤣
+
+He called out USAID for offering free circumcisions world…
+
+[查看原文](https://x.com/elonmusk/status/2127101207500009953)
+
+---
+
+## 2026-11-30 02:07:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @rob2628 It’s probably not the overall meta, but I will try Trample. 
+
+Will play with an early beta version of Groktimus and…
+
+[查看原文](https://x.com/elonmusk/status/2127102152858562669)
 
 ---
 
