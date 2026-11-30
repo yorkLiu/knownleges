@@ -7,7 +7,26 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 520 条推文
+> 📊 推文存档 - 共 521 条推文
+
+---
+
+## 2026-11-30 11:25:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+强迫症终于好了，
+俩个a股账户都不亏。
+东方财富这个真是艰难回本。
+感谢主力不杀之恩。 https://t.co/85Z7svRkIi
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQSWsM8l7YenCSvFtpUUpRk3zmg25KAAI0FGsbtxhoVLw_xyXjEAxnAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQSmsM8mEtRIXJf1eWzxe8I1Zw3zrIAAI1FGsbtxhoVLYXXBWcO5xlAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2127242579440013736)
 
 ---
 

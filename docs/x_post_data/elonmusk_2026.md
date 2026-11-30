@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5564 条推文
+> 📊 推文存档 - 共 5565 条推文
 
 ---
 
@@ -563,8 +563,6 @@ RT @TVAnews: Colossus 2 is now connected to the TVA grid. Welcome aboard, @Space
 
 RT @chiggerboss: In 2013, the New York Times published a review claiming the Tesla Model S ran out of battery on a test drive and had to be…
 
-[查看原文](https://x.com/elonmusk/status/2127236680138813847)
-
 ---
 
 ## 2026-11-30 11:08:30
@@ -574,8 +572,6 @@ RT @chiggerboss: In 2013, the New York Times published a review claiming the Tes
 **内容**:
 
 RT @SpaceX: Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:…
-
-[查看原文](https://x.com/elonmusk/status/2127238312217743528)
 
 ---
 
@@ -589,8 +585,6 @@ RT @GenericSnarky: How come MacKenzie Bezos didn't end world hunger????
 
 She doesn't even have a company to run to distract her https://t.c…
 
-[查看原文](https://x.com/elonmusk/status/2127238543772934498)
-
 ---
 
 ## 2026-11-30 11:13:11
@@ -601,7 +595,17 @@ She doesn't even have a company to run to distract her https://t.c…
 
 RT @MikeBenzCyber: There are 125,361 emails between USAID and EcoHealth Alliance. Does Congress really want the White House to post every s…
 
-[查看原文](https://x.com/elonmusk/status/2127239491551441400)
+---
+
+## 2026-11-30 11:23:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @satofishi: Grok Bot likes every story and post it sees on Facebook, Instagram, and LinkedIn on my behalf. Now I can delete those apps f…
+
+[查看原文](https://x.com/elonmusk/status/2127242028937310690)
 
 ---
 
