@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 874 条推文
+> 📊 推文存档 - 共 875 条推文
 
 ---
 
@@ -30,9 +30,24 @@ tags: ["2026"]
 
 上廁所也得盯著👀 https://t.co/12tCPeTKbl
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQSGsM1W-BfrKU9k3m5a3k9jp0frldAAJ9E2sbtxhoVGjZv4coixJDAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2127211456760606833)
+## 2026-11-30 13:04:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+這是我反推的沈伯洋的出生時辰
+
+雙龍戲珠，自坐祿神龍鳳合，天生的舌戰群儒傷官破官局
+如果被我算準的話，此人就是國民黨的克星，為滅黨而來
+
+今晚叨逼叨，都有時間嗎？ https://t.co/wo2xFX8TvQ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQUGsNCDfMhhIU81D-MlhEb5BDc6d-AAKHFGsbtxhoVIItnz9I7zxFAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2127267473548533811)
 
 ---
 
