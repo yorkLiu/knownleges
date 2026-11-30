@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 688 条推文
+> 📊 推文存档 - 共 689 条推文
 
 ---
 
@@ -83,7 +83,27 @@ Gathered my thoughts... $SIVE is cooking uber hard:
 
 - Hyperscaler discussions to secure significant 100mW
 
-[查看原文](https://x.com/aleabitoreddit/status/2127512596471562497)
+---
+
+## 2026-12-01 06:12:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I’m so bullish on AI omg
+
+- “ $ANT to announce it has cracked advanced data protection encryption”
+
+- The Guardian understands Anthropic discovered a way to break a powerful form of encryption designed to be secure against future quantum computers
+
+- “The new Anthropic algorithm https://t.co/G6cFnt6yYY
+
+<img src="/images/aleabitoreddit/HYZ8LmqaMAAW9oe.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="/images/aleabitoreddit/HYZ90NXawAA849h.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127526217817727056)
 
 ---
 
