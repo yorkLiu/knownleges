@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5559 条推文
+> 📊 推文存档 - 共 5560 条推文
 
 ---
 
@@ -533,8 +533,6 @@ RT @GuntherEagleman: 🚨 ROUTINE GREATNESS
 
 A Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. Then it flew itse…
 
-[查看原文](https://x.com/elonmusk/status/2127200563053912548)
-
 ---
 
 ## 2026-11-30 08:40:00
@@ -545,9 +543,17 @@ A Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. 
 
 RT @SpaceX: Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station https://t.co/1J7TzdbzRi
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQRmsMxuZpLOye8S-vyabVOc4TWzusAAJRE2sbtxhoVHf0fKdTWxMDAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2127200943133606113)
+## 2026-11-30 09:58:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TVAnews: Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX! ⚡ With large-scale battery storage on site, the project…
+
+[查看原文](https://x.com/elonmusk/status/2127220795449770020)
 
 ---
 
