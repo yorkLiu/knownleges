@@ -7,7 +7,23 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 683 条推文
+> 📊 推文存档 - 共 684 条推文
+
+---
+
+## 2026-12-01 01:11:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I'm all for Jensen's anime revenge arc at $NVDA 
+
+Nvidia is looking at sweeping changes to the Board of Directors per Semafor https://t.co/ueOp4G9CSJ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQV2sNsY_215du2ZMaETCdNmR8DjPVAAIaE2sbtxhwVOp0Pg3-vepuAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127450340866011285)
 
 ---
 

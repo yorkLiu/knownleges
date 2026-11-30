@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5580 条推文
+> 📊 推文存档 - 共 5582 条推文
 
 ---
 
@@ -29,8 +29,6 @@ RT @justinbieber: https://t.co/2pU7UhNWfW
 
 RT @XFreeze: USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COV…
 
-[查看原文](https://x.com/elonmusk/status/2127439262010507424)
-
 ---
 
 ## 2026-12-01 00:51:42
@@ -41,7 +39,31 @@ RT @XFreeze: USAID literally funneled American taxpayer money into coronavirus r
 
 USAID sent $2.5B of your money to the Taliban
 
-[查看原文](https://x.com/elonmusk/status/2127445477880979782)
+---
+
+## 2026-12-01 00:56:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell
+
+[查看原文](https://x.com/elonmusk/status/2127446558535028880)
+
+---
+
+## 2026-12-01 01:00:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Tesla continues to dominate Spain's fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸
+
+Spain's best-se…
+
+[查看原文](https://x.com/elonmusk/status/2127447780356710812)
 
 ---
 
