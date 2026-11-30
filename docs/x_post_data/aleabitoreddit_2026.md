@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 686 条推文
+> 📊 推文存档 - 共 687 条推文
 
 ---
 
@@ -51,9 +51,25 @@ Unholy economic disclosures, this is what I wanted to see. Thank you Sivers mana
 
 Even filling up 50% utilization is $750m-$1B https://t.co/N8ql2dKjSK
 
-<img src="/images/aleabitoreddit/HYZT-qeaAAAY6US.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2127481022694736237)
+## 2026-12-01 04:09:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Okay if $SIVE does high volume custom IC work for $AMZN LEO or SpaceX (likely the former)
+
+As their new Space Customer ("massive scale", "brand name", "space constellation provider")
+
+I probably underweighted their wireless/SATCOM side too much relative to photonics. 
+
+Sivers CEO https://t.co/0VC8hmXnjc
+
+<img src="/images/aleabitoreddit/HYZgg4XawAAlwdK.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127495192005800278)
 
 ---
 
