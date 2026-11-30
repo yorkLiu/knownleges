@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 875 条推文
+> 📊 推文存档 - 共 876 条推文
 
 ---
 
@@ -45,9 +45,17 @@ tags: ["2026"]
 
 今晚叨逼叨，都有時間嗎？ https://t.co/wo2xFX8TvQ
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQUGsNCDfMhhIU81D-MlhEb5BDc6d-AAKHFGsbtxhoVIItnz9I7zxFAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2127267473548533811)
+## 2026-11-30 18:36:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+沈伯洋扛全局，賴清德啃硬骨！台灣這場變局才剛剛開始? https://t.co/q8f3cNTy9m 來自 @YouTube
+
+[查看原文](https://x.com/dianzhuXS/status/2127351002164764738)
 
 ---
 
