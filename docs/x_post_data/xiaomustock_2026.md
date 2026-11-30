@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 522 条推文
+> 📊 推文存档 - 共 523 条推文
 
 ---
 
@@ -37,11 +37,23 @@ tags: ["2026"]
 11月的财报也是业绩暴增。
 猴子能成AI制药的瓶颈😂。 https://t.co/pDJnJVopLt
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQTGsNCCqQyvGN_YzANjLUrthNEX3NAAKDFGsbtxhoVPKYZ6thm4kzAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQTWsNCC7LyIsiDdB-Zlsb0wlEpGcZAAKEFGsbtxhoVCVP9skJSEqDAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-11-30 13:43:24
 
-[查看原文](https://x.com/xiaomustock/status/2127266928813367403)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+还有一家生物制药公司 $TWST 
+AI可以用海量算力设计大量蛋白质和抗体，但这些设计需要经过真实的合成与实验验证。 $TWST 利用硅芯片技术进行高通量DNA合成，为生物研发提供实体材料。
+细分到高通量、低成本、定制化DNA合成，这公司能排全球前三。 https://t.co/dtok5jm3JT
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQUWsNEbYKpyiUhhqAr9g0DGPpRCeyAAKiFGsbtxhoVLVYPYJwugtgAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQUmsNEblBISnkhMlx8iDUsGn2ihN-AAKjFGsbtxhoVBCBfqqicVj6AQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2127277295908098280)
 
 ---
 
