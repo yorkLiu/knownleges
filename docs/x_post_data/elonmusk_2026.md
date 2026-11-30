@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5570 条推文
+> 📊 推文存档 - 共 5573 条推文
 
 ---
 
@@ -635,10 +635,6 @@ A classic 😂
 
 RT @SpaceX: Liftoff! https://t.co/pEwn33YtBp
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQU2sNID7yBUEpGOpvhzfu7H6QFsUMAALjFGsbtxhoVHWAXJ_zuTwKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2127292928003633354)
-
 ---
 
 ## 2026-11-30 14:47:34
@@ -653,8 +649,6 @@ A single drone shot.
 
 Over a seemingly real neighborhood. Looks like mine and yours, but might be on the…
 
-[查看原文](https://x.com/elonmusk/status/2127293442019467305)
-
 ---
 
 ## 2026-11-30 14:52:26
@@ -665,7 +659,43 @@ Over a seemingly real neighborhood. Looks like mine and yours, but might be on t
 
 Hire Grok @Bot
 
-[查看原文](https://x.com/elonmusk/status/2127294666638839825)
+---
+
+## 2026-11-30 15:07:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for interne…
+
+[查看原文](https://x.com/elonmusk/status/2127298350517256286)
+
+---
+
+## 2026-11-30 15:29:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @yunta_tsai: My kid suddenly asked, “What’s viral today on X?”
+
+In that instant, the Twitter I knew felt prehistoric. For this generatio…
+
+[查看原文](https://x.com/elonmusk/status/2127304012697391533)
+
+---
+
+## 2026-11-30 15:31:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @rhensing: The most impressive thing Elon/Tesla has done was predicting when FSD would be good enough for unsupervised drives and built…
+
+[查看原文](https://x.com/elonmusk/status/2127304417984868688)
 
 ---
 
