@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 687 条推文
+> 📊 推文存档 - 共 688 条推文
 
 ---
 
@@ -67,9 +67,23 @@ I probably underweighted their wireless/SATCOM side too much relative to photoni
 
 Sivers CEO https://t.co/0VC8hmXnjc
 
-<img src="/images/aleabitoreddit/HYZgg4XawAAlwdK.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2127495192005800278)
+## 2026-12-01 05:18:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Gathered my thoughts... $SIVE is cooking uber hard:
+
+- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)
+
+- WT imminent 100mW orders, with 2-3 more pluggable player introductions.
+
+- Hyperscaler discussions to secure significant 100mW
+
+[查看原文](https://x.com/aleabitoreddit/status/2127512596471562497)
 
 ---
 
