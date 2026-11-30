@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5557 条推文
+> 📊 推文存档 - 共 5559 条推文
 
 ---
 
@@ -481,8 +481,6 @@ Bono, crying for USAID: "300,000 people have already…
 
 USAID did the dirty work
 
-[查看原文](https://x.com/elonmusk/status/2127188426923331619)
-
 ---
 
 ## 2026-11-30 07:52:30
@@ -492,10 +490,6 @@ USAID did the dirty work
 **内容**:
 
 RT @alananewhouse: https://t.co/dhRQhFXwtL
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQRWsMv6IKKfuM4gaRLFMy1fqw4XCtAAJHE2sbtxhoVAJvA8n5RR7DAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2127188987387564317)
 
 ---
 
@@ -507,8 +501,6 @@ RT @alananewhouse: https://t.co/dhRQhFXwtL
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2127189476095262942)
-
 ---
 
 ## 2026-11-30 07:55:22
@@ -518,8 +510,6 @@ True
 **内容**:
 
 RT @willdepue: This project has also made me realize how astronomers are so not nearly pumped about Starship enough. We’re going to the mos…
-
-[查看原文](https://x.com/elonmusk/status/2127189710548435242)
 
 ---
 
@@ -531,9 +521,33 @@ RT @willdepue: This project has also made me realize how astronomers are so not 
 
 RT @SpaceX: Falcon 9’s first stage lands at LZ-40 https://t.co/3q0D9uzGs2
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQRGsMv5_jVuD7SIX7HKOMNMcuDC9tAAJGE2sbtxhoVAKfu4WDFiQUAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2127191436953284846)
+## 2026-11-30 08:38:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GuntherEagleman: 🚨 ROUTINE GREATNESS
+
+A Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. Then it flew itse…
+
+[查看原文](https://x.com/elonmusk/status/2127200563053912548)
+
+---
+
+## 2026-11-30 08:40:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station https://t.co/1J7TzdbzRi
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQRmsMxuZpLOye8S-vyabVOc4TWzusAAJRE2sbtxhoVHf0fKdTWxMDAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127200943133606113)
 
 ---
 
