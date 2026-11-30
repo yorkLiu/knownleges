@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5552 条推文
+> 📊 推文存档 - 共 5557 条推文
 
 ---
 
@@ -446,8 +446,6 @@ RT @Eric_Schmitt: Wanna know how USAID — the biggest money laundering scam in 
 
 Tens of billions of taxpayer dollars…
 
-[查看原文](https://x.com/elonmusk/status/2127180400048877841)
-
 ---
 
 ## 2026-11-30 07:26:55
@@ -461,8 +459,6 @@ RT @nickshirleyy: USAID funded 6,000+ journalists, 700+ media outlets, and 270+ 
 They gave:
 - $2.6 million to the…
 
-[查看原文](https://x.com/elonmusk/status/2127182547973276112)
-
 ---
 
 ## 2026-11-30 07:31:32
@@ -475,7 +471,69 @@ RT @thewakeninq: Joe Rogan just DESTROYED Bono, the Gates-funded salesman for US
 
 Bono, crying for USAID: "300,000 people have already…
 
-[查看原文](https://x.com/elonmusk/status/2127183712102109313)
+---
+
+## 2026-11-30 07:50:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID did the dirty work
+
+[查看原文](https://x.com/elonmusk/status/2127188426923331619)
+
+---
+
+## 2026-11-30 07:52:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @alananewhouse: https://t.co/dhRQhFXwtL
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQRWsMv6IKKfuM4gaRLFMy1fqw4XCtAAJHE2sbtxhoVAJvA8n5RR7DAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127188987387564317)
+
+---
+
+## 2026-11-30 07:54:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2127189476095262942)
+
+---
+
+## 2026-11-30 07:55:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @willdepue: This project has also made me realize how astronomers are so not nearly pumped about Starship enough. We’re going to the mos…
+
+[查看原文](https://x.com/elonmusk/status/2127189710548435242)
+
+---
+
+## 2026-11-30 08:02:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Falcon 9’s first stage lands at LZ-40 https://t.co/3q0D9uzGs2
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQRGsMv5_jVuD7SIX7HKOMNMcuDC9tAAJGE2sbtxhoVAKfu4WDFiQUAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127191436953284846)
 
 ---
 
