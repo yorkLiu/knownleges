@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5573 条推文
+> 📊 推文存档 - 共 5575 条推文
 
 ---
 
@@ -669,8 +669,6 @@ Hire Grok @Bot
 
 RT @XFreeze: Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for interne…
 
-[查看原文](https://x.com/elonmusk/status/2127298350517256286)
-
 ---
 
 ## 2026-11-30 15:29:34
@@ -683,8 +681,6 @@ RT @yunta_tsai: My kid suddenly asked, “What’s viral today on X?”
 
 In that instant, the Twitter I knew felt prehistoric. For this generatio…
 
-[查看原文](https://x.com/elonmusk/status/2127304012697391533)
-
 ---
 
 ## 2026-11-30 15:31:11
@@ -695,7 +691,33 @@ In that instant, the Twitter I knew felt prehistoric. For this generatio…
 
 RT @rhensing: The most impressive thing Elon/Tesla has done was predicting when FSD would be good enough for unsupervised drives and built…
 
-[查看原文](https://x.com/elonmusk/status/2127304417984868688)
+---
+
+## 2026-11-30 15:36:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Starlink is bringing FREE high-speed Wi-Fi to Air New Zealand’s entire domestic and international jet fleet 🇳🇿
+
+The rollout ti…
+
+[查看原文](https://x.com/elonmusk/status/2127305785679954297)
+
+---
+
+## 2026-11-30 15:36:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Air New Zealand just posted this video to announce FREE Starlink Wi-Fi across its entire jet fleet! 🇳🇿
+
+Domestic rol…
+
+[查看原文](https://x.com/elonmusk/status/2127305853518913735)
 
 ---
 
