@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5582 条推文
+> 📊 推文存档 - 共 5583 条推文
 
 ---
 
@@ -49,8 +49,6 @@ USAID sent $2.5B of your money to the Taliban
 
 True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell
 
-[查看原文](https://x.com/elonmusk/status/2127446558535028880)
-
 ---
 
 ## 2026-12-01 01:00:51
@@ -63,7 +61,17 @@ RT @XFreeze: Tesla continues to dominate Spain's fully electric car rankings, se
 
 Spain's best-se…
 
-[查看原文](https://x.com/elonmusk/status/2127447780356710812)
+---
+
+## 2026-12-01 07:13:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Banger 😂
+
+[查看原文](https://x.com/elonmusk/status/2127541454490730841)
 
 ---
 

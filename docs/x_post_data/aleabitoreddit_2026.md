@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 689 条推文
+> 📊 推文存档 - 共 690 条推文
 
 ---
 
@@ -99,11 +99,25 @@ I’m so bullish on AI omg
 
 - “The new Anthropic algorithm https://t.co/G6cFnt6yYY
 
-<img src="/images/aleabitoreddit/HYZ8LmqaMAAW9oe.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="/images/aleabitoreddit/HYZ90NXawAA849h.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-01 07:17:42
 
-[查看原文](https://x.com/aleabitoreddit/status/2127526217817727056)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Bottlenecks go brrr: 
+
+- For the first time in history, $AAPL has been reportedly turned down by Samsung Electro-Mechanics for MLCCs supply over pricing (WallstreetCN)
+
+"Otherwise, it is unwilling to reserve dedicated production capacity for Apple" without a price increase
+
+- "On https://t.co/tCqO8EYmGy
+
+<img src="/images/aleabitoreddit/HYaL_S6acAAIoL4.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127542619102413010)
 
 ---
 
