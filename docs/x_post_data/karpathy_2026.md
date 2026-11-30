@@ -7,7 +7,19 @@ tags: ["2026"]
 
 # @karpathy
 
-> 📊 推文存档 - 共 51 条推文
+> 📊 推文存档 - 共 52 条推文
+
+---
+
+## 2026-12-01 00:29:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now…
+
+[查看原文](https://x.com/karpathy/status/2127439959070277764)
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5578 条推文
+> 📊 推文存档 - 共 5580 条推文
 
 ---
 
@@ -19,9 +19,29 @@ tags: ["2026"]
 
 RT @justinbieber: https://t.co/2pU7UhNWfW
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQVmsNowZIw0KcTJoJ1dR3kCgiYMF4AAIOE2sbtxhwVJGE8vRTPovJAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2127437007588929969)
+## 2026-12-01 00:27:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COV…
+
+[查看原文](https://x.com/elonmusk/status/2127439262010507424)
+
+---
+
+## 2026-12-01 00:51:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID sent $2.5B of your money to the Taliban
+
+[查看原文](https://x.com/elonmusk/status/2127445477880979782)
 
 ---
 
