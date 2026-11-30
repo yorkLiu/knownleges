@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 524 条推文
+> 📊 推文存档 - 共 525 条推文
 
 ---
 
@@ -60,9 +60,20 @@ AI可以用海量算力设计大量蛋白质和抗体，但这些设计需要经
 ant反弹估计到头了，行情反弹说不定也到头了，
 ant这逼一堆解锁等着。 https://t.co/N2No3FbH7J
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQVGsNjTzLtk-JaVXRdGBLWor_nz0zAALXEmsbtxhwVPWeCFttuCOsAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2127413221019853252)
+## 2026-11-30 23:28:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+刚建了 $TWST 的底仓，AI用庞大算力筛选出来的成千上万蛋白分子的第一步物理验证就需要借助类似 $TWST 这种公司先DNA合成。
+才能进行到后面小鼠猴子的药物测试阶段。 https://t.co/IMOdCKiVUJ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQVWsNm8IbL20i0HAlH8ogvr84KESSAAIHE2sbtxhwVAJP9rr-oVivAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2127424517085790522)
 
 ---
 

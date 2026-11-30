@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5575 条推文
+> 📊 推文存档 - 共 5577 条推文
 
 ---
 
@@ -703,8 +703,6 @@ RT @XFreeze: Starlink is bringing FREE high-speed Wi-Fi to Air New Zealand’s e
 
 The rollout ti…
 
-[查看原文](https://x.com/elonmusk/status/2127305785679954297)
-
 ---
 
 ## 2026-11-30 15:36:53
@@ -717,7 +715,29 @@ RT @cb_doge: BREAKING: Air New Zealand just posted this video to announce FREE S
 
 Domestic rol…
 
-[查看原文](https://x.com/elonmusk/status/2127305853518913735)
+---
+
+## 2026-11-30 23:40:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID caused great harm in Africa
+
+[查看原文](https://x.com/elonmusk/status/2127427450988892245)
+
+---
+
+## 2026-11-30 23:43:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink saves lives
+
+[查看原文](https://x.com/elonmusk/status/2127428344585114036)
 
 ---
 
