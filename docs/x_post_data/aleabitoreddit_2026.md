@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 685 条推文
+> 📊 推文存档 - 共 686 条推文
 
 ---
 
@@ -35,7 +35,25 @@ From $SIVE earnings:
 
 Okay okay, I'll give Sivers time to cook. Looking forward to earning transcripts soon
 
-[查看原文](https://x.com/aleabitoreddit/status/2127456251567304972)
+---
+
+## 2026-12-01 03:12:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+$SIVE earnings:
+
+- "Between Glasgow and our partners, we can support $1.5 to $2 billion of annual revenue"
+
+Unholy economic disclosures, this is what I wanted to see. Thank you Sivers management for addressing investor feedback. 
+
+Even filling up 50% utilization is $750m-$1B https://t.co/N8ql2dKjSK
+
+<img src="/images/aleabitoreddit/HYZT-qeaAAAY6US.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127481022694736237)
 
 ---
 
