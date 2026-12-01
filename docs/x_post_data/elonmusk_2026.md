@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5589 条推文
+> 📊 推文存档 - 共 5595 条推文
 
 ---
 
@@ -135,7 +135,87 @@ RT @magattew: Follow the USAID money and you’ll see why so many people never w
 
 RT @cb_doge: USAID was supposed to help Haiti after the 2010 earthquake. Instead, a 2018 analysis of federal spending data shows most of th…
 
-[查看原文](https://x.com/elonmusk/status/2127627067823182209)
+---
+
+## 2026-12-01 14:11:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Nicholas Kristof is indeed a propagandist clown. 
+
+By his own math, he murders hundreds of children per day by not sending his daily income to Africa!
+
+He is also an incredibly racist, patronizing, disgusting jackass, who thinks people in Africa are too stupid to save themselves
+
+[查看原文](https://x.com/elonmusk/status/2127646745031053696)
+
+---
+
+## 2026-12-01 14:14:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KanekoaTheGreat: SpaceX says the Washington Post's Iran-Starlink story is "patently false."
+
+The Pentagon says it's false.
+
+The author,…
+
+[查看原文](https://x.com/elonmusk/status/2127647580305666079)
+
+---
+
+## 2026-12-01 14:15:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KanekoaTheGreat: USAID paid $415 million to an NGO called Internews that ran a global propaganda network, helped topple foreign governm…
+
+[查看原文](https://x.com/elonmusk/status/2127647643577074048)
+
+---
+
+## 2026-12-01 14:18:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Deaths in Africa decreased after USAID regime change operations stopped being funded
+
+[查看原文](https://x.com/elonmusk/status/2127648492063723744)
+
+---
+
+## 2026-12-01 14:19:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink connects schools
+
+[查看原文](https://x.com/elonmusk/status/2127648715968328164)
+
+---
+
+## 2026-12-01 14:19:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Jason Calacanis says he moved his entire company from Claude to Grok Bot.
+
+After trying competing AI agents, he says…
+
+[查看原文](https://x.com/elonmusk/status/2127648774445261233)
 
 ---
 
