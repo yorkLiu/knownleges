@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5588 条推文
+> 📊 推文存档 - 共 5589 条推文
 
 ---
 
@@ -125,9 +125,17 @@ RT @cb_doge: BREAKING: Jason Calacanis announced a new conference powered entire
 
 RT @magattew: Follow the USAID money and you’ll see why so many people never wanted the aid industry to end. https://t.co/JelFQ7HA6T
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQXmsOHmV0i-9mLVHi0oj0wcJjWEjrAAKAEWsb_1RxVPPFIUhIGSTtAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2127563986463785095)
+## 2026-12-01 12:53:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: USAID was supposed to help Haiti after the 2010 earthquake. Instead, a 2018 analysis of federal spending data shows most of th…
+
+[查看原文](https://x.com/elonmusk/status/2127627067823182209)
 
 ---
 
