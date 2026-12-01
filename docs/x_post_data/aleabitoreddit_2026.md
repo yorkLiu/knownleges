@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 690 条推文
+> 📊 推文存档 - 共 691 条推文
 
 ---
 
@@ -115,9 +115,25 @@ Bottlenecks go brrr:
 
 - "On https://t.co/tCqO8EYmGy
 
-<img src="/images/aleabitoreddit/HYaL_S6acAAIoL4.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2127542619102413010)
+## 2026-12-01 21:42:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+$AEHR announces its very first order from OpenLight photonics.
+
+“The collaboration creates an opportunity to support broader adoption… across the expanding silicon photonics ecosystem.”
+
+OpenLight is a v cool company https://t.co/E06nWL62i7
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQYmsO1AueybE0NEoxd-V92wKc3BFFAAKyE2sb_1R5VDNbqc5A0ysnAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQY2sO1A6PSmU40nlsxQRMQzdxwaAGAAKzE2sb_1R5VAIYtqTfu2ooAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127760204393853424)
 
 ---
 

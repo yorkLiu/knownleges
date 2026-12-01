@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5599 条推文
+> 📊 推文存档 - 共 5600 条推文
 
 ---
 
@@ -217,8 +217,6 @@ RT @Eric_Schmitt: Biden’s USAID shoveled more than $3 billion into Somalia.
 
 Nearly three-quarters of the implementing partners were blacke…
 
-[查看原文](https://x.com/elonmusk/status/2127649498906124355)
-
 ---
 
 ## 2026-12-01 14:22:54
@@ -228,8 +226,6 @@ Nearly three-quarters of the implementing partners were blacke…
 **内容**:
 
 True
-
-[查看原文](https://x.com/elonmusk/status/2127649624005509177)
 
 ---
 
@@ -241,8 +237,6 @@ True
 
 RT @PeterJennings88: According to @Tesla’s latest safety data, cars driving on Full Self-Driving (Supervised) go about 6 million miles betw…
 
-[查看原文](https://x.com/elonmusk/status/2127650279806144524)
-
 ---
 
 ## 2026-12-01 14:29:08
@@ -253,7 +247,17 @@ RT @PeterJennings88: According to @Tesla’s latest safety data, cars driving on
 
 RT @TheCaptainEli: Elon Musk has sat for more than 300 long-form interviews across his career. From his first PayPal and SpaceX days in the…
 
-[查看原文](https://x.com/elonmusk/status/2127651192591487337)
+---
+
+## 2026-12-01 22:01:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Funny 😂
+
+[查看原文](https://x.com/elonmusk/status/2127765018171298023)
 
 ---
 
