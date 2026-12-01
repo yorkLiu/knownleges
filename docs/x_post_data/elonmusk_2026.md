@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5595 条推文
+> 📊 推文存档 - 共 5599 条推文
 
 ---
 
@@ -149,8 +149,6 @@ By his own math, he murders hundreds of children per day by not sending his dail
 
 He is also an incredibly racist, patronizing, disgusting jackass, who thinks people in Africa are too stupid to save themselves
 
-[查看原文](https://x.com/elonmusk/status/2127646745031053696)
-
 ---
 
 ## 2026-12-01 14:14:47
@@ -165,8 +163,6 @@ The Pentagon says it's false.
 
 The author,…
 
-[查看原文](https://x.com/elonmusk/status/2127647580305666079)
-
 ---
 
 ## 2026-12-01 14:15:02
@@ -176,8 +172,6 @@ The author,…
 **内容**:
 
 RT @KanekoaTheGreat: USAID paid $415 million to an NGO called Internews that ran a global propaganda network, helped topple foreign governm…
-
-[查看原文](https://x.com/elonmusk/status/2127647643577074048)
 
 ---
 
@@ -189,8 +183,6 @@ RT @KanekoaTheGreat: USAID paid $415 million to an NGO called Internews that ran
 
 Deaths in Africa decreased after USAID regime change operations stopped being funded
 
-[查看原文](https://x.com/elonmusk/status/2127648492063723744)
-
 ---
 
 ## 2026-12-01 14:19:18
@@ -200,8 +192,6 @@ Deaths in Africa decreased after USAID regime change operations stopped being fu
 **内容**:
 
 Starlink connects schools
-
-[查看原文](https://x.com/elonmusk/status/2127648715968328164)
 
 ---
 
@@ -215,7 +205,55 @@ RT @cb_doge: BREAKING: Jason Calacanis says he moved his entire company from Cla
 
 After trying competing AI agents, he says…
 
-[查看原文](https://x.com/elonmusk/status/2127648774445261233)
+---
+
+## 2026-12-01 14:22:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Eric_Schmitt: Biden’s USAID shoveled more than $3 billion into Somalia.
+
+Nearly three-quarters of the implementing partners were blacke…
+
+[查看原文](https://x.com/elonmusk/status/2127649498906124355)
+
+---
+
+## 2026-12-01 14:22:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2127649624005509177)
+
+---
+
+## 2026-12-01 14:25:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PeterJennings88: According to @Tesla’s latest safety data, cars driving on Full Self-Driving (Supervised) go about 6 million miles betw…
+
+[查看原文](https://x.com/elonmusk/status/2127650279806144524)
+
+---
+
+## 2026-12-01 14:29:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheCaptainEli: Elon Musk has sat for more than 300 long-form interviews across his career. From his first PayPal and SpaceX days in the…
+
+[查看原文](https://x.com/elonmusk/status/2127651192591487337)
 
 ---
 
