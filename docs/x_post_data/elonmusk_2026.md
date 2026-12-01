@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5583 条推文
+> 📊 推文存档 - 共 5584 条推文
 
 ---
 
@@ -71,7 +71,19 @@ Spain's best-se…
 
 Banger 😂
 
-[查看原文](https://x.com/elonmusk/status/2127541454490730841)
+---
+
+## 2026-12-01 07:43:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @build: Today, Cursor becomes Grok Build.
+
+We also rewrote it from scratch. It’s 3-10x faster and uses less memory. https://t.co/RhEnATs…
+
+[查看原文](https://x.com/elonmusk/status/2127549190494658865)
 
 ---
 
