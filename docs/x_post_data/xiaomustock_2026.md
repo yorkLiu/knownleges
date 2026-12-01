@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 527 条推文
+> 📊 推文存档 - 共 528 条推文
 
 ---
 
@@ -32,9 +32,23 @@ ant真是离谱啊卧槽，还几把在拉，都不怕解锁砸盘 https://t.co/
 就是太难了，没有巴菲特一样的定力，
 不买点啥手就痒。 https://t.co/RT2dOQ0Dka
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQYWsOhByfEK40VIwyAAGUVpJ1OvVkugACpBJrG_9UeVQzy-jZXhA3iAEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2127676823836451110)
+## 2026-12-01 23:08:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+如果是a股芯片设计公司能跟英伟达合作搞架构，那能拉到1万亿rmb，
+英伟达负责提示词输入，cbrs负责token输出
+$CBRS 从现在起估计能一直拉到六七百亿美金。想象力够大的话用我朋友话讲值1/10的英伟达，拉十倍。 https://t.co/9DangvF0ic
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQb2sO6dSdFZVBYvjsZnZfeWtQAAGIXgAC7xNrG_9UeVTsX5k-56Sm4wEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQcGsO6dg7j9d1LK9lrrrbEMR2xbVgAALwE2sb_1R5VEqGUyxbDqjQAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2127781998668505174)
 
 ---
 
