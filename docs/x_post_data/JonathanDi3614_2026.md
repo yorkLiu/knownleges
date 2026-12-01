@@ -7,7 +7,23 @@ tags: ["2026"]
 
 # @JonathanDi3614
 
-> 📊 推文存档 - 共 91 条推文
+> 📊 推文存档 - 共 92 条推文
+
+---
+
+## 2026-12-02 00:19:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+跌了就是跌了。3900家下跌，盘面确实难看，但只看涨跌家数，你就输在起跑线了。
+
+今天最关键的信号，不是跌幅，是那根“刹车”线。低开、下探，然后没有继续往下泄，收出小阳线。指数层面，没有出现恐慌性破位。 https://t.co/dWSQMeFYX4
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQcWsO-FxSjrwv0cCZwLFgDVDhnsi5AAL_E2sb_1R5VI5tPztpBpYEAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/JonathanDi3614/status/2127799693426233360)
 
 ---
 
