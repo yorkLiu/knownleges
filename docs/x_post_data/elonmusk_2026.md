@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5621 条推文
+> 📊 推文存档 - 共 5624 条推文
 
 ---
 
@@ -95,8 +95,6 @@ Playing Diablo with Groktimus and some friends
 
 RT @JeffBezos: Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per toke…
 
-[查看原文](https://x.com/elonmusk/status/2127878278317023392)
-
 ---
 
 ## 2026-12-02 05:41:58
@@ -108,8 +106,6 @@ RT @JeffBezos: Ergo is a new open model from Amazon. 1.1 trillion parameter mixt
 RT @tabletmag: Everyone is asking what artificial intelligence will become. But what about us?
 
 In the premiere of God Coded, @liel sits do…
-
-[查看原文](https://x.com/elonmusk/status/2127880914550296630)
 
 ---
 
@@ -125,7 +121,47 @@ Claudia, the AI popstar, is now a voice on @Grok!
 
 Grok Voice is a top tier voice model, try it out o…
 
-[查看原文](https://x.com/elonmusk/status/2127881919656566968)
+---
+
+## 2026-12-02 05:54:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @bot: Grok Bot now acts as soon as an event happens.
+
+A prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts wo…
+
+[查看原文](https://x.com/elonmusk/status/2127884109137776855)
+
+---
+
+## 2026-12-02 05:54:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: NVIDIA VP Ian Buck unveils Kyber Galaxy, an AI supercomputer built in partnership with SpaceX for data centers in sp…
+
+[查看原文](https://x.com/elonmusk/status/2127884148371276265)
+
+---
+
+## 2026-12-02 05:55:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @FutureJurvetson: 🛰  Kyber Galaxy — when SpaceX &amp; NVIDIA engineers collaborate
+
+The NVL72 space edition:
+• Cut size and weight 3x
+• High…
+
+[查看原文](https://x.com/elonmusk/status/2127884295981412595)
 
 ---
 
