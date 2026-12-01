@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5600 条推文
+> 📊 推文存档 - 共 5609 条推文
 
 ---
 
@@ -257,7 +257,121 @@ RT @TheCaptainEli: Elon Musk has sat for more than 300 long-form interviews acro
 
 Funny 😂
 
-[查看原文](https://x.com/elonmusk/status/2127765018171298023)
+---
+
+## 2026-12-01 22:10:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Tesla sales in France surged 479% in November! 🇫🇷
+
+9,211 Teslas were registered, up from 1,591 a year earlier, far o…
+
+[查看原文](https://x.com/elonmusk/status/2127767248467034222)
+
+---
+
+## 2026-12-01 22:11:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Performance is significantly higher than a standard Vera Rubin rack.
+
+How much higher? 
+
+You’ll see.
+
+[查看原文](https://x.com/elonmusk/status/2127767663716040768)
+
+---
+
+## 2026-12-01 22:19:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Earth is very tiny compared to space
+
+[查看原文](https://x.com/elonmusk/status/2127769606098219479)
+
+---
+
+## 2026-12-01 22:20:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WallStreetApes: Even the Mainstream Media is now confirming USAID was one of the largest money laundering options in history and was us…
+
+[查看原文](https://x.com/elonmusk/status/2127769836105175455)
+
+---
+
+## 2026-12-01 22:20:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Elon Musk wants to back up Earth’s knowledge on the Moon and Mars in case humanity faces another dark age.
+
+“We don’t want to…
+
+[查看原文](https://x.com/elonmusk/status/2127769933673091471)
+
+---
+
+## 2026-12-01 22:23:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Jason Oppenheim, founder of Oppenheim Group ($5B+ in real estate sales), has just purchased multiple Model Ys for his em…
+
+[查看原文](https://x.com/elonmusk/status/2127770466974654515)
+
+---
+
+## 2026-12-01 22:23:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @scotsrule08: I was genuinely confused why FSD v15 randomly started reversing in the parking lot… until the car in front of us backed ou…
+
+[查看原文](https://x.com/elonmusk/status/2127770649729089938)
+
+---
+
+## 2026-12-01 22:24:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: In 2002, similar to @NickKristof's series of columns on @elonmusk, he wrote a series falsely accusing a man of murdering f…
+
+[查看原文](https://x.com/elonmusk/status/2127770895565595120)
+
+---
+
+## 2026-12-01 22:35:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: 🚨ELON MUSK: “The computers are going to speak at a rate that is much faster than humans. So our output bandwidth is very, very…
+
+[查看原文](https://x.com/elonmusk/status/2127773684521906581)
 
 ---
 

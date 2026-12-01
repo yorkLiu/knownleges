@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 691 条推文
+> 📊 推文存档 - 共 693 条推文
 
 ---
 
@@ -129,11 +129,53 @@ $AEHR announces its very first order from OpenLight photonics.
 
 OpenLight is a v cool company https://t.co/E06nWL62i7
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQYmsO1AueybE0NEoxd-V92wKc3BFFAAKyE2sb_1R5VDNbqc5A0ysnAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQY2sO1A6PSmU40nlsxQRMQzdxwaAGAAKzE2sb_1R5VAIYtqTfu2ooAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-01 22:06:24
 
-[查看原文](https://x.com/aleabitoreddit/status/2127760204393853424)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+$NVDA unloaded an unholy amount of news today too:
+
+- Announces multi-year collaboration with $CBRS
+
+- Announces orbital computing platform with SpaceX
+
+- Names Aigen, Agility, Boston Dynamics, Rovex and Skild AI for their Physical AI push + DOE with Groq 3 LPX quantum https://t.co/GYeTuvzwpo
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQaWsO22FkERJxyMwijCAbPJWqCE8GAALTE2sb_1R5VBB_8VKfnt35AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQamsO22REKhG45YgTMZtf_6BPnwPVAALUE2sb_1R5VOJ3KPMxMyKbAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQa2sO22aB27VR-uBGvm5vgIqUpMDXAALVE2sb_1R5VDXec89HFxI2AQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQbGsO22lSudyRkBpW0DRv_FeYGNY2AALWE2sb_1R5VAiPaCbZoloHAQADAgADeQADPQQ.jpg" alt="图片 4" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127766265729294597)
+
+---
+
+## 2026-12-01 22:18:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+$NVDA CEO Jensen Huang’s opening statement to congress today. https://t.co/RJRHBJyMsq
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQZGsO21H6K_2bgONsXRRzFVjQm0NXAALOE2sb_1R5VPbr50GZzyMcAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQZWsO21TzHx-bG6wh2tWZcIr05uQ8AALPE2sb_1R5VCpNboOB46SKAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQZmsO21huOi757wI9pUPwNJrTDFCRAALQE2sb_1R5VGVATsu7EeRWAQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQZ2sO21v1B1a0bgU8Dk5QjfAGKU_IAALRE2sb_1R5VOUozHiipwEmAQADAgADeQADPQQ.jpg" alt="图片 4" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQaGsO219XUtj4oysG9RpJ18CnPlvDAALSE2sb_1R5VO_dWEEffyYLAQADAgADeQADPQQ.jpg" alt="图片 5" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127769183853355407)
 
 ---
 
