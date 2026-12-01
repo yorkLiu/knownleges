@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 693 条推文
+> 📊 推文存档 - 共 694 条推文
 
 ---
 
@@ -145,16 +145,6 @@ $NVDA unloaded an unholy amount of news today too:
 
 - Names Aigen, Agility, Boston Dynamics, Rovex and Skild AI for their Physical AI push + DOE with Groq 3 LPX quantum https://t.co/GYeTuvzwpo
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQaWsO22FkERJxyMwijCAbPJWqCE8GAALTE2sb_1R5VBB_8VKfnt35AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQamsO22REKhG45YgTMZtf_6BPnwPVAALUE2sb_1R5VOJ3KPMxMyKbAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQa2sO22aB27VR-uBGvm5vgIqUpMDXAALVE2sb_1R5VDXec89HFxI2AQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQbGsO22lSudyRkBpW0DRv_FeYGNY2AALWE2sb_1R5VAiPaCbZoloHAQADAgADeQADPQQ.jpg" alt="图片 4" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/aleabitoreddit/status/2127766265729294597)
-
 ---
 
 ## 2026-12-01 22:18:00
@@ -165,17 +155,27 @@ $NVDA unloaded an unholy amount of news today too:
 
 $NVDA CEO Jensen Huang’s opening statement to congress today. https://t.co/RJRHBJyMsq
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQZGsO21H6K_2bgONsXRRzFVjQm0NXAALOE2sb_1R5VPbr50GZzyMcAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQZWsO21TzHx-bG6wh2tWZcIr05uQ8AALPE2sb_1R5VCpNboOB46SKAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-01 22:42:38
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQZmsO21huOi757wI9pUPwNJrTDFCRAALQE2sb_1R5VGVATsu7EeRWAQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQZ2sO21v1B1a0bgU8Dk5QjfAGKU_IAALRE2sb_1R5VOUozHiipwEmAQADAgADeQADPQQ.jpg" alt="图片 4" style="max-width:100%;border-radius:8px;margin:8px 0;">
+**内容**:
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQaGsO219XUtj4oysG9RpJ18CnPlvDAALSE2sb_1R5VO_dWEEffyYLAQADAgADeQADPQQ.jpg" alt="图片 5" style="max-width:100%;border-radius:8px;margin:8px 0;">
+Apparently Samsung Electronics has completed their 2027 HBM4 pricing negotiation…
 
-[查看原文](https://x.com/aleabitoreddit/status/2127769183853355407)
+For $MU, $SKHY, memory environment read through:
+
+- 2027 blended HBM selling prices expected to increase roughly +150%.
+
+- Current memory inventories stand at an all-time low of less than 10 days https://t.co/xQTKCEAEwh
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQbWsO4pTNYp2UpJyD4N_u-kwNPdSTAALiE2sb_1R5VFirv4aDQ-cJAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQbmsO4pcMp1RggZLR1qKe6GzmF7UrAALjE2sb_1R5VISFW8WBi_mAAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127775384490119520)
 
 ---
 
