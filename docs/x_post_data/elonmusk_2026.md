@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5587 条推文
+> 📊 推文存档 - 共 5588 条推文
 
 ---
 
@@ -93,8 +93,6 @@ We also rewrote it from scratch. It’s 3-10x faster and uses less memory. https
 
 RT @cb_doge: 🚨 KIMBAL MUSK: “It is an interesting life having Elon as my brother. He is my best friend. He is honestly the funniest person…
 
-[查看原文](https://x.com/elonmusk/status/2127559783532417046)
-
 ---
 
 ## 2026-12-01 08:27:21
@@ -104,8 +102,6 @@ RT @cb_doge: 🚨 KIMBAL MUSK: “It is an interesting life having Elon as my br
 **内容**:
 
 RT @XFreeze: USAID wasn't just lighting your tax dollars on fire. Its own watchdog just revealed how rotten its "humanitarian aid" pipeline…
-
-[查看原文](https://x.com/elonmusk/status/2127560145911816349)
 
 ---
 
@@ -119,7 +115,19 @@ RT @cb_doge: BREAKING: Jason Calacanis announced a new conference powered entire
 
 • Built t…
 
-[查看原文](https://x.com/elonmusk/status/2127560209182896559)
+---
+
+## 2026-12-01 08:42:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @magattew: Follow the USAID money and you’ll see why so many people never wanted the aid industry to end. https://t.co/JelFQ7HA6T
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQXmsOHmV0i-9mLVHi0oj0wcJjWEjrAAKAEWsb_1RxVPPFIUhIGSTtAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127563986463785095)
 
 ---
 
