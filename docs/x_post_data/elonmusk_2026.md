@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5618 条推文
+> 📊 推文存档 - 共 5621 条推文
 
 ---
 
@@ -85,7 +85,47 @@ The New York Times is pure propaganda
 
 Playing Diablo with Groktimus and some friends
 
-[查看原文](https://x.com/elonmusk/status/2127867234987221206)
+---
+
+## 2026-12-02 05:31:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JeffBezos: Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per toke…
+
+[查看原文](https://x.com/elonmusk/status/2127878278317023392)
+
+---
+
+## 2026-12-02 05:41:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tabletmag: Everyone is asking what artificial intelligence will become. But what about us?
+
+In the premiere of God Coded, @liel sits do…
+
+[查看原文](https://x.com/elonmusk/status/2127880914550296630)
+
+---
+
+## 2026-12-02 05:45:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @anabology: 🔊 Big announcement: 
+
+Claudia, the AI popstar, is now a voice on @Grok! 
+
+Grok Voice is a top tier voice model, try it out o…
+
+[查看原文](https://x.com/elonmusk/status/2127881919656566968)
 
 ---
 
