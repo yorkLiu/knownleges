@@ -7,7 +7,25 @@ tags: ["2026"]
 
 # @iiiinvest
 
-> 📊 推文存档 - 共 314 条推文
+> 📊 推文存档 - 共 315 条推文
+
+---
+
+## 2026-12-01 10:17:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+周二计划（已盈利60万美金）
+
+周末我们说要观察高开后能否稳住。周一盘前一直在1%上下，0.8%开盘，盘中拉升，尾盘+1.2%收盘，结合月末机构调仓等影响。我认为整体符合预期。 https://t.co/7QApvxrAye
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQX2sONDPl66qPl-BEXS7RrAkENUZNAALTEWsb_1RxVH87MbUVF7qDAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQYGsONDZJt5A3yuuDN8p2pOquaReIAALUEWsb_1RxVHoZkjZB1DymAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/iiiinvest/status/2127587901001302017)
 
 ---
 
