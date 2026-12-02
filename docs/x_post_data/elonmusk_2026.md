@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5657 条推文
+> 📊 推文存档 - 共 5658 条推文
 
 ---
 
@@ -29,8 +29,6 @@ RT @XFreeze: Elon Musk predicts SpaceX will be deploying more SI compute in spac
 
 Maximize the light cone of consciousness
 
-[查看原文](https://x.com/elonmusk/status/2128173265210483114)
-
 ---
 
 ## 2026-12-03 01:04:58
@@ -43,8 +41,6 @@ RT @cb_doge: BREAKING: Jensen Huang gets a close look at NVIDIA and SpaceX's sup
 
 At GTC, NVIDIA VP Ia…
 
-[查看原文](https://x.com/elonmusk/status/2128173593163182205)
-
 ---
 
 ## 2026-12-03 01:06:12
@@ -54,8 +50,6 @@ At GTC, NVIDIA VP Ia…
 **内容**:
 
 RT @satyanadella: Grateful for all Warren taught us! Keep learning, think for the long term, and use what you have to make a difference for…
-
-[查看原文](https://x.com/elonmusk/status/2128173903612928478)
 
 ---
 
@@ -69,7 +63,17 @@ RT @XFreeze: Tesla took the top TWO spots in Italy’s fully electric car market
 
 Model 3 and Model Y registrations grew 44% c…
 
-[查看原文](https://x.com/elonmusk/status/2128174056138809423)
+---
+
+## 2026-12-03 04:15:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mikeeisenberg: What blew me away about conversation between @elonmusk &amp; @liel was seamless way they moved  between German philosophy, S…
+
+[查看原文](https://x.com/elonmusk/status/2128221428369723712)
 
 ---
 
