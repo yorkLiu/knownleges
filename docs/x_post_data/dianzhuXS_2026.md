@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 885 条推文
+> 📊 推文存档 - 共 886 条推文
 
 ---
 
@@ -40,9 +40,17 @@ tags: ["2026"]
 
 巴菲特逝世，享年96歲 https://t.co/PzVLPC5cep
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQdmsPZUByTtcC16sXs-P9zegMEf9eAAJoFGsb_1R5VNEgzTYKfqzmAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2127921492788985874)
+## 2026-12-02 16:03:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+支持，學篩選朝鮮間諜的做法，不罵習近平，直接遣送回糞坑
+
+[查看原文](https://x.com/dianzhuXS/status/2128037223883063353)
 
 ---
 
