@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5638 条推文
+> 📊 推文存档 - 共 5640 条推文
 
 ---
 
@@ -295,10 +295,6 @@ RT @FlyAirNZ: Take your scroll to the skies ✈️ Free inflight Wi-Fi powered b
 
 RT @TomScibelli: Making friends with my Uber driver https://t.co/u1I7L3d9dN
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQeWsPrefS_MCR7Aq7lWWYmO-QgGhxAAJdJmsb_1SBVMlZlntk9Tc0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2127993801721671702)
-
 ---
 
 ## 2026-12-02 13:13:09
@@ -311,7 +307,33 @@ RT @XFreeze: Elon Musk on what he's most afraid of losing in life
 
 Liel Leibovitz: “You spend a lot of your time trying to protect humanity…
 
-[查看原文](https://x.com/elonmusk/status/2127994459237540190)
+---
+
+## 2026-12-02 16:45:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Starlink now connects 1,863 schools across Honduras 🇭🇳
+
+President Nasry Asfura shared the latest figures after Elon highlighte…
+
+[查看原文](https://x.com/elonmusk/status/2128047806745358745)
+
+---
+
+## 2026-12-02 16:53:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Elon Musk says AI powered by a fraction of the Sun’s energy could outthink trillions of humans combined.
+
+“Even if humanity co…
+
+[查看原文](https://x.com/elonmusk/status/2128050008067104871)
 
 ---
 
