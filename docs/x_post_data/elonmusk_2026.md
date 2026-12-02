@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5627 条推文
+> 📊 推文存档 - 共 5628 条推文
 
 ---
 
@@ -191,7 +191,17 @@ This model takes in real-ti…
 
 Congrats Tesla Fremont team!
 
-[查看原文](https://x.com/elonmusk/status/2127934970455117895)
+---
+
+## 2026-12-02 09:46:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @djseo: Apply to lead the manufacturing team as we scale production to serve &gt;10,000 people on our waiting list and many millions with T…
+
+[查看原文](https://x.com/elonmusk/status/2127942439344521689)
 
 ---
 
