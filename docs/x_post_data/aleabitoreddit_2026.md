@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 695 条推文
+> 📊 推文存档 - 共 696 条推文
 
 ---
 
@@ -21,9 +21,19 @@ Do you all think Santa Claus is coming to town?
 
 AI stocks from $NBIS to $SHAZ are off to a good start this December https://t.co/wtNDnDFhv3
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQcmsO-GEwuGun0P30YhYczwABnv0ymAADFGsb_1R5VOvkF2jXmZYAAQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2127801274892751066)
+## 2026-12-02 08:22:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+愿一代传奇股神巴菲特安息 https://t.co/rrAJpap7yc
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQdWsPZTx8LxkNip7nZ1IXqxDaB_nkAAJnFGsb_1R5VO-EXCOJsKI9AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2127921333439009279)
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 884 条推文
+> 📊 推文存档 - 共 885 条推文
 
 ---
 
@@ -18,8 +18,6 @@ tags: ["2026"]
 **内容**:
 
 看到一封「在日中國人道歉信」，最終是落到「我並沒有資格提出請求，但請不要把一個人的罪，當成所有住在日本的中國人的罪。只請您們做到這一點。」
-
-[查看原文](https://x.com/dianzhuXS/status/2127909661630402868)
 
 ---
 
@@ -32,7 +30,19 @@ tags: ["2026"]
 中國人這個群體本來「含畜比例」濃度就很高。而在習近平治下，這個「含畜比例」每一秒都在飛昇。
 😱😱😱
 
-[查看原文](https://x.com/dianzhuXS/status/2127913478589763615)
+---
+
+## 2026-12-02 08:23:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+巴菲特逝世，享年96歲 https://t.co/PzVLPC5cep
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQdmsPZUByTtcC16sXs-P9zegMEf9eAAJoFGsb_1R5VNEgzTYKfqzmAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2127921492788985874)
 
 ---
 
