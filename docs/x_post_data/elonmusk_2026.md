@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5626 条推文
+> 📊 推文存档 - 共 5627 条推文
 
 ---
 
@@ -169,8 +169,6 @@ RT @cb_doge: Qualcomm CEO Cristiano Amon on partnership with @SpaceX
 
 “I'm super excited about this partnership. I love this partnership wi…
 
-[查看原文](https://x.com/elonmusk/status/2127925086149918838)
-
 ---
 
 ## 2026-12-02 08:37:50
@@ -183,7 +181,17 @@ RT @TeslaSI: Groktimus is a real-time computer use model jointly developed by th
 
 This model takes in real-ti…
 
-[查看原文](https://x.com/elonmusk/status/2127925169654317259)
+---
+
+## 2026-12-02 09:16:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Congrats Tesla Fremont team!
+
+[查看原文](https://x.com/elonmusk/status/2127934970455117895)
 
 ---
 
