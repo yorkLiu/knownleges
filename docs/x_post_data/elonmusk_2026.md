@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5636 条推文
+> 📊 推文存档 - 共 5638 条推文
 
 ---
 
@@ -275,8 +275,6 @@ Can you dig it?
 
 RT @Starlink: As the world's largest satellite constellation operator, we are deeply committed to space safety. Starlink operates with the…
 
-[查看原文](https://x.com/elonmusk/status/2127979048550985888)
-
 ---
 
 ## 2026-12-02 12:13:35
@@ -287,7 +285,33 @@ RT @Starlink: As the world's largest satellite constellation operator, we are de
 
 RT @FlyAirNZ: Take your scroll to the skies ✈️ Free inflight Wi-Fi powered by @Starlink starts rolling out on selected jets from early 2027…
 
-[查看原文](https://x.com/elonmusk/status/2127979466379215277)
+---
+
+## 2026-12-02 13:10:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TomScibelli: Making friends with my Uber driver https://t.co/u1I7L3d9dN
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQeWsPrefS_MCR7Aq7lWWYmO-QgGhxAAJdJmsb_1SBVMlZlntk9Tc0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127993801721671702)
+
+---
+
+## 2026-12-02 13:13:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Elon Musk on what he's most afraid of losing in life
+
+Liel Leibovitz: “You spend a lot of your time trying to protect humanity…
+
+[查看原文](https://x.com/elonmusk/status/2127994459237540190)
 
 ---
 
