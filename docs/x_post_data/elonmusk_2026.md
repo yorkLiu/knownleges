@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5642 条推文
+> 📊 推文存档 - 共 5652 条推文
 
 ---
 
@@ -343,8 +343,6 @@ RT @cb_doge: BREAKING: SpaceX pays $20 MILLION to support Louisiana schools and 
 
 Vermilion Parish’s official records confir…
 
-[查看原文](https://x.com/elonmusk/status/2128144099165491310)
-
 ---
 
 ## 2026-12-02 23:17:55
@@ -357,7 +355,133 @@ RT @tabletmag: Is the nation-state eroding?
 
 Elon Musk raises a fundamental question: What happens when a country loses its national identi…
 
-[查看原文](https://x.com/elonmusk/status/2128146651600843248)
+---
+
+## 2026-12-02 23:24:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @bchesky: In 2014, I flew to Omaha to have lunch with Warren Buffett. I was so excited about our conversation that I immediately wrote a…
+
+[查看原文](https://x.com/elonmusk/status/2128148277224948170)
+
+---
+
+## 2026-12-02 23:24:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Starlink is bringing internet to 67 locations across Indonesia’s remote Papua Highlands. 
+
+Helping students learn, f…
+
+[查看原文](https://x.com/elonmusk/status/2128148394707427353)
+
+---
+
+## 2026-12-02 23:26:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Elon Musk on why he trusts physics over astrology, and how astrology actually makes sense under one fascinating scenario: we’r…
+
+[查看原文](https://x.com/elonmusk/status/2128148792512073799)
+
+---
+
+## 2026-12-02 23:27:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Schwarzenegger: Warren Buffett was a legend. An icon. A giant.
+
+He was also my friend and mentor and hero.
+
+There was no one like him.…
+
+[查看原文](https://x.com/elonmusk/status/2128148984984432640)
+
+---
+
+## 2026-12-02 23:28:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2128149229751448024)
+
+---
+
+## 2026-12-02 23:28:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tim_cook: Warren Buffett was one of a kind. He believed in Apple when others didn't, and was a man of extraordinary wisdom, kindness, a…
+
+[查看原文](https://x.com/elonmusk/status/2128149326820262226)
+
+---
+
+## 2026-12-02 23:29:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: “I love this partnership with SpaceX.”
+
+— Qualcomm CEO Cristiano Amon, speaking at the UBS Global Technology and AI Conference…
+
+[查看原文](https://x.com/elonmusk/status/2128149512556593329)
+
+---
+
+## 2026-12-02 23:29:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @roshanthomas: Tesla Fremont hit 4 million vehicles faster than GM Fremont and NUMMI ever did - despite starting with a low-volume vehic…
+
+[查看原文](https://x.com/elonmusk/status/2128149548279455911)
+
+---
+
+## 2026-12-02 23:33:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BillAckman: Warren Buffett was the second most important man in my life. And coming in second here is not the consolation prize, as man…
+
+[查看原文](https://x.com/elonmusk/status/2128150649443606972)
+
+---
+
+## 2026-12-02 23:38:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jk_rowling: Remember, no man who says he's trans could be the slightest danger to vulnerable women. There are no examples of trans-iden…
+
+[查看原文](https://x.com/elonmusk/status/2128151829041340540)
 
 ---
 
