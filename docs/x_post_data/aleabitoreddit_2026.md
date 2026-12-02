@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 697 条推文
+> 📊 推文存档 - 共 698 条推文
 
 ---
 
@@ -46,7 +46,23 @@ I've had growing numbers of hedge funds, VCs, and institutions reach out to me r
 Many offers to run my own hedge fund (very flattered), 
 lot asking around
 
-[查看原文](https://x.com/aleabitoreddit/status/2128008107796451554)
+---
+
+## 2026-12-02 17:50:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Little late on $MRVL note but industry read through:
+
+- Assumes hyperscaler capex growth moderates to approximately 15–20% from 2028 onward
+
+This is probably going to get interpreted negatively by everyone in headlines. Despite $MRVL previously modeling this back in October. https://t.co/Uy7wvPcqnH
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQemsP70ac8eeuMEysOb5XvSbGgsErAAJJJ2sb_1SBVLN_TAkKtRovAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2128064270047035672)
 
 ---
 
