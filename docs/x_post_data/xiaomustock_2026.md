@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 530 条推文
+> 📊 推文存档 - 共 531 条推文
 
 ---
 
@@ -32,9 +32,21 @@ tags: ["2026"]
 十几年前他给他老婆的遗嘱忠告是让她买标普500指数。
 老爷子拿着现金临了也没抄到底哎。 https://t.co/OH6MYJorCs
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQeGsPn1myZWvd7s1qugbPGKOi_ilQAAImJmsb_1SBVBL69UmWCdFrAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2127980473888784410)
+## 2026-12-02 19:17:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+让ai对比了一下过去20年里，
+spy，港股A股四大行，qqq
+，依然是qqq收益率最高 https://t.co/Ck0XyzHK5h
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQe2sQBSAUYebtAR-nYIMXm0UDuCGzAAIhHWsb79qBVIV_WEjJqCTGAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2128086043136323765)
 
 ---
 
