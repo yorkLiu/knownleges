@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 696 条推文
+> 📊 推文存档 - 共 697 条推文
 
 ---
 
@@ -31,9 +31,22 @@ AI stocks from $NBIS to $SHAZ are off to a good start this December https://t.co
 
 愿一代传奇股神巴菲特安息 https://t.co/rrAJpap7yc
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQdWsPZTx8LxkNip7nZ1IXqxDaB_nkAAJnFGsb_1R5VO-EXCOJsKI9AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2127921333439009279)
+## 2026-12-02 14:07:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Had a similar observation following the market downturn!
+
+I've had growing numbers of hedge funds, VCs, and institutions reach out to me recently, despite growing retail pessimism around AI following Q3.
+
+Many offers to run my own hedge fund (very flattered), 
+lot asking around
+
+[查看原文](https://x.com/aleabitoreddit/status/2128008107796451554)
 
 ---
 
