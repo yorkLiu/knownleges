@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5632 条推文
+> 📊 推文存档 - 共 5634 条推文
 
 ---
 
@@ -243,7 +243,31 @@ RT @Tesla_Megapack: Megapack 3 is rolling off the line at our newest Megafactory
 
 The facility is designed to produce…
 
-[查看原文](https://x.com/elonmusk/status/2127955576655327475)
+---
+
+## 2026-12-02 11:54:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @boringcompany: TBC is hiring exceptional construction and operations leaders to build Vegas Loop and Music City Loop. 
+
+If interested,…
+
+[查看原文](https://x.com/elonmusk/status/2127974694695669908)
+
+---
+
+## 2026-12-02 11:54:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Can you dig it?
+
+[查看原文](https://x.com/elonmusk/status/2127974776421716386)
 
 ---
 
