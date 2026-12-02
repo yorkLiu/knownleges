@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5624 条推文
+> 📊 推文存档 - 共 5626 条推文
 
 ---
 
@@ -133,8 +133,6 @@ RT @bot: Grok Bot now acts as soon as an event happens.
 
 A prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts wo…
 
-[查看原文](https://x.com/elonmusk/status/2127884109137776855)
-
 ---
 
 ## 2026-12-02 05:54:49
@@ -144,8 +142,6 @@ A prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts 
 **内容**:
 
 RT @cb_doge: BREAKING: NVIDIA VP Ian Buck unveils Kyber Galaxy, an AI supercomputer built in partnership with SpaceX for data centers in sp…
-
-[查看原文](https://x.com/elonmusk/status/2127884148371276265)
 
 ---
 
@@ -161,7 +157,33 @@ The NVL72 space edition:
 • Cut size and weight 3x
 • High…
 
-[查看原文](https://x.com/elonmusk/status/2127884295981412595)
+---
+
+## 2026-12-02 08:37:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Qualcomm CEO Cristiano Amon on partnership with @SpaceX
+
+“I'm super excited about this partnership. I love this partnership wi…
+
+[查看原文](https://x.com/elonmusk/status/2127925086149918838)
+
+---
+
+## 2026-12-02 08:37:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TeslaSI: Groktimus is a real-time computer use model jointly developed by the SpaceXSI &lt;&gt; Tesla SI teams. 
+
+This model takes in real-ti…
+
+[查看原文](https://x.com/elonmusk/status/2127925169654317259)
 
 ---
 
