@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5628 条推文
+> 📊 推文存档 - 共 5631 条推文
 
 ---
 
@@ -201,7 +201,43 @@ Congrats Tesla Fremont team!
 
 RT @djseo: Apply to lead the manufacturing team as we scale production to serve &gt;10,000 people on our waiting list and many millions with T…
 
-[查看原文](https://x.com/elonmusk/status/2127942439344521689)
+---
+
+## 2026-12-02 10:11:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DavidSHolz: playing alongside ai for the new Diablo season, pretty fun, I'm tefsorc lol
+
+[查看原文](https://x.com/elonmusk/status/2127948616639873382)
+
+---
+
+## 2026-12-02 10:21:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+https://t.co/cROhzDmvPU
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQd2sPgkpOq63YQTGsbLFPHEA4olFJAALuJWsb_1SBVC2HgJiuPIROAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2127951277493760460)
+
+---
+
+## 2026-12-02 10:23:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JoeJustice: I’ve worked in Microsoft, Amazon, Toyota and Tesla. I have never observed a more ethical company inside than Tesla.
+
+[查看原文](https://x.com/elonmusk/status/2127951726770790579)
 
 ---
 
