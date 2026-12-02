@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 891 条推文
+> 📊 推文存档 - 共 892 条推文
 
 ---
 
@@ -120,7 +120,17 @@ https://t.co/zeBdBFUjlD 來自 @YouTube
 
 只是穆斯林還能在前面擋多久的問題
 
-[查看原文](https://x.com/dianzhuXS/status/2128107182046789835)
+---
+
+## 2026-12-02 21:04:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+赤馬紅羊 |  真正的「開竅」，只在一念之間！（上) https://t.co/MRnesWla27 來自 @YouTube
+
+[查看原文](https://x.com/dianzhuXS/status/2128113159907238036)
 
 ---
 
