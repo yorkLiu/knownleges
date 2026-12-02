@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5640 条推文
+> 📊 推文存档 - 共 5642 条推文
 
 ---
 
@@ -319,8 +319,6 @@ RT @XFreeze: Starlink now connects 1,863 schools across Honduras 🇭🇳
 
 President Nasry Asfura shared the latest figures after Elon highlighte…
 
-[查看原文](https://x.com/elonmusk/status/2128047806745358745)
-
 ---
 
 ## 2026-12-02 16:53:53
@@ -333,7 +331,33 @@ RT @cb_doge: Elon Musk says AI powered by a fraction of the Sun’s energy could
 
 “Even if humanity co…
 
-[查看原文](https://x.com/elonmusk/status/2128050008067104871)
+---
+
+## 2026-12-02 23:07:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: SpaceX pays $20 MILLION to support Louisiana schools and local services.
+
+Vermilion Parish’s official records confir…
+
+[查看原文](https://x.com/elonmusk/status/2128144099165491310)
+
+---
+
+## 2026-12-02 23:17:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tabletmag: Is the nation-state eroding?
+
+Elon Musk raises a fundamental question: What happens when a country loses its national identi…
+
+[查看原文](https://x.com/elonmusk/status/2128146651600843248)
 
 ---
 
