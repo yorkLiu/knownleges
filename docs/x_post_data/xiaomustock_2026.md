@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 529 条推文
+> 📊 推文存档 - 共 530 条推文
 
 ---
 
@@ -19,9 +19,22 @@ tags: ["2026"]
 
 上头了，暴跌cbrs，造孽呐 https://t.co/4TEx1w3aJR
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQc2sPDigja2bXIdVsla1MZoAnmjhlAAInFGsb_1R5VPPN4mFpXExDAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2127822938837791061)
+## 2026-12-02 12:17:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+巴菲特居然去世了，
+最伟大的交易员，他自己几十年年化收益20%，
+十几年前他给他老婆的遗嘱忠告是让她买标普500指数。
+老爷子拿着现金临了也没抄到底哎。 https://t.co/OH6MYJorCs
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQeGsPn1myZWvd7s1qugbPGKOi_ilQAAImJmsb_1SBVBL69UmWCdFrAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2127980473888784410)
 
 ---
 

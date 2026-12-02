@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5634 条推文
+> 📊 推文存档 - 共 5636 条推文
 
 ---
 
@@ -255,8 +255,6 @@ RT @boringcompany: TBC is hiring exceptional construction and operations leaders
 
 If interested,…
 
-[查看原文](https://x.com/elonmusk/status/2127974694695669908)
-
 ---
 
 ## 2026-12-02 11:54:57
@@ -267,7 +265,29 @@ If interested,…
 
 Can you dig it?
 
-[查看原文](https://x.com/elonmusk/status/2127974776421716386)
+---
+
+## 2026-12-02 12:11:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Starlink: As the world's largest satellite constellation operator, we are deeply committed to space safety. Starlink operates with the…
+
+[查看原文](https://x.com/elonmusk/status/2127979048550985888)
+
+---
+
+## 2026-12-02 12:13:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @FlyAirNZ: Take your scroll to the skies ✈️ Free inflight Wi-Fi powered by @Starlink starts rolling out on selected jets from early 2027…
+
+[查看原文](https://x.com/elonmusk/status/2127979466379215277)
 
 ---
 
