@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 702 条推文
+> 📊 推文存档 - 共 703 条推文
 
 ---
 
@@ -35,9 +35,23 @@ The same logic behind America's dependence on China for rare earths applies in r
 
 "It is advantageous for the United States that the world builds their economy upon American technology" https://t.co/21ES2lBAE7
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQkWsRzwNon0qlBaG7qTUPDG7tLIwBAAJNGmsb79qJVGPrQaDVR7JOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2128578292068602118)
+## 2026-12-04 06:02:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+All right chat, let's crowdsource ideas around the new PQC discovery trade:
+
+Since a lot of spending projected for 2030+, has now been moved forward from the $ANT / OpenAI / US Gov announcements. 
+
+What's your favorite long idea and why? https://t.co/sr8RsrPE2y
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQlGsR7BN1t5pXyuBt1O6kh0GVJY77AAKjEWsb79qRVHfQ3J7FlItkAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2128610756434469363)
 
 ---
 
