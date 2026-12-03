@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5681 条推文
+> 📊 推文存档 - 共 5682 条推文
 
 ---
 
@@ -304,8 +304,6 @@ RT @robotaxi: Howdy Dallas
 
 Cybercab has arrived in your city
 
-[查看原文](https://x.com/elonmusk/status/2128392145107124261)
-
 ---
 
 ## 2026-12-03 15:37:41
@@ -316,7 +314,19 @@ Cybercab has arrived in your city
 
 RT @XFreeze: Elon Musk on the mysteries of dark matter, dark energy and the absence of extraterrestrial life, and how they might relate to…
 
-[查看原文](https://x.com/elonmusk/status/2128393219398341080)
+---
+
+## 2026-12-03 23:48:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Starlink is helping keep construction workers connected and safer deep inside a mountain in Japan 🇯🇵
+
+At the Kadohara Tunnel c…
+
+[查看原文](https://x.com/elonmusk/status/2128516723011694783)
 
 ---
 
