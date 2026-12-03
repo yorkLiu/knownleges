@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 537 条推文
+> 📊 推文存档 - 共 538 条推文
 
 ---
 
@@ -65,8 +65,6 @@ tags: ["2026"]
 
 黄金买山顶了，刚下飞机看到他娘的晚了，哎，希望夜里继续拉一段
 
-[查看原文](https://x.com/xiaomustock/status/2128453499596013945)
-
 ---
 
 ## 2026-12-03 19:50:48
@@ -79,9 +77,20 @@ tags: ["2026"]
 这应该是才是今天黄金白银独涨的真相，
 而不是杂七杂八的各种数据。 https://t.co/0UM2t78N5B
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQi2sRWu7mFYGKCBlKOIzn1dv8TPKbAAL-GGsb79qJVCpEFV5DbNR4AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2128456917517517236)
+## 2026-12-03 21:18:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+黄金跑没了，撸了22万，
+仓位大不敢拿太久。 https://t.co/rTl60doCoY
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQjGsRcLzC07kbL_3ZZMQbcz_zZLaBAAJyGWsb79qJVPEnUhRvvR57AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2128478951085613074)
 
 ---
 
