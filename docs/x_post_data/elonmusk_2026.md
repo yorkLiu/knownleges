@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5659 条推文
+> 📊 推文存档 - 共 5664 条推文
 
 ---
 
@@ -83,7 +83,72 @@ RT @mikeeisenberg: What blew me away about conversation between @elonmusk &amp; 
 
 RT @XFreeze: Starlink V3 satellites are so massive that just two, fully deployed and placed end-to-end, nearly match the height of the enti…
 
-[查看原文](https://x.com/elonmusk/status/2128324117158121885)
+---
+
+## 2026-12-03 13:03:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @benln: Tip: tell your @bot to go through our newest guides and recommend best practices for your Bots
+
+https://t.co/SnFaTWgkGB https://…
+
+[查看原文](https://x.com/elonmusk/status/2128354515200172314)
+
+---
+
+## 2026-12-03 13:18:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Very important to upgrade your cryptography. Older protocols are no longer secure.
+https://t.co/diITyjXDnF
+
+[查看原文](https://x.com/elonmusk/status/2128358091607642482)
+
+---
+
+## 2026-12-03 13:19:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink saves lives
+
+[查看原文](https://x.com/elonmusk/status/2128358421061890203)
+
+---
+
+## 2026-12-03 13:20:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Starlink has officially passed 1 MILLION fixed-broadband connections in Brazil 🇧🇷
+
+Anatel’s October 2026 figures:
+
+• Starlink…
+
+[查看原文](https://x.com/elonmusk/status/2128358567296319538)
+
+---
+
+## 2026-12-03 13:21:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Highway operations coming soon
+
+[查看原文](https://x.com/elonmusk/status/2128358917470318873)
 
 ---
 
