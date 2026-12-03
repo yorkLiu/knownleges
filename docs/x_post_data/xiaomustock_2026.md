@@ -7,7 +7,25 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 531 条推文
+> 📊 推文存档 - 共 532 条推文
+
+---
+
+## 2026-12-03 13:52:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+做多在交易里面是真正的以小博大，
+譬如evaa一块钱的时候看起来已经很贵了，
+但是做空你最多赚一块钱，做多依然能有可能赚100块钱。
+股票也是一样，假如闪迪当年七八十刀你觉得是垃圾做空一万股那你顶多赚七八十万，
+做多那就可能是几百上千万利润。 https://t.co/uENgO8ypHK
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQfWsRA-Yuzo2PniUwV-e7tPTh7fySAAKjF2sb79qJVP_8HUUwbRN3AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2128366864074174820)
 
 ---
 
