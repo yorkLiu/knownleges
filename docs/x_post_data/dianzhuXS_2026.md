@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 895 条推文
+> 📊 推文存档 - 共 896 条推文
 
 ---
 
@@ -42,7 +42,19 @@ tags: ["2026"]
 
 習近平也是
 
-[查看原文](https://x.com/dianzhuXS/status/2128271754875576780)
+---
+
+## 2026-12-03 09:28:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+能說出這話的已經不算人了。當年，號稱五千年文明十幾億人口的大國，不是靠幾個孩子舉了張白紙，你們全體都不會被習近平解封。到了今天，享受著別人無畏反抗的成果，確如此的顛倒黑白，不知感恩，真是惡心透了。正常的人類請記住，牠們不值得！遠離牆人，遠離牆人，遠離牆人！ https://t.co/RWs4pMbGOp
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQfGsQyci7Nz0JgdlmusfacpfMGPLAAALxHWsb79qBVBzp0wABm6dtYwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2128300303628083472)
 
 ---
 
