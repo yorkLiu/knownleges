@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 532 条推文
+> 📊 推文存档 - 共 533 条推文
 
 ---
 
@@ -23,9 +23,22 @@ tags: ["2026"]
 股票也是一样，假如闪迪当年七八十刀你觉得是垃圾做空一万股那你顶多赚七八十万，
 做多那就可能是几百上千万利润。 https://t.co/uENgO8ypHK
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQfWsRA-Yuzo2PniUwV-e7tPTh7fySAAKjF2sb79qJVP_8HUUwbRN3AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2128366864074174820)
+## 2026-12-03 14:19:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+市场虽然因为几个ai实验室发的后量子加密破解恐慌，
+但应该关注量子类的股票是不是机会正当时。 https://t.co/3wcvWXpSIU
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQgWsRCysSCltQFQI1TO3wBaGekP9tAAKyF2sb79qJVAgQ0HU5YK2JAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQgmsRCy94iTG02Hp8tN3iD7Rk2TB8AAKzF2sb79qJVExv30MWJtnkAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2128373512679374957)
 
 ---
 
