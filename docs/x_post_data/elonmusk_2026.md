@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5658 条推文
+> 📊 推文存档 - 共 5659 条推文
 
 ---
 
@@ -73,7 +73,17 @@ Model 3 and Model Y registrations grew 44% c…
 
 RT @mikeeisenberg: What blew me away about conversation between @elonmusk &amp; @liel was seamless way they moved  between German philosophy, S…
 
-[查看原文](https://x.com/elonmusk/status/2128221428369723712)
+---
+
+## 2026-12-03 11:03:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Starlink V3 satellites are so massive that just two, fully deployed and placed end-to-end, nearly match the height of the enti…
+
+[查看原文](https://x.com/elonmusk/status/2128324117158121885)
 
 ---
 
