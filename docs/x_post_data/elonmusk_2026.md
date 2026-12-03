@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5669 条推文
+> 📊 推文存档 - 共 5676 条推文
 
 ---
 
@@ -160,10 +160,6 @@ Made with Grok Imagine
 
 RT @SawyerMerritt: Just 6 hours later 😂 https://t.co/IhdhtXo8d6
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQg2sRCzOiq9wcgvtpCiyo-OpuXrPKAAK1F2sb79qJVDvAiBKY6ckOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128367150805180869)
-
 ---
 
 ## 2026-12-03 14:01:59
@@ -173,8 +169,6 @@ RT @SawyerMerritt: Just 6 hours later 😂 https://t.co/IhdhtXo8d6
 **内容**:
 
 Cool
-
-[查看原文](https://x.com/elonmusk/status/2128369136443236620)
 
 ---
 
@@ -186,8 +180,6 @@ Cool
 
 Cool
 
-[查看原文](https://x.com/elonmusk/status/2128372269663519108)
-
 ---
 
 ## 2026-12-03 14:17:42
@@ -198,7 +190,95 @@ Cool
 
 Ur btc is safe (for now) 😂
 
-[查看原文](https://x.com/elonmusk/status/2128373091260633307)
+---
+
+## 2026-12-03 14:32:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @robotaxi: Over 10 million autonomous miles 
+
+https://t.co/uG4TRnn1SE https://t.co/mBxTqkoxss
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQhWsREnF5oeMzrXc8i8YhtR2Dl1TUAALgF2sb79qJVFWG6Idlg1GdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128376735234195708)
+
+---
+
+## 2026-12-03 14:32:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @VitalikButerin: We've all gone too far in letting scifi normalize stuff like "if aliens came of course the government should hide it, o…
+
+[查看原文](https://x.com/elonmusk/status/2128376934807597223)
+
+---
+
+## 2026-12-03 14:34:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+First Neuralink Blindsight implant coming soon
+
+[查看原文](https://x.com/elonmusk/status/2128377390011191429)
+
+---
+
+## 2026-12-03 14:52:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Neuralink story
+
+[查看原文](https://x.com/elonmusk/status/2128381821033279951)
+
+---
+
+## 2026-12-03 14:53:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall, fewer temporary turbines and permanent power infrastructu…
+
+[查看原文](https://x.com/elonmusk/status/2128382060574179372)
+
+---
+
+## 2026-12-03 14:54:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: @Hiperop @SpaceXStarlink @CastilloAlmodov @HectorinoYoutub @Robleis01 そして日本のみなさんも @LiaqN_ , @Captain_Shota , @Reyekun ありがとうございま…
+
+[查看原文](https://x.com/elonmusk/status/2128382250924274053)
+
+---
+
+## 2026-12-03 14:54:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DimaZeniuk: This is how people in Japan show their gratitude to SpaceX and Starlink 🇯🇵🙏 https://t.co/cRFDhDc0Rw
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQhGsREm80hRmAOOOW8SCHvItIWlXrAALfF2sb79qJVArDum64O64mAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128382293064433748)
 
 ---
 
