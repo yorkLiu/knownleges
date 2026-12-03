@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 538 条推文
+> 📊 推文存档 - 共 539 条推文
 
 ---
 
@@ -88,9 +88,17 @@ tags: ["2026"]
 黄金跑没了，撸了22万，
 仓位大不敢拿太久。 https://t.co/rTl60doCoY
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQjGsRcLzC07kbL_3ZZMQbcz_zZLaBAAJyGWsb79qJVPEnUhRvvR57AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2128478951085613074)
+## 2026-12-03 22:13:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+情绪缓解 黄金滞销了😂
+
+[查看原文](https://x.com/xiaomustock/status/2128492777382219940)
 
 ---
 
