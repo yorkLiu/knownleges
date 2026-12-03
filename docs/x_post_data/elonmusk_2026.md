@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5690 条推文
+> 📊 推文存档 - 共 5693 条推文
 
 ---
 
@@ -77,8 +77,6 @@ RT @JamesEsses: Andy Burnham has doubled down on passing the Conversion Practice
 
 Tesla shareholder meeting underway!
 
-[查看原文](https://x.com/elonmusk/status/2128597342056014012)
-
 ---
 
 ## 2026-12-04 05:08:52
@@ -88,8 +86,6 @@ Tesla shareholder meeting underway!
 **内容**:
 
 RT @Tesla: Annual Shareholder Meeting 2026 https://t.co/xj74rN1avZ
-
-[查看原文](https://x.com/elonmusk/status/2128597358560841799)
 
 ---
 
@@ -101,7 +97,41 @@ RT @Tesla: Annual Shareholder Meeting 2026 https://t.co/xj74rN1avZ
 
 RT @HKFinalThird: Billionaire Michael Dell reveals he was constantly checking his messages to avoid 3AM phone calls from Elon Musk over del…
 
-[查看原文](https://x.com/elonmusk/status/2128597551389573425)
+---
+
+## 2026-12-04 06:38:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @americagov: Getting things done with your government is harder than it should be. You don't know where to start. You end up on a dozen…
+
+[查看原文](https://x.com/elonmusk/status/2128619950914818300)
+
+---
+
+## 2026-12-04 06:45:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @rauchg: I wrote up a field guide on surviving this cryptographic "apocalypse", and the real impact on ① the web, ② data, ③ auth, and ④…
+
+[查看原文](https://x.com/elonmusk/status/2128621591873417581)
+
+---
+
+## 2026-12-04 06:48:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Welcome to the Singularity
+
+[查看原文](https://x.com/elonmusk/status/2128622506563055705)
 
 ---
 
