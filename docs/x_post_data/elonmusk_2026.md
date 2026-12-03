@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5687 条推文
+> 📊 推文存档 - 共 5690 条推文
 
 ---
 
@@ -21,8 +21,6 @@ RT @cb_doge: People still don’t talk enough about what Elon Musk and Neuralink
 
 Someone born blind c…
 
-[查看原文](https://x.com/elonmusk/status/2128546457825206278)
-
 ---
 
 ## 2026-12-04 01:51:04
@@ -34,8 +32,6 @@ Someone born blind c…
 The biggest lie the legacy media tells is choosing what to talk about in the first place!
 
 Choosing the narrative is the primary tool of propaganda. It is not technically a falsehood, which is what makes it so effective.
-
-[查看原文](https://x.com/elonmusk/status/2128547579759591611)
 
 ---
 
@@ -51,8 +47,6 @@ Very glad to see Claudia branching out into new media types, like anime here
 
 And all made with @bot + imag…
 
-[查看原文](https://x.com/elonmusk/status/2128550722845249648)
-
 ---
 
 ## 2026-12-04 02:10:26
@@ -62,8 +56,6 @@ And all made with @bot + imag…
 **内容**:
 
 RT @RonDeSantis: We profiled the Cybercabs at Suntrax in Central Florida a few months ago.  Now, cybercabs are going live in Miami.
-
-[查看原文](https://x.com/elonmusk/status/2128552453092053399)
 
 ---
 
@@ -75,7 +67,41 @@ RT @RonDeSantis: We profiled the Cybercabs at Suntrax in Central Florida a few m
 
 RT @JamesEsses: Andy Burnham has doubled down on passing the Conversion Practices Bill, saying “it represents the kind of country I want to…
 
-[查看原文](https://x.com/elonmusk/status/2128553061505503637)
+---
+
+## 2026-12-04 05:08:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla shareholder meeting underway!
+
+[查看原文](https://x.com/elonmusk/status/2128597342056014012)
+
+---
+
+## 2026-12-04 05:08:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: Annual Shareholder Meeting 2026 https://t.co/xj74rN1avZ
+
+[查看原文](https://x.com/elonmusk/status/2128597358560841799)
+
+---
+
+## 2026-12-04 05:09:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @HKFinalThird: Billionaire Michael Dell reveals he was constantly checking his messages to avoid 3AM phone calls from Elon Musk over del…
+
+[查看原文](https://x.com/elonmusk/status/2128597551389573425)
 
 ---
 
