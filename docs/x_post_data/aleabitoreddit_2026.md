@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 699 条推文
+> 📊 推文存档 - 共 700 条推文
 
 ---
 
@@ -25,13 +25,21 @@ There's a lot more pure play PQC exposure in US (like $LAES, which I don't own),
 
 But having https://t.co/yFv39AAYnB
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQfmsRA-tadVMjnRK1-PxTE1JV7U-WAAKkF2sb79qJVEVko_MkPwJ_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQf2sRA-0yQdZcgpNVe__Keyj2xWGDAAKlF2sb79qJVO-ShDq4LSNEAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-03 15:04:13
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQgGsRA_BueXsYoCsCDaNnnqxOXra8AAKmF2sb79qJVM45TuaQCXB2AQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
 
-[查看原文](https://x.com/aleabitoreddit/status/2128359756494762374)
+**内容**:
+
+The NSA advises: "Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"
+
+PQC Chips and Hardware are going to be a major surprise in the cybersecurity trade now. https://t.co/xJ8uLJZhkZ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQhmsRGbWfgrFsMRDttmjKSsi-FvEGAAMYaxvv2olU_PbijK2Qvt8BAAMCAAN5AAM9BA.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2128384798020534696)
 
 ---
 

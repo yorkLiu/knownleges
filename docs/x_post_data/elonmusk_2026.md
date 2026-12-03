@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5676 条推文
+> 📊 推文存档 - 共 5679 条推文
 
 ---
 
@@ -202,10 +202,6 @@ RT @robotaxi: Over 10 million autonomous miles
 
 https://t.co/uG4TRnn1SE https://t.co/mBxTqkoxss
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQhWsREnF5oeMzrXc8i8YhtR2Dl1TUAALgF2sb79qJVFWG6Idlg1GdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128376735234195708)
-
 ---
 
 ## 2026-12-03 14:32:59
@@ -215,8 +211,6 @@ https://t.co/uG4TRnn1SE https://t.co/mBxTqkoxss
 **内容**:
 
 RT @VitalikButerin: We've all gone too far in letting scifi normalize stuff like "if aliens came of course the government should hide it, o…
-
-[查看原文](https://x.com/elonmusk/status/2128376934807597223)
 
 ---
 
@@ -228,8 +222,6 @@ RT @VitalikButerin: We've all gone too far in letting scifi normalize stuff like
 
 First Neuralink Blindsight implant coming soon
 
-[查看原文](https://x.com/elonmusk/status/2128377390011191429)
-
 ---
 
 ## 2026-12-03 14:52:24
@@ -239,8 +231,6 @@ First Neuralink Blindsight implant coming soon
 **内容**:
 
 Neuralink story
-
-[查看原文](https://x.com/elonmusk/status/2128381821033279951)
 
 ---
 
@@ -252,8 +242,6 @@ Neuralink story
 
 RT @cb_doge: BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall, fewer temporary turbines and permanent power infrastructu…
 
-[查看原文](https://x.com/elonmusk/status/2128382060574179372)
-
 ---
 
 ## 2026-12-03 14:54:06
@@ -263,8 +251,6 @@ RT @cb_doge: BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall
 **内容**:
 
 RT @SpaceX: @Hiperop @SpaceXStarlink @CastilloAlmodov @HectorinoYoutub @Robleis01 そして日本のみなさんも @LiaqN_ , @Captain_Shota , @Reyekun ありがとうございま…
-
-[查看原文](https://x.com/elonmusk/status/2128382250924274053)
 
 ---
 
@@ -276,9 +262,41 @@ RT @SpaceX: @Hiperop @SpaceXStarlink @CastilloAlmodov @HectorinoYoutub @Robleis0
 
 RT @DimaZeniuk: This is how people in Japan show their gratitude to SpaceX and Starlink 🇯🇵🙏 https://t.co/cRFDhDc0Rw
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQhGsREm80hRmAOOOW8SCHvItIWlXrAALfF2sb79qJVArDum64O64mAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2128382293064433748)
+## 2026-12-03 14:57:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink helps rescue people in Kazakhstan
+
+[查看原文](https://x.com/elonmusk/status/2128383114523123984)
+
+---
+
+## 2026-12-03 15:11:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JoeRoganRecaps: Joe Rogan just sat down with female political commentator Helen Andrews who exposes how the rise of women in power is w…
+
+[查看原文](https://x.com/elonmusk/status/2128386567278657830)
+
+---
+
+## 2026-12-03 15:25:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Welcome to the singularity
+
+[查看原文](https://x.com/elonmusk/status/2128390246526259502)
 
 ---
 
