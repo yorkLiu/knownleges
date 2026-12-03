@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 899 条推文
+> 📊 推文存档 - 共 900 条推文
 
 ---
 
@@ -85,9 +85,17 @@ RT @dianzhuXS: 【必須學會對惡人說不】
 
 「對普通人的缺點毛病不必太較真，這樣很沒意思」——這是最近精緻利己者為自己的惡開脫，拋出的新話術。聽起來溫和且高大上，其實是在替「人性之惡」找藉口。… https://t.co/VoyazfwkpI
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQiWsRRU7oSJ1-0N4BD3gNSvwpgbJxAAKpGGsb79qJVJnGZLwflTj9AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2128436792626200660)
+## 2026-12-03 18:42:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+下次一定去高雄看看
+
+[查看原文](https://x.com/dianzhuXS/status/2128439744128549026)
 
 ---
 
