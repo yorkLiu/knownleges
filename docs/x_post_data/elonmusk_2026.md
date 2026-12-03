@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5679 条推文
+> 📊 推文存档 - 共 5681 条推文
 
 ---
 
@@ -272,8 +272,6 @@ RT @DimaZeniuk: This is how people in Japan show their gratitude to SpaceX and S
 
 Starlink helps rescue people in Kazakhstan
 
-[查看原文](https://x.com/elonmusk/status/2128383114523123984)
-
 ---
 
 ## 2026-12-03 15:11:15
@@ -283,8 +281,6 @@ Starlink helps rescue people in Kazakhstan
 **内容**:
 
 RT @JoeRoganRecaps: Joe Rogan just sat down with female political commentator Helen Andrews who exposes how the rise of women in power is w…
-
-[查看原文](https://x.com/elonmusk/status/2128386567278657830)
 
 ---
 
@@ -296,7 +292,31 @@ RT @JoeRoganRecaps: Joe Rogan just sat down with female political commentator He
 
 Welcome to the singularity
 
-[查看原文](https://x.com/elonmusk/status/2128390246526259502)
+---
+
+## 2026-12-03 15:33:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @robotaxi: Howdy Dallas
+
+Cybercab has arrived in your city
+
+[查看原文](https://x.com/elonmusk/status/2128392145107124261)
+
+---
+
+## 2026-12-03 15:37:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Elon Musk on the mysteries of dark matter, dark energy and the absence of extraterrestrial life, and how they might relate to…
+
+[查看原文](https://x.com/elonmusk/status/2128393219398341080)
 
 ---
 
