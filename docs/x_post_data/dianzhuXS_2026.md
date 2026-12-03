@@ -7,7 +7,33 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 900 条推文
+> 📊 推文存档 - 共 901 条推文
+
+---
+
+## 2026-12-04 04:36:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+按「封建迷信」十二地支計時
+或者按生物鐘來說
+此時此刻
+是一個自然人學習的最佳時間
+我這裡是東九區凌晨5：30
+但是全世界有多少人
+能在這個時間學習呢？
+我想並不多
+學習不是看書
+是用外部信息實踐腦激活
+一旦明白了這種感覺
+就是四個字～
+如饑似渴 https://t.co/SumVaVuyGv
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQkmsR1kgrviDZb2xo6HrqgXrRvdf2AAJQGmsb79qJVNGb-LTfTr9yAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2128589131551048070)
 
 ---
 
