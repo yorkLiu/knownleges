@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5718 条推文
+> 📊 推文存档 - 共 5724 条推文
 
 ---
 
@@ -269,8 +269,6 @@ RT @cb_doge: BREAKING: SpaceX confirms Boca Chica Beach would remain public unde
 
 SpaceX has submitted an of…
 
-[查看原文](https://x.com/elonmusk/status/2128704539734024665)
-
 ---
 
 ## 2026-12-04 12:14:57
@@ -280,8 +278,6 @@ SpaceX has submitted an of…
 **内容**:
 
 RT @SawyerMerritt: Elon Musk says that HW3 @Tesla owners who bought FSD outright will be able to transfer FSD to a new car, and that they w…
-
-[查看原文](https://x.com/elonmusk/status/2128704588257878301)
 
 ---
 
@@ -295,8 +291,6 @@ RT @Tesla: Solar is the fastest-growing source of electricity in history
 
 We turn sand into high-efficiency cells, all in the US, at the wo…
 
-[查看原文](https://x.com/elonmusk/status/2128704682671345705)
-
 ---
 
 ## 2026-12-04 12:15:25
@@ -309,8 +303,6 @@ RT @JessePeltan: Tesla's solar fab is going to make 100 GW of solar *EVERY YEAR*
 
 That's 2x as much as the current U.S. install rate, and i…
 
-[查看原文](https://x.com/elonmusk/status/2128704705467449550)
-
 ---
 
 ## 2026-12-04 12:18:30
@@ -320,10 +312,6 @@ That's 2x as much as the current U.S. install rate, and i…
 **内容**:
 
 RT @alx: BREAKING: Elon Musk says he thinks “Bitcoin’s long-term future is good” https://t.co/3oYTA76zul
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQnWsSRWAJwIFypfbUOZ2ZcknQpCqMAAItJmsbvQ-QVB8NIaHItFm7AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128705479321018556)
 
 ---
 
@@ -335,8 +323,6 @@ RT @alx: BREAKING: Elon Musk says he thinks “Bitcoin’s long-term future is g
 
 RT @as400495: Follow @americagov for updates on the https://t.co/e55dXUjzKp platform
 
-[查看原文](https://x.com/elonmusk/status/2128705603107164388)
-
 ---
 
 ## 2026-12-04 12:24:11
@@ -346,8 +332,6 @@ RT @as400495: Follow @americagov for updates on the https://t.co/e55dXUjzKp plat
 **内容**:
 
 RT @SawyerMerritt: The Tesla Model Y was the #1 best-selling car in November across all powertrains (gas, hybrid and electric) in these cou…
-
-[查看原文](https://x.com/elonmusk/status/2128706909658329567)
 
 ---
 
@@ -359,8 +343,6 @@ RT @SawyerMerritt: The Tesla Model Y was the #1 best-selling car in November acr
 
 RT @jgebbia: Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://t.co/w3MRPIi40…
 
-[查看原文](https://x.com/elonmusk/status/2128707122418311447)
-
 ---
 
 ## 2026-12-04 12:25:06
@@ -371,8 +353,6 @@ RT @jgebbia: Hundreds of thousands of Trump Accounts are being claimed a day. Pa
 
 RT @altcap: It’s now over 2 M last 5 days - &amp; accelerating!  Parents realize just like social security but better for kids. Download app &amp;…
 
-[查看原文](https://x.com/elonmusk/status/2128707141670498723)
-
 ---
 
 ## 2026-12-04 12:27:25
@@ -382,8 +362,6 @@ RT @altcap: It’s now over 2 M last 5 days - &amp; accelerating!  Parents reali
 **内容**:
 
 RT @GOP_is_Gutless: 🚨BREAKING: Calls are growing for former USAID chief Samantha Power to be investigated after her net worth jumped from $…
-
-[查看原文](https://x.com/elonmusk/status/2128707723059736864)
 
 ---
 
@@ -397,8 +375,6 @@ RT @JohnCleese: This statement, from a very, very impressive person,
 shows that the BBC edited her interview with them
 in a way that aligne…
 
-[查看原文](https://x.com/elonmusk/status/2128708461613457561)
-
 ---
 
 ## 2026-12-04 12:30:45
@@ -410,8 +386,6 @@ in a way that aligne…
 RT @cb_doge: BREAKING: Tesla becomes the FIRST imported car brand to surpass 100,000 registrations in South Korea in a single year. 🇰🇷
 
 • 1…
-
-[查看原文](https://x.com/elonmusk/status/2128708562075488756)
 
 ---
 
@@ -426,7 +400,83 @@ RT @cb_doge: Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareho
 0:07 Amazing abundance vision
 1:40 Universal…
 
-[查看原文](https://x.com/elonmusk/status/2128710400179093691)
+---
+
+## 2026-12-04 15:01:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Remind me in 10 years
+
+[查看原文](https://x.com/elonmusk/status/2128746614563258680)
+
+---
+
+## 2026-12-04 15:06:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @firesidealpha: Brad Gerstner says Elon Musk's SpaceX share offer "melted down the government servers" as a million Trump accounts were…
+
+[查看原文](https://x.com/elonmusk/status/2128747811491733619)
+
+---
+
+## 2026-12-04 15:07:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: 1 MILLION families claimed Trump accounts in just 5 days after Elon Musk’s SpaceX share announcement, says Brad Gerstner.
+
+“I…
+
+[查看原文](https://x.com/elonmusk/status/2128747981805695322)
+
+---
+
+## 2026-12-04 15:07:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheCaptainEli: The New York Times tried to bury the Tesla Model S in 2013, and the car itself caught them doing it.
+
+February 8, 2013.…
+
+[查看原文](https://x.com/elonmusk/status/2128748065905672691)
+
+---
+
+## 2026-12-04 15:11:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Banger 😂
+
+[查看原文](https://x.com/elonmusk/status/2128749101663854695)
+
+---
+
+## 2026-12-04 15:12:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June.
+
+Volume pr…
+
+[查看原文](https://x.com/elonmusk/status/2128749218772697393)
 
 ---
 
