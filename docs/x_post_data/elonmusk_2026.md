@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5696 条推文
+> 📊 推文存档 - 共 5698 条推文
 
 ---
 
@@ -137,8 +137,6 @@ Welcome to the Singularity
 
 ❤️
 
-[查看原文](https://x.com/elonmusk/status/2128638151044530206)
-
 ---
 
 ## 2026-12-04 07:50:59
@@ -148,8 +146,6 @@ Welcome to the Singularity
 **内容**:
 
 RT @matteosalvinimi: Il futuro della mobilità passa dall’Italia. Ho provato il nuovo sistema di guida assistita di Tesla, per le strade del…
-
-[查看原文](https://x.com/elonmusk/status/2128638158019469352)
 
 ---
 
@@ -161,7 +157,35 @@ RT @matteosalvinimi: Il futuro della mobilità passa dall’Italia. Ho provato i
 
 RT @cb_doge: ELON MUSK: “Man, it's really hard to make things, let me tell you. Just making things and scaling production is underrated in…
 
-[查看原文](https://x.com/elonmusk/status/2128638364060627423)
+---
+
+## 2026-12-04 08:55:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tyler: Makes sense now. https://t.co/2RcTNutGXs
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQl2sSEoPb3LPo0kMqUb8vzANUOlbuAALKJWsbvQ-QVChyBqdyJ-XLAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128654290524807551)
+
+---
+
+## 2026-12-04 08:55:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: There are now over 1,000 Cybercabs in Texas
+
+And our entire fleet has driven over 10 million autonomous miles
+
+Robotaxi brings f…
+
+[查看原文](https://x.com/elonmusk/status/2128654467323343233)
 
 ---
 
