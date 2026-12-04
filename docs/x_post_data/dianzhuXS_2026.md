@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 906 条推文
+> 📊 推文存档 - 共 907 条推文
 
 ---
 
@@ -73,8 +73,6 @@ tags: ["2026"]
 
 天津牛逼👍
 
-[查看原文](https://x.com/dianzhuXS/status/2128635365263368528)
-
 ---
 
 ## 2026-12-04 07:43:41
@@ -85,9 +83,21 @@ tags: ["2026"]
 
 我是想說，為跟兇手同樣是豬肝色護照，感到恥辱。 https://t.co/tUBdMIKR0V
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQlmsSA_xKCg7Qbc6hTn8AAeGKU0XlnwACtSVrG70PkFQ4WkjcEk9rTAEAAwIAA3gAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2128636318498558223)
+## 2026-12-04 08:26:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+中國人的劣根性中
+危害最大的並不是「精緻利己」
+而是「幫親不幫理」的抱團取暖
+這不僅是被全世界討厭的原因
+也是內鬥自取滅亡的根本
+
+[查看原文](https://x.com/dianzhuXS/status/2128647163563675987)
 
 ---
 
