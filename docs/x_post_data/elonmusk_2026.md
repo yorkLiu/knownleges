@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5724 条推文
+> 📊 推文存档 - 共 5727 条推文
 
 ---
 
@@ -410,8 +410,6 @@ RT @cb_doge: Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareho
 
 Remind me in 10 years
 
-[查看原文](https://x.com/elonmusk/status/2128746614563258680)
-
 ---
 
 ## 2026-12-04 15:06:43
@@ -421,8 +419,6 @@ Remind me in 10 years
 **内容**:
 
 RT @firesidealpha: Brad Gerstner says Elon Musk's SpaceX share offer "melted down the government servers" as a million Trump accounts were…
-
-[查看原文](https://x.com/elonmusk/status/2128747811491733619)
 
 ---
 
@@ -436,8 +432,6 @@ RT @cb_doge: 1 MILLION families claimed Trump accounts in just 5 days after Elon
 
 “I…
 
-[查看原文](https://x.com/elonmusk/status/2128747981805695322)
-
 ---
 
 ## 2026-12-04 15:07:43
@@ -450,8 +444,6 @@ RT @TheCaptainEli: The New York Times tried to bury the Tesla Model S in 2013, a
 
 February 8, 2013.…
 
-[查看原文](https://x.com/elonmusk/status/2128748065905672691)
-
 ---
 
 ## 2026-12-04 15:11:50
@@ -461,8 +453,6 @@ February 8, 2013.…
 **内容**:
 
 Banger 😂
-
-[查看原文](https://x.com/elonmusk/status/2128749101663854695)
 
 ---
 
@@ -476,7 +466,49 @@ RT @Tesla: Our Chip Fab at Giga Texas will commission machinery in the first hal
 
 Volume pr…
 
-[查看原文](https://x.com/elonmusk/status/2128749218772697393)
+---
+
+## 2026-12-04 15:48:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: SpaceX debunks five major myths about Starlink in India.
+
+❌ MYTH 1 - Starlink rejects Indian security rules
+
+✅ Every…
+
+[查看原文](https://x.com/elonmusk/status/2128758333796675785)
+
+---
+
+## 2026-12-04 15:49:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mikepat711: FSD V15.0.1 ➡️ V15.0.2
+
+First 1hr drive. 
+
+Honestly? There isn’t anything I can say that I’d be confident about. When a new…
+
+[查看原文](https://x.com/elonmusk/status/2128758641230598503)
+
+---
+
+## 2026-12-04 15:50:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @wholemars: Tesla Self-Driving 15.0.2 drove me from Beverly Hills to the Century City Mall, and parked in the notoriously confusing unde…
+
+[查看原文](https://x.com/elonmusk/status/2128758736852595000)
 
 ---
 
