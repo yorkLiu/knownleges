@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5730 条推文
+> 📊 推文存档 - 共 5731 条推文
 
 ---
 
@@ -514,10 +514,6 @@ RT @wholemars: Tesla Self-Driving 15.0.2 drove me from Beverly Hills to the Cent
 
 Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQoGsSlUvtLoU_93-O3LRMLkII06FiAAKPGGsbvQ-YVKzXhB37RRnaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128796425622552680)
-
 ---
 
 ## 2026-12-04 18:21:53
@@ -527,8 +523,6 @@ Regarding the increased cryptography security vulnerability due to AI/SI, there 
 **内容**:
 
 RT @eastdakota: The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. We're not doom…
-
-[查看原文](https://x.com/elonmusk/status/2128796926552199578)
 
 ---
 
@@ -540,7 +534,17 @@ RT @eastdakota: The best advice right now is to follow the NSA guidelines and mo
 
 RT @tlbtlbtlb: A guess: the new result is a way to run Shor's algorithm (or a variant) efficiently on classical computers, so all non-PQ cr…
 
-[查看原文](https://x.com/elonmusk/status/2128797556394119474)
+---
+
+## 2026-12-04 18:26:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Just ask Grok
+
+[查看原文](https://x.com/elonmusk/status/2128798065846817220)
 
 ---
 
