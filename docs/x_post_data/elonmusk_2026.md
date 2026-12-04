@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5699 条推文
+> 📊 推文存档 - 共 5705 条推文
 
 ---
 
@@ -191,7 +191,89 @@ Robotaxi brings f…
 
 FSD 🪄 🐈
 
-[查看原文](https://x.com/elonmusk/status/2128692595752665252)
+---
+
+## 2026-12-04 11:51:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DigitalDaisyX: “Unpopular Opinion, don’t drive a Tesla”  
+
+He’s not wrong 😂 
+
+Take a listen 🎧 https://t.co/LKwhnLpDjF
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQm2sSPiEkoGJ0sK5VogABrSQxTqu8ngACJCZrG70PkFRnM9ygnzu2DwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128698714025791746)
+
+---
+
+## 2026-12-04 11:53:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: Bill Gates personal blog for reference https://t.co/8A4YRPI4Fr
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQmmsSPh7LQnt4j_isRzpPV4gVZ1HtAAIjJmsbvQ-QVMgg4hk6e30GAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128699086413189173)
+
+---
+
+## 2026-12-04 11:57:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink helps schools
+
+[查看原文](https://x.com/elonmusk/status/2128700101208293507)
+
+---
+
+## 2026-12-04 12:13:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Japan’s KDDI announces Starlink-connected drones to help find missing people in remote areas with NO mobile signal.…
+
+[查看原文](https://x.com/elonmusk/status/2128704244324708435)
+
+---
+
+## 2026-12-04 12:13:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @brivael: . @TheEconomist 
+
+YOU ARE A FUCKING JOKE https://t.co/7OgUTK2sC4
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQmWsSPhsqb1q1R4rX_Dim-Rc0PzGCAAIiJmsbvQ-QVP5Dh0-YqjcCAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128704295532994920)
+
+---
+
+## 2026-12-04 12:14:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cyberdiner
+
+[查看原文](https://x.com/elonmusk/status/2128704400285671667)
 
 ---
 

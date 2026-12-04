@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 703 条推文
+> 📊 推文存档 - 共 704 条推文
 
 ---
 
@@ -49,9 +49,23 @@ Since a lot of spending projected for 2030+, has now been moved forward from the
 
 What's your favorite long idea and why? https://t.co/sr8RsrPE2y
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQlGsR7BN1t5pXyuBt1O6kh0GVJY77AAKjEWsb79qRVHfQ3J7FlItkAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2128610756434469363)
+## 2026-12-04 12:11:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+OpenAI causing more fear in the AI market from ARR numbers aside... 
+
+Cambridge seems to be panic buying lower range CW laser capacity coming online for 2027-2028; reminiscent of the $NVDA cornering EML/UHP lasers with their stakes in $COHR + Lumentum. 
+
+Also a helpful read https://t.co/HMDKCoKzO8
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQnGsSPiZhhn67G1XZeEpgdu3rFc4RAAIlJmsbvQ-QVK0Pvm-hlHu5AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2128703735862059305)
 
 ---
 
