@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5735 条推文
+> 📊 推文存档 - 共 5737 条推文
 
 ---
 
@@ -51,7 +51,31 @@ RT @SpaceX: Liftoff! https://t.co/pGLPtod9BU
 
 RT @XFreeze: France’s Transport Minister endorses Tesla’s FSD technology, highlighting its massive potential to make European roads safer…
 
-[查看原文](https://x.com/elonmusk/status/2128922481830384048)
+---
+
+## 2026-12-05 03:10:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+𝕏 keeps reaching new all-time highs of usage!
+
+[查看原文](https://x.com/elonmusk/status/2128930081397510319)
+
+---
+
+## 2026-12-05 03:11:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Falcon 9 launches the @MDA_space – MDA CHORUS mission to orbit from Florida https://t.co/YjkbuYfzwC
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQpWsTEM8I4qiWtLUucebwWlyNbwRYAAIhGWsbvQ-YVMjdikjTFUFFAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128930197344825539)
 
 ---
 
