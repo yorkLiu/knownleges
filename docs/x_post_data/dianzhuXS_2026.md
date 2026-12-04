@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 907 条推文
+> 📊 推文存档 - 共 908 条推文
 
 ---
 
@@ -97,7 +97,19 @@ tags: ["2026"]
 這不僅是被全世界討厭的原因
 也是內鬥自取滅亡的根本
 
-[查看原文](https://x.com/dianzhuXS/status/2128647163563675987)
+---
+
+## 2026-12-04 11:06:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+記得海南島封關前，一幫壞逼忽悠去抄底海南房產的，現在沒被人打死吧？ https://t.co/MK0VE3u0JK
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQmGsSL5au6N9-6JPOZ2any8USkfzrAAIVJmsbvQ-QVGNCaNZ8MidFAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2128687279581577220)
 
 ---
 
