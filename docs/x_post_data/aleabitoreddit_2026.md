@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 708 条推文
+> 📊 推文存档 - 共 709 条推文
 
 ---
 
@@ -27,7 +27,23 @@ He’s also reporting:
 
 Bitcoin apparently didn’t like this news today
 
-[查看原文](https://x.com/aleabitoreddit/status/2128974579301589335)
+---
+
+## 2026-12-05 07:09:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Holy... I never thought we'd see $45K $BTC and $1.4K Ethereum again.
+
+Treasury companies like $MSTR are hurting even more
+
+What's the sentiment in chat around the ongoing crypto crash? https://t.co/Zyfgi0aHRg
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQqGsTSr_DYMIXVs-tZP6YF8OpiGf3AAIwGWsbvQ-YVGh2UvEtjhcAAQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2128990047374565635)
 
 ---
 
