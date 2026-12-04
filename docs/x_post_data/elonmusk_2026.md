@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5705 条推文
+> 📊 推文存档 - 共 5718 条推文
 
 ---
 
@@ -205,10 +205,6 @@ He’s not wrong 😂
 
 Take a listen 🎧 https://t.co/LKwhnLpDjF
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQm2sSPiEkoGJ0sK5VogABrSQxTqu8ngACJCZrG70PkFRnM9ygnzu2DwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128698714025791746)
-
 ---
 
 ## 2026-12-04 11:53:06
@@ -218,10 +214,6 @@ Take a listen 🎧 https://t.co/LKwhnLpDjF
 **内容**:
 
 RT @KatieMiller: Bill Gates personal blog for reference https://t.co/8A4YRPI4Fr
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQmmsSPh7LQnt4j_isRzpPV4gVZ1HtAAIjJmsbvQ-QVMgg4hk6e30GAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128699086413189173)
 
 ---
 
@@ -233,8 +225,6 @@ RT @KatieMiller: Bill Gates personal blog for reference https://t.co/8A4YRPI4Fr
 
 Starlink helps schools
 
-[查看原文](https://x.com/elonmusk/status/2128700101208293507)
-
 ---
 
 ## 2026-12-04 12:13:35
@@ -244,8 +234,6 @@ Starlink helps schools
 **内容**:
 
 RT @cb_doge: BREAKING: Japan’s KDDI announces Starlink-connected drones to help find missing people in remote areas with NO mobile signal.…
-
-[查看原文](https://x.com/elonmusk/status/2128704244324708435)
 
 ---
 
@@ -259,10 +247,6 @@ RT @brivael: . @TheEconomist
 
 YOU ARE A FUCKING JOKE https://t.co/7OgUTK2sC4
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQmWsSPhsqb1q1R4rX_Dim-Rc0PzGCAAIiJmsbvQ-QVP5Dh0-YqjcCAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128704295532994920)
-
 ---
 
 ## 2026-12-04 12:14:13
@@ -273,7 +257,176 @@ YOU ARE A FUCKING JOKE https://t.co/7OgUTK2sC4
 
 Cyberdiner
 
-[查看原文](https://x.com/elonmusk/status/2128704400285671667)
+---
+
+## 2026-12-04 12:14:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: SpaceX confirms Boca Chica Beach would remain public under its proposed Texas land deal.
+
+SpaceX has submitted an of…
+
+[查看原文](https://x.com/elonmusk/status/2128704539734024665)
+
+---
+
+## 2026-12-04 12:14:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Elon Musk says that HW3 @Tesla owners who bought FSD outright will be able to transfer FSD to a new car, and that they w…
+
+[查看原文](https://x.com/elonmusk/status/2128704588257878301)
+
+---
+
+## 2026-12-04 12:15:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: Solar is the fastest-growing source of electricity in history
+
+We turn sand into high-efficiency cells, all in the US, at the wo…
+
+[查看原文](https://x.com/elonmusk/status/2128704682671345705)
+
+---
+
+## 2026-12-04 12:15:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JessePeltan: Tesla's solar fab is going to make 100 GW of solar *EVERY YEAR*
+
+That's 2x as much as the current U.S. install rate, and i…
+
+[查看原文](https://x.com/elonmusk/status/2128704705467449550)
+
+---
+
+## 2026-12-04 12:18:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @alx: BREAKING: Elon Musk says he thinks “Bitcoin’s long-term future is good” https://t.co/3oYTA76zul
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQnWsSRWAJwIFypfbUOZ2ZcknQpCqMAAItJmsbvQ-QVB8NIaHItFm7AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128705479321018556)
+
+---
+
+## 2026-12-04 12:18:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @as400495: Follow @americagov for updates on the https://t.co/e55dXUjzKp platform
+
+[查看原文](https://x.com/elonmusk/status/2128705603107164388)
+
+---
+
+## 2026-12-04 12:24:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: The Tesla Model Y was the #1 best-selling car in November across all powertrains (gas, hybrid and electric) in these cou…
+
+[查看原文](https://x.com/elonmusk/status/2128706909658329567)
+
+---
+
+## 2026-12-04 12:25:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jgebbia: Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://t.co/w3MRPIi40…
+
+[查看原文](https://x.com/elonmusk/status/2128707122418311447)
+
+---
+
+## 2026-12-04 12:25:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @altcap: It’s now over 2 M last 5 days - &amp; accelerating!  Parents realize just like social security but better for kids. Download app &amp;…
+
+[查看原文](https://x.com/elonmusk/status/2128707141670498723)
+
+---
+
+## 2026-12-04 12:27:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GOP_is_Gutless: 🚨BREAKING: Calls are growing for former USAID chief Samantha Power to be investigated after her net worth jumped from $…
+
+[查看原文](https://x.com/elonmusk/status/2128707723059736864)
+
+---
+
+## 2026-12-04 12:30:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: This statement, from a very, very impressive person,
+shows that the BBC edited her interview with them
+in a way that aligne…
+
+[查看原文](https://x.com/elonmusk/status/2128708461613457561)
+
+---
+
+## 2026-12-04 12:30:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Tesla becomes the FIRST imported car brand to surpass 100,000 registrations in South Korea in a single year. 🇰🇷
+
+• 1…
+
+[查看原文](https://x.com/elonmusk/status/2128708562075488756)
+
+---
+
+## 2026-12-04 12:38:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareholder Meeting today:
+
+0:07 Amazing abundance vision
+1:40 Universal…
+
+[查看原文](https://x.com/elonmusk/status/2128710400179093691)
 
 ---
 

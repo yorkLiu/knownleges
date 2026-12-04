@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 704 条推文
+> 📊 推文存档 - 共 705 条推文
 
 ---
 
@@ -63,9 +63,21 @@ Cambridge seems to be panic buying lower range CW laser capacity coming online f
 
 Also a helpful read https://t.co/HMDKCoKzO8
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQnGsSPiZhhn67G1XZeEpgdu3rFc4RAAIlJmsbvQ-QVK0Pvm-hlHu5AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2128703735862059305)
+## 2026-12-04 12:44:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+真的很期待 2028 年人形机器人的供应链瓶颈开始显现(现在才 2026 年, 我们还是稍微早了点）
+
+在今天的 $TSLA 问答环节，马斯克谈到了将 Optimus 产量扩大到百万台级别的目标："弗里蒙特工厂的 Optimus 产线已经完成安装和调试（年产能 100 万台）。得州年产能 1,000 万台的工厂也在推进中" https://t.co/vpXnKyWPZ2
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQnmsSRWQAAbn7M6ihlLQbOG7dV4bDKwACLiZrG70PkFStzYq7aO3RKQEAAwIAA3kAAz0E.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2128711898699059205)
 
 ---
 
