@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 705 条推文
+> 📊 推文存档 - 共 706 条推文
 
 ---
 
@@ -75,9 +75,27 @@ Also a helpful read https://t.co/HMDKCoKzO8
 
 在今天的 $TSLA 问答环节，马斯克谈到了将 Optimus 产量扩大到百万台级别的目标："弗里蒙特工厂的 Optimus 产线已经完成安装和调试（年产能 100 万台）。得州年产能 1,000 万台的工厂也在推进中" https://t.co/vpXnKyWPZ2
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQnmsSRWQAAbn7M6ihlLQbOG7dV4bDKwACLiZrG70PkFStzYq7aO3RKQEAAwIAA3kAAz0E.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2128711898699059205)
+## 2026-12-04 16:57:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Vickram, the CEO of $SIVE, just disclosed the acquisition of 463,930 Sivers shares in a new filing!
+
+You have a ~$420M company expanding to:
+
+- ~$1.5B-$2B annual laser capacity revenue est. during a bottleneck. 
+
+And many players such as: 
+
+US hyperscaler, multiple T1 optical https://t.co/KHgZ9JdFzs
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQn2sShsPHhX0Pmay7R4rGzFtY5l_eAAJHGGsbvQ-YVKJNi8blZ4B0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2128775673544401304)
 
 ---
 
