@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5734 条推文
+> 📊 推文存档 - 共 5735 条推文
 
 ---
 
@@ -41,9 +41,17 @@ A local official says funding for…
 
 RT @SpaceX: Liftoff! https://t.co/pGLPtod9BU
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQpGsTAkcjFqablR9-VpX5cgd93iM1AAIdGWsbvQ-YVIgeiLkHsTgaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2128910304473960936)
+## 2026-12-05 02:40:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: France’s Transport Minister endorses Tesla’s FSD technology, highlighting its massive potential to make European roads safer…
+
+[查看原文](https://x.com/elonmusk/status/2128922481830384048)
 
 ---
 
