@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 539 条推文
+> 📊 推文存档 - 共 540 条推文
+
+---
+
+## 2026-12-04 22:29:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+熬到下一次大底抄底，这波管住手不玩了 https://t.co/WPMSgvRRRQ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQomsSz2tU74yCUmwh38d3nqNpiX7GAALqGGsbvQ-YVItJz3lLJXJTAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2128859202571645077)
 
 ---
 
