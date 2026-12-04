@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 908 条推文
+> 📊 推文存档 - 共 909 条推文
 
 ---
 
@@ -107,9 +107,21 @@ tags: ["2026"]
 
 記得海南島封關前，一幫壞逼忽悠去抄底海南房產的，現在沒被人打死吧？ https://t.co/MK0VE3u0JK
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQmGsSL5au6N9-6JPOZ2any8USkfzrAAIVJmsbvQ-QVGNCaNZ8MidFAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2128687279581577220)
+## 2026-12-04 13:04:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+今天出現了一坨一坨為殺人兇手「張雨軒」洗地的，說牠是精神病。
+
+好吧，如果你們界定精神病的標準是這樣的，那你們就都是精神病。
+
+跟把武漢病毒傳向全世界一樣，現在又把精神病放出來禍害全世界，習近平是大精神病，你們一坨一坨的小精神病！
+
+[查看原文](https://x.com/dianzhuXS/status/2128716983403503946)
 
 ---
 
