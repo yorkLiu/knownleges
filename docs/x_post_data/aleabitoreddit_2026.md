@@ -7,7 +7,27 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 707 条推文
+> 📊 推文存档 - 共 708 条推文
+
+---
+
+## 2026-12-05 06:07:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Woah, Shkreli claimed OpenAI shared P=BQP with US intelligence.
+
+He’s also reporting:
+
+- P-256 CURVE has a practical break 
+- ECDLP broken
+- Practical path to breaking elliptic curves is coming.
+
+Bitcoin apparently didn’t like this news today
+
+[查看原文](https://x.com/aleabitoreddit/status/2128974579301589335)
 
 ---
 
