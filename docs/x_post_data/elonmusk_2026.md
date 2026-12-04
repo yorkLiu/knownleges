@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5727 条推文
+> 📊 推文存档 - 共 5730 条推文
 
 ---
 
@@ -480,8 +480,6 @@ RT @cb_doge: BREAKING: SpaceX debunks five major myths about Starlink in India.
 
 ✅ Every…
 
-[查看原文](https://x.com/elonmusk/status/2128758333796675785)
-
 ---
 
 ## 2026-12-04 15:49:45
@@ -496,8 +494,6 @@ First 1hr drive.
 
 Honestly? There isn’t anything I can say that I’d be confident about. When a new…
 
-[查看原文](https://x.com/elonmusk/status/2128758641230598503)
-
 ---
 
 ## 2026-12-04 15:50:07
@@ -508,7 +504,43 @@ Honestly? There isn’t anything I can say that I’d be confident about. When a
 
 RT @wholemars: Tesla Self-Driving 15.0.2 drove me from Beverly Hills to the Century City Mall, and parked in the notoriously confusing unde…
 
-[查看原文](https://x.com/elonmusk/status/2128758736852595000)
+---
+
+## 2026-12-04 18:19:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQoGsSlUvtLoU_93-O3LRMLkII06FiAAKPGGsbvQ-YVKzXhB37RRnaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128796425622552680)
+
+---
+
+## 2026-12-04 18:21:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @eastdakota: The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. We're not doom…
+
+[查看原文](https://x.com/elonmusk/status/2128796926552199578)
+
+---
+
+## 2026-12-04 18:24:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tlbtlbtlb: A guess: the new result is a way to run Shor's algorithm (or a variant) efficiently on classical computers, so all non-PQ cr…
+
+[查看原文](https://x.com/elonmusk/status/2128797556394119474)
 
 ---
 
