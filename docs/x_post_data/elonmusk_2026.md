@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5698 条推文
+> 📊 推文存档 - 共 5699 条推文
 
 ---
 
@@ -167,10 +167,6 @@ RT @cb_doge: ELON MUSK: “Man, it's really hard to make things, let me tell you
 
 RT @tyler: Makes sense now. https://t.co/2RcTNutGXs
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQl2sSEoPb3LPo0kMqUb8vzANUOlbuAALKJWsbvQ-QVChyBqdyJ-XLAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128654290524807551)
-
 ---
 
 ## 2026-12-04 08:55:48
@@ -185,7 +181,17 @@ And our entire fleet has driven over 10 million autonomous miles
 
 Robotaxi brings f…
 
-[查看原文](https://x.com/elonmusk/status/2128654467323343233)
+---
+
+## 2026-12-04 11:27:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+FSD 🪄 🐈
+
+[查看原文](https://x.com/elonmusk/status/2128692595752665252)
 
 ---
 
