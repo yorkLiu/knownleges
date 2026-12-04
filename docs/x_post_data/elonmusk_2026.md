@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5693 条推文
+> 📊 推文存档 - 共 5696 条推文
 
 ---
 
@@ -107,8 +107,6 @@ RT @HKFinalThird: Billionaire Michael Dell reveals he was constantly checking hi
 
 RT @americagov: Getting things done with your government is harder than it should be. You don't know where to start. You end up on a dozen…
 
-[查看原文](https://x.com/elonmusk/status/2128619950914818300)
-
 ---
 
 ## 2026-12-04 06:45:10
@@ -118,8 +116,6 @@ RT @americagov: Getting things done with your government is harder than it shoul
 **内容**:
 
 RT @rauchg: I wrote up a field guide on surviving this cryptographic "apocalypse", and the real impact on ① the web, ② data, ③ auth, and ④…
-
-[查看原文](https://x.com/elonmusk/status/2128621591873417581)
 
 ---
 
@@ -131,7 +127,41 @@ RT @rauchg: I wrote up a field guide on surviving this cryptographic "apocalypse
 
 Welcome to the Singularity
 
-[查看原文](https://x.com/elonmusk/status/2128622506563055705)
+---
+
+## 2026-12-04 07:50:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+❤️
+
+[查看原文](https://x.com/elonmusk/status/2128638151044530206)
+
+---
+
+## 2026-12-04 07:50:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @matteosalvinimi: Il futuro della mobilità passa dall’Italia. Ho provato il nuovo sistema di guida assistita di Tesla, per le strade del…
+
+[查看原文](https://x.com/elonmusk/status/2128638158019469352)
+
+---
+
+## 2026-12-04 07:51:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: ELON MUSK: “Man, it's really hard to make things, let me tell you. Just making things and scaling production is underrated in…
+
+[查看原文](https://x.com/elonmusk/status/2128638364060627423)
 
 ---
 

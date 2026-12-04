@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 904 条推文
+> 📊 推文存档 - 共 906 条推文
 
 ---
 
@@ -53,10 +53,6 @@ tags: ["2026"]
 比特幣兒跌成了狗
 這玩意就是中共洗黑錢的屎 https://t.co/K0ZA1Y7cBe
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQlWsR_Lu3186sLHswFJ_kGe1iX7ibAAKrJWsbvQ-QVBBb8DxxdM1KAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2128631314303898086)
-
 ---
 
 ## 2026-12-04 07:32:30
@@ -67,7 +63,31 @@ tags: ["2026"]
 
 不應該是只帶嘴嗎？
 
-[查看原文](https://x.com/dianzhuXS/status/2128633504447832144)
+---
+
+## 2026-12-04 07:39:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+天津牛逼👍
+
+[查看原文](https://x.com/dianzhuXS/status/2128635365263368528)
+
+---
+
+## 2026-12-04 07:43:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我是想說，為跟兇手同樣是豬肝色護照，感到恥辱。 https://t.co/tUBdMIKR0V
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQlmsSA_xKCg7Qbc6hTn8AAeGKU0XlnwACtSVrG70PkFQ4WkjcEk9rTAEAAwIAA3gAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2128636318498558223)
 
 ---
 
