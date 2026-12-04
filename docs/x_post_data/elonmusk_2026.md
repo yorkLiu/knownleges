@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5733 条推文
+> 📊 推文存档 - 共 5734 条推文
 
 ---
 
@@ -31,7 +31,19 @@ RT @cb_doge: BREAKING: Louisiana official praises SpaceX for putting schools and
 
 A local official says funding for…
 
-[查看原文](https://x.com/elonmusk/status/2128901764053184548)
+---
+
+## 2026-12-05 01:52:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Liftoff! https://t.co/pGLPtod9BU
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQpGsTAkcjFqablR9-VpX5cgd93iM1AAIdGWsbvQ-YVIgeiLkHsTgaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2128910304473960936)
 
 ---
 
