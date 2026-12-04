@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5744 条推文
+> 📊 推文存档 - 共 5745 条推文
 
 ---
 
@@ -103,8 +103,6 @@ Cool
 
 RT @mntruell: Several new quality-of-life updates for Grok Bot: adjust speaking speed, better usage breakdown, gesture directly on images,…
 
-[查看原文](https://x.com/elonmusk/status/2128956336528585197)
-
 ---
 
 ## 2026-12-05 04:55:23
@@ -117,10 +115,6 @@ RT @bot: A few quality-of-life updates to Grok Bot.
 
 Grok Bot can now make calls from your own phone number. https://t.co/tycJRFvVE7
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQp2sTLbAW9sTAfm8q3OWCjQbfHS6QAAIqGWsbvQ-YVI0J8c8RWf2xAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128956352936460702)
-
 ---
 
 ## 2026-12-05 04:55:42
@@ -130,10 +124,6 @@ Grok Bot can now make calls from your own phone number. https://t.co/tycJRFvVE7
 **内容**:
 
 RT @DimaZeniuk: BREAKING: 𝕏 time spent up nearly 40% this year in the US, per a16z https://t.co/iN4VnVEhrG
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQpmsTLaz1MBwlUfVhoSvRQPLCRUiMAAIpGWsbvQ-YVEM35iok1qAyAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2128956434876407969)
 
 ---
 
@@ -145,8 +135,6 @@ RT @DimaZeniuk: BREAKING: 𝕏 time spent up nearly 40% this year in the US, per
 
 If you want to reach the smartest and most important decision-makers on Earth, advertise or promote your post on 𝕏!
 
-[查看原文](https://x.com/elonmusk/status/2128957196318753191)
-
 ---
 
 ## 2026-12-05 05:03:16
@@ -157,7 +145,17 @@ If you want to reach the smartest and most important decision-makers on Earth, a
 
 Good assessment
 
-[查看原文](https://x.com/elonmusk/status/2128958339111641387)
+---
+
+## 2026-12-05 06:36:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @allegrajacchia: We're just getting warmed up
+
+[查看原文](https://x.com/elonmusk/status/2128981752488305069)
 
 ---
 
