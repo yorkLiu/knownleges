@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 706 条推文
+> 📊 推文存档 - 共 707 条推文
 
 ---
 
@@ -93,9 +93,24 @@ And many players such as:
 
 US hyperscaler, multiple T1 optical https://t.co/KHgZ9JdFzs
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQn2sShsPHhX0Pmay7R4rGzFtY5l_eAAJHGGsbvQ-YVKJNi8blZ4B0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2128775673544401304)
+## 2026-12-04 20:32:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Just as I mentioned Cambridge (Chinese optical module maker) buying up merchant CW laser capacity... 
+
+CIG also announced an expanded agreement with Casela today, a Chinese private laser supplier (who buys from $AXTI)
+
+for laser supply procurement: 
+- 2027: 75/100 mW laser supply https://t.co/60RW73rfRG
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQoWsSuaDPZBOH6AqcAUz9rVX6UdlxAALPGGsbvQ-YVBsYJoiVeKpmAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2128829756334621065)
 
 ---
 
