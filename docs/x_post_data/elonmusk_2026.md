@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5732 条推文
+> 📊 推文存档 - 共 5733 条推文
 
 ---
 
@@ -19,9 +19,19 @@ tags: ["2026"]
 
 RT @gigafactories: From 160 seconds to 59 - Casting shop tour at Giga Berlin with @ckuehmann https://t.co/SyXwrP0mxu
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQo2sS7HvINRLJuLksy_JuNmZm9oBLAAILGWsbvQ-YVGtOlXhyPaPzAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2128887760329093162)
+## 2026-12-05 01:18:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Louisiana official praises SpaceX for putting schools and public services first.
+
+A local official says funding for…
+
+[查看原文](https://x.com/elonmusk/status/2128901764053184548)
 
 ---
 
