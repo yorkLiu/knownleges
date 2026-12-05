@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5754 条推文
+> 📊 推文存档 - 共 5762 条推文
 
 ---
 
@@ -177,8 +177,6 @@ RT @cb_doge: BREAKING: Cochise County staff recommends approval of SpaceX’s $5
 
 The recommen…
 
-[查看原文](https://x.com/elonmusk/status/2129026463051502041)
-
 ---
 
 ## 2026-12-05 09:37:31
@@ -195,8 +193,6 @@ RT @iam_smx: “Meta’s Threads will replace 𝕏.”
 
 “𝕏 is worth…
 
-[查看原文](https://x.com/elonmusk/status/2129027353107964167)
-
 ---
 
 ## 2026-12-05 09:38:59
@@ -209,8 +205,6 @@ RT @cb_doge: BREAKING: President Trump just praised SpaceX and Tesla’s $17 bil
 
 “SpaceX and Tesla are spendin…
 
-[查看原文](https://x.com/elonmusk/status/2129027725667222014)
-
 ---
 
 ## 2026-12-05 09:40:09
@@ -220,8 +214,6 @@ RT @cb_doge: BREAKING: President Trump just praised SpaceX and Tesla’s $17 bil
 **内容**:
 
 Grok Build can help assess and improve your security and it costs peanuts
-
-[查看原文](https://x.com/elonmusk/status/2129028018085810201)
 
 ---
 
@@ -235,8 +227,6 @@ RT @cb_doge: BREAKING: Starlink will connect 15 universities and higher institut
 
 The government handed over Starlink kits i…
 
-[查看原文](https://x.com/elonmusk/status/2129028618760392845)
-
 ---
 
 ## 2026-12-05 09:44:04
@@ -246,8 +236,6 @@ The government handed over Starlink kits i…
 **内容**:
 
 RT @milichab: Use a shared Project and migrate to safe crypto with @build
-
-[查看原文](https://x.com/elonmusk/status/2129029002493141184)
 
 ---
 
@@ -261,8 +249,6 @@ RT @build: The NSA told organizations to migrate to post-quantum cryptography im
 
 We built a custom Project to help you migrate.…
 
-[查看原文](https://x.com/elonmusk/status/2129029036810605044)
-
 ---
 
 ## 2026-12-05 09:44:39
@@ -275,7 +261,109 @@ RT @a16z: X is the only big social app Americans are spending way more time on t
 
 Time spent per user on X is up nearly 40% since J…
 
-[查看原文](https://x.com/elonmusk/status/2129029151885570297)
+---
+
+## 2026-12-05 10:00:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @zerohedge: "Stopped It Dead In Its Tracks": Censorship Group Bragged To USAID Staff About Killing The Hunter Biden Laptop Story https:/…
+
+[查看原文](https://x.com/elonmusk/status/2129033049509916737)
+
+---
+
+## 2026-12-05 10:00:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shaunmmaguire: I was not following this incident closely until today
+
+The facts seem quite bad
+
+When we are soft on crime we get more o…
+
+[查看原文](https://x.com/elonmusk/status/2129033100395184601)
+
+---
+
+## 2026-12-05 10:05:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @bot: Grok Bot on iOS can now connect to Apple Health. 
+
+Use it to track workouts, sync data from other apps, and ask questions about yo…
+
+[查看原文](https://x.com/elonmusk/status/2129034273092956197)
+
+---
+
+## 2026-12-05 10:05:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JasonBud: We often say @Bot is "like" a personal assistant, but changes like this are closing the gap. Increasingly, Bot *is* a real-wo…
+
+[查看原文](https://x.com/elonmusk/status/2129034492455137382)
+
+---
+
+## 2026-12-05 10:06:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jgebbia: App download not required. Visit https://t.co/jdl4ecoGDy to claim your child’s account.
+
+[查看原文](https://x.com/elonmusk/status/2129034596197204193)
+
+---
+
+## 2026-12-05 10:07:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Daily_MailUS: Chinese chef, 42, dies after being beaten to a pulp by boys aged 12 and 17 and girl aged 15 on NYC subway https://t.co/IJ…
+
+[查看原文](https://x.com/elonmusk/status/2129034925131358584)
+
+---
+
+## 2026-12-05 10:07:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheBabylonBee: https://t.co/IPrwROegqa
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQq2sTdt7X0-oVMNgxXZxHl62dINc0AAKbEWsbvQ-gVITY6bZfj6XZAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129035015367377199)
+
+---
+
+## 2026-12-05 10:09:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tyler: There is no justification for bitcoin to lose 40% of its value in 1 month unless investors don’t believe it will be able to upgr…
+
+[查看原文](https://x.com/elonmusk/status/2129035376451064011)
 
 ---
 
