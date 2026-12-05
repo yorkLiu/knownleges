@@ -7,7 +7,25 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 711 条推文
+> 📊 推文存档 - 共 712 条推文
+
+---
+
+## 2026-12-06 05:52:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+马斯克今天表示 $SPCX 观察到，大型 GPU 集群的租金正在“显著”上涨，而小规模 GPU 集群的租金却在下降
+
+我认为，对 $NBIS, Sharon AI, IREN CoreWeave 等专做 GPU 算力的云服务商来说，这是一个很强的利好信号
+
+马斯克还说, SpaceX 迫切希望租到更多算力，用来运行自家的前沿模型 Grok https://t.co/m4Od262bVl
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQtGsUi16dk4KEM8zprf_cdQtBXm2fAAJbFWsbKhahVJ8MSj6364nnAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2129333094318854452)
 
 ---
 
