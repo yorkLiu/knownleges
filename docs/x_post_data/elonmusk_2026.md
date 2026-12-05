@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5772 条推文
+> 📊 推文存档 - 共 5774 条推文
 
 ---
 
@@ -447,7 +447,33 @@ RT @visegrad24: They were both immigrants taking the subway back home after work
 
 RT @tim_cook: We’re proud to be TSMC Arizona’s first and largest customer and we’re thrilled to support their expansion as part of our $600…
 
-[查看原文](https://x.com/elonmusk/status/2129073161304207585)
+---
+
+## 2026-12-05 14:19:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @saranormous: "When you see that in order to produce, you need to obtain permission from men who produce nothing... you may know that yo…
+
+[查看原文](https://x.com/elonmusk/status/2129098363853496811)
+
+---
+
+## 2026-12-05 14:20:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Tesla just changed a blind teenager’s life ❤️
+
+17-year-old Parker can now take a Robotaxi to the grocery store on his own.
+
+“T…
+
+[查看原文](https://x.com/elonmusk/status/2129098485622591497)
 
 ---
 
