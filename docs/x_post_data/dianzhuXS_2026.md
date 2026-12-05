@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 914 条推文
+> 📊 推文存档 - 共 915 条推文
 
 ---
 
@@ -32,8 +32,6 @@ tags: ["2026"]
 又到週末啦
 今晚叨逼叨？
 
-[查看原文](https://x.com/dianzhuXS/status/2129002252618846252)
-
 ---
 
 ## 2026-12-05 08:14:25
@@ -56,9 +54,17 @@ tags: ["2026"]
 那個國會回歸本來的「窮氣」
 不想被牽連的必須遠離 https://t.co/RERsxeQaWP
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQqmsTWUrUkkDXKD1CBc3bU4U8osMWAAJPGWsbvQ-YVOPvTyW62Wx9AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2129006443219320993)
+## 2026-12-05 09:22:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+以前我還不太相信，通過這次中國留子在日本謀殺女學生的事，簡中圈的集體顛倒黑白，與中共崴腳部的有力配合，我已經不再懷疑了。我必須為我以前的盲目善良，給自己倒個歉。
+
+[查看原文](https://x.com/dianzhuXS/status/2129023531942055982)
 
 ---
 
