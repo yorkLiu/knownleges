@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 912 条推文
+> 📊 推文存档 - 共 914 条推文
 
 ---
 
@@ -21,7 +21,44 @@ tags: ["2026"]
 
 香油最終會變成奶白色，長期堅持甚至可以駐顏，拿去不謝🤗🤗🤗
 
-[查看原文](https://x.com/dianzhuXS/status/2128918737311183036)
+---
+
+## 2026-12-05 07:57:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+又到週末啦
+今晚叨逼叨？
+
+[查看原文](https://x.com/dianzhuXS/status/2129002252618846252)
+
+---
+
+## 2026-12-05 08:14:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+比特幣兒就是中共洗黑錢的屎
+中共紅二代返貧
+白手套綠手套⋯⋯返貧
+投機的中國人返貧
+是大勢所趨
+至於什麼破譯密鑰都是「表象」
+天理循環報應到了
+不管量子技術能不能破譯
+從這玩意上面掙錢的都得吐出來
+這就是這個世界的「密鑰」
+接下來的15年
+那個國會回歸本來的「窮氣」
+不想被牽連的必須遠離 https://t.co/RERsxeQaWP
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQqmsTWUrUkkDXKD1CBc3bU4U8osMWAAJPGWsbvQ-YVOPvTyW62Wx9AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2129006443219320993)
 
 ---
 
