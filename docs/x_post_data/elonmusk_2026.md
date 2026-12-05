@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5791 条推文
+> 📊 推文存档 - 共 5793 条推文
 
 ---
 
@@ -626,10 +626,6 @@ RT @parkersmith: Try it out in @bot! Great for letting Bot skip having to verify
 
 RT @cb_doge: Elon Musk was right when he said the legacy media is a propaganda arm of the far left. https://t.co/AGGoKWaFRl
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQsWsUJQ23UFjPdYht7_vzV5CfBfNTAAKrFGsbKhahVOaxIAKa9TWWAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129224137759498674)
-
 ---
 
 ## 2026-12-05 22:40:24
@@ -639,8 +635,6 @@ RT @cb_doge: Elon Musk was right when he said the legacy media is a propaganda a
 **内容**:
 
 RT @KonstantinKisin: I was delighted to see @herandrews on Rogan. People can argue with the details but her central thesis deserves serious…
-
-[查看原文](https://x.com/elonmusk/status/2129224373416391124)
 
 ---
 
@@ -652,7 +646,31 @@ RT @KonstantinKisin: I was delighted to see @herandrews on Rogan. People can arg
 
 RT @GraduatedBen: Helen Andrews is what you get when you combine intelligence, bravery, moral clarity, and humility. She is an American ori…
 
-[查看原文](https://x.com/elonmusk/status/2129225134032765345)
+---
+
+## 2026-12-05 22:59:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: SpaceXSI just launched a new post-quantum cryptography migration tool in Grok Build and is offering $1,000 in credits to eligi…
+
+[查看原文](https://x.com/elonmusk/status/2129229123621110202)
+
+---
+
+## 2026-12-05 23:14:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BillAckman: Either the ethnicity of the victim and the attacker(s) are legitimate news or they are not. 
+
+@CNN please explain why you h…
+
+[查看原文](https://x.com/elonmusk/status/2129233055596400762)
 
 ---
 
