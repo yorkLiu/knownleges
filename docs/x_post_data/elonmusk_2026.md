@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5804 条推文
+> 📊 推文存档 - 共 5806 条推文
 
 ---
 
@@ -51,7 +51,31 @@ Massive thank you to the SpaceX team and contractors who are doing amazing work 
 
 Try 𝕏 Money. It is secure and awesome.
 
-[查看原文](https://x.com/elonmusk/status/2129282899773960357)
+---
+
+## 2026-12-06 03:01:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Super Heavy
+
+[查看原文](https://x.com/elonmusk/status/2129290161989042477)
+
+---
+
+## 2026-12-06 03:16:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: The difference between these interviews is $400,000.
+
+Elon Musk, who refuses to pay any media, gets tough &amp; propaganda-filled…
+
+[查看原文](https://x.com/elonmusk/status/2129293730415026284)
 
 ---
 
