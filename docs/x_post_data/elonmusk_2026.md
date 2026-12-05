@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5769 条推文
+> 📊 推文存档 - 共 5771 条推文
 
 ---
 
@@ -357,8 +357,6 @@ RT @tyler: There is no justification for bitcoin to lose 40% of its value in 1 m
 
 RT @cameron: The fact that he turns off comments tells you all you need to know about this nonce.
 
-[查看原文](https://x.com/elonmusk/status/2129049724573655484)
-
 ---
 
 ## 2026-12-05 11:06:53
@@ -368,8 +366,6 @@ RT @cameron: The fact that he turns off comments tells you all you need to know 
 **内容**:
 
 RT @elonmusk: If you want to reach the smartest and most important decision-makers on Earth, advertise or promote your post on 𝕏!
-
-[查看原文](https://x.com/elonmusk/status/2129049843200905666)
 
 ---
 
@@ -381,8 +377,6 @@ RT @elonmusk: If you want to reach the smartest and most important decision-make
 
 RT @mattyp: Grok Bot can now use your phone number for calls.
 
-[查看原文](https://x.com/elonmusk/status/2129049895793508800)
-
 ---
 
 ## 2026-12-05 11:08:33
@@ -392,8 +386,6 @@ RT @mattyp: Grok Bot can now use your phone number for calls.
 **内容**:
 
 RT @Bubblebathgirl: Lewis Hamilton thought it was a good idea to criticize Elon Musk and the existence of trillionaires while sitting at th…
-
-[查看原文](https://x.com/elonmusk/status/2129050262547689852)
 
 ---
 
@@ -405,8 +397,6 @@ RT @Bubblebathgirl: Lewis Hamilton thought it was a good idea to criticize Elon 
 
 RT @cb_doge: Everyone’s talking about Bitcoin lately, but here’s Elon Musk explaining Dogecoin, the coin that made crypto fun 😂 https://t.c…
 
-[查看原文](https://x.com/elonmusk/status/2129050854821126270)
-
 ---
 
 ## 2026-12-05 11:23:46
@@ -416,10 +406,6 @@ RT @cb_doge: Everyone’s talking about Bitcoin lately, but here’s Elon Musk e
 **内容**:
 
 RT @SpaceX: Starship 43 demonstrating a deorbit burn with a single engine static fire https://t.co/A67EcMIKZv
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQrWsThWm4ExA-O82WIOFparUDOim9AAKsEWsbvQ-gVKZWmagsleeuAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129054092680913110)
 
 ---
 
@@ -431,9 +417,31 @@ RT @SpaceX: Starship 43 demonstrating a deorbit burn with a single engine static
 
 Testing Starship deorbit burn https://t.co/kKKfwhRXDs
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQrGsThWZcCyvdW5qTpOSpR733U1Y7AAKrEWsbvQ-gVMq6klVTzdrfAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2129054886444621999)
+## 2026-12-05 12:27:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @HeidiBriones Yes
+
+[查看原文](https://x.com/elonmusk/status/2129070060623015991)
+
+---
+
+## 2026-12-05 12:31:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @visegrad24: They were both immigrants taking the subway back home after working long shifts at a restaurant https://t.co/G6usLOWZKn
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQrmsTk-3uUeFD4fTNvma64wlaaozTAAK-EWsbvQ-gVNBI1MYD89OaAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129071165453066606)
 
 ---
 
