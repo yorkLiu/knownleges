@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5780 条推文
+> 📊 推文存档 - 共 5783 条推文
 
 ---
 
@@ -481,8 +481,6 @@ RT @cb_doge: Tesla just changed a blind teenager’s life ❤️
 
 Good critique https://t.co/OQGTU9mo5J
 
-[查看原文](https://x.com/elonmusk/status/2129106064746356990)
-
 ---
 
 ## 2026-12-05 14:54:14
@@ -492,8 +490,6 @@ Good critique https://t.co/OQGTU9mo5J
 **内容**:
 
 RT @uuexgk: Elon Musk says dark matter might be a bug in the simulation, and that with 11,000 satellites up there he has never seen an alie…
-
-[查看原文](https://x.com/elonmusk/status/2129107060969365743)
 
 ---
 
@@ -505,8 +501,6 @@ RT @uuexgk: Elon Musk says dark matter might be a bug in the simulation, and tha
 
 RT @C_3C_3: Bill Gates paid The Economist $400,000 before doing an interview calling Elon a liar and then posts on Elon’s social media site…
 
-[查看原文](https://x.com/elonmusk/status/2129108682957041981)
-
 ---
 
 ## 2026-12-05 15:01:17
@@ -516,10 +510,6 @@ RT @C_3C_3: Bill Gates paid The Economist $400,000 before doing an interview cal
 **内容**:
 
 RT @Rothmus: Bill Gates is not a good guy. https://t.co/47w4uPvUpp
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQr2sTuEGVUktL8MKXWBuLzYvRYU9UAALqEWsbvQ-gVC-25A_XN8XJAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129108835474575384)
 
 ---
 
@@ -534,8 +524,6 @@ RT @XMoney: We’ve made 𝕏 Money support faster.
 • Most customers receive a response from our team in less than 3 hours
 • Nearly 9 in 10 inq…
 
-[查看原文](https://x.com/elonmusk/status/2129109440397975908)
-
 ---
 
 ## 2026-12-05 15:05:20
@@ -546,7 +534,43 @@ RT @XMoney: We’ve made 𝕏 Money support faster.
 
 fyi
 
-[查看原文](https://x.com/elonmusk/status/2129109851917648135)
+---
+
+## 2026-12-05 15:07:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @the_jefferymead: This is completely avoidable. We DO NOT have to live like this.
+
+We need to have HONEST conversations. Continually ign…
+
+[查看原文](https://x.com/elonmusk/status/2129110479607927216)
+
+---
+
+## 2026-12-05 15:12:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @firesidealpha: Peter Thiel says Bill Gates appearing "not to be evil" is a fake PR virtue-signaling stunt while Elon Musk, who vice-sig…
+
+[查看原文](https://x.com/elonmusk/status/2129111696887468330)
+
+---
+
+## 2026-12-05 15:15:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tetsuoai: The NSA flagged EdDSA, the small curves, and RSA under 3072. Grok Build's agents audit your repo for all of it and open the f…
+
+[查看原文](https://x.com/elonmusk/status/2129112284282638646)
 
 ---
 
