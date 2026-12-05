@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5793 条推文
+> 📊 推文存档 - 共 5800 条推文
 
 ---
 
@@ -656,8 +656,6 @@ RT @GraduatedBen: Helen Andrews is what you get when you combine intelligence, b
 
 RT @XFreeze: SpaceXSI just launched a new post-quantum cryptography migration tool in Grok Build and is offering $1,000 in credits to eligi…
 
-[查看原文](https://x.com/elonmusk/status/2129229123621110202)
-
 ---
 
 ## 2026-12-05 23:14:54
@@ -670,7 +668,101 @@ RT @BillAckman: Either the ethnicity of the victim and the attacker(s) are legit
 
 @CNN please explain why you h…
 
-[查看原文](https://x.com/elonmusk/status/2129233055596400762)
+---
+
+## 2026-12-05 23:22:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Arizona residents want SpaceX in Arizona!
+
+Watch this resident stand up for his county's future.
+
+He says SpaceX alone could p…
+
+[查看原文](https://x.com/elonmusk/status/2129235083831771592)
+
+---
+
+## 2026-12-05 23:23:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Correct, Bill Gates wants the USAID for himself
+
+[查看原文](https://x.com/elonmusk/status/2129235237691412976)
+
+---
+
+## 2026-12-05 23:24:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @brivael: Steve Jobs on Bill Gates: "Bill is basically unimaginative and has never invented anything."
+
+Elon Musk, asked where his wilde…
+
+[查看原文](https://x.com/elonmusk/status/2129235467564614118)
+
+---
+
+## 2026-12-05 23:24:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @christopherrufo: I heard that Helen Andrews podcast with Joe Rogan is full of nonsense that has no bearing on reality
+
+[查看原文](https://x.com/elonmusk/status/2129235520853057755)
+
+---
+
+## 2026-12-05 23:26:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @whyvert: Helen Andrews appearance on Joe Rogan has brought attention to the Great Feminization. 
+
+Now that the sex composition of insti…
+
+[查看原文](https://x.com/elonmusk/status/2129235897103298607)
+
+---
+
+## 2026-12-05 23:26:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EndWokeness: "This is only about Confederate statues"
+
+9 years later: https://t.co/oO3IfIsOBt
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQsmsUM5Zg8fFPBodgAwOFclc0Vc3AAALuFGsbKhahVCmb65vKMu1dAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129236082772615380)
+
+---
+
+## 2026-12-05 23:35:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @SemiAnalysis_ @farzyness SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-qualit…
+
+[查看原文](https://x.com/elonmusk/status/2129238132570636417)
 
 ---
 
