@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 710 条推文
+> 📊 推文存档 - 共 711 条推文
 
 ---
 
@@ -53,9 +53,23 @@ OpenAI Frontier Lead Dan Roberts: "Can confirm we do not have this result" for a
 
 False alarm? https://t.co/BxEl4zLdds
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQqWsTWUd7opWUktEfNiUwX0600shFAAJOGWsbvQ-YVKuLEVA86exiAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2129003591193252236)
+## 2026-12-05 21:40:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+$GOOGL taking lessons from Nvidia and creating bottlenecks for others.
+
+Channel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners.
+
+Hilariously $AAOI faced these same DSP bottlenecks and it’s limiting their 1.6T optical transceiver https://t.co/82uD2s9YnR
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQsGsUFoxI3foO-FAdY8zzkT8fEGP0AAKOFGsbKhahVEysf37XjkW_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2129209352020275701)
 
 ---
 

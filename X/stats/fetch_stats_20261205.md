@@ -1,6 +1,6 @@
 # X/Twitter 推文抓取统计报告
 
-**日期**: 2026-12-05 10:44:45 GMT+08:00**
+**日期**: 2026-12-05 13:50:07 GMT+08:00**
 
 ## 总体统计
 
@@ -18,8 +18,8 @@
 | @xiaomustock | 20 | 0 | 20 |
 | @elonmusk | 21 | 0 | 21 |
 | @karpathy | 19 | 0 | 19 |
-| @aleabitoreddit | 16 | 0 | 16 |
-| @dianzhuXS | 17 | 1 | 16 |
+| @aleabitoreddit | 16 | 1 | 15 |
+| @dianzhuXS | 17 | 0 | 17 |
 | @iiiinvest | 21 | 0 | 21 |
 
 ## 说明
