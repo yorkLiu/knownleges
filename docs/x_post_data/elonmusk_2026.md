@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5771 条推文
+> 📊 推文存档 - 共 5772 条推文
 
 ---
 
@@ -427,8 +427,6 @@ Testing Starship deorbit burn https://t.co/kKKfwhRXDs
 
 RT @elonmusk: @HeidiBriones Yes
 
-[查看原文](https://x.com/elonmusk/status/2129070060623015991)
-
 ---
 
 ## 2026-12-05 12:31:36
@@ -439,9 +437,17 @@ RT @elonmusk: @HeidiBriones Yes
 
 RT @visegrad24: They were both immigrants taking the subway back home after working long shifts at a restaurant https://t.co/G6usLOWZKn
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQrmsTk-3uUeFD4fTNvma64wlaaozTAAK-EWsbvQ-gVNBI1MYD89OaAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2129071165453066606)
+## 2026-12-05 12:39:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tim_cook: We’re proud to be TSMC Arizona’s first and largest customer and we’re thrilled to support their expansion as part of our $600…
+
+[查看原文](https://x.com/elonmusk/status/2129073161304207585)
 
 ---
 
