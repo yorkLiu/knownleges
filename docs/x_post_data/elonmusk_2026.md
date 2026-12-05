@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5746 条推文
+> 📊 推文存档 - 共 5754 条推文
 
 ---
 
@@ -165,7 +165,117 @@ RT @allegrajacchia: We're just getting warmed up
 
 RT @XFreeze: 𝕏 is massively outperforming other major social media platforms in user engagement growth, both in the US and internationally…
 
-[查看原文](https://x.com/elonmusk/status/2128998950954844467)
+---
+
+## 2026-12-05 09:33:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Cochise County staff recommends approval of SpaceX’s $50 billion Colossus 3 AI data center in Arizona.
+
+The recommen…
+
+[查看原文](https://x.com/elonmusk/status/2129026463051502041)
+
+---
+
+## 2026-12-05 09:37:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @iam_smx: “Meta’s Threads will replace 𝕏.”
+
+“Rebranding Twitter to 𝕏 will destroy the brand.”
+
+“Elon Musk has destroyed 𝕏”
+
+“𝕏 is worth…
+
+[查看原文](https://x.com/elonmusk/status/2129027353107964167)
+
+---
+
+## 2026-12-05 09:38:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: President Trump just praised SpaceX and Tesla’s $17 billion Terafab project in Texas.
+
+“SpaceX and Tesla are spendin…
+
+[查看原文](https://x.com/elonmusk/status/2129027725667222014)
+
+---
+
+## 2026-12-05 09:40:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok Build can help assess and improve your security and it costs peanuts
+
+[查看原文](https://x.com/elonmusk/status/2129028018085810201)
+
+---
+
+## 2026-12-05 09:42:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Starlink will connect 15 universities and higher institutes in DR Congo.
+
+The government handed over Starlink kits i…
+
+[查看原文](https://x.com/elonmusk/status/2129028618760392845)
+
+---
+
+## 2026-12-05 09:44:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @milichab: Use a shared Project and migrate to safe crypto with @build
+
+[查看原文](https://x.com/elonmusk/status/2129029002493141184)
+
+---
+
+## 2026-12-05 09:44:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @build: The NSA told organizations to migrate to post-quantum cryptography immediately.
+
+We built a custom Project to help you migrate.…
+
+[查看原文](https://x.com/elonmusk/status/2129029036810605044)
+
+---
+
+## 2026-12-05 09:44:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @a16z: X is the only big social app Americans are spending way more time on this year
+
+Time spent per user on X is up nearly 40% since J…
+
+[查看原文](https://x.com/elonmusk/status/2129029151885570297)
 
 ---
 
