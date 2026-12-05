@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5783 条推文
+> 📊 推文存档 - 共 5788 条推文
 
 ---
 
@@ -546,8 +546,6 @@ RT @the_jefferymead: This is completely avoidable. We DO NOT have to live like t
 
 We need to have HONEST conversations. Continually ign…
 
-[查看原文](https://x.com/elonmusk/status/2129110479607927216)
-
 ---
 
 ## 2026-12-05 15:12:40
@@ -557,8 +555,6 @@ We need to have HONEST conversations. Continually ign…
 **内容**:
 
 RT @firesidealpha: Peter Thiel says Bill Gates appearing "not to be evil" is a fake PR virtue-signaling stunt while Elon Musk, who vice-sig…
-
-[查看原文](https://x.com/elonmusk/status/2129111696887468330)
 
 ---
 
@@ -570,7 +566,65 @@ RT @firesidealpha: Peter Thiel says Bill Gates appearing "not to be evil" is a f
 
 RT @tetsuoai: The NSA flagged EdDSA, the small curves, and RSA under 3072. Grok Build's agents audit your repo for all of it and open the f…
 
-[查看原文](https://x.com/elonmusk/status/2129112284282638646)
+---
+
+## 2026-12-05 16:11:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @milichab: Bot can make calls in all 50 states - now, using your phone number
+
+[查看原文](https://x.com/elonmusk/status/2129126510283936214)
+
+---
+
+## 2026-12-05 16:13:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan…
+
+[查看原文](https://x.com/elonmusk/status/2129127038497804380)
+
+---
+
+## 2026-12-05 16:27:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: Grok @bot has completely changed my life.
+
+[查看原文](https://x.com/elonmusk/status/2129130507741081685)
+
+---
+
+## 2026-12-05 16:37:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @parkersmith: Try it out in @bot! Great for letting Bot skip having to verify your account on the phone!
+
+[查看原文](https://x.com/elonmusk/status/2129133046154891342)
+
+---
+
+## 2026-12-05 16:38:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+𝕏
+
+[查看原文](https://x.com/elonmusk/status/2129133414452216240)
 
 ---
 
