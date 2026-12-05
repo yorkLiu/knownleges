@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5774 条推文
+> 📊 推文存档 - 共 5780 条推文
 
 ---
 
@@ -457,8 +457,6 @@ RT @tim_cook: We’re proud to be TSMC Arizona’s first and largest customer an
 
 RT @saranormous: "When you see that in order to produce, you need to obtain permission from men who produce nothing... you may know that yo…
 
-[查看原文](https://x.com/elonmusk/status/2129098363853496811)
-
 ---
 
 ## 2026-12-05 14:20:10
@@ -473,7 +471,82 @@ RT @cb_doge: Tesla just changed a blind teenager’s life ❤️
 
 “T…
 
-[查看原文](https://x.com/elonmusk/status/2129098485622591497)
+---
+
+## 2026-12-05 14:50:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Good critique https://t.co/OQGTU9mo5J
+
+[查看原文](https://x.com/elonmusk/status/2129106064746356990)
+
+---
+
+## 2026-12-05 14:54:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @uuexgk: Elon Musk says dark matter might be a bug in the simulation, and that with 11,000 satellites up there he has never seen an alie…
+
+[查看原文](https://x.com/elonmusk/status/2129107060969365743)
+
+---
+
+## 2026-12-05 15:00:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @C_3C_3: Bill Gates paid The Economist $400,000 before doing an interview calling Elon a liar and then posts on Elon’s social media site…
+
+[查看原文](https://x.com/elonmusk/status/2129108682957041981)
+
+---
+
+## 2026-12-05 15:01:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Rothmus: Bill Gates is not a good guy. https://t.co/47w4uPvUpp
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQr2sTuEGVUktL8MKXWBuLzYvRYU9UAALqEWsbvQ-gVC-25A_XN8XJAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129108835474575384)
+
+---
+
+## 2026-12-05 15:03:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XMoney: We’ve made 𝕏 Money support faster.
+
+• Most customers receive a response from our team in less than 3 hours
+• Nearly 9 in 10 inq…
+
+[查看原文](https://x.com/elonmusk/status/2129109440397975908)
+
+---
+
+## 2026-12-05 15:05:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+fyi
+
+[查看原文](https://x.com/elonmusk/status/2129109851917648135)
 
 ---
 
