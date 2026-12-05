@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5801 条推文
+> 📊 推文存档 - 共 5802 条推文
 
 ---
 
@@ -19,7 +19,17 @@ tags: ["2026"]
 
 Great interview
 
-[查看原文](https://x.com/elonmusk/status/2129248977014988852)
+---
+
+## 2026-12-06 01:51:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Next year will be even bigger
+
+[查看原文](https://x.com/elonmusk/status/2129272563310239873)
 
 ---
 
