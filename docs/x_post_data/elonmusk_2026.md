@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5762 条推文
+> 📊 推文存档 - 共 5769 条推文
 
 ---
 
@@ -271,8 +271,6 @@ Time spent per user on X is up nearly 40% since J…
 
 RT @zerohedge: "Stopped It Dead In Its Tracks": Censorship Group Bragged To USAID Staff About Killing The Hunter Biden Laptop Story https:/…
 
-[查看原文](https://x.com/elonmusk/status/2129033049509916737)
-
 ---
 
 ## 2026-12-05 10:00:21
@@ -287,8 +285,6 @@ The facts seem quite bad
 
 When we are soft on crime we get more o…
 
-[查看原文](https://x.com/elonmusk/status/2129033100395184601)
-
 ---
 
 ## 2026-12-05 10:05:00
@@ -301,8 +297,6 @@ RT @bot: Grok Bot on iOS can now connect to Apple Health.
 
 Use it to track workouts, sync data from other apps, and ask questions about yo…
 
-[查看原文](https://x.com/elonmusk/status/2129034273092956197)
-
 ---
 
 ## 2026-12-05 10:05:53
@@ -312,8 +306,6 @@ Use it to track workouts, sync data from other apps, and ask questions about yo�
 **内容**:
 
 RT @JasonBud: We often say @Bot is "like" a personal assistant, but changes like this are closing the gap. Increasingly, Bot *is* a real-wo…
-
-[查看原文](https://x.com/elonmusk/status/2129034492455137382)
 
 ---
 
@@ -325,8 +317,6 @@ RT @JasonBud: We often say @Bot is "like" a personal assistant, but changes like
 
 RT @jgebbia: App download not required. Visit https://t.co/jdl4ecoGDy to claim your child’s account.
 
-[查看原文](https://x.com/elonmusk/status/2129034596197204193)
-
 ---
 
 ## 2026-12-05 10:07:36
@@ -336,8 +326,6 @@ RT @jgebbia: App download not required. Visit https://t.co/jdl4ecoGDy to claim y
 **内容**:
 
 RT @Daily_MailUS: Chinese chef, 42, dies after being beaten to a pulp by boys aged 12 and 17 and girl aged 15 on NYC subway https://t.co/IJ…
-
-[查看原文](https://x.com/elonmusk/status/2129034925131358584)
 
 ---
 
@@ -349,10 +337,6 @@ RT @Daily_MailUS: Chinese chef, 42, dies after being beaten to a pulp by boys ag
 
 RT @TheBabylonBee: https://t.co/IPrwROegqa
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQq2sTdt7X0-oVMNgxXZxHl62dINc0AAKbEWsbvQ-gVITY6bZfj6XZAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129035015367377199)
-
 ---
 
 ## 2026-12-05 10:09:23
@@ -363,7 +347,93 @@ RT @TheBabylonBee: https://t.co/IPrwROegqa
 
 RT @tyler: There is no justification for bitcoin to lose 40% of its value in 1 month unless investors don’t believe it will be able to upgr…
 
-[查看原文](https://x.com/elonmusk/status/2129035376451064011)
+---
+
+## 2026-12-05 11:06:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cameron: The fact that he turns off comments tells you all you need to know about this nonce.
+
+[查看原文](https://x.com/elonmusk/status/2129049724573655484)
+
+---
+
+## 2026-12-05 11:06:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: If you want to reach the smartest and most important decision-makers on Earth, advertise or promote your post on 𝕏!
+
+[查看原文](https://x.com/elonmusk/status/2129049843200905666)
+
+---
+
+## 2026-12-05 11:07:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mattyp: Grok Bot can now use your phone number for calls.
+
+[查看原文](https://x.com/elonmusk/status/2129049895793508800)
+
+---
+
+## 2026-12-05 11:08:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Bubblebathgirl: Lewis Hamilton thought it was a good idea to criticize Elon Musk and the existence of trillionaires while sitting at th…
+
+[查看原文](https://x.com/elonmusk/status/2129050262547689852)
+
+---
+
+## 2026-12-05 11:10:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Everyone’s talking about Bitcoin lately, but here’s Elon Musk explaining Dogecoin, the coin that made crypto fun 😂 https://t.c…
+
+[查看原文](https://x.com/elonmusk/status/2129050854821126270)
+
+---
+
+## 2026-12-05 11:23:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Starship 43 demonstrating a deorbit burn with a single engine static fire https://t.co/A67EcMIKZv
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQrWsThWm4ExA-O82WIOFparUDOim9AAKsEWsbvQ-gVKZWmagsleeuAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129054092680913110)
+
+---
+
+## 2026-12-05 11:26:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Testing Starship deorbit burn https://t.co/kKKfwhRXDs
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQrGsThWZcCyvdW5qTpOSpR733U1Y7AAKrEWsbvQ-gVMq6klVTzdrfAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129054886444621999)
 
 ---
 
