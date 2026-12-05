@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5788 条推文
+> 📊 推文存档 - 共 5791 条推文
 
 ---
 
@@ -576,8 +576,6 @@ RT @tetsuoai: The NSA flagged EdDSA, the small curves, and RSA under 3072. Grok 
 
 RT @milichab: Bot can make calls in all 50 states - now, using your phone number
 
-[查看原文](https://x.com/elonmusk/status/2129126510283936214)
-
 ---
 
 ## 2026-12-05 16:13:37
@@ -587,8 +585,6 @@ RT @milichab: Bot can make calls in all 50 states - now, using your phone number
 **内容**:
 
 RT @AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan…
-
-[查看原文](https://x.com/elonmusk/status/2129127038497804380)
 
 ---
 
@@ -600,8 +596,6 @@ RT @AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss trend 
 
 RT @teslaownersSV: Grok @bot has completely changed my life.
 
-[查看原文](https://x.com/elonmusk/status/2129130507741081685)
-
 ---
 
 ## 2026-12-05 16:37:30
@@ -611,8 +605,6 @@ RT @teslaownersSV: Grok @bot has completely changed my life.
 **内容**:
 
 RT @parkersmith: Try it out in @bot! Great for letting Bot skip having to verify your account on the phone!
-
-[查看原文](https://x.com/elonmusk/status/2129133046154891342)
 
 ---
 
@@ -624,7 +616,43 @@ RT @parkersmith: Try it out in @bot! Great for letting Bot skip having to verify
 
 𝕏
 
-[查看原文](https://x.com/elonmusk/status/2129133414452216240)
+---
+
+## 2026-12-05 22:39:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Elon Musk was right when he said the legacy media is a propaganda arm of the far left. https://t.co/AGGoKWaFRl
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQsWsUJQ23UFjPdYht7_vzV5CfBfNTAAKrFGsbKhahVOaxIAKa9TWWAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129224137759498674)
+
+---
+
+## 2026-12-05 22:40:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KonstantinKisin: I was delighted to see @herandrews on Rogan. People can argue with the details but her central thesis deserves serious…
+
+[查看原文](https://x.com/elonmusk/status/2129224373416391124)
+
+---
+
+## 2026-12-05 22:43:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GraduatedBen: Helen Andrews is what you get when you combine intelligence, bravery, moral clarity, and humility. She is an American ori…
+
+[查看原文](https://x.com/elonmusk/status/2129225134032765345)
 
 ---
 
