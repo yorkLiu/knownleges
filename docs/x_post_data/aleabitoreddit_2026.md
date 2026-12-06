@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 712 条推文
+> 📊 推文存档 - 共 713 条推文
 
 ---
 
@@ -23,9 +23,25 @@ tags: ["2026"]
 
 马斯克还说, SpaceX 迫切希望租到更多算力，用来运行自家的前沿模型 Grok https://t.co/m4Od262bVl
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQtGsUi16dk4KEM8zprf_cdQtBXm2fAAJbFWsbKhahVJ8MSj6364nnAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2129333094318854452)
+## 2026-12-06 08:27:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah so UK Gov announced a new quantum program today, funding names like $QNT, and naming $SIVE as upstream suppliers (hello IQE too)
+
+This is not really known, but Sivers is in emerging quantum supply chains already:   
+
+- Sivers is likely in upstream supply chains for $INFQ, https://t.co/yDP2gzwJkq
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQtmsUr7OQ8ZCwgaY4QLuojQkL34L7AAJuFWsbKhahVJFlcpiFiay9AQADAgADeQADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQt2sUr7ZFTW1Kkw-iuQmkp3tK8HXLAAJvFWsbKhahVLJws2U104eqAQADAgADeAADPQQ.png" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2129372046002172398)
 
 ---
 
