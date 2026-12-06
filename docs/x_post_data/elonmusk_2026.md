@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5843 条推文
+> 📊 推文存档 - 共 5845 条推文
 
 ---
 
@@ -437,8 +437,6 @@ RT @GuntherEagleman: Bill Gates belongs in prison.
 
 Colossus 2 will be ~double that number within ~30 days
 
-[查看原文](https://x.com/elonmusk/status/2129507934644396418)
-
 ---
 
 ## 2026-12-06 17:27:27
@@ -448,8 +446,6 @@ Colossus 2 will be ~double that number within ~30 days
 **内容**:
 
 RT @teslaownersSV: X Money is highlighting its post-quantum security architecture to protect financial transactions against emerging cybers…
-
-[查看原文](https://x.com/elonmusk/status/2129508003485536645)
 
 ---
 
@@ -463,7 +459,33 @@ RT @yunta_tsai: One reason I work on Cybercab is the everyday danger many Americ
 
 Too many people, especia…
 
-[查看原文](https://x.com/elonmusk/status/2129508342988943691)
+---
+
+## 2026-12-06 17:32:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @OwenSparks: You can't walk 5ft in Austin without seeing a Cybercab. Not joking. https://t.co/hSuHSEf9bK
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQv2sVMnkjYxKKJ-G-iOPe7K7kJjWgAAKJFWsbKhapVICNrHAICbqZAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129509168558358997)
+
+---
+
+## 2026-12-06 17:33:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BrianRoemmele: Dear @spacexai @Grok Bot team (@mattyp),
+
+First, thank you for Grok Bot. Nothing else in its class comes close, and it's…
+
+[查看原文](https://x.com/elonmusk/status/2129509545307160979)
 
 ---
 

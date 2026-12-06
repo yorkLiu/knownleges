@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 919 条推文
+> 📊 推文存档 - 共 920 条推文
 
 ---
 
@@ -46,7 +46,25 @@ tags: ["2026"]
 
 明白了💡就是黃左「精緻利己」們選出的民主黨，不管在美華人死活，黑命貴，黃命賤🤬🤬🤬
 
-[查看原文](https://x.com/dianzhuXS/status/2129507694554042797)
+---
+
+## 2026-12-06 17:44:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+活太多了😅 https://t.co/OGzF9cARBv
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQwGsVMn7xTSLA8Nr7Vyl5iqw85-5oAAKKFWsbKhapVKdUgRM2aMQ4AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQwWsVMoGrBY9bvlgUAAEQAAENxi_to1AAAosVaxsqFqlUzUjXe6xCs2YBAAMCAAN5AAM9BA.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQwmsVMoSJ1V9WmCYhRi-764MLffkMAAKMFWsbKhapVDfD423CirguAQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQw2sVMoZ0ONmiRTB4cuV5obWmvuXmAAKNFWsbKhapVH8AAUDfDRAxbgEAAwIAA3kAAz0E.jpg" alt="图片 4" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2129512193293242665)
 
 ---
 
