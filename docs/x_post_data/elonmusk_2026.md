@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5807 条推文
+> 📊 推文存档 - 共 5809 条推文
 
 ---
 
@@ -83,9 +83,29 @@ Elon Musk, who refuses to pay any media, gets tough &amp; propaganda-filled…
 
 RT @LOTR_Daily_: Write a tweet as someone living in Mordor https://t.co/NlasFYTtzB
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQtWsUqG1RsSCpbHC_tveEInwKGLdIAAJsFWsbKhahVBG_zomWSFWPAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2129364726010503225)
+## 2026-12-06 14:53:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2129469330492727695)
+
+---
+
+## 2026-12-06 14:54:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WallStreetApes: WOW 🚨 The Gates Foundation pays to run an ENTIRE SECTION of The Guardian, directly involved in pushing USAID and target…
+
+[查看原文](https://x.com/elonmusk/status/2129469527909945401)
 
 ---
 
