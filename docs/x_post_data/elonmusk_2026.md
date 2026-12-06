@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5867 条推文
+> 📊 推文存档 - 共 5871 条推文
 
 ---
 
@@ -219,8 +219,6 @@ And Steve Jobs saw it back in 1995.
 
 Grok Bot can preheat your oven for you while you’re on your way home
 
-[查看原文](https://x.com/elonmusk/status/2129691375545303187)
-
 ---
 
 ## 2026-12-07 05:36:19
@@ -230,10 +228,6 @@ Grok Bot can preheat your oven for you while you’re on your way home
 **内容**:
 
 RT @SpaceX: Full duration six-engine static fire with Starship 43 https://t.co/fgsNfw4gMf
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQyWsV2Zz5eMxuc5a3Z7RFl_oFl51aAAKnEWsbKhaxVBB0u2_nPJFmAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129691432227127414)
 
 ---
 
@@ -247,9 +241,57 @@ RT @cb_doge: Just a reminder:
 
 This so-called philanthropist exchanged 542 emails with Jeffrey Epstein. https://t.co/9F7IGpCIBG
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQyGsV2Zls7za52ta1ErKPIc4kfKzdAAKmEWsbKhaxVA7gxI3WgiaIAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2129691517203685861)
+## 2026-12-07 06:29:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+275X is a big number
+
+[查看原文](https://x.com/elonmusk/status/2129704773683388520)
+
+---
+
+## 2026-12-07 06:30:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Vindication
+
+[查看原文](https://x.com/elonmusk/status/2129705065392832542)
+
+---
+
+## 2026-12-07 06:31:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @chamath: This is really fucked up and wrong.
+
+[查看原文](https://x.com/elonmusk/status/2129705199120044360)
+
+---
+
+## 2026-12-07 06:36:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Be sure to claim your child’s account!
+
+Hoping to be able to distribute the first SpaceX shares within a week or so. 
+
+Then another SpaceX share from me personally as soon as my lockup expires in June next year.
+
+[查看原文](https://x.com/elonmusk/status/2129706654359036267)
 
 ---
 
