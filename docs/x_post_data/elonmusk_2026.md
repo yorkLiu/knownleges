@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5857 条推文
+> 📊 推文存档 - 共 5860 条推文
 
 ---
 
@@ -135,7 +135,41 @@ RT @XFreeze: Elon Musk on the harsh reality of philanthropy and the illusion of 
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2129639789695791521)
+---
+
+## 2026-12-07 03:15:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Really? Wow
+
+[查看原文](https://x.com/elonmusk/status/2129655971689472192)
+
+---
+
+## 2026-12-07 03:16:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+💯
+
+[查看原文](https://x.com/elonmusk/status/2129656245493592539)
+
+---
+
+## 2026-12-07 03:17:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BollFILMS: USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and ot…
+
+[查看原文](https://x.com/elonmusk/status/2129656609173299392)
 
 ---
 
