@@ -7,7 +7,45 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5845 条推文
+> 📊 推文存档 - 共 5848 条推文
+
+---
+
+## 2026-12-07 00:36:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Tesla just overtook Volkswagen in Japan as November registrations surged nearly 280% year over year. 🇯🇵
+
+• Around 3,…
+
+[查看原文](https://x.com/elonmusk/status/2129616083774501246)
+
+---
+
+## 2026-12-07 00:38:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID was a slush fund for Bill Gates
+
+[查看原文](https://x.com/elonmusk/status/2129616421529477139)
+
+---
+
+## 2026-12-07 00:40:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Was surprising to learn that Gates does not understand technology and he doesn’t even try
+
+[查看原文](https://x.com/elonmusk/status/2129616860215676983)
 
 ---
 
