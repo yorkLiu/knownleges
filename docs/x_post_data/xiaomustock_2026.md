@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 543 条推文
+> 📊 推文存档 - 共 544 条推文
 
 ---
 
@@ -31,9 +31,21 @@ sbf本来可以深度参与anthropic，做大股东。
 加密本来可以做在ai头上拉屎，
 这今天的一切在那年夫妻俩搞死ftx就注定了。 https://t.co/IBiDXkOLFu
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQuGsU4o3bEA4PuesEBWOkN9Ie12O1AAJ3FGsbKhapVL1wEVBDsX8LAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2129428097611227385)
+## 2026-12-06 15:56:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+ANT假如实力真这么牛逼，
+干点人事吧，把各种性病先攻克了，
+不想戴套了😂 https://t.co/KbvnzU9SmS
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQvGsVFWvAgeIir5mZbf_Czp75-DJ6AALdFGsbKhapVMDgJLU73nq4AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2129484992711675966)
 
 ---
 

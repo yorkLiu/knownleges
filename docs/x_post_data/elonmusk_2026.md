@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5828 条推文
+> 📊 推文存档 - 共 5840 条推文
 
 ---
 
@@ -113,8 +113,6 @@ RT @WallStreetApes: WOW 🚨 The Gates Foundation pays to run an ENTIRE SECTION 
 
 Bullseye 🎯
 
-[查看原文](https://x.com/elonmusk/status/2129470673395523653)
-
 ---
 
 ## 2026-12-06 15:00:34
@@ -125,8 +123,6 @@ Bullseye 🎯
 
 RT @cb_doge: ELON MUSK: "In a Legacy news article you just have an opinion of the reporter, no counter argument &amp; very often what's printed…
 
-[查看原文](https://x.com/elonmusk/status/2129471042003542296)
-
 ---
 
 ## 2026-12-06 15:00:50
@@ -136,10 +132,6 @@ RT @cb_doge: ELON MUSK: "In a Legacy news article you just have an opinion of th
 **内容**:
 
 RT @MrAndyNgo: Hey @nytimes, why did you omit race in your post about Jie Cai Liang? https://t.co/B5cr3wjY3w
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQu2sVDil-gmGPC5Sf8nArczmUDWSPAALJFGsbKhapVBtr8PeYTGAAAQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129471106301980688)
 
 ---
 
@@ -153,8 +145,6 @@ RT @TheRabbitHole: Interracial violent crimes between Asians and Blacks 2017-202
 — 94.2% were Black-On-Asian
 — 5.8% were Asian-On-Black h…
 
-[查看原文](https://x.com/elonmusk/status/2129471354416374261)
-
 ---
 
 ## 2026-12-06 15:03:32
@@ -165,8 +155,6 @@ RT @TheRabbitHole: Interracial violent crimes between Asians and Blacks 2017-202
 
 RT @herandrews: How I came to see the “Great Feminization” as the most significant event of our century—and a potential threat to civilizat…
 
-[查看原文](https://x.com/elonmusk/status/2129471787520192572)
-
 ---
 
 ## 2026-12-06 15:04:20
@@ -176,8 +164,6 @@ RT @herandrews: How I came to see the “Great Feminization” as the most signi
 **内容**:
 
 RT @MrAndyNgo: How do we stop the super predators who keep beating, robbing and killing us?
-
-[查看原文](https://x.com/elonmusk/status/2129471990612332950)
 
 ---
 
@@ -191,8 +177,6 @@ RT @Geiger_Capital: I’m going to say what every single person knows is true ab
 
 If a group of White teenagers…
 
-[查看原文](https://x.com/elonmusk/status/2129472340866318836)
-
 ---
 
 ## 2026-12-06 15:06:43
@@ -202,8 +186,6 @@ If a group of White teenagers…
 **内容**:
 
 RT @XFreeze: SpaceX’s massive SI infrastructure development in Southaven has been described by the city’s mayor as the LARGEST capital inve…
-
-[查看原文](https://x.com/elonmusk/status/2129472587336180204)
 
 ---
 
@@ -215,8 +197,6 @@ RT @XFreeze: SpaceX’s massive SI infrastructure development in Southaven has b
 
 RT @altcap: This is the way.  Investing in people &amp; our communities. Creating jobs &amp; paying taxes that benefit our local schools.  And buil…
 
-[查看原文](https://x.com/elonmusk/status/2129473411734700458)
-
 ---
 
 ## 2026-12-06 15:11:53
@@ -226,8 +206,6 @@ RT @altcap: This is the way.  Investing in people &amp; our communities. Creatin
 **内容**:
 
 Exactly
-
-[查看原文](https://x.com/elonmusk/status/2129473889491169357)
 
 ---
 
@@ -239,8 +217,6 @@ Exactly
 
 USAID was a Bill Gates slush fund
 
-[查看原文](https://x.com/elonmusk/status/2129474006092832830)
-
 ---
 
 ## 2026-12-06 15:14:46
@@ -250,10 +226,6 @@ USAID was a Bill Gates slush fund
 **内容**:
 
 RT @tyler: 🤯 https://t.co/bdKnJNA8pL
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQumsVDiWWjoBLXrIlvwvn0HahQvEIAALIFGsbKhapVGW_NF1YFobeAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129474616636928344)
 
 ---
 
@@ -265,8 +237,6 @@ RT @tyler: 🤯 https://t.co/bdKnJNA8pL
 
 RT @dhh: Essential analysis of our times.
 
-[查看原文](https://x.com/elonmusk/status/2129474681707299123)
-
 ---
 
 ## 2026-12-06 15:15:47
@@ -276,8 +246,6 @@ RT @dhh: Essential analysis of our times.
 **内容**:
 
 RT @Eric_Schmitt: As more USAID files are released and you see the ridiculous ways they worked with NGOs to waste your tax dollars, remembe…
-
-[查看原文](https://x.com/elonmusk/status/2129474868416741846)
 
 ---
 
@@ -289,8 +257,6 @@ RT @Eric_Schmitt: As more USAID files are released and you see the ridiculous wa
 
 Try 𝕏 Money
 
-[查看原文](https://x.com/elonmusk/status/2129475483335115040)
-
 ---
 
 ## 2026-12-06 15:18:59
@@ -301,8 +267,6 @@ Try 𝕏 Money
 
 Yeah
 
-[查看原文](https://x.com/elonmusk/status/2129475674222317961)
-
 ---
 
 ## 2026-12-06 15:21:55
@@ -312,8 +276,6 @@ Yeah
 **内容**:
 
 Payola
-
-[查看原文](https://x.com/elonmusk/status/2129476414072402287)
 
 ---
 
@@ -327,8 +289,6 @@ RT @cremieuxrecueil: One of the most fascinating plots you'll see this week:
 
 The top-1%'s share of surplus income--income generated above…
 
-[查看原文](https://x.com/elonmusk/status/2129476539565867338)
-
 ---
 
 ## 2026-12-06 15:22:40
@@ -339,7 +299,161 @@ The top-1%'s share of surplus income--income generated above…
 
 RT @MrAndyNgo: Yes, they do. Asian Americans have been brainwashed through American education and media to support our enemies.
 
-[查看原文](https://x.com/elonmusk/status/2129476601578696754)
+---
+
+## 2026-12-06 15:29:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Checkmate 🤣🤣
+
+[查看原文](https://x.com/elonmusk/status/2129478288037089565)
+
+---
+
+## 2026-12-06 15:29:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @iam_smx: That funniest moment when Elon Musk had the funniest idea to test if SNL was actually live
+
+“Is Saturday Night Live really liv…
+
+[查看原文](https://x.com/elonmusk/status/2129478366503866876)
+
+---
+
+## 2026-12-06 15:36:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AdamLowisz: Bill Gates turned USAID into a slush fund for his propaganda arm.
+
+[查看原文](https://x.com/elonmusk/status/2129480103126004209)
+
+---
+
+## 2026-12-06 15:36:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheFP: The USAID Files complete a chilling picture we saw only part of in the Twitter Files: a blueprint for global censorship. Officia…
+
+[查看原文](https://x.com/elonmusk/status/2129480183182680109)
+
+---
+
+## 2026-12-06 15:37:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @johnfederspiel: Terafab is accelerating
+
+[查看原文](https://x.com/elonmusk/status/2129480359033405511)
+
+---
+
+## 2026-12-06 15:37:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/9eXYbYtcjT
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQvmsVFXFM0Bqdbm4UsKvAvsL8f4kUAALfFGsbKhapVAABvamyPaI7ZAEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129480409696145873)
+
+---
+
+## 2026-12-06 15:38:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @kylenabecker: Explosive Receipts Unearthed That Explain Everything About Bill Gates’ Love for USAID
+
+Elon Musk put it succinctly, “Gate…
+
+[查看原文](https://x.com/elonmusk/status/2129480515153805619)
+
+---
+
+## 2026-12-06 15:38:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DC_Draino: This is wild. 
+
+USAID was basically a secret government front for the Gates Foundation.
+
+[查看原文](https://x.com/elonmusk/status/2129480640668266542)
+
+---
+
+## 2026-12-06 15:38:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BasedMikeLee: If anyone needs U.S. taxpayer funding through USAID, it’s Bill Gates
+
+[查看原文](https://x.com/elonmusk/status/2129480692505649402)
+
+---
+
+## 2026-12-06 15:42:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Bill Gates said that electric semi-trucks would never happen.
+
+Elon Musk: https://t.co/5ymPnwM1XC
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQvWsVFW6XO4V5qBt6exI_IBlzIx6KAALeFGsbKhapVJE5bUh0rTI-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129481507685417366)
+
+---
+
+## 2026-12-06 15:43:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2129481901467488282)
+
+---
+
+## 2026-12-06 15:43:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GuntherEagleman: Bill Gates belongs in prison.
+
+[查看原文](https://x.com/elonmusk/status/2129481968559825360)
 
 ---
 
