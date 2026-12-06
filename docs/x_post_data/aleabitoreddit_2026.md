@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 714 条推文
+> 📊 推文存档 - 共 715 条推文
 
 ---
 
@@ -49,7 +49,21 @@ I think US policy as of recent primarily looks at everything through the lens of
 
 To actually slow Huawei + Chinese AI capabilities down, I would argue the best way is to cripple their ability to scale up in the first
 
-[查看原文](https://x.com/aleabitoreddit/status/2129386922799952287)
+---
+
+## 2026-12-06 11:48:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I mean whatever fear you have reading about $ANT or OpenAI AI breaking modern cryptography
+
+Is probably much much worse than what the public sees since releases are months behind announcements.
+
+And I’m sure a lot of more sensitive discoveries shared with the NSA/US Gov will
+
+[查看原文](https://x.com/aleabitoreddit/status/2129422633213296956)
 
 ---
 
