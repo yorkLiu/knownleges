@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5871 条推文
+> 📊 推文存档 - 共 5873 条推文
 
 ---
 
@@ -251,8 +251,6 @@ This so-called philanthropist exchanged 542 emails with Jeffrey Epstein. https:/
 
 275X is a big number
 
-[查看原文](https://x.com/elonmusk/status/2129704773683388520)
-
 ---
 
 ## 2026-12-07 06:30:30
@@ -263,8 +261,6 @@ This so-called philanthropist exchanged 542 emails with Jeffrey Epstein. https:/
 
 Vindication
 
-[查看原文](https://x.com/elonmusk/status/2129705065392832542)
-
 ---
 
 ## 2026-12-07 06:31:02
@@ -274,8 +270,6 @@ Vindication
 **内容**:
 
 RT @chamath: This is really fucked up and wrong.
-
-[查看原文](https://x.com/elonmusk/status/2129705199120044360)
 
 ---
 
@@ -291,7 +285,33 @@ Hoping to be able to distribute the first SpaceX shares within a week or so.
 
 Then another SpaceX share from me personally as soon as my lockup expires in June next year.
 
-[查看原文](https://x.com/elonmusk/status/2129706654359036267)
+---
+
+## 2026-12-07 07:24:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable!
+
+The prices we are being offered are eye-wateringly high. Feels almost wrong.
+
+[查看原文](https://x.com/elonmusk/status/2129718744012218491)
+
+---
+
+## 2026-12-07 07:26:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @FaceTheNation: Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations:
+
+@margbrennan: “Given the controvers…
+
+[查看原文](https://x.com/elonmusk/status/2129719145511965159)
 
 ---
 
