@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5848 条推文
+> 📊 推文存档 - 共 5856 条推文
 
 ---
 
@@ -21,8 +21,6 @@ RT @cb_doge: BREAKING: Tesla just overtook Volkswagen in Japan as November regis
 
 • Around 3,…
 
-[查看原文](https://x.com/elonmusk/status/2129616083774501246)
-
 ---
 
 ## 2026-12-07 00:38:15
@@ -32,8 +30,6 @@ RT @cb_doge: BREAKING: Tesla just overtook Volkswagen in Japan as November regis
 **内容**:
 
 USAID was a slush fund for Bill Gates
-
-[查看原文](https://x.com/elonmusk/status/2129616421529477139)
 
 ---
 
@@ -45,7 +41,107 @@ USAID was a slush fund for Bill Gates
 
 Was surprising to learn that Gates does not understand technology and he doesn’t even try
 
-[查看原文](https://x.com/elonmusk/status/2129616860215676983)
+---
+
+## 2026-12-07 00:45:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @neontaster: Lewis Hamilton deadass gave an interview about how rich people have too much money while wearing a $400,000 watch and not t…
+
+[查看原文](https://x.com/elonmusk/status/2129618298073465290)
+
+---
+
+## 2026-12-07 00:45:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: President Obama appointed Rajiv Shah to be USAID Administrator in 2009. 
+
+He ran agricultural development at the Gates Fou…
+
+[查看原文](https://x.com/elonmusk/status/2129618341237338609)
+
+---
+
+## 2026-12-07 00:46:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SERobinsonJr: Last nights SpaceX Starbase Christmas Party https://t.co/1o8px4QXTE
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQxmsVmDI4U5S8OWIJS9S5kcdwgYWtAALwFmsbKhapVJwMO9au8bROAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129618446866681922)
+
+---
+
+## 2026-12-07 00:46:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @satyanadella: https://t.co/D6jiYnvajA
+
+[查看原文](https://x.com/elonmusk/status/2129618586188857504)
+
+---
+
+## 2026-12-07 00:50:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah, that’s real
+
+[查看原文](https://x.com/elonmusk/status/2129619436193685625)
+
+---
+
+## 2026-12-07 00:50:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: "𝕏 is where CEOs, heads of state, and really the most influential people, people who are influences in real life, not online,…
+
+[查看原文](https://x.com/elonmusk/status/2129619476031086791)
+
+---
+
+## 2026-12-07 00:50:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Hypocrite Hamilton
+
+[查看原文](https://x.com/elonmusk/status/2129619553705480507)
+
+---
+
+## 2026-12-07 00:51:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Elon Musk on the harsh reality of philanthropy and the illusion of goodness:
+
+“I agree with love of humanity, and I think we s…
+
+[查看原文](https://x.com/elonmusk/status/2129619648366653596)
 
 ---
 
