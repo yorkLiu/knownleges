@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5806 条推文
+> 📊 推文存档 - 共 5807 条推文
 
 ---
 
@@ -61,8 +61,6 @@ Try 𝕏 Money. It is secure and awesome.
 
 Super Heavy
 
-[查看原文](https://x.com/elonmusk/status/2129290161989042477)
-
 ---
 
 ## 2026-12-06 03:16:00
@@ -75,7 +73,19 @@ RT @cb_doge: The difference between these interviews is $400,000.
 
 Elon Musk, who refuses to pay any media, gets tough &amp; propaganda-filled…
 
-[查看原文](https://x.com/elonmusk/status/2129293730415026284)
+---
+
+## 2026-12-06 07:58:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @LOTR_Daily_: Write a tweet as someone living in Mordor https://t.co/NlasFYTtzB
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQtWsUqG1RsSCpbHC_tveEInwKGLdIAAJsFWsbKhahVBG_zomWSFWPAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129364726010503225)
 
 ---
 
