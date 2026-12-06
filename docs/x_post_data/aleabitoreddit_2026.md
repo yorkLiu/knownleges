@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 715 条推文
+> 📊 推文存档 - 共 716 条推文
 
 ---
 
@@ -63,7 +63,23 @@ Is probably much much worse than what the public sees since releases are months 
 
 And I’m sure a lot of more sensitive discoveries shared with the NSA/US Gov will
 
-[查看原文](https://x.com/aleabitoreddit/status/2129422633213296956)
+---
+
+## 2026-12-06 13:08:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+$AXTI at UBS: 
+
+- "Really, there's only three indium phosphide core suppliers in the world" (AXT, Sumitomo, JX)
+
+- "Some of the people we're dealing with right now are telling us to expect, from scale-out to scale-up, we need to be looking at 100x the number of indium phosphine https://t.co/cK62e6gWcu
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQuWsU8RaIeVw5AAH6cuvCzZYU196ZaAACkRRrGyoWqVSh5QeNUceN1QEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2129442822977958041)
 
 ---
 
