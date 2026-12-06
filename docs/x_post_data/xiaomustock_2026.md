@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 542 条推文
+> 📊 推文存档 - 共 543 条推文
 
 ---
 
@@ -19,9 +19,21 @@ tags: ["2026"]
 
 比特币危机解除 https://t.co/FqQUQYLld1
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQs2sUSWFeL1oAASnYgSkSvNy9j4XSPgACGhVrGyoWoVS7ir6DxbzS8wEAAwIAA3gAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2129266192691204113)
+## 2026-12-06 12:09:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+sbf本来可以深度参与anthropic，做大股东。
+加密本来可以做在ai头上拉屎，
+这今天的一切在那年夫妻俩搞死ftx就注定了。 https://t.co/IBiDXkOLFu
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQuGsU4o3bEA4PuesEBWOkN9Ie12O1AAJ3FGsbKhapVL1wEVBDsX8LAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2129428097611227385)
 
 ---
 
