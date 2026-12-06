@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 713 条推文
+> 📊 推文存档 - 共 714 条推文
 
 ---
 
@@ -37,11 +37,19 @@ This is not really known, but Sivers is in emerging quantum supply chains alread
 
 - Sivers is likely in upstream supply chains for $INFQ, https://t.co/yDP2gzwJkq
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQtmsUr7OQ8ZCwgaY4QLuojQkL34L7AAJuFWsbKhahVJFlcpiFiay9AQADAgADeQADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQt2sUr7ZFTW1Kkw-iuQmkp3tK8HXLAAJvFWsbKhahVLJws2U104eqAQADAgADeAADPQQ.png" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-06 09:26:19
 
-[查看原文](https://x.com/aleabitoreddit/status/2129372046002172398)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I think US policy as of recent primarily looks at everything through the lens of GPUs + $NVDA, which is one part of a multifaceted equation.
+
+To actually slow Huawei + Chinese AI capabilities down, I would argue the best way is to cripple their ability to scale up in the first
+
+[查看原文](https://x.com/aleabitoreddit/status/2129386922799952287)
 
 ---
 
