@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5864 条推文
+> 📊 推文存档 - 共 5867 条推文
 
 ---
 
@@ -175,8 +175,6 @@ RT @BollFILMS: USAID was mostly tax fraud! It was important to stop it and maybe
 
 RT @wholemars: Tesla currently delivers more Model Y in a week than they deliver Cybertrucks in a year
 
-[查看原文](https://x.com/elonmusk/status/2129657428526379467)
-
 ---
 
 ## 2026-12-07 03:21:29
@@ -187,8 +185,6 @@ RT @wholemars: Tesla currently delivers more Model Y in a week than they deliver
 
 💯
 
-[查看原文](https://x.com/elonmusk/status/2129657498298675302)
-
 ---
 
 ## 2026-12-07 03:27:41
@@ -198,10 +194,6 @@ RT @wholemars: Tesla currently delivers more Model Y in a week than they deliver
 **内容**:
 
 RT @ArthurMacwaters: hall of fame post https://t.co/Ra0nTUpCks
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQx2sVvIVJgWst1S9SriBBG2DyJ-_yAAI-F2sbKhapVE_2nYbUjBb6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129659058160345591)
 
 ---
 
@@ -217,7 +209,47 @@ And Steve Jobs saw it back in 1995.
 
 "The only problem…
 
-[查看原文](https://x.com/elonmusk/status/2129659104264376583)
+---
+
+## 2026-12-07 05:36:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok Bot can preheat your oven for you while you’re on your way home
+
+[查看原文](https://x.com/elonmusk/status/2129691375545303187)
+
+---
+
+## 2026-12-07 05:36:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Full duration six-engine static fire with Starship 43 https://t.co/fgsNfw4gMf
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQyWsV2Zz5eMxuc5a3Z7RFl_oFl51aAAKnEWsbKhaxVBB0u2_nPJFmAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129691432227127414)
+
+---
+
+## 2026-12-07 05:36:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Just a reminder:
+
+This so-called philanthropist exchanged 542 emails with Jeffrey Epstein. https://t.co/9F7IGpCIBG
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQyGsV2Zls7za52ta1ErKPIc4kfKzdAAKmEWsbKhaxVA7gxI3WgiaIAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129691517203685861)
 
 ---
 
