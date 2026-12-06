@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5840 条推文
+> 📊 推文存档 - 共 5843 条推文
 
 ---
 
@@ -309,8 +309,6 @@ RT @MrAndyNgo: Yes, they do. Asian Americans have been brainwashed through Ameri
 
 Checkmate 🤣🤣
 
-[查看原文](https://x.com/elonmusk/status/2129478288037089565)
-
 ---
 
 ## 2026-12-06 15:29:41
@@ -323,8 +321,6 @@ RT @iam_smx: That funniest moment when Elon Musk had the funniest idea to test i
 
 “Is Saturday Night Live really liv…
 
-[查看原文](https://x.com/elonmusk/status/2129478366503866876)
-
 ---
 
 ## 2026-12-06 15:36:35
@@ -334,8 +330,6 @@ RT @iam_smx: That funniest moment when Elon Musk had the funniest idea to test i
 **内容**:
 
 RT @AdamLowisz: Bill Gates turned USAID into a slush fund for his propaganda arm.
-
-[查看原文](https://x.com/elonmusk/status/2129480103126004209)
 
 ---
 
@@ -347,8 +341,6 @@ RT @AdamLowisz: Bill Gates turned USAID into a slush fund for his propaganda arm
 
 RT @TheFP: The USAID Files complete a chilling picture we saw only part of in the Twitter Files: a blueprint for global censorship. Officia…
 
-[查看原文](https://x.com/elonmusk/status/2129480183182680109)
-
 ---
 
 ## 2026-12-06 15:37:36
@@ -359,8 +351,6 @@ RT @TheFP: The USAID Files complete a chilling picture we saw only part of in th
 
 RT @johnfederspiel: Terafab is accelerating
 
-[查看原文](https://x.com/elonmusk/status/2129480359033405511)
-
 ---
 
 ## 2026-12-06 15:37:48
@@ -370,10 +360,6 @@ RT @johnfederspiel: Terafab is accelerating
 **内容**:
 
 RT @SpaceX: Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/9eXYbYtcjT
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQvmsVFXFM0Bqdbm4UsKvAvsL8f4kUAALfFGsbKhapVAABvamyPaI7ZAEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129480409696145873)
 
 ---
 
@@ -387,8 +373,6 @@ RT @kylenabecker: Explosive Receipts Unearthed That Explain Everything About Bil
 
 Elon Musk put it succinctly, “Gate…
 
-[查看原文](https://x.com/elonmusk/status/2129480515153805619)
-
 ---
 
 ## 2026-12-06 15:38:43
@@ -401,8 +385,6 @@ RT @DC_Draino: This is wild.
 
 USAID was basically a secret government front for the Gates Foundation.
 
-[查看原文](https://x.com/elonmusk/status/2129480640668266542)
-
 ---
 
 ## 2026-12-06 15:38:55
@@ -412,8 +394,6 @@ USAID was basically a secret government front for the Gates Foundation.
 **内容**:
 
 RT @BasedMikeLee: If anyone needs U.S. taxpayer funding through USAID, it’s Bill Gates
-
-[查看原文](https://x.com/elonmusk/status/2129480692505649402)
 
 ---
 
@@ -427,10 +407,6 @@ RT @cb_doge: Bill Gates said that electric semi-trucks would never happen.
 
 Elon Musk: https://t.co/5ymPnwM1XC
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQvWsVFW6XO4V5qBt6exI_IBlzIx6KAALeFGsbKhapVJE5bUh0rTI-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129481507685417366)
-
 ---
 
 ## 2026-12-06 15:43:43
@@ -440,8 +416,6 @@ Elon Musk: https://t.co/5ymPnwM1XC
 **内容**:
 
 True
-
-[查看原文](https://x.com/elonmusk/status/2129481901467488282)
 
 ---
 
@@ -453,7 +427,43 @@ True
 
 RT @GuntherEagleman: Bill Gates belongs in prison.
 
-[查看原文](https://x.com/elonmusk/status/2129481968559825360)
+---
+
+## 2026-12-06 17:27:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Colossus 2 will be ~double that number within ~30 days
+
+[查看原文](https://x.com/elonmusk/status/2129507934644396418)
+
+---
+
+## 2026-12-06 17:27:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: X Money is highlighting its post-quantum security architecture to protect financial transactions against emerging cybers…
+
+[查看原文](https://x.com/elonmusk/status/2129508003485536645)
+
+---
+
+## 2026-12-06 17:28:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @yunta_tsai: One reason I work on Cybercab is the everyday danger many Americans face just trying to get home.
+
+Too many people, especia…
+
+[查看原文](https://x.com/elonmusk/status/2129508342988943691)
 
 ---
 
