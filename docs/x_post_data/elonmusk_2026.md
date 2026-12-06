@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5809 条推文
+> 📊 推文存档 - 共 5828 条推文
 
 ---
 
@@ -93,8 +93,6 @@ RT @LOTR_Daily_: Write a tweet as someone living in Mordor https://t.co/NlasFYTt
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2129469330492727695)
-
 ---
 
 ## 2026-12-06 14:54:33
@@ -105,7 +103,243 @@ True
 
 RT @WallStreetApes: WOW 🚨 The Gates Foundation pays to run an ENTIRE SECTION of The Guardian, directly involved in pushing USAID and target…
 
-[查看原文](https://x.com/elonmusk/status/2129469527909945401)
+---
+
+## 2026-12-06 14:59:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Bullseye 🎯
+
+[查看原文](https://x.com/elonmusk/status/2129470673395523653)
+
+---
+
+## 2026-12-06 15:00:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: ELON MUSK: "In a Legacy news article you just have an opinion of the reporter, no counter argument &amp; very often what's printed…
+
+[查看原文](https://x.com/elonmusk/status/2129471042003542296)
+
+---
+
+## 2026-12-06 15:00:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MrAndyNgo: Hey @nytimes, why did you omit race in your post about Jie Cai Liang? https://t.co/B5cr3wjY3w
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQu2sVDil-gmGPC5Sf8nArczmUDWSPAALJFGsbKhapVBtr8PeYTGAAAQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129471106301980688)
+
+---
+
+## 2026-12-06 15:01:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheRabbitHole: Interracial violent crimes between Asians and Blacks 2017-2021:
+— 94.2% were Black-On-Asian
+— 5.8% were Asian-On-Black h…
+
+[查看原文](https://x.com/elonmusk/status/2129471354416374261)
+
+---
+
+## 2026-12-06 15:03:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @herandrews: How I came to see the “Great Feminization” as the most significant event of our century—and a potential threat to civilizat…
+
+[查看原文](https://x.com/elonmusk/status/2129471787520192572)
+
+---
+
+## 2026-12-06 15:04:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MrAndyNgo: How do we stop the super predators who keep beating, robbing and killing us?
+
+[查看原文](https://x.com/elonmusk/status/2129471990612332950)
+
+---
+
+## 2026-12-06 15:05:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Geiger_Capital: I’m going to say what every single person knows is true about the murder of Jacky Liang…
+
+If a group of White teenagers…
+
+[查看原文](https://x.com/elonmusk/status/2129472340866318836)
+
+---
+
+## 2026-12-06 15:06:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: SpaceX’s massive SI infrastructure development in Southaven has been described by the city’s mayor as the LARGEST capital inve…
+
+[查看原文](https://x.com/elonmusk/status/2129472587336180204)
+
+---
+
+## 2026-12-06 15:09:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @altcap: This is the way.  Investing in people &amp; our communities. Creating jobs &amp; paying taxes that benefit our local schools.  And buil…
+
+[查看原文](https://x.com/elonmusk/status/2129473411734700458)
+
+---
+
+## 2026-12-06 15:11:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Exactly
+
+[查看原文](https://x.com/elonmusk/status/2129473889491169357)
+
+---
+
+## 2026-12-06 15:12:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+USAID was a Bill Gates slush fund
+
+[查看原文](https://x.com/elonmusk/status/2129474006092832830)
+
+---
+
+## 2026-12-06 15:14:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tyler: 🤯 https://t.co/bdKnJNA8pL
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQumsVDiWWjoBLXrIlvwvn0HahQvEIAALIFGsbKhapVGW_NF1YFobeAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129474616636928344)
+
+---
+
+## 2026-12-06 15:15:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dhh: Essential analysis of our times.
+
+[查看原文](https://x.com/elonmusk/status/2129474681707299123)
+
+---
+
+## 2026-12-06 15:15:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Eric_Schmitt: As more USAID files are released and you see the ridiculous ways they worked with NGOs to waste your tax dollars, remembe…
+
+[查看原文](https://x.com/elonmusk/status/2129474868416741846)
+
+---
+
+## 2026-12-06 15:18:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Try 𝕏 Money
+
+[查看原文](https://x.com/elonmusk/status/2129475483335115040)
+
+---
+
+## 2026-12-06 15:18:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2129475674222317961)
+
+---
+
+## 2026-12-06 15:21:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Payola
+
+[查看原文](https://x.com/elonmusk/status/2129476414072402287)
+
+---
+
+## 2026-12-06 15:22:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cremieuxrecueil: One of the most fascinating plots you'll see this week:
+
+The top-1%'s share of surplus income--income generated above…
+
+[查看原文](https://x.com/elonmusk/status/2129476539565867338)
+
+---
+
+## 2026-12-06 15:22:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MrAndyNgo: Yes, they do. Asian Americans have been brainwashed through American education and media to support our enemies.
+
+[查看原文](https://x.com/elonmusk/status/2129476601578696754)
 
 ---
 
