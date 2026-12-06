@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5860 条推文
+> 📊 推文存档 - 共 5864 条推文
 
 ---
 
@@ -145,8 +145,6 @@ True
 
 Really? Wow
 
-[查看原文](https://x.com/elonmusk/status/2129655971689472192)
-
 ---
 
 ## 2026-12-07 03:16:30
@@ -156,8 +154,6 @@ Really? Wow
 **内容**:
 
 💯
-
-[查看原文](https://x.com/elonmusk/status/2129656245493592539)
 
 ---
 
@@ -169,7 +165,59 @@ Really? Wow
 
 RT @BollFILMS: USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and ot…
 
-[查看原文](https://x.com/elonmusk/status/2129656609173299392)
+---
+
+## 2026-12-07 03:21:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @wholemars: Tesla currently delivers more Model Y in a week than they deliver Cybertrucks in a year
+
+[查看原文](https://x.com/elonmusk/status/2129657428526379467)
+
+---
+
+## 2026-12-07 03:21:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+💯
+
+[查看原文](https://x.com/elonmusk/status/2129657498298675302)
+
+---
+
+## 2026-12-07 03:27:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArthurMacwaters: hall of fame post https://t.co/Ra0nTUpCks
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQx2sVvIVJgWst1S9SriBBG2DyJ-_yAAI-F2sbKhapVE_2nYbUjBb6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129659058160345591)
+
+---
+
+## 2026-12-07 03:27:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @brivael: Bill Gates will go down as the biggest net negative in human history.
+
+And Steve Jobs saw it back in 1995.
+
+"The only problem…
+
+[查看原文](https://x.com/elonmusk/status/2129659104264376583)
 
 ---
 
