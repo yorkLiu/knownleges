@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 717 条推文
+> 📊 推文存档 - 共 718 条推文
+
+---
+
+## 2026-12-07 22:16:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. 
+
+A hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the world's GaAs substrates (for lasers), via capacity agreements while TAM is
+
+[查看原文](https://x.com/aleabitoreddit/status/2129943157307793810)
 
 ---
 
