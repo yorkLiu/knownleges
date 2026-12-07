@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5904 条推文
+> 📊 推文存档 - 共 5906 条推文
 
 ---
 
@@ -620,8 +620,6 @@ RT @teslaownersSV: @elonmusk to Tim Pool on what Neuralink's Telepathy implant a
 
 "Now they can co…
 
-[查看原文](https://x.com/elonmusk/status/2129775357205139683)
-
 ---
 
 ## 2026-12-07 11:10:17
@@ -632,8 +630,6 @@ RT @teslaownersSV: @elonmusk to Tim Pool on what Neuralink's Telepathy implant a
 
 RT @firesidealpha: Elon Musk says Karl Marx "was like a trust fund kid" who never had to get a real job, and it's relatively rare to find s…
 
-[查看原文](https://x.com/elonmusk/status/2129775474633298285)
-
 ---
 
 ## 2026-12-07 11:23:12
@@ -643,8 +639,6 @@ RT @firesidealpha: Elon Musk says Karl Marx "was like a trust fund kid" who neve
 **内容**:
 
 Yeah
-
-[查看原文](https://x.com/elonmusk/status/2129778726313271540)
 
 ---
 
@@ -658,7 +652,29 @@ RT @KanekoaTheGreat: Elon Musk says Tesla will let drivers go from driving for U
 
 "With Grok Bot…
 
-[查看原文](https://x.com/elonmusk/status/2129778811273453657)
+---
+
+## 2026-12-07 12:59:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2129803072167924199)
+
+---
+
+## 2026-12-07 13:01:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceBasedFox: Many don’t know this, but the ISS is a naturally occurring object. We just found it up there one day and started regular…
+
+[查看原文](https://x.com/elonmusk/status/2129803538402308571)
 
 ---
 
