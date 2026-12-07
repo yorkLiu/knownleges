@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5877 条推文
+> 📊 推文存档 - 共 5880 条推文
 
 ---
 
@@ -319,8 +319,6 @@ RT @FaceTheNation: Hugging Face CEO Clem Delangue on Nvidia acquiring his compan
 
 RT @Scobleizer: I was one of the first to take @elonmusk’s side. And have done so for eight years. Elon made the decision 10 years ago when…
 
-[查看原文](https://x.com/elonmusk/status/2129730487601996118)
-
 ---
 
 ## 2026-12-07 08:18:55
@@ -333,10 +331,6 @@ RT @GavinSBaker: “Nvidia has been a good corporate citizen.”
 
 Todd Blanche, Attorney General https://t.co/Vwggk6b14k
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQymsV_e2Fh3e6gMziTSbbZyXMGOsPAAKPFGsb3GmwVMBRxBWfJvY4AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129732350837723600)
-
 ---
 
 ## 2026-12-07 08:20:17
@@ -346,8 +340,6 @@ Todd Blanche, Attorney General https://t.co/Vwggk6b14k
 **内容**:
 
 Gates talks nonsense
-
-[查看原文](https://x.com/elonmusk/status/2129732693239984165)
 
 ---
 
@@ -363,7 +355,47 @@ Taking from the poor
 
 To give to the rich
 
-[查看原文](https://x.com/elonmusk/status/2129734175406358710)
+---
+
+## 2026-12-07 08:43:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yup https://t.co/MOPy8pcC0I
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQzGsWBTx_BDSaU2n6LqC-czLajgoAA5UUaxvcabBUykggMF7Y8C4BAAMCAAN4AAM9BA.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129738603026620554)
+
+---
+
+## 2026-12-07 08:47:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Teslarati: Why does Lewis Hamilton have all these homes when there are starving children in the world? https://t.co/RPCauHoh7J
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQy2sWBTljxq6ST4E7u_ikgYwGKyh8AAKUFGsb3GmwVFDqkQkmUs9lAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129739652106215476)
+
+---
+
+## 2026-12-07 08:48:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MichaelDell: Our $6.25 billion gift puts $250 to work for 25 million American children, reaching:
+
+Nearly 3 in 4 children born from 201…
+
+[查看原文](https://x.com/elonmusk/status/2129739750156185613)
 
 ---
 
