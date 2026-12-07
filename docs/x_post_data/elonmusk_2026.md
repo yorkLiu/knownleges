@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5900 条推文
+> 📊 推文存档 - 共 5904 条推文
 
 ---
 
@@ -586,8 +586,6 @@ RT @KanekoaTheGreat: Elon Musk warns that forcing AI to lie will make it go craz
 
 "What I think is probably most important for AI safety…
 
-[查看原文](https://x.com/elonmusk/status/2129768033581207906)
-
 ---
 
 ## 2026-12-07 10:44:08
@@ -597,10 +595,6 @@ RT @KanekoaTheGreat: Elon Musk warns that forcing AI to lie will make it go craz
 **内容**:
 
 RT @SawyerMerritt: Cybercab in Miami today with no one inside it. https://t.co/s9tAv0IVBF
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQz2sWIkEzP3V5DMcwLMWLMPIFgwEdAAK4FGsb3GmwVEhCL3OyeqM5AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129768893900038300)
 
 ---
 
@@ -614,7 +608,57 @@ RT @KanekoaTheGreat: Elon Musk says AI solving the Riemann hypothesis means supe
 
 "The world's going to chang…
 
-[查看原文](https://x.com/elonmusk/status/2129769066533445666)
+---
+
+## 2026-12-07 11:09:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: @elonmusk to Tim Pool on what Neuralink's Telepathy implant already does for people who are paralyzed:
+
+"Now they can co…
+
+[查看原文](https://x.com/elonmusk/status/2129775357205139683)
+
+---
+
+## 2026-12-07 11:10:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @firesidealpha: Elon Musk says Karl Marx "was like a trust fund kid" who never had to get a real job, and it's relatively rare to find s…
+
+[查看原文](https://x.com/elonmusk/status/2129775474633298285)
+
+---
+
+## 2026-12-07 11:23:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2129778726313271540)
+
+---
+
+## 2026-12-07 11:23:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KanekoaTheGreat: Elon Musk says Tesla will let drivers go from driving for Uber to owning a fleet of self-driving cars:
+
+"With Grok Bot…
+
+[查看原文](https://x.com/elonmusk/status/2129778811273453657)
 
 ---
 
