@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5897 条推文
+> 📊 推文存档 - 共 5900 条推文
 
 ---
 
@@ -506,8 +506,6 @@ He said USAID was a slush fund for Bill Gates.
 
 That is a hard charge, a…
 
-[查看原文](https://x.com/elonmusk/status/2129758568928707024)
-
 ---
 
 ## 2026-12-07 10:05:53
@@ -517,8 +515,6 @@ That is a hard charge, a…
 **内容**:
 
 Small, but important
-
-[查看原文](https://x.com/elonmusk/status/2129759271063789624)
 
 ---
 
@@ -532,8 +528,6 @@ RT @cb_doge: Starlink helped rescue three fishermen stranded for 10 days on a re
 
 The men from Papua New Guinea had been stra…
 
-[查看原文](https://x.com/elonmusk/status/2129759519068573928)
-
 ---
 
 ## 2026-12-07 10:07:41
@@ -546,8 +540,6 @@ RT @teslaownersSV: I’ve tried all the AIs.
 
 Grok @bot is by far the best and most truthful/ resourceful.
 
-[查看原文](https://x.com/elonmusk/status/2129759724430332075)
-
 ---
 
 ## 2026-12-07 10:21:01
@@ -557,8 +549,6 @@ Grok @bot is by far the best and most truthful/ resourceful.
 **内容**:
 
 RT @p_ferragu: Purely as an achievement of gradient descent, FSD impresses me far more than the proving the Riemann Hypothesis. Mark my wor…
-
-[查看原文](https://x.com/elonmusk/status/2129763075872211164)
 
 ---
 
@@ -572,8 +562,6 @@ RT @XFreeze: Elon Musk on how superintelligence and robotics will transform huma
 
 “AI and robotics is a supersonic tsunami. This is re…
 
-[查看原文](https://x.com/elonmusk/status/2129765891638542573)
-
 ---
 
 ## 2026-12-07 10:32:19
@@ -586,7 +574,47 @@ RT @teslaownersSV: Stay curious. Every day I’m setting up something new with G
 
 To…
 
-[查看原文](https://x.com/elonmusk/status/2129765921942028424)
+---
+
+## 2026-12-07 10:40:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KanekoaTheGreat: Elon Musk warns that forcing AI to lie will make it go crazy:
+
+"What I think is probably most important for AI safety…
+
+[查看原文](https://x.com/elonmusk/status/2129768033581207906)
+
+---
+
+## 2026-12-07 10:44:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Cybercab in Miami today with no one inside it. https://t.co/s9tAv0IVBF
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQz2sWIkEzP3V5DMcwLMWLMPIFgwEdAAK4FGsb3GmwVEhCL3OyeqM5AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129768893900038300)
+
+---
+
+## 2026-12-07 10:44:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KanekoaTheGreat: Elon Musk says AI solving the Riemann hypothesis means superintelligence is already here:
+
+"The world's going to chang…
+
+[查看原文](https://x.com/elonmusk/status/2129769066533445666)
 
 ---
 
