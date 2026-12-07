@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5932 条推文
+> 📊 推文存档 - 共 5937 条推文
 
 ---
 
@@ -51,8 +51,6 @@ RT @SpaceX: Falcon 9’s first stage has landed on Landing Zone 4 https://t.co/7
 
 Well said
 
-[查看原文](https://x.com/elonmusk/status/2129984506786652504)
-
 ---
 
 ## 2026-12-08 01:02:01
@@ -62,8 +60,6 @@ Well said
 **内容**:
 
 We live in a bureaucracy, not a democracy
-
-[查看原文](https://x.com/elonmusk/status/2129984789730177421)
 
 ---
 
@@ -77,8 +73,6 @@ RT @Petermarocco: 6 days after @SamanthaJPower was sworn in by @KamalaHarris. Lo
 
 Do you think these people see any dayligh…
 
-[查看原文](https://x.com/elonmusk/status/2129984951785599181)
-
 ---
 
 ## 2026-12-08 01:27:34
@@ -88,8 +82,6 @@ Do you think these people see any dayligh…
 **内容**:
 
 Good one
-
-[查看原文](https://x.com/elonmusk/status/2129991219065352367)
 
 ---
 
@@ -101,8 +93,6 @@ Good one
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2129992160548446663)
-
 ---
 
 ## 2026-12-08 01:31:35
@@ -113,7 +103,71 @@ True
 
 RT @teslaownersSV: X was the only website among the global top 10 to record traffic growth in November 2026, according to Similarweb data.…
 
-[查看原文](https://x.com/elonmusk/status/2129992227409805617)
+---
+
+## 2026-12-08 01:31:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+𝕏
+
+[查看原文](https://x.com/elonmusk/status/2129992308913225769)
+
+---
+
+## 2026-12-08 01:32:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @VitalikButerin: What AI math is like: a look into the sub-n-log-n multiplication algorithm
+
+https://t.co/Ce14FX3zVA
+
+The goal of this w…
+
+[查看原文](https://x.com/elonmusk/status/2129992474999546029)
+
+---
+
+## 2026-12-08 01:33:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Lazy fraudsters!
+
+[查看原文](https://x.com/elonmusk/status/2129992819083448719)
+
+---
+
+## 2026-12-08 01:57:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @christopherrufo: A twelve-year-old who stomps someone to death is not the fault of “society,” but a very specific subset of society: th…
+
+[查看原文](https://x.com/elonmusk/status/2129998836600840234)
+
+---
+
+## 2026-12-08 01:58:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: ELON MUSK: DOGE only asked for proof of who actually receives the money abroad. They couldn't even provide that.
+
+“At DOGE, ou…
+
+[查看原文](https://x.com/elonmusk/status/2129999015294976258)
 
 ---
 
