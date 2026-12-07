@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5950 条推文
+> 📊 推文存档 - 共 5952 条推文
 
 ---
 
@@ -261,8 +261,6 @@ RT @cb_doge: ELON MUSK: Government waste and fraud is at least one or two trilli
 
 “Well, if you say like waste and fraud, like w…
 
-[查看原文](https://x.com/elonmusk/status/2130015868096761938)
-
 ---
 
 ## 2026-12-08 03:05:51
@@ -275,8 +273,6 @@ RT @EndWokeness: Nick Monroe was curb stomped to death in Baltimore 7 weeks ago
 
 Not a single national story on this
 
-[查看原文](https://x.com/elonmusk/status/2130015951651500365)
-
 ---
 
 ## 2026-12-08 03:10:07
@@ -286,8 +282,6 @@ Not a single national story on this
 **内容**:
 
 RT @ClownWorld: 18-year-old Amar Lampkins has surrendered to police after disturbing footage surfaced appearing to show him repeatedly punc…
-
-[查看原文](https://x.com/elonmusk/status/2130017026793972129)
 
 ---
 
@@ -299,8 +293,6 @@ RT @ClownWorld: 18-year-old Amar Lampkins has surrendered to police after distur
 
 RT @the_jefferymead: I have 0 interest in hearing a man from Ireland with an Irish accent tell us the 2nd amendment needs to be repealed.…
 
-[查看原文](https://x.com/elonmusk/status/2130017255031251027)
-
 ---
 
 ## 2026-12-08 03:11:35
@@ -311,7 +303,29 @@ RT @the_jefferymead: I have 0 interest in hearing a man from Ireland with an Iri
 
 Robotaxi Miami
 
-[查看原文](https://x.com/elonmusk/status/2130017394873840005)
+---
+
+## 2026-12-08 03:42:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+We’re so BACK!! 🤣🤣
+
+[查看原文](https://x.com/elonmusk/status/2130025175446159395)
+
+---
+
+## 2026-12-08 03:44:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The ECHR system has been abused to a catastrophic level. All countries should leave it.
+
+[查看原文](https://x.com/elonmusk/status/2130025618704421222)
 
 ---
 
