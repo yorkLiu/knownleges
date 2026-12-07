@@ -7,7 +7,22 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 544 条推文
+> 📊 推文存档 - 共 545 条推文
+
+---
+
+## 2026-12-07 20:55:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+存储崩盘的真正原因是minimax把这个用ssd替代hbm的技术开源了，价格差距176倍，
+但模型智力却打到了国模第一 https://t.co/rLiCoVrIHV
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ0msWs2UiORNwcZtktTyXaynEGddbAALeFGsb3Gm4VC_XpPbIrH-3AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2129922665985221020)
 
 ---
 
