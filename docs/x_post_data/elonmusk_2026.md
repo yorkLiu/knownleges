@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5921 条推文
+> 📊 推文存档 - 共 5923 条推文
 
 ---
 
@@ -738,8 +738,6 @@ Communism was not just breadlines, it was also ugly shoes that didn’t fit you 
 
 Ron Perlman is a mensch. Bravo!
 
-[查看原文](https://x.com/elonmusk/status/2129837368693698896)
-
 ---
 
 ## 2026-12-07 15:16:37
@@ -749,8 +747,6 @@ Ron Perlman is a mensch. Bravo!
 **内容**:
 
 RT @BillboardChris: Grok Bot is currently going through all my credit card accounts, bank accounts, and emails to find every expense possib…
-
-[查看原文](https://x.com/elonmusk/status/2129837466358038851)
 
 ---
 
@@ -764,8 +760,6 @@ RT @wholemars: I don’t think people realize how much anger and resistance the 
 
 So many smug morons we…
 
-[查看原文](https://x.com/elonmusk/status/2129837542828597369)
-
 ---
 
 ## 2026-12-07 15:17:34
@@ -777,8 +771,6 @@ So many smug morons we…
 RT @TheCaptainEli: I have watched Elon Musk go after these people for years. Look at how it ended.
 
 Pedro Sánchez. In February Elon called…
-
-[查看原文](https://x.com/elonmusk/status/2129837708906504526)
 
 ---
 
@@ -792,8 +784,6 @@ RT @Timcast: Elon Musk: "We're In The Singularity" — Billions Of Robots Are Co
 
 I sat down with Elon Musk to discuss the AI singularity…
 
-[查看原文](https://x.com/elonmusk/status/2129838093997850745)
-
 ---
 
 ## 2026-12-07 15:20:22
@@ -804,8 +794,6 @@ I sat down with Elon Musk to discuss the AI singularity…
 
 RT @XFreeze: Starlink has ended the need for a THREE-HOUR mountain climb just to make a phone call for remote communities in Papua New Guin…
 
-[查看原文](https://x.com/elonmusk/status/2129838413721502137)
-
 ---
 
 ## 2026-12-07 15:21:36
@@ -815,8 +803,6 @@ RT @XFreeze: Starlink has ended the need for a THREE-HOUR mountain climb just to
 **内容**:
 
 𝕏 is the only platform that matters for serious issues
-
-[查看原文](https://x.com/elonmusk/status/2129838721851679071)
 
 ---
 
@@ -830,8 +816,6 @@ RT @cb_doge: ELON MUSK: Tesla’s market cap is now about 1,000 times higher tha
 
 “If you put money in SpaceX and Tesla…
 
-[查看原文](https://x.com/elonmusk/status/2129838913657454698)
-
 ---
 
 ## 2026-12-07 15:25:55
@@ -844,8 +828,6 @@ RT @firesidealpha: Elon Musk on why prosperous countries stop having babies: "th
 
 ELON MUSK: "The Uni…
 
-[查看原文](https://x.com/elonmusk/status/2129839806494699852)
-
 ---
 
 ## 2026-12-07 15:30:02
@@ -856,7 +838,29 @@ ELON MUSK: "The Uni…
 
 I hope so
 
-[查看原文](https://x.com/elonmusk/status/2129840845641932826)
+---
+
+## 2026-12-07 23:01:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Well said
+
+[查看原文](https://x.com/elonmusk/status/2129954467730571467)
+
+---
+
+## 2026-12-07 23:22:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok Bot is great
+
+[查看原文](https://x.com/elonmusk/status/2129959710019526757)
 
 ---
 
