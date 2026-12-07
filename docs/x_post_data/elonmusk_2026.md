@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5943 条推文
+> 📊 推文存档 - 共 5945 条推文
 
 ---
 
@@ -171,8 +171,6 @@ RT @Geiger_Capital: The top 1% of New Yorkers already pay for 46% of all income 
 
 The bottom 50%, pay absolutely nothing.…
 
-[查看原文](https://x.com/elonmusk/status/2130000501626560605)
-
 ---
 
 ## 2026-12-08 02:04:36
@@ -187,8 +185,6 @@ Every single day, a Norwegian woman is raped in Oslo.
 
 The police in Os…
 
-[查看原文](https://x.com/elonmusk/status/2130000539605667994)
-
 ---
 
 ## 2026-12-08 02:11:27
@@ -198,8 +194,6 @@ The police in Os…
 **内容**:
 
 Interesting
-
-[查看原文](https://x.com/elonmusk/status/2130002262634434794)
 
 ---
 
@@ -211,8 +205,6 @@ Interesting
 
 RT @SteveKBark: A lot of people have been asking about this, so I put together an article about cleaning up my X timeline. I unfollowed 3,3…
 
-[查看原文](https://x.com/elonmusk/status/2130002442838475065)
-
 ---
 
 ## 2026-12-08 02:12:59
@@ -222,8 +214,6 @@ RT @SteveKBark: A lot of people have been asking about this, so I put together a
 **内容**:
 
 Yes
-
-[查看原文](https://x.com/elonmusk/status/2130002646883049713)
 
 ---
 
@@ -235,7 +225,33 @@ Yes
 
 RT @WhiteHouse: Federal prosecutors are charging 31 individuals in a $730 MILLION healthcare fraud scheme involving fake brokers, wigs, mak…
 
-[查看原文](https://x.com/elonmusk/status/2130003891542732878)
+---
+
+## 2026-12-08 03:02:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dhh: Even the most advanced civilization can fall apart in thirty years once the people who built it are gone.
+
+[查看原文](https://x.com/elonmusk/status/2130015226607083800)
+
+---
+
+## 2026-12-08 03:03:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @libsoftiktok: HOLY SHLIT
+
+30 Venezuelan nationals charged in a $730 million healthcare fraud scheme.
+
+They allegedly posed as brokers t…
+
+[查看原文](https://x.com/elonmusk/status/2130015300695507175)
 
 ---
 
