@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5880 条推文
+> 📊 推文存档 - 共 5887 条推文
 
 ---
 
@@ -365,10 +365,6 @@ To give to the rich
 
 Yup https://t.co/MOPy8pcC0I
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQzGsWBTx_BDSaU2n6LqC-czLajgoAA5UUaxvcabBUykggMF7Y8C4BAAMCAAN4AAM9BA.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129738603026620554)
-
 ---
 
 ## 2026-12-07 08:47:56
@@ -378,10 +374,6 @@ Yup https://t.co/MOPy8pcC0I
 **内容**:
 
 RT @Teslarati: Why does Lewis Hamilton have all these homes when there are starving children in the world? https://t.co/RPCauHoh7J
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQy2sWBTljxq6ST4E7u_ikgYwGKyh8AAKUFGsb3GmwVFDqkQkmUs9lAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129739652106215476)
 
 ---
 
@@ -395,7 +387,98 @@ RT @MichaelDell: Our $6.25 billion gift puts $250 to work for 25 million America
 
 Nearly 3 in 4 children born from 201…
 
-[查看原文](https://x.com/elonmusk/status/2129739750156185613)
+---
+
+## 2026-12-07 09:10:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @01Ananto: When Tesla FSD avoids one pothole, that could be a coincidence. But when it avoids seven of them in less than 100 meters, tha…
+
+[查看原文](https://x.com/elonmusk/status/2129745281625272615)
+
+---
+
+## 2026-12-07 09:10:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Teslaconomics: The future of transportation is going to transform to what you get to do while the car drives.
+
+I literally don't do any…
+
+[查看原文](https://x.com/elonmusk/status/2129745383672979619)
+
+---
+
+## 2026-12-07 09:16:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SmokeAwayyy: No axis labels https://t.co/fys3SzOeXD
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQzmsWDHgobRmowPnMghCknDdRT9OhAAKZFGsb3GmwVIzHAe7ijMI6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129746785304264885)
+
+---
+
+## 2026-12-07 09:19:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+PoE2 is one of the best games ever made
+
+[查看原文](https://x.com/elonmusk/status/2129747607430009111)
+
+---
+
+## 2026-12-07 09:27:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @michaelmalice: This isnt some scifi movie, this is what AI can do now
+The White Pill is real and it is here
+
+TIL about slopcore and I a…
+
+[查看原文](https://x.com/elonmusk/status/2129749609312563612)
+
+---
+
+## 2026-12-07 09:29:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Falcon 9 launches NROL-132 to orbit from pad 4E in California https://t.co/wXptdgMhHv
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQzWsWDHXcZAABxvDowoX94NP0VxXl_QACmBRrG9xpsFTrq-qAIgx_5AEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129750145516581283)
+
+---
+
+## 2026-12-07 09:30:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The circle of graft
+
+[查看原文](https://x.com/elonmusk/status/2129750307793949058)
 
 ---
 
