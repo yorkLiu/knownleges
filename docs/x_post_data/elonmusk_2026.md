@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5906 条推文
+> 📊 推文存档 - 共 5910 条推文
 
 ---
 
@@ -662,8 +662,6 @@ RT @KanekoaTheGreat: Elon Musk says Tesla will let drivers go from driving for U
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2129803072167924199)
-
 ---
 
 ## 2026-12-07 13:01:48
@@ -674,7 +672,59 @@ True
 
 RT @SpaceBasedFox: Many don’t know this, but the ISS is a naturally occurring object. We just found it up there one day and started regular…
 
-[查看原文](https://x.com/elonmusk/status/2129803538402308571)
+---
+
+## 2026-12-07 14:25:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dnapway: Elon Musk says almost nobody would actually want to be him: “I work every waking hour, pretty much.”
+
+"My mind is a storm, and…
+
+[查看原文](https://x.com/elonmusk/status/2129824694329074010)
+
+---
+
+## 2026-12-07 14:26:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArthurMacwaters: think about how insane it is that this is a real video. 
+
+there has quite literally never been a better time to be ali…
+
+[查看原文](https://x.com/elonmusk/status/2129824750021296305)
+
+---
+
+## 2026-12-07 14:32:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Well done!
+
+[查看原文](https://x.com/elonmusk/status/2129826412575990047)
+
+---
+
+## 2026-12-07 14:34:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dnapway: Elon Musk responds to people who say his timelines are always off: "I might be late, but I always deliver"
+
+“I've actually bee…
+
+[查看原文](https://x.com/elonmusk/status/2129826744849113104)
 
 ---
 
