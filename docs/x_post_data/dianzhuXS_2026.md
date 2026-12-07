@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 925 条推文
+> 📊 推文存档 - 共 926 条推文
 
 ---
 
@@ -34,10 +34,6 @@ tags: ["2026"]
 中國人在中國被黑畜欺負了呢？
 習近平只會給黑畜獻上女大學生伴讀，還發助學金。🤪🤪🤪 https://t.co/4GEDOAj2Dl
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ0WsWasNdAcw8RoRstwFxPFBf4UP5AAJMFGsb3Gm4VF_kQZ77L4O-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2129847226272985192)
-
 ---
 
 ## 2026-12-07 16:00:45
@@ -47,8 +43,6 @@ tags: ["2026"]
 **内容**:
 
 這難道就是大盧預測的「庚子月清算」，正常人類出的那一口惡氣？
-
-[查看原文](https://x.com/dianzhuXS/status/2129848574670504369)
 
 ---
 
@@ -63,8 +57,6 @@ tags: ["2026"]
 大盧的預測難道又要實錘了？
 
 希拉里兒也要完蛋了？
-
-[查看原文](https://x.com/dianzhuXS/status/2129849887042961595)
 
 ---
 
@@ -81,9 +73,33 @@ tags: ["2026"]
 奧巴馿被調查
 普大喜奔🎉👏👏👏🎉 https://t.co/ioHXKG6Bzp
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ0GsWar9g_KERLDZoBloHofefP4TIAAJLFGsb3Gm4VN6EZD_iJiK-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2129851692099494220)
+## 2026-12-07 16:16:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dianzhuXS: 好了
+算了一溜夠（土話）
+有結果了！！！
+
+下個月有好消息
+大雪後的「庚子月」
+應該有大事發生
+繼續清算
+
+對於咱們正常人類來說
+該出一口悶氣啦
+可以相對的
+找回一些希望了
+
+大盧說的～
+這個世間仍然是「陽間」
+拭目以待💪💪💪 https://t.…
+
+[查看原文](https://x.com/dianzhuXS/status/2129852433547600282)
 
 ---
 
