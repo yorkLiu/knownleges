@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5937 条推文
+> 📊 推文存档 - 共 5943 条推文
 
 ---
 
@@ -113,8 +113,6 @@ RT @teslaownersSV: X was the only website among the global top 10 to record traf
 
 𝕏
 
-[查看原文](https://x.com/elonmusk/status/2129992308913225769)
-
 ---
 
 ## 2026-12-08 01:32:34
@@ -129,8 +127,6 @@ https://t.co/Ce14FX3zVA
 
 The goal of this w…
 
-[查看原文](https://x.com/elonmusk/status/2129992474999546029)
-
 ---
 
 ## 2026-12-08 01:33:56
@@ -141,8 +137,6 @@ The goal of this w…
 
 Lazy fraudsters!
 
-[查看原文](https://x.com/elonmusk/status/2129992819083448719)
-
 ---
 
 ## 2026-12-08 01:57:50
@@ -152,8 +146,6 @@ Lazy fraudsters!
 **内容**:
 
 RT @christopherrufo: A twelve-year-old who stomps someone to death is not the fault of “society,” but a very specific subset of society: th…
-
-[查看原文](https://x.com/elonmusk/status/2129998836600840234)
 
 ---
 
@@ -167,7 +159,83 @@ RT @cb_doge: ELON MUSK: DOGE only asked for proof of who actually receives the m
 
 “At DOGE, ou…
 
-[查看原文](https://x.com/elonmusk/status/2129999015294976258)
+---
+
+## 2026-12-08 02:04:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Geiger_Capital: The top 1% of New Yorkers already pay for 46% of all income taxes collected...
+
+The bottom 50%, pay absolutely nothing.…
+
+[查看原文](https://x.com/elonmusk/status/2130000501626560605)
+
+---
+
+## 2026-12-08 02:04:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TRobinsonNewEra: One in five Norwegian women have been raped.
+
+Every single day, a Norwegian woman is raped in Oslo. 
+
+The police in Os…
+
+[查看原文](https://x.com/elonmusk/status/2130000539605667994)
+
+---
+
+## 2026-12-08 02:11:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Interesting
+
+[查看原文](https://x.com/elonmusk/status/2130002262634434794)
+
+---
+
+## 2026-12-08 02:12:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SteveKBark: A lot of people have been asking about this, so I put together an article about cleaning up my X timeline. I unfollowed 3,3…
+
+[查看原文](https://x.com/elonmusk/status/2130002442838475065)
+
+---
+
+## 2026-12-08 02:12:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes
+
+[查看原文](https://x.com/elonmusk/status/2130002646883049713)
+
+---
+
+## 2026-12-08 02:17:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WhiteHouse: Federal prosecutors are charging 31 individuals in a $730 MILLION healthcare fraud scheme involving fake brokers, wigs, mak…
+
+[查看原文](https://x.com/elonmusk/status/2130003891542732878)
 
 ---
 
