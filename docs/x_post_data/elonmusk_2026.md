@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5952 条推文
+> 📊 推文存档 - 共 5953 条推文
 
 ---
 
@@ -313,8 +313,6 @@ Robotaxi Miami
 
 We’re so BACK!! 🤣🤣
 
-[查看原文](https://x.com/elonmusk/status/2130025175446159395)
-
 ---
 
 ## 2026-12-08 03:44:16
@@ -325,7 +323,19 @@ We’re so BACK!! 🤣🤣
 
 The ECHR system has been abused to a catastrophic level. All countries should leave it.
 
-[查看原文](https://x.com/elonmusk/status/2130025618704421222)
+---
+
+## 2026-12-08 04:27:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Asmongold: Hey guys I'm not sure does this still work?
+
+I'm considering posting here more often especially with how much crazy stuff th…
+
+[查看原文](https://x.com/elonmusk/status/2130036423218593826)
 
 ---
 
