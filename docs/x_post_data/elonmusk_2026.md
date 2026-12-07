@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5887 条推文
+> 📊 推文存档 - 共 5890 条推文
 
 ---
 
@@ -397,8 +397,6 @@ Nearly 3 in 4 children born from 201…
 
 RT @01Ananto: When Tesla FSD avoids one pothole, that could be a coincidence. But when it avoids seven of them in less than 100 meters, tha…
 
-[查看原文](https://x.com/elonmusk/status/2129745281625272615)
-
 ---
 
 ## 2026-12-07 09:10:42
@@ -411,8 +409,6 @@ RT @Teslaconomics: The future of transportation is going to transform to what yo
 
 I literally don't do any…
 
-[查看原文](https://x.com/elonmusk/status/2129745383672979619)
-
 ---
 
 ## 2026-12-07 09:16:17
@@ -423,10 +419,6 @@ I literally don't do any…
 
 RT @SmokeAwayyy: No axis labels https://t.co/fys3SzOeXD
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQzmsWDHgobRmowPnMghCknDdRT9OhAAKZFGsb3GmwVIzHAe7ijMI6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129746785304264885)
-
 ---
 
 ## 2026-12-07 09:19:33
@@ -436,8 +428,6 @@ RT @SmokeAwayyy: No axis labels https://t.co/fys3SzOeXD
 **内容**:
 
 PoE2 is one of the best games ever made
-
-[查看原文](https://x.com/elonmusk/status/2129747607430009111)
 
 ---
 
@@ -452,8 +442,6 @@ The White Pill is real and it is here
 
 TIL about slopcore and I a…
 
-[查看原文](https://x.com/elonmusk/status/2129749609312563612)
-
 ---
 
 ## 2026-12-07 09:29:38
@@ -463,10 +451,6 @@ TIL about slopcore and I a…
 **内容**:
 
 RT @SpaceX: Falcon 9 launches NROL-132 to orbit from pad 4E in California https://t.co/wXptdgMhHv
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQzWsWDHXcZAABxvDowoX94NP0VxXl_QACmBRrG9xpsFTrq-qAIgx_5AEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129750145516581283)
 
 ---
 
@@ -478,7 +462,41 @@ RT @SpaceX: Falcon 9 launches NROL-132 to orbit from pad 4E in California https:
 
 The circle of graft
 
-[查看原文](https://x.com/elonmusk/status/2129750307793949058)
+---
+
+## 2026-12-07 09:51:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @FischerKing64: Most people have the impression that the Gates Foundation leverages the enormous wealth of Gates himself to make the wor…
+
+[查看原文](https://x.com/elonmusk/status/2129755696967176347)
+
+---
+
+## 2026-12-07 09:52:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The curious question is why does Gates, who is extremely wealthy and has a massive foundation, need all this taxpayer money? Something fishy about this.
+
+[查看原文](https://x.com/elonmusk/status/2129756004309200926)
+
+---
+
+## 2026-12-07 10:01:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Conversation with Tim Pool
+
+[查看原文](https://x.com/elonmusk/status/2129758091801460980)
 
 ---
 
