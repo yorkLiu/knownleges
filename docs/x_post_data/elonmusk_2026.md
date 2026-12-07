@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5926 条推文
+> 📊 推文存档 - 共 5932 条推文
 
 ---
 
@@ -31,10 +31,6 @@ RT @cb_doge: ELON MUSK: The claim that DOGE cut off food money for kids in Afric
 
 RT @SpaceX: Falcon 9’s first stage has landed on Landing Zone 4 https://t.co/73kaRgpTyC
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ1GsW5kWGrOqCjfz9pBROlwABaKKH8gACMBVrG9xpuFRSO-r1WNwaGgEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2129984145547768246)
-
 ---
 
 ## 2026-12-08 00:59:47
@@ -45,7 +41,79 @@ RT @SpaceX: Falcon 9’s first stage has landed on Landing Zone 4 https://t.co/7
 
 9th flight of this rocket
 
-[查看原文](https://x.com/elonmusk/status/2129984226762056089)
+---
+
+## 2026-12-08 01:00:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Well said
+
+[查看原文](https://x.com/elonmusk/status/2129984506786652504)
+
+---
+
+## 2026-12-08 01:02:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+We live in a bureaucracy, not a democracy
+
+[查看原文](https://x.com/elonmusk/status/2129984789730177421)
+
+---
+
+## 2026-12-08 01:02:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Petermarocco: 6 days after @SamanthaJPower was sworn in by @KamalaHarris. Look carefully. 👀👇
+
+Do you think these people see any dayligh…
+
+[查看原文](https://x.com/elonmusk/status/2129984951785599181)
+
+---
+
+## 2026-12-08 01:27:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Good one
+
+[查看原文](https://x.com/elonmusk/status/2129991219065352367)
+
+---
+
+## 2026-12-08 01:31:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2129992160548446663)
+
+---
+
+## 2026-12-08 01:31:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: X was the only website among the global top 10 to record traffic growth in November 2026, according to Similarweb data.…
+
+[查看原文](https://x.com/elonmusk/status/2129992227409805617)
 
 ---
 
