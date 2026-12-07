@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5945 条推文
+> 📊 推文存档 - 共 5950 条推文
 
 ---
 
@@ -235,8 +235,6 @@ RT @WhiteHouse: Federal prosecutors are charging 31 individuals in a $730 MILLIO
 
 RT @dhh: Even the most advanced civilization can fall apart in thirty years once the people who built it are gone.
 
-[查看原文](https://x.com/elonmusk/status/2130015226607083800)
-
 ---
 
 ## 2026-12-08 03:03:16
@@ -251,7 +249,69 @@ RT @libsoftiktok: HOLY SHLIT
 
 They allegedly posed as brokers t…
 
-[查看原文](https://x.com/elonmusk/status/2130015300695507175)
+---
+
+## 2026-12-08 03:05:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: ELON MUSK: Government waste and fraud is at least one or two trillion dollars.
+
+“Well, if you say like waste and fraud, like w…
+
+[查看原文](https://x.com/elonmusk/status/2130015868096761938)
+
+---
+
+## 2026-12-08 03:05:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EndWokeness: Nick Monroe was curb stomped to death in Baltimore 7 weeks ago
+
+Not a single national story on this
+
+[查看原文](https://x.com/elonmusk/status/2130015951651500365)
+
+---
+
+## 2026-12-08 03:10:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ClownWorld: 18-year-old Amar Lampkins has surrendered to police after disturbing footage surfaced appearing to show him repeatedly punc…
+
+[查看原文](https://x.com/elonmusk/status/2130017026793972129)
+
+---
+
+## 2026-12-08 03:11:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @the_jefferymead: I have 0 interest in hearing a man from Ireland with an Irish accent tell us the 2nd amendment needs to be repealed.…
+
+[查看原文](https://x.com/elonmusk/status/2130017255031251027)
+
+---
+
+## 2026-12-08 03:11:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Robotaxi Miami
+
+[查看原文](https://x.com/elonmusk/status/2130017394873840005)
 
 ---
 
