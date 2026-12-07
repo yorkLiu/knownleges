@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5873 条推文
+> 📊 推文存档 - 共 5877 条推文
 
 ---
 
@@ -297,8 +297,6 @@ This is why rental prices for large, coherent GPU clusters with excellent networ
 
 The prices we are being offered are eye-wateringly high. Feels almost wrong.
 
-[查看原文](https://x.com/elonmusk/status/2129718744012218491)
-
 ---
 
 ## 2026-12-07 07:26:27
@@ -311,7 +309,61 @@ RT @FaceTheNation: Hugging Face CEO Clem Delangue on Nvidia acquiring his compan
 
 @margbrennan: “Given the controvers…
 
-[查看原文](https://x.com/elonmusk/status/2129719145511965159)
+---
+
+## 2026-12-07 08:11:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Scobleizer: I was one of the first to take @elonmusk’s side. And have done so for eight years. Elon made the decision 10 years ago when…
+
+[查看原文](https://x.com/elonmusk/status/2129730487601996118)
+
+---
+
+## 2026-12-07 08:18:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GavinSBaker: “Nvidia has been a good corporate citizen.”
+
+Todd Blanche, Attorney General https://t.co/Vwggk6b14k
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQymsV_e2Fh3e6gMziTSbbZyXMGOsPAAKPFGsb3GmwVMBRxBWfJvY4AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2129732350837723600)
+
+---
+
+## 2026-12-07 08:20:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Gates talks nonsense
+
+[查看原文](https://x.com/elonmusk/status/2129732693239984165)
+
+---
+
+## 2026-12-07 08:26:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BasedMikeLee: USAID:
+
+Taking from the poor
+
+To give to the rich
+
+[查看原文](https://x.com/elonmusk/status/2129734175406358710)
 
 ---
 
