@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5890 条推文
+> 📊 推文存档 - 共 5897 条推文
 
 ---
 
@@ -472,8 +472,6 @@ The circle of graft
 
 RT @FischerKing64: Most people have the impression that the Gates Foundation leverages the enormous wealth of Gates himself to make the wor…
 
-[查看原文](https://x.com/elonmusk/status/2129755696967176347)
-
 ---
 
 ## 2026-12-07 09:52:55
@@ -483,8 +481,6 @@ RT @FischerKing64: Most people have the impression that the Gates Foundation lev
 **内容**:
 
 The curious question is why does Gates, who is extremely wealthy and has a massive foundation, need all this taxpayer money? Something fishy about this.
-
-[查看原文](https://x.com/elonmusk/status/2129756004309200926)
 
 ---
 
@@ -496,7 +492,101 @@ The curious question is why does Gates, who is extremely wealthy and has a massi
 
 Conversation with Tim Pool
 
-[查看原文](https://x.com/elonmusk/status/2129758091801460980)
+---
+
+## 2026-12-07 10:03:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ALScyborg: I keep thinking about what Elon Musk posted today.
+
+He said USAID was a slush fund for Bill Gates.
+
+That is a hard charge, a…
+
+[查看原文](https://x.com/elonmusk/status/2129758568928707024)
+
+---
+
+## 2026-12-07 10:05:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Small, but important
+
+[查看原文](https://x.com/elonmusk/status/2129759271063789624)
+
+---
+
+## 2026-12-07 10:06:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Starlink helped rescue three fishermen stranded for 10 days on a remote island ❤️
+
+The men from Papua New Guinea had been stra…
+
+[查看原文](https://x.com/elonmusk/status/2129759519068573928)
+
+---
+
+## 2026-12-07 10:07:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: I’ve tried all the AIs. 
+
+Grok @bot is by far the best and most truthful/ resourceful.
+
+[查看原文](https://x.com/elonmusk/status/2129759724430332075)
+
+---
+
+## 2026-12-07 10:21:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @p_ferragu: Purely as an achievement of gradient descent, FSD impresses me far more than the proving the Riemann Hypothesis. Mark my wor…
+
+[查看原文](https://x.com/elonmusk/status/2129763075872211164)
+
+---
+
+## 2026-12-07 10:32:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Elon Musk on how superintelligence and robotics will transform humanity:
+
+“AI and robotics is a supersonic tsunami. This is re…
+
+[查看原文](https://x.com/elonmusk/status/2129765891638542573)
+
+---
+
+## 2026-12-07 10:32:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: Stay curious. Every day I’m setting up something new with Grok @bot, and it’s helping me in ways I couldn’t imagine.
+
+To…
+
+[查看原文](https://x.com/elonmusk/status/2129765921942028424)
 
 ---
 
