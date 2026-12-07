@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5910 条推文
+> 📊 推文存档 - 共 5911 条推文
 
 ---
 
@@ -684,8 +684,6 @@ RT @dnapway: Elon Musk says almost nobody would actually want to be him: “I wo
 
 "My mind is a storm, and…
 
-[查看原文](https://x.com/elonmusk/status/2129824694329074010)
-
 ---
 
 ## 2026-12-07 14:26:05
@@ -698,8 +696,6 @@ RT @ArthurMacwaters: think about how insane it is that this is a real video.
 
 there has quite literally never been a better time to be ali…
 
-[查看原文](https://x.com/elonmusk/status/2129824750021296305)
-
 ---
 
 ## 2026-12-07 14:32:41
@@ -709,8 +705,6 @@ there has quite literally never been a better time to be ali…
 **内容**:
 
 Well done!
-
-[查看原文](https://x.com/elonmusk/status/2129826412575990047)
 
 ---
 
@@ -724,7 +718,17 @@ RT @dnapway: Elon Musk responds to people who say his timelines are always off: 
 
 “I've actually bee…
 
-[查看原文](https://x.com/elonmusk/status/2129826744849113104)
+---
+
+## 2026-12-07 15:11:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Communism was not just breadlines, it was also ugly shoes that didn’t fit you 😩
+
+[查看原文](https://x.com/elonmusk/status/2129836102353662381)
 
 ---
 
