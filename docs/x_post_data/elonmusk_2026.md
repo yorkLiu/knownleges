@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5965 条推文
+> 📊 推文存档 - 共 5967 条推文
 
 ---
 
@@ -458,7 +458,31 @@ RT @wholemars: I’m seeing a lot of people outside the Tesla bubble experiencin
 
 Never s…
 
-[查看原文](https://x.com/elonmusk/status/2130123581233221875)
+---
+
+## 2026-12-08 12:04:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shellenberger: The leaders of the censorship industrial complex really give away the game when they demand censorship of their censorsh…
+
+[查看原文](https://x.com/elonmusk/status/2130151578850267540)
+
+---
+
+## 2026-12-08 12:11:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PsyopAnime: how unpleasant https://t.co/gbqdi4qWI5
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ2GsXhiG6dnhQM_PnKvQrEoLCHvf1AAJdFGsb3GnAVCPwFSpEsW7hAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2130153269968392236)
 
 ---
 
