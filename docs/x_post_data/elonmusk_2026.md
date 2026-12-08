@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6004 条推文
+> 📊 推文存档 - 共 6005 条推文
 
 ---
 
@@ -63,8 +63,6 @@ RT @TheJadeWarwick: USAID: “We’re basically just international Meals on Whee
 
 Also USAID: “We need the same level of secrecy as CIA of…
 
-[查看原文](https://x.com/elonmusk/status/2130335589429883275)
-
 ---
 
 ## 2026-12-09 00:16:52
@@ -74,8 +72,6 @@ Also USAID: “We need the same level of secrecy as CIA of…
 **内容**:
 
 RT @VigilantFox: Elon Musk says communism is pushed by bitter trust fund kids, and that even Karl Marx’s own dad thought he was “full of sh…
-
-[查看原文](https://x.com/elonmusk/status/2130335814643061071)
 
 ---
 
@@ -89,8 +85,6 @@ RT @bot: Grok Bot can now edit Pages from your comments. Comment on any part of 
 
 Pa…
 
-[查看原文](https://x.com/elonmusk/status/2130336644851171739)
-
 ---
 
 ## 2026-12-09 00:20:31
@@ -101,7 +95,17 @@ Pa…
 
 RT @MikeBenzCyber: The excuse in today's censorship order blocking the USAID Files that "lives are at risk if anyone sees our files" is the…
 
-[查看原文](https://x.com/elonmusk/status/2130336733308858857)
+---
+
+## 2026-12-09 01:33:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @thatsKAIZEN: A few days in Tokyo or Dubai will convince you that the crime, dirtiness, and dysfunction seen in American cities is not i…
+
+[查看原文](https://x.com/elonmusk/status/2130355037310210213)
 
 ---
 
