@@ -7,7 +7,57 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5996 条推文
+> 📊 推文存档 - 共 6000 条推文
+
+---
+
+## 2026-12-09 00:01:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety
+
+[查看原文](https://x.com/elonmusk/status/2130332001689292905)
+
+---
+
+## 2026-12-09 00:06:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The Tesla Christmas Special software release is a lot of fun
+
+[查看原文](https://x.com/elonmusk/status/2130333190682227171)
+
+---
+
+## 2026-12-09 00:13:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @free_ai_guides: BREAKING NEWS 🚨: Grok Bot can now trace your family tree like a $100 per hour genealogist.
+
+One user had it dig through…
+
+[查看原文](https://x.com/elonmusk/status/2130335022427107393)
+
+---
+
+## 2026-12-09 00:15:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok Imagine gains traction
+
+[查看原文](https://x.com/elonmusk/status/2130335523961233497)
 
 ---
 
