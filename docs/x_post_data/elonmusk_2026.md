@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5990 条推文
+> 📊 推文存档 - 共 5994 条推文
 
 ---
 
@@ -653,8 +653,6 @@ Vermilion Parish is set to give every school…
 
 RT @benjitaylor: I honestly love the people that closely track every change we make to 𝕏. It’s like a collaborative changelog with our powe…
 
-[查看原文](https://x.com/elonmusk/status/2130180461439885493)
-
 ---
 
 ## 2026-12-08 14:01:07
@@ -664,8 +662,6 @@ RT @benjitaylor: I honestly love the people that closely track every change we m
 **内容**:
 
 They are hiding a crime scene
-
-[查看原文](https://x.com/elonmusk/status/2130180854974730433)
 
 ---
 
@@ -679,8 +675,6 @@ RT @Asmongold: @Sparkpoodle1 Universal suffrage was a mistake, we don't let chil
 
 T…
 
-[查看原文](https://x.com/elonmusk/status/2130181053121724766)
-
 ---
 
 ## 2026-12-08 14:03:34
@@ -690,8 +684,6 @@ T…
 **内容**:
 
 RT @elonmusk: @paulg Take this lesson yourself, buddy
-
-[查看原文](https://x.com/elonmusk/status/2130181471432516002)
 
 ---
 
@@ -705,8 +697,6 @@ RT @ArthurMacwaters: the vast majority of violent crimes are committed by a very
 
 when you stop those peo…
 
-[查看原文](https://x.com/elonmusk/status/2130183880313352661)
-
 ---
 
 ## 2026-12-08 14:14:25
@@ -718,8 +708,6 @@ when you stop those peo…
 RT @KatieMiller: Reid Hoffman is excited about Pete Buttigieg. 
 
 As Transportation Secretary, he implemented an FAA policy that focused on…
-
-[查看原文](https://x.com/elonmusk/status/2130184204264820958)
 
 ---
 
@@ -733,8 +721,6 @@ RT @build: Grok Build agents are now multiplayer by default.
 
 Tag @Build in Slack, Microsoft Teams, Linear, Jira, or GitHub, and teammates…
 
-[查看原文](https://x.com/elonmusk/status/2130185501546045739)
-
 ---
 
 ## 2026-12-08 14:20:21
@@ -745,7 +731,67 @@ Tag @Build in Slack, Microsoft Teams, Linear, Jira, or GitHub, and teammates…
 
 The future will have universal epic income
 
-[查看原文](https://x.com/elonmusk/status/2130185696350761430)
+---
+
+## 2026-12-08 14:58:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheRabbitHole: From a Swedish study: 1% of the population is responsible for over 60% of violent crime.
+
+The Bottom 1% are the problem.…
+
+[查看原文](https://x.com/elonmusk/status/2130195264296415683)
+
+---
+
+## 2026-12-08 14:59:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Grummz: The outcome we want, so close.
+
+The “White Pill” song Elon mentioned on Tim Pool interview. https://t.co/bbVIwN8IjR
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ22sXsbps83DSX4VeQ0vT5BL9kVS4AALBFGsb3GnAVPXteAYfWS46AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2130195467149647958)
+
+---
+
+## 2026-12-08 15:00:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Similarweb: Top 10 websites by total visits in November 2026:
+
+→ Reddit and Bing swap places in the rankings, at 9th and 10th.
+
+→ X is…
+
+[查看原文](https://x.com/elonmusk/status/2130195714701689264)
+
+---
+
+## 2026-12-08 15:23:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Elon Musk has helped more people in need than most governments.
+
+Starting with Starlink:
+
+• Donated Starlink to remote schools…
+
+[查看原文](https://x.com/elonmusk/status/2130201574052155646)
 
 ---
 
