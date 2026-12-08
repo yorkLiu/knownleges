@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5995 条推文
+> 📊 推文存档 - 共 5996 条推文
 
 ---
 
@@ -793,7 +793,17 @@ Starting with Starlink:
 
 RT @thackerpd: Renee DiResta seems super upset at the new document release. Is that because we learn State Dept personnel were concerned sh…
 
-[查看原文](https://x.com/elonmusk/status/2130314243354292267)
+---
+
+## 2026-12-08 23:32:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mtaibbi: I will be filing a FOIA within the hour demanding release of all documents already slated for release by USAID.
+
+[查看原文](https://x.com/elonmusk/status/2130324537329770675)
 
 ---
 
