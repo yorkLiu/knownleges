@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6009 条推文
+> 📊 推文存档 - 共 6013 条推文
 
 ---
 
@@ -125,8 +125,6 @@ RT @EvaFox: In 2015, Elon came to the White House to meet with President Obama, 
 
 RT @cb_doge: 🚨SpaceXSI's data center is paying for a $2 million home repair program in Memphis, up to $25,000 per home. Over 800 residents…
 
-[查看原文](https://x.com/elonmusk/status/2130367125546295480)
-
 ---
 
 ## 2026-12-09 02:27:37
@@ -136,8 +134,6 @@ RT @cb_doge: 🚨SpaceXSI's data center is paying for a $2 million home repair p
 **内容**:
 
 RT @sundarpichai: Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing with…
-
-[查看原文](https://x.com/elonmusk/status/2130368718480052406)
 
 ---
 
@@ -149,7 +145,61 @@ RT @sundarpichai: Until now the challenge with image generation hasn't been crea
 
 RT @satyanadella: Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography &amp; cyb…
 
-[查看原文](https://x.com/elonmusk/status/2130368854308348218)
+---
+
+## 2026-12-09 03:35:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BLKMDL3: I know so many people who have bought Teslas recently, and the biggest thing they’ve all said is “wow, I should’ve bought one…
+
+[查看原文](https://x.com/elonmusk/status/2130385747089957292)
+
+---
+
+## 2026-12-09 03:35:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: These billionaires are really good people, and they know how hard it is to build a company from ground up and succeed
+
+Giving…
+
+[查看原文](https://x.com/elonmusk/status/2130385870029201891)
+
+---
+
+## 2026-12-09 03:37:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Register your child to be able to receive SpaceX shares and many other benefits from people like Michael Dell’s generous gift!
+
+Our goal is to give kids a stake in the future.
+
+[查看原文](https://x.com/elonmusk/status/2130386278852198891)
+
+---
+
+## 2026-12-09 03:40:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+China really is incredible!
+
+We need to step up our game in America in many areas, solar being particularly critical. 
+
+Tesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity, but a major step in the
+
+[查看原文](https://x.com/elonmusk/status/2130387112579182788)
 
 ---
 
