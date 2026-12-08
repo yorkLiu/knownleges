@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5972 条推文
+> 📊 推文存档 - 共 5977 条推文
 
 ---
 
@@ -488,8 +488,6 @@ RT @PsyopAnime: how unpleasant https://t.co/gbqdi4qWI5
 
 Humanity is disappearing
 
-[查看原文](https://x.com/elonmusk/status/2130159198042481128)
-
 ---
 
 ## 2026-12-08 12:35:19
@@ -502,8 +500,6 @@ RT @kevinnbass: I have scanned all USAID files and converted all documents to st
 
 Therefore, anyone can now drop this li…
 
-[查看原文](https://x.com/elonmusk/status/2130159261733064753)
-
 ---
 
 ## 2026-12-08 12:35:56
@@ -515,8 +511,6 @@ Therefore, anyone can now drop this li…
 RT @brivael: If these USAID documents are confirmed, this is serious.
 
 USAID's National Security Advisor was forwarding internal documents…
-
-[查看原文](https://x.com/elonmusk/status/2130159418130288787)
 
 ---
 
@@ -533,8 +527,6 @@ Asian: 1.1%
 Black/Hispanic: 81%
 Other: 16.1%…
 
-[查看原文](https://x.com/elonmusk/status/2130159574942666953)
-
 ---
 
 ## 2026-12-08 12:53:43
@@ -545,7 +537,71 @@ Other: 16.1%…
 
 RT @MatNuclear: Christopher Rodriguesz, the same 13-year-old who stomped Jacky to death; was previously arrested for beating a sleeping hom…
 
-[查看原文](https://x.com/elonmusk/status/2130163894626979875)
+---
+
+## 2026-12-08 12:56:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Interesting
+
+[查看原文](https://x.com/elonmusk/status/2130164689174983033)
+
+---
+
+## 2026-12-08 13:12:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GadSaad: https://t.co/KdX0EH50ad
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ2WsXlKkxwTigouucJ3u6uOHpmqosAAJ2FGsb3GnAVBsoYKESsTzsAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2130168533392740704)
+
+---
+
+## 2026-12-08 13:13:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+People don’t understand just how sentient Teslas are becoming
+
+[查看原文](https://x.com/elonmusk/status/2130168905188376904)
+
+---
+
+## 2026-12-08 13:17:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslajapan: 人が目で追えない範囲も、8つのカメラとAIによる強力な処理能力で高い安全性を実現します。
+テスラのFSD (Supervised) v15はここまで進化しました。
+
+Tesla Reality View
+- 走行状況をリアルタイムで可視化する機能…
+
+[查看原文](https://x.com/elonmusk/status/2130169895774031878)
+
+---
+
+## 2026-12-08 13:21:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @garrxttt: Palmer Luckey warns that China’s 350x shipbuilding advantage could cripple the U.S. Navy and render America’s promises to def…
+
+[查看原文](https://x.com/elonmusk/status/2130170843846086947)
 
 ---
 
