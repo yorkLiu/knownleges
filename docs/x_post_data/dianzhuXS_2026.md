@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 931 条推文
+> 📊 推文存档 - 共 934 条推文
 
 ---
 
@@ -57,9 +57,48 @@ tags: ["2026"]
 
 犯謀殺罪了，又說是個孩子了？ https://t.co/tMuiqn9NSm
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ1msXWosYs5SkWIvu9D2xkLpET3B_AAIoFGsb3GnAVHf8WicyT9LOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2130101972321902943)
+## 2026-12-08 17:51:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+川普總統說的一針見血
+這小子就是畜生本畜
+不算人類必須死刑
+
+[查看原文](https://x.com/dianzhuXS/status/2130238878686814250)
+
+---
+
+## 2026-12-08 17:55:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+愛黨愛國歲月靜好
+一個字～該
+兩個字～活該
+三個字好～活逼該 https://t.co/9Gd8xxMsAW
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ3GsX1g71mDXq1tWCh2Js0aaLuWqTAAJGFWsb3GnAVBiYhX8Io2w0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2130239843364135128)
+
+---
+
+## 2026-12-08 17:59:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+台灣的朋友來推薦下，哪裡的「紅蟳米糕」好吃，在線等🥰
+
+[查看原文](https://x.com/dianzhuXS/status/2130240890149224469)
 
 ---
 
