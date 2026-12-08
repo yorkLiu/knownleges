@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5967 条推文
+> 📊 推文存档 - 共 5972 条推文
 
 ---
 
@@ -468,8 +468,6 @@ Never s…
 
 RT @shellenberger: The leaders of the censorship industrial complex really give away the game when they demand censorship of their censorsh…
 
-[查看原文](https://x.com/elonmusk/status/2130151578850267540)
-
 ---
 
 ## 2026-12-08 12:11:30
@@ -480,9 +478,74 @@ RT @shellenberger: The leaders of the censorship industrial complex really give 
 
 RT @PsyopAnime: how unpleasant https://t.co/gbqdi4qWI5
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ2GsXhiG6dnhQM_PnKvQrEoLCHvf1AAJdFGsb3GnAVCPwFSpEsW7hAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2130153269968392236)
+## 2026-12-08 12:35:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Humanity is disappearing
+
+[查看原文](https://x.com/elonmusk/status/2130159198042481128)
+
+---
+
+## 2026-12-08 12:35:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @kevinnbass: I have scanned all USAID files and converted all documents to structured, raw text.
+
+Therefore, anyone can now drop this li…
+
+[查看原文](https://x.com/elonmusk/status/2130159261733064753)
+
+---
+
+## 2026-12-08 12:35:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @brivael: If these USAID documents are confirmed, this is serious.
+
+USAID's National Security Advisor was forwarding internal documents…
+
+[查看原文](https://x.com/elonmusk/status/2130159418130288787)
+
+---
+
+## 2026-12-08 12:36:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @libsoftiktok: Percentages of recorded shooting suspects in NYC based on race:
+
+White: 1.8%
+Asian: 1.1%
+Black/Hispanic: 81%
+Other: 16.1%…
+
+[查看原文](https://x.com/elonmusk/status/2130159574942666953)
+
+---
+
+## 2026-12-08 12:53:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MatNuclear: Christopher Rodriguesz, the same 13-year-old who stomped Jacky to death; was previously arrested for beating a sleeping hom…
+
+[查看原文](https://x.com/elonmusk/status/2130163894626979875)
 
 ---
 
