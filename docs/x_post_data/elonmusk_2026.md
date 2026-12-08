@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6005 条推文
+> 📊 推文存档 - 共 6006 条推文
 
 ---
 
@@ -105,7 +105,17 @@ RT @MikeBenzCyber: The excuse in today's censorship order blocking the USAID Fil
 
 RT @thatsKAIZEN: A few days in Tokyo or Dubai will convince you that the crime, dirtiness, and dysfunction seen in American cities is not i…
 
-[查看原文](https://x.com/elonmusk/status/2130355037310210213)
+---
+
+## 2026-12-09 02:17:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EvaFox: In 2015, Elon came to the White House to meet with President Obama, and he used that one-on-one meeting to ask for a safety reg…
+
+[查看原文](https://x.com/elonmusk/status/2130366045424910742)
 
 ---
 
