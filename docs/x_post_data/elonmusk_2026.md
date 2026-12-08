@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5960 条推文
+> 📊 推文存档 - 共 5964 条推文
 
 ---
 
@@ -396,8 +396,6 @@ Exactly
 RT @ABridgen: Something historic is happening. Despite the 
 ‘Self proclaimed elites’ believing they control the narrative through the MSM,…
 
-[查看原文](https://x.com/elonmusk/status/2130109011189981257)
-
 ---
 
 ## 2026-12-08 09:16:35
@@ -408,7 +406,53 @@ RT @ABridgen: Something historic is happening. Despite the
 
 RT @visegrad24: A women angry with Asian-Americans for taking to the streets to protest Jacky Liang’s killing decided to take out her anger…
 
-[查看原文](https://x.com/elonmusk/status/2130109251259371538)
+---
+
+## 2026-12-08 09:19:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shivon: Thank you to @LIFE and @ashleevance for helping tell the story of Neuralink’s incredible participants and our technology. https…
+
+[查看原文](https://x.com/elonmusk/status/2130110021279338778)
+
+---
+
+## 2026-12-08 09:19:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @LIFE: (1/2) The first episode of our two-part documentary series “The Merge” premieres this Wednesday. Created in collaboration with @c…
+
+[查看原文](https://x.com/elonmusk/status/2130110032834617370)
+
+---
+
+## 2026-12-08 09:21:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Correct
+
+[查看原文](https://x.com/elonmusk/status/2130110501992734882)
+
+---
+
+## 2026-12-08 09:22:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Controlling a robot arm just by thinking
+
+[查看原文](https://x.com/elonmusk/status/2130110790514749931)
 
 ---
 

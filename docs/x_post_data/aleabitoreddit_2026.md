@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 719 条推文
+> 📊 推文存档 - 共 720 条推文
 
 ---
 
@@ -25,9 +25,23 @@ HBM and server DRAM -&gt; largest increases, DDR4 slight decline reportedly (con
 
 - HDD, $WDC CEO at UBS:  "what we're https://t.co/gAWpxfkPM4
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ1WsXRL7phXO5Qr3dScipcrwSaizKAAIOFGsb3GnAVMGwTVVsC4TnAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2130085192387940411)
+## 2026-12-08 09:27:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that:  
+
+- "It could not be determined how severe the newly discovered weakness in ellipic curve cryptography is"
+
+- "Some of the people familiar with the matter said it was neither https://t.co/xb6HHedVhv
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ12sXYc9M9SAsfpeyxI4E1Q7oTbjVAAIqFGsb3GnAVMmTX6aqcr-OAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2130112049921589381)
 
 ---
 
