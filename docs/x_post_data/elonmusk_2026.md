@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5994 条推文
+> 📊 推文存档 - 共 5995 条推文
 
 ---
 
@@ -743,8 +743,6 @@ RT @TheRabbitHole: From a Swedish study: 1% of the population is responsible for
 
 The Bottom 1% are the problem.…
 
-[查看原文](https://x.com/elonmusk/status/2130195264296415683)
-
 ---
 
 ## 2026-12-08 14:59:11
@@ -756,10 +754,6 @@ The Bottom 1% are the problem.…
 RT @Grummz: The outcome we want, so close.
 
 The “White Pill” song Elon mentioned on Tim Pool interview. https://t.co/bbVIwN8IjR
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ22sXsbps83DSX4VeQ0vT5BL9kVS4AALBFGsb3GnAVPXteAYfWS46AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2130195467149647958)
 
 ---
 
@@ -775,8 +769,6 @@ RT @Similarweb: Top 10 websites by total visits in November 2026:
 
 → X is…
 
-[查看原文](https://x.com/elonmusk/status/2130195714701689264)
-
 ---
 
 ## 2026-12-08 15:23:27
@@ -791,7 +783,17 @@ Starting with Starlink:
 
 • Donated Starlink to remote schools…
 
-[查看原文](https://x.com/elonmusk/status/2130201574052155646)
+---
+
+## 2026-12-08 22:51:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @thackerpd: Renee DiResta seems super upset at the new document release. Is that because we learn State Dept personnel were concerned sh…
+
+[查看原文](https://x.com/elonmusk/status/2130314243354292267)
 
 ---
 
