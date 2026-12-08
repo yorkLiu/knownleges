@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5977 条推文
+> 📊 推文存档 - 共 5982 条推文
 
 ---
 
@@ -547,8 +547,6 @@ RT @MatNuclear: Christopher Rodriguesz, the same 13-year-old who stomped Jacky t
 
 Interesting
 
-[查看原文](https://x.com/elonmusk/status/2130164689174983033)
-
 ---
 
 ## 2026-12-08 13:12:09
@@ -559,10 +557,6 @@ Interesting
 
 RT @GadSaad: https://t.co/KdX0EH50ad
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ2WsXlKkxwTigouucJ3u6uOHpmqosAAJ2FGsb3GnAVBsoYKESsTzsAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2130168533392740704)
-
 ---
 
 ## 2026-12-08 13:13:38
@@ -572,8 +566,6 @@ RT @GadSaad: https://t.co/KdX0EH50ad
 **内容**:
 
 People don’t understand just how sentient Teslas are becoming
-
-[查看原文](https://x.com/elonmusk/status/2130168905188376904)
 
 ---
 
@@ -589,8 +581,6 @@ RT @teslajapan: 人が目で追えない範囲も、8つのカメラとAIによ�
 Tesla Reality View
 - 走行状況をリアルタイムで可視化する機能…
 
-[查看原文](https://x.com/elonmusk/status/2130169895774031878)
-
 ---
 
 ## 2026-12-08 13:21:20
@@ -601,7 +591,69 @@ Tesla Reality View
 
 RT @garrxttt: Palmer Luckey warns that China’s 350x shipbuilding advantage could cripple the U.S. Navy and render America’s promises to def…
 
-[查看原文](https://x.com/elonmusk/status/2130170843846086947)
+---
+
+## 2026-12-08 13:45:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @FischerKing64: It’s just weird to want to hide the files of an entirely benevolent organization that existed merely to provide HIV medi…
+
+[查看原文](https://x.com/elonmusk/status/2130176964027658525)
+
+---
+
+## 2026-12-08 13:46:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: 🚨MLGW PRESIDENT DOUG MCGOWEN: SpaceXSI's Colossus 2 barely uses any water, Colossus 1 uses less than 1% of Memphis's supply, a…
+
+[查看原文](https://x.com/elonmusk/status/2130177165383840093)
+
+---
+
+## 2026-12-08 13:46:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @gailalfaratx: Yes. True to life. https://t.co/Av7qUrI37j
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ2msXm-3jk00X11rQRB3pHcAyakmqAAKBFGsb3GnAVND62QuGrCQuAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2130177258312675393)
+
+---
+
+## 2026-12-08 13:51:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Exactly
+
+[查看原文](https://x.com/elonmusk/status/2130178425235116345)
+
+---
+
+## 2026-12-08 13:53:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: SpaceX funds over $7 million in bonuses for Louisiana teachers and school staff.
+
+Vermilion Parish is set to give every school…
+
+[查看原文](https://x.com/elonmusk/status/2130178826319921157)
 
 ---
 
