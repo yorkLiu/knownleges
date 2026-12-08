@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 930 条推文
+> 📊 推文存档 - 共 931 条推文
 
 ---
 
@@ -29,8 +29,6 @@ tags: ["2026"]
 
 港真，論亞裔的倔強剛強，還得是我大韓民國。如果再來一次1992，依然是「屋頂上的韓國人」💪💪💪
 
-[查看原文](https://x.com/dianzhuXS/status/2130095176987373645)
-
 ---
 
 ## 2026-12-08 08:45:32
@@ -45,7 +43,23 @@ tags: ["2026"]
 
 犯謀殺罪了，又說是個孩子了？
 
-[查看原文](https://x.com/dianzhuXS/status/2130101436176613731)
+---
+
+## 2026-12-08 08:47:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+又在用「一個12歲的孩子」為殺人犯洗地？
+
+按藍州民主黨所謂的「放飛自我」，12歲都可以繞過監護人，法院授權他自己決定性別了，完全有成年人的自主判斷力。
+
+犯謀殺罪了，又說是個孩子了？ https://t.co/tMuiqn9NSm
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ1msXWosYs5SkWIvu9D2xkLpET3B_AAIoFGsb3GnAVHf8WicyT9LOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2130101972321902943)
 
 ---
 

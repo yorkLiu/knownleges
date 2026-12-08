@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5958 条推文
+> 📊 推文存档 - 共 5960 条推文
 
 ---
 
@@ -355,8 +355,6 @@ RT @jgebbia: 😂
 
 RT @TurkeyBeaver: It’s been a long road to get Starship to Florida, but it’s finally game time!!!
 
-[查看原文](https://x.com/elonmusk/status/2130100484862038276)
-
 ---
 
 ## 2026-12-08 08:42:33
@@ -366,8 +364,6 @@ RT @TurkeyBeaver: It’s been a long road to get Starship to Florida, but it’s
 **内容**:
 
 Starship launches from Cape Canaveral for the first time next month
-
-[查看原文](https://x.com/elonmusk/status/2130100684318290370)
 
 ---
 
@@ -379,8 +375,6 @@ Starship launches from Cape Canaveral for the first time next month
 
 They’re hiding shady activities
 
-[查看原文](https://x.com/elonmusk/status/2130100895849574465)
-
 ---
 
 ## 2026-12-08 08:43:35
@@ -391,7 +385,30 @@ They’re hiding shady activities
 
 Exactly
 
-[查看原文](https://x.com/elonmusk/status/2130100945577230821)
+---
+
+## 2026-12-08 09:15:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ABridgen: Something historic is happening. Despite the 
+‘Self proclaimed elites’ believing they control the narrative through the MSM,…
+
+[查看原文](https://x.com/elonmusk/status/2130109011189981257)
+
+---
+
+## 2026-12-08 09:16:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @visegrad24: A women angry with Asian-Americans for taking to the streets to protest Jacky Liang’s killing decided to take out her anger…
+
+[查看原文](https://x.com/elonmusk/status/2130109251259371538)
 
 ---
 
