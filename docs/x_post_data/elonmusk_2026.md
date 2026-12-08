@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5964 条推文
+> 📊 推文存档 - 共 5965 条推文
 
 ---
 
@@ -416,8 +416,6 @@ RT @visegrad24: A women angry with Asian-Americans for taking to the streets to 
 
 RT @shivon: Thank you to @LIFE and @ashleevance for helping tell the story of Neuralink’s incredible participants and our technology. https…
 
-[查看原文](https://x.com/elonmusk/status/2130110021279338778)
-
 ---
 
 ## 2026-12-08 09:19:42
@@ -427,8 +425,6 @@ RT @shivon: Thank you to @LIFE and @ashleevance for helping tell the story of Ne
 **内容**:
 
 RT @LIFE: (1/2) The first episode of our two-part documentary series “The Merge” premieres this Wednesday. Created in collaboration with @c…
-
-[查看原文](https://x.com/elonmusk/status/2130110032834617370)
 
 ---
 
@@ -440,8 +436,6 @@ RT @LIFE: (1/2) The first episode of our two-part documentary series “The Merg
 
 Correct
 
-[查看原文](https://x.com/elonmusk/status/2130110501992734882)
-
 ---
 
 ## 2026-12-08 09:22:42
@@ -452,7 +446,19 @@ Correct
 
 Controlling a robot arm just by thinking
 
-[查看原文](https://x.com/elonmusk/status/2130110790514749931)
+---
+
+## 2026-12-08 10:13:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @wholemars: I’m seeing a lot of people outside the Tesla bubble experiencing Robotaxi and FSD (Supervised) for the first time. 
+
+Never s…
+
+[查看原文](https://x.com/elonmusk/status/2130123581233221875)
 
 ---
 
