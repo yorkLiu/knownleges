@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5982 条推文
+> 📊 推文存档 - 共 5990 条推文
 
 ---
 
@@ -601,8 +601,6 @@ RT @garrxttt: Palmer Luckey warns that China’s 350x shipbuilding advantage cou
 
 RT @FischerKing64: It’s just weird to want to hide the files of an entirely benevolent organization that existed merely to provide HIV medi…
 
-[查看原文](https://x.com/elonmusk/status/2130176964027658525)
-
 ---
 
 ## 2026-12-08 13:46:27
@@ -612,8 +610,6 @@ RT @FischerKing64: It’s just weird to want to hide the files of an entirely be
 **内容**:
 
 RT @cb_doge: 🚨MLGW PRESIDENT DOUG MCGOWEN: SpaceXSI's Colossus 2 barely uses any water, Colossus 1 uses less than 1% of Memphis's supply, a…
-
-[查看原文](https://x.com/elonmusk/status/2130177165383840093)
 
 ---
 
@@ -625,10 +621,6 @@ RT @cb_doge: 🚨MLGW PRESIDENT DOUG MCGOWEN: SpaceXSI's Colossus 2 barely uses 
 
 RT @gailalfaratx: Yes. True to life. https://t.co/Av7qUrI37j
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ2msXm-3jk00X11rQRB3pHcAyakmqAAKBFGsb3GnAVND62QuGrCQuAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2130177258312675393)
-
 ---
 
 ## 2026-12-08 13:51:28
@@ -638,8 +630,6 @@ RT @gailalfaratx: Yes. True to life. https://t.co/Av7qUrI37j
 **内容**:
 
 Exactly
-
-[查看原文](https://x.com/elonmusk/status/2130178425235116345)
 
 ---
 
@@ -653,7 +643,109 @@ RT @cb_doge: SpaceX funds over $7 million in bonuses for Louisiana teachers and 
 
 Vermilion Parish is set to give every school…
 
-[查看原文](https://x.com/elonmusk/status/2130178826319921157)
+---
+
+## 2026-12-08 13:59:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @benjitaylor: I honestly love the people that closely track every change we make to 𝕏. It’s like a collaborative changelog with our powe…
+
+[查看原文](https://x.com/elonmusk/status/2130180461439885493)
+
+---
+
+## 2026-12-08 14:01:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+They are hiding a crime scene
+
+[查看原文](https://x.com/elonmusk/status/2130180854974730433)
+
+---
+
+## 2026-12-08 14:01:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Asmongold: @Sparkpoodle1 Universal suffrage was a mistake, we don't let children vote but we let adults who think like children vote
+
+T…
+
+[查看原文](https://x.com/elonmusk/status/2130181053121724766)
+
+---
+
+## 2026-12-08 14:03:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @paulg Take this lesson yourself, buddy
+
+[查看原文](https://x.com/elonmusk/status/2130181471432516002)
+
+---
+
+## 2026-12-08 14:13:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArthurMacwaters: the vast majority of violent crimes are committed by a very small portion of the population. 
+
+when you stop those peo…
+
+[查看原文](https://x.com/elonmusk/status/2130183880313352661)
+
+---
+
+## 2026-12-08 14:14:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: Reid Hoffman is excited about Pete Buttigieg. 
+
+As Transportation Secretary, he implemented an FAA policy that focused on…
+
+[查看原文](https://x.com/elonmusk/status/2130184204264820958)
+
+---
+
+## 2026-12-08 14:19:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @build: Grok Build agents are now multiplayer by default.
+
+Tag @Build in Slack, Microsoft Teams, Linear, Jira, or GitHub, and teammates…
+
+[查看原文](https://x.com/elonmusk/status/2130185501546045739)
+
+---
+
+## 2026-12-08 14:20:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The future will have universal epic income
+
+[查看原文](https://x.com/elonmusk/status/2130185696350761430)
 
 ---
 
