@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6006 条推文
+> 📊 推文存档 - 共 6009 条推文
 
 ---
 
@@ -115,7 +115,41 @@ RT @thatsKAIZEN: A few days in Tokyo or Dubai will convince you that the crime, 
 
 RT @EvaFox: In 2015, Elon came to the White House to meet with President Obama, and he used that one-on-one meeting to ask for a safety reg…
 
-[查看原文](https://x.com/elonmusk/status/2130366045424910742)
+---
+
+## 2026-12-09 02:21:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: 🚨SpaceXSI's data center is paying for a $2 million home repair program in Memphis, up to $25,000 per home. Over 800 residents…
+
+[查看原文](https://x.com/elonmusk/status/2130367125546295480)
+
+---
+
+## 2026-12-09 02:27:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sundarpichai: Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing with…
+
+[查看原文](https://x.com/elonmusk/status/2130368718480052406)
+
+---
+
+## 2026-12-09 02:28:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @satyanadella: Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography &amp; cyb…
+
+[查看原文](https://x.com/elonmusk/status/2130368854308348218)
 
 ---
 
