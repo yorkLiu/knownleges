@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 934 条推文
+> 📊 推文存档 - 共 935 条推文
 
 ---
 
@@ -69,8 +69,6 @@ tags: ["2026"]
 這小子就是畜生本畜
 不算人類必須死刑
 
-[查看原文](https://x.com/dianzhuXS/status/2130238878686814250)
-
 ---
 
 ## 2026-12-08 17:55:31
@@ -84,10 +82,6 @@ tags: ["2026"]
 兩個字～活該
 三個字好～活逼該 https://t.co/9Gd8xxMsAW
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ3GsX1g71mDXq1tWCh2Js0aaLuWqTAAJGFWsb3GnAVBiYhX8Io2w0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2130239843364135128)
-
 ---
 
 ## 2026-12-08 17:59:40
@@ -98,7 +92,17 @@ tags: ["2026"]
 
 台灣的朋友來推薦下，哪裡的「紅蟳米糕」好吃，在線等🥰
 
-[查看原文](https://x.com/dianzhuXS/status/2130240890149224469)
+---
+
+## 2026-12-08 18:17:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+這個下次必須吃，必須吃，必須吃😍😍😍
+
+[查看原文](https://x.com/dianzhuXS/status/2130245383645475054)
 
 ---
 
