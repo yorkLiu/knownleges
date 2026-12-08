@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 5954 条推文
+> 📊 推文存档 - 共 5958 条推文
 
 ---
 
@@ -345,7 +345,53 @@ I'm considering posting here more often especially with how much crazy stuff th�
 
 RT @jgebbia: 😂
 
-[查看原文](https://x.com/elonmusk/status/2130060511383568688)
+---
+
+## 2026-12-08 08:41:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TurkeyBeaver: It’s been a long road to get Starship to Florida, but it’s finally game time!!!
+
+[查看原文](https://x.com/elonmusk/status/2130100484862038276)
+
+---
+
+## 2026-12-08 08:42:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship launches from Cape Canaveral for the first time next month
+
+[查看原文](https://x.com/elonmusk/status/2130100684318290370)
+
+---
+
+## 2026-12-08 08:43:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+They’re hiding shady activities
+
+[查看原文](https://x.com/elonmusk/status/2130100895849574465)
+
+---
+
+## 2026-12-08 08:43:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Exactly
+
+[查看原文](https://x.com/elonmusk/status/2130100945577230821)
 
 ---
 
