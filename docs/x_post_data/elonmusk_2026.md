@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6000 条推文
+> 📊 推文存档 - 共 6004 条推文
 
 ---
 
@@ -19,8 +19,6 @@ tags: ["2026"]
 
 I met with Obama in 2015 to request that there be a safety regulatory agency for AI, just like there is for all matters that affect public safety
 
-[查看原文](https://x.com/elonmusk/status/2130332001689292905)
-
 ---
 
 ## 2026-12-09 00:06:26
@@ -30,8 +28,6 @@ I met with Obama in 2015 to request that there be a safety regulatory agency for
 **内容**:
 
 The Tesla Christmas Special software release is a lot of fun
-
-[查看原文](https://x.com/elonmusk/status/2130333190682227171)
 
 ---
 
@@ -45,8 +41,6 @@ RT @free_ai_guides: BREAKING NEWS 🚨: Grok Bot can now trace your family tree 
 
 One user had it dig through…
 
-[查看原文](https://x.com/elonmusk/status/2130335022427107393)
-
 ---
 
 ## 2026-12-09 00:15:43
@@ -57,7 +51,57 @@ One user had it dig through…
 
 Grok Imagine gains traction
 
-[查看原文](https://x.com/elonmusk/status/2130335523961233497)
+---
+
+## 2026-12-09 00:15:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheJadeWarwick: USAID: “We’re basically just international Meals on Wheels.”🤗
+
+Also USAID: “We need the same level of secrecy as CIA of…
+
+[查看原文](https://x.com/elonmusk/status/2130335589429883275)
+
+---
+
+## 2026-12-09 00:16:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @VigilantFox: Elon Musk says communism is pushed by bitter trust fund kids, and that even Karl Marx’s own dad thought he was “full of sh…
+
+[查看原文](https://x.com/elonmusk/status/2130335814643061071)
+
+---
+
+## 2026-12-09 00:20:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @bot: Grok Bot can now edit Pages from your comments. Comment on any part of a report, memo, or dashboard, and Bot makes the change.
+
+Pa…
+
+[查看原文](https://x.com/elonmusk/status/2130336644851171739)
+
+---
+
+## 2026-12-09 00:20:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MikeBenzCyber: The excuse in today's censorship order blocking the USAID Files that "lives are at risk if anyone sees our files" is the…
+
+[查看原文](https://x.com/elonmusk/status/2130336733308858857)
 
 ---
 
