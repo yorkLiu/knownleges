@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6023 条推文
+> 📊 推文存档 - 共 6028 条推文
 
 ---
 
@@ -294,8 +294,6 @@ True
 
 RT @SpaceX: Thank you @LAGovJeffLandry, we’re honored to see our investment paying immediate dividends for some of the most deserving Louis…
 
-[查看原文](https://x.com/elonmusk/status/2130576865870180693)
-
 ---
 
 ## 2026-12-09 16:15:24
@@ -306,7 +304,69 @@ RT @SpaceX: Thank you @LAGovJeffLandry, we’re honored to see our investment pa
 
 RT @GadSaad: Those three white girls were exhibiting white supremacy.  Their Murderers of Color are the real victims here.  #BLM
 
-[查看原文](https://x.com/elonmusk/status/2130577036574089360)
+---
+
+## 2026-12-09 16:16:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SBA_Kelly: With our new regulations, the Trump SBA has officially ended discriminatory DEI practices in the 8(a) Business Development P…
+
+[查看原文](https://x.com/elonmusk/status/2130577265864102297)
+
+---
+
+## 2026-12-09 16:24:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cremieuxrecueil: The propensity to do crime is concentrated in a small part of the population.
+
+The 1% of male adoptees with biological…
+
+[查看原文](https://x.com/elonmusk/status/2130579332750029039)
+
+---
+
+## 2026-12-09 16:25:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Merry Christmas 🎁🎄
+
+[查看原文](https://x.com/elonmusk/status/2130579650699268208)
+
+---
+
+## 2026-12-09 16:27:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @milezxbt: A 21 year old film student was shot in the chest walking home because he had no money on him. At the verdict, his killer turn…
+
+[查看原文](https://x.com/elonmusk/status/2130580043839729818)
+
+---
+
+## 2026-12-09 16:28:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheRabbitHole: Stomping someone’s head is worse then being racist https://t.co/qhBTrwO2SH
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ4GsZFWseXpyKBpi-RWvOcHPiv8DtAAIbGmsbBkzJVFYpbB5-tVSAAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2130580342142902642)
 
 ---
 

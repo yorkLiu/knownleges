@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 722 条推文
+> 📊 推文存档 - 共 723 条推文
 
 ---
 
@@ -41,9 +41,21 @@ A large language model, all it can do is reproduce the same things a humans can.
 
 We shouldn't talk about it in terms of intelligence, it doesn't https://t.co/TmDLlUVXV4
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ32sYtxnUL7fB5B5T9p_P9CzViR-RAAKnGGsbBkzBVAPDx2ldecGrAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2130477249057136714)
+## 2026-12-09 16:38:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Just an observation, I find AI supply chains hilarious that a core part of $SPCX / Elon’s plans around US Solar and orbital DCs
+
+Revolve around some random $350m company out in Germany https://t.co/EzSqvt0moS
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ4WsZFW5dYNy4N1bKll2S-Ft9JxZbAAIcGmsbBkzJVObRIawX4ThtAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2130582881840029932)
 
 ---
 
