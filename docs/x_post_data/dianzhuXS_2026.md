@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 938 条推文
+> 📊 推文存档 - 共 939 条推文
 
 ---
 
@@ -68,9 +68,28 @@ tags: ["2026"]
 
 中國人的「慕強向上社交」導致什麼人間悲劇，都能給玩成了抖音刷禮物，也真是奇葩 https://t.co/p6z8PzRYaA
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ1msXWosYs5SkWIvu9D2xkLpET3B_AAIoFGsb3GnAVHf8WicyT9LOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2130637934974075306)
+## 2026-12-09 20:44:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+說點關於投資的吧
+
+日圓如果加息
+
+全球股市還得跌
+
+這都不明白的就啥也別投了
+
+別浪費錢
+
+拿去不謝
+🤗🤗🤗
+
+[查看原文](https://x.com/dianzhuXS/status/2130644794259206152)
 
 ---
 

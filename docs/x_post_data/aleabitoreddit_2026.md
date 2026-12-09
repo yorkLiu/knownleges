@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 724 条推文
+> 📊 推文存档 - 共 726 条推文
 
 ---
 
@@ -67,7 +67,55 @@ Given a lot of overlapping demand cycles over next few years.
 
 A newer example I’m seeing is an emerging architectural path to push 400mW - 800mW+ with lower laser ranges.
 
-[查看原文](https://x.com/aleabitoreddit/status/2130597445302366566)
+---
+
+## 2026-12-09 20:25:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Woahhh few days after I made the post about how to bottleneck Elon Musk’s $SPCX.
+
+And that $ATEX would likely to be acquired.
+
+Bloomberg reported SpaceX was looking to acquire ATEX.
+
+I feel like a legend https://t.co/W6u1EMXJNF
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ5msZT5QnsXMxcHbJXqBYU_NY1rTYAAKtGmsbBkzJVNLBgDWNdGaFAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ52sZT5awt4uyZj-zzritcWXcL95zAAKuGmsbBkzJVGFbEZA0IHXmAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ6GsZT5nv6BnCDdJ4PocEoPdUj-RFAAKvGmsbBkzJVDJUS6NlB5YVAQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2130640040632218011)
+
+---
+
+## 2026-12-09 20:53:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This is going to the Serenity HALL OF FAME alongside $AXTI
+
+With reports $SPCX looking to acquire ATEX FOR the EXACT same 900 MHz spectrum
+
+3 days later… Ahhhhhhh!!!! 
+
+I was going to save space bottleneck ideas for 2027 but decided to share 1-2 early.
+
+And it’s already turning https://t.co/AMTPIO38Jm
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ42sZT4tx_nRx4zt0Xjf2uSXjCpX0AAKqGmsbBkzJVG2dL7iuusdUAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ5GsZT45V4Zvws_8Vwsxd1g1em967AAKrGmsbBkzJVGstRYlieUmhAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ5WsZT5IWAAE6bcSvY96xsFeUrNAxdgACrBprGwZMyVQSl82U5dCb0gEAAwIAA3kAAz0E.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2130647132386537603)
 
 ---
 
