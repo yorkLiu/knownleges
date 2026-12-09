@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6036 条推文
+> 📊 推文存档 - 共 6037 条推文
 
 ---
 
@@ -51,7 +51,17 @@ If racism is back, we have the media to blame https://t.co/7F9OHGW99g
 
 RT @christopherrufo: EXCLUSIVE: A woman in California billed Medicaid $12 million for autism services. She bought four houses, ten jet skis…
 
-[查看原文](https://x.com/elonmusk/status/2130787475132162346)
+---
+
+## 2026-12-10 06:17:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @spencerpratt: Wow. Watch this doc on Elon’s Neuralink work and compare it to Commie Madani’s tax the rich struggle session…
+
+[查看原文](https://x.com/elonmusk/status/2130788938759757941)
 
 ---
 
