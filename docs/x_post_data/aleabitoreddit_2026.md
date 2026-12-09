@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 723 条推文
+> 📊 推文存档 - 共 724 条推文
 
 ---
 
@@ -53,9 +53,21 @@ Just an observation, I find AI supply chains hilarious that a core part of $SPCX
 
 Revolve around some random $350m company out in Germany https://t.co/EzSqvt0moS
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ4WsZFW5dYNy4N1bKll2S-Ft9JxZbAAIcGmsbBkzJVObRIawX4ThtAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2130582881840029932)
+## 2026-12-09 17:36:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This is just speculation, but I’m guessing hyperscalers are going to secure a lot more lower range lasers.
+
+Given a lot of overlapping demand cycles over next few years.
+
+A newer example I’m seeing is an emerging architectural path to push 400mW - 800mW+ with lower laser ranges.
+
+[查看原文](https://x.com/aleabitoreddit/status/2130597445302366566)
 
 ---
 
