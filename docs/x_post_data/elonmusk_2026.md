@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6028 条推文
+> 📊 推文存档 - 共 6032 条推文
 
 ---
 
@@ -314,8 +314,6 @@ RT @GadSaad: Those three white girls were exhibiting white supremacy.  Their Mur
 
 RT @SBA_Kelly: With our new regulations, the Trump SBA has officially ended discriminatory DEI practices in the 8(a) Business Development P…
 
-[查看原文](https://x.com/elonmusk/status/2130577265864102297)
-
 ---
 
 ## 2026-12-09 16:24:31
@@ -328,8 +326,6 @@ RT @cremieuxrecueil: The propensity to do crime is concentrated in a small part 
 
 The 1% of male adoptees with biological…
 
-[查看原文](https://x.com/elonmusk/status/2130579332750029039)
-
 ---
 
 ## 2026-12-09 16:25:47
@@ -339,8 +335,6 @@ The 1% of male adoptees with biological…
 **内容**:
 
 Merry Christmas 🎁🎄
-
-[查看原文](https://x.com/elonmusk/status/2130579650699268208)
 
 ---
 
@@ -352,8 +346,6 @@ Merry Christmas 🎁🎄
 
 RT @milezxbt: A 21 year old film student was shot in the chest walking home because he had no money on him. At the verdict, his killer turn…
 
-[查看原文](https://x.com/elonmusk/status/2130580043839729818)
-
 ---
 
 ## 2026-12-09 16:28:32
@@ -364,9 +356,59 @@ RT @milezxbt: A 21 year old film student was shot in the chest walking home beca
 
 RT @TheRabbitHole: Stomping someone’s head is worse then being racist https://t.co/qhBTrwO2SH
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ4GsZFWseXpyKBpi-RWvOcHPiv8DtAAIbGmsbBkzJVFYpbB5-tVSAAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2130580342142902642)
+## 2026-12-09 17:05:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2130589617208574300)
+
+---
+
+## 2026-12-09 17:05:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @firesidealpha: Sequoia's Shaun Maguire says Grok Bot stands out for everyday use: its UI is "the best in the business right now."
+
+MAGU…
+
+[查看原文](https://x.com/elonmusk/status/2130589753418596545)
+
+---
+
+## 2026-12-09 17:06:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes
+
+[查看原文](https://x.com/elonmusk/status/2130589922134544720)
+
+---
+
+## 2026-12-09 17:09:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @C_3C_3: The entire “White Supremacy” narrative was created and pushed by the Legacy Media.
+
+It started in 2010 and has continued.
+
+It’s…
+
+[查看原文](https://x.com/elonmusk/status/2130590662123049451)
 
 ---
 
