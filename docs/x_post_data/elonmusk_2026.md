@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6021 条推文
+> 📊 推文存档 - 共 6023 条推文
 
 ---
 
@@ -262,8 +262,6 @@ This week a guy wa…
 
 Beautiful
 
-[查看原文](https://x.com/elonmusk/status/2130516082637299916)
-
 ---
 
 ## 2026-12-09 12:14:21
@@ -276,8 +274,6 @@ RT @the_jefferymead: This is what many democrats won't show you about things Elo
 
 They will just demonize him and try to justify se…
 
-[查看原文](https://x.com/elonmusk/status/2130516374955151709)
-
 ---
 
 ## 2026-12-09 12:18:48
@@ -288,7 +284,29 @@ They will just demonize him and try to justify se…
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2130517494641360924)
+---
+
+## 2026-12-09 16:14:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Thank you @LAGovJeffLandry, we’re honored to see our investment paying immediate dividends for some of the most deserving Louis…
+
+[查看原文](https://x.com/elonmusk/status/2130576865870180693)
+
+---
+
+## 2026-12-09 16:15:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GadSaad: Those three white girls were exhibiting white supremacy.  Their Murderers of Color are the real victims here.  #BLM
+
+[查看原文](https://x.com/elonmusk/status/2130577036574089360)
 
 ---
 
