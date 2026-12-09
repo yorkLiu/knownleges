@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6035 条推文
+> 📊 推文存档 - 共 6036 条推文
 
 ---
 
@@ -29,8 +29,6 @@ Neuralink documentary by Ashlee Vance
 
 Well said
 
-[查看原文](https://x.com/elonmusk/status/2130741417173721393)
-
 ---
 
 ## 2026-12-10 03:17:00
@@ -43,9 +41,17 @@ RT @TheRabbitHole: "groups lower in the racial hierarchy"
 
 If racism is back, we have the media to blame https://t.co/7F9OHGW99g
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ72sZrgABUpHtjtmIj6UZQ2pPxbpoCQACNhtrGwZMyVSOI_h1D5oyUgEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2130743535804854288)
+## 2026-12-10 06:11:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @christopherrufo: EXCLUSIVE: A woman in California billed Medicaid $12 million for autism services. She bought four houses, ten jet skis…
+
+[查看原文](https://x.com/elonmusk/status/2130787475132162346)
 
 ---
 
