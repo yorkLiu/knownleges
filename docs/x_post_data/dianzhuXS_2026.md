@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 942 条推文
+> 📊 推文存档 - 共 945 条推文
 
 ---
 
@@ -110,8 +110,6 @@ iPhone 18玻璃屏幕底圖
 
 庚子月大清算💪💪💪
 
-[查看原文](https://x.com/dianzhuXS/status/2130672657586897213)
-
 ---
 
 ## 2026-12-09 22:50:23
@@ -122,7 +120,46 @@ iPhone 18玻璃屏幕底圖
 
 大清算繼續
 
-[查看原文](https://x.com/dianzhuXS/status/2130676439662157839)
+---
+
+## 2026-12-09 23:07:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dianzhuXS: @Julian02850161 任何事中國人扎堆以後，就必然會引來中共統戰，當然同時也會出現一堆流量逼，二者不矛盾且臭味相投，因為牠們的「血罐」都是中國人
+
+[查看原文](https://x.com/dianzhuXS/status/2130680708784152659)
+
+---
+
+## 2026-12-09 23:19:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+這個事華語圈大部分人
+可能都不知道
+我只想說世界很大
+不只是你看到的那些事
+
+[查看原文](https://x.com/dianzhuXS/status/2130683651985961349)
+
+---
+
+## 2026-12-09 23:27:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+有近14億人沒當過國家主席，潛力巨大🤣🤣🤣 https://t.co/K1YzGnI9K7
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ7WsZc-Tk1TAz7Op_nXiI22J2ufTQAALtGmsbBkzJVNpE1PKoOXcUAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2130685742196367718)
 
 ---
 

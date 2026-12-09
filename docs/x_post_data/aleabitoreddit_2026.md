@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 726 条推文
+> 📊 推文存档 - 共 727 条推文
 
 ---
 
@@ -83,14 +83,6 @@ Bloomberg reported SpaceX was looking to acquire ATEX.
 
 I feel like a legend https://t.co/W6u1EMXJNF
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ5msZT5QnsXMxcHbJXqBYU_NY1rTYAAKtGmsbBkzJVNLBgDWNdGaFAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ52sZT5awt4uyZj-zzritcWXcL95zAAKuGmsbBkzJVGFbEZA0IHXmAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ6GsZT5nv6BnCDdJ4PocEoPdUj-RFAAKvGmsbBkzJVDJUS6NlB5YVAQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/aleabitoreddit/status/2130640040632218011)
-
 ---
 
 ## 2026-12-09 20:53:56
@@ -109,13 +101,19 @@ I was going to save space bottleneck ideas for 2027 but decided to share 1-2 ear
 
 And it’s already turning https://t.co/AMTPIO38Jm
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ42sZT4tx_nRx4zt0Xjf2uSXjCpX0AAKqGmsbBkzJVG2dL7iuusdUAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ5GsZT45V4Zvws_8Vwsxd1g1em967AAKrGmsbBkzJVGstRYlieUmhAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-09 23:03:45
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ5WsZT5IWAAE6bcSvY96xsFeUrNAxdgACrBprGwZMyVQSl82U5dCb0gEAAwIAA3kAAz0E.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
 
-[查看原文](https://x.com/aleabitoreddit/status/2130647132386537603)
+**内容**:
+
+AI space bottlenecks like Singulus ($SNG) went brrr today https://t.co/atH3WRfayB
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ7GsZc-CqbcFvwMcnii7YjBzvIX48AALsGmsbBkzJVDhji7wW7KHpAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2130679803691065401)
 
 ---
 
