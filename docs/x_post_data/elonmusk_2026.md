@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6018 条推文
+> 📊 推文存档 - 共 6021 条推文
 
 ---
 
@@ -240,8 +240,6 @@ RT @cb_doge: Here's the full interview of SpaceX CFO Bret Johnsen at the Wells F
 0:00 Intro
 1:32 Life as a public comp…
 
-[查看原文](https://x.com/elonmusk/status/2130484137098448946)
-
 ---
 
 ## 2026-12-09 10:09:27
@@ -254,7 +252,43 @@ RT @luckeyfaraday: A year ago, asking an AI to fix a bug meant spending two hour
 
 This week a guy wa…
 
-[查看原文](https://x.com/elonmusk/status/2130484944023752749)
+---
+
+## 2026-12-09 12:13:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Beautiful
+
+[查看原文](https://x.com/elonmusk/status/2130516082637299916)
+
+---
+
+## 2026-12-09 12:14:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @the_jefferymead: This is what many democrats won't show you about things Elon says. 
+
+They will just demonize him and try to justify se…
+
+[查看原文](https://x.com/elonmusk/status/2130516374955151709)
+
+---
+
+## 2026-12-09 12:18:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2130517494641360924)
 
 ---
 
