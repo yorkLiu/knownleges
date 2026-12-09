@@ -7,7 +7,27 @@ tags: ["2026"]
 
 # @JonathanDi3614
 
-> 📊 推文存档 - 共 93 条推文
+> 📊 推文存档 - 共 94 条推文
+
+---
+
+## 2026-12-10 00:55:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+缩量，缩容。今天的盘面，连空气里都透着一股观望的味道。
+今日布局：蓝思
+资金都在等，等悬在头顶的那几只靴子，重重砸在地上。
+
+往内看，重磅会议大概率明天盘后落地；往外看，美联储的议息大戏，外加“达子”的10-Q财报。最绝的是，明天偏偏又是周四。
+
+这BUFF，确实叠满了。 https://t.co/tRfBorROJ4
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ7msZianPGniGKBbefgO_uDdq2-uUAAIeG2sbBkzJVA4eSh4datDTAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/JonathanDi3614/status/2130707852667052297)
 
 ---
 
