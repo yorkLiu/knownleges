@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6016 条推文
+> 📊 推文存档 - 共 6018 条推文
 
 ---
 
@@ -227,7 +227,34 @@ RT @cb_doge: Shaun Maguire says Tesla FSD is now superhuman, and he hasn’t int
 
 “Tesla FSD is now superhuman and this is…
 
-[查看原文](https://x.com/elonmusk/status/2130475067373174893)
+---
+
+## 2026-12-09 10:06:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Here's the full interview of SpaceX CFO Bret Johnsen at the Wells Fargo TMT Summit 2026
+
+0:00 Intro
+1:32 Life as a public comp…
+
+[查看原文](https://x.com/elonmusk/status/2130484137098448946)
+
+---
+
+## 2026-12-09 10:09:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @luckeyfaraday: A year ago, asking an AI to fix a bug meant spending two hours fixing the three new bugs it created.
+
+This week a guy wa…
+
+[查看原文](https://x.com/elonmusk/status/2130484944023752749)
 
 ---
 
