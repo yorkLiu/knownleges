@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6014 条推文
+> 📊 推文存档 - 共 6015 条推文
 
 ---
 
@@ -205,7 +205,17 @@ What I mean by super intelligence and robotics enabling universal epic income is
 
 That’s our goal with Grok and Optimus: making a future that you love.
 
-[查看原文](https://x.com/elonmusk/status/2130391088187982112)
+---
+
+## 2026-12-09 07:52:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Neuralink
+
+[查看原文](https://x.com/elonmusk/status/2130450595979080047)
 
 ---
 
