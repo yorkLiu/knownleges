@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6015 条推文
+> 📊 推文存档 - 共 6016 条推文
 
 ---
 
@@ -215,7 +215,19 @@ That’s our goal with Grok and Optimus: making a future that you love.
 
 Neuralink
 
-[查看原文](https://x.com/elonmusk/status/2130450595979080047)
+---
+
+## 2026-12-09 09:30:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Shaun Maguire says Tesla FSD is now superhuman, and he hasn’t intervened in months.
+
+“Tesla FSD is now superhuman and this is…
+
+[查看原文](https://x.com/elonmusk/status/2130475067373174893)
 
 ---
 
