@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 728 条推文
+> 📊 推文存档 - 共 729 条推文
 
 ---
 
@@ -23,11 +23,25 @@ $AAOI at TMT conference:
 
 There's a giant disconnect there… the last 10 days, I've sat down with customers who are saying, "Build, build. We need https://t.co/3nRS8JObIg
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ8GsaBm9c2YRnHbvMBLe4mB7q-8k5AAIBFWsbpCrQVFMSIzVP1CQ9AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ8WsaBnLB-l-kHLF8t94Ub-XLzEOJAAICFWsbpCrQVIRtUZRKwQ-pAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-10 11:35:41
 
-[查看原文](https://x.com/aleabitoreddit/status/2130841997556720071)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+$KEYS から $MU まで、いろんなブースのノベルティ集めが楽しいw
+
+SEMICON Japanで日本の友達にも会えて嬉しい！ https://t.co/yushXsQ4Mb
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ9GsaI4Ipibm_w2vvZ0g5nirG5a6dAAIrFmsbpCrQVIQMC6b6TsWPAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ9WsaI4a2p5rlAtb9mqIR6t5DfiMyAAIsFmsbpCrQVMtcGhBOImGhAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ9msaI4guuoTYWPYJS6VWGsbnEF3xAAItFmsbpCrQVEONeMUhwbEgAQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2130869030210986467)
 
 ---
 

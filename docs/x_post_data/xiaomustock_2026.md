@@ -7,7 +7,26 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 547 条推文
+> 📊 推文存档 - 共 548 条推文
+
+---
+
+## 2026-12-10 11:42:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+老美是一门心思就想弄死你。
+只要你是黄皮肤甭管你说的英语还是汉语，
+在他们眼里都是Chinese，
+老美想方设法限制大陆的半导体制造。 https://t.co/hCqu7bNKT5
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ8msaI3n-NT6bi9hZj1M_-3RaRF4sAAIpFmsbpCrQVNhiwpTk_oIWAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ82saI3zSPkaU2cmbcsQf6RfUpUG3AAIqFmsbpCrQVPSegLL-PpOAAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2130870813096280372)
 
 ---
 
