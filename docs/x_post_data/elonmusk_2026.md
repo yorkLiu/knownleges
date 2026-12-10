@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6047 条推文
+> 📊 推文存档 - 共 6049 条推文
 
 ---
 
@@ -155,8 +155,6 @@ RT @muskonomy: NEWS: Tesla investor Steve Jurvetson says Waymo will realize its 
 
 He said Waymo is "perhaps a…
 
-[查看原文](https://x.com/elonmusk/status/2130940667664970141)
-
 ---
 
 ## 2026-12-10 16:23:28
@@ -169,7 +167,33 @@ RT @robotaxi: 🌴🌴 Miami 🌴🌴
 
 Cybercab rides start 11am EST tomorrow
 
-[查看原文](https://x.com/elonmusk/status/2130941454923215083)
+---
+
+## 2026-12-10 16:44:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Eric_Schmitt: This is a big win for the American legal profession and the country. 
+
+The ABA abused its accreditation power to turn law…
+
+[查看原文](https://x.com/elonmusk/status/2130946791520764323)
+
+---
+
+## 2026-12-10 16:46:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @RonDeSantis: Cybercab in Miami yielded without incident as I was getting into the SUV. https://t.co/9zLedsjVKQ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ-WsabCPonnIWGwqbfA-mnhugJkFhAALDFmsbpCrQVLZEAAHRxzNSlAEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2130947125668429970)
 
 ---
 
