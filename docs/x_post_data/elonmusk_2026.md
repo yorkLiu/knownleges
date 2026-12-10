@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6068 条推文
+> 📊 推文存档 - 共 6069 条推文
 
 ---
 
@@ -107,7 +107,17 @@ RT @NaomiSeibt: 🚨🇩🇪 This is HUGE!!! The new AfD government in Saxony-An
 
 N…
 
-[查看原文](https://x.com/elonmusk/status/2131103846978236692)
+---
+
+## 2026-12-11 06:59:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Jason: concerning
+
+[查看原文](https://x.com/elonmusk/status/2131162028685623554)
 
 ---
 
