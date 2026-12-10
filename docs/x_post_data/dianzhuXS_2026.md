@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 951 条推文
+> 📊 推文存档 - 共 953 条推文
 
 ---
 
@@ -100,7 +100,41 @@ tags: ["2026"]
 
 網絡上，說不清楚的，也沒人在乎你心裡怎麼想的。潔身自好遠離魔鬼，趨吉避凶。
 
-[查看原文](https://x.com/dianzhuXS/status/2130952209429041215)
+---
+
+## 2026-12-10 17:13:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+這幫玩意兒支持的我們就反對
+基本就沒錯的
+菊花黨是中共統戰海外風向標
+同意的舉手✋ https://t.co/KSz18tRpdK
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ-2sac2pIweT5O5zZoeQt0NMMwYGfAALUFmsbpCrQVJg8dhuVc41XAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2130953963902320832)
+
+---
+
+## 2026-12-10 17:38:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+跟大家分享一個
+大盧判定12月12日全美遊行的風向標
+
+凡是轉發過且表示支持「屋頂上韓國人」沐恩大爺這一帖的網紅大V
+
+我都高看一眼，至少目前都是乾淨的靈魂
+
+看完我這一帖再轉的不算！
+
+[查看原文](https://x.com/dianzhuXS/status/2130960400200183951)
 
 ---
 

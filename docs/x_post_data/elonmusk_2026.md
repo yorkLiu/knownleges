@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6049 条推文
+> 📊 推文存档 - 共 6059 条推文
 
 ---
 
@@ -179,8 +179,6 @@ RT @Eric_Schmitt: This is a big win for the American legal profession and the co
 
 The ABA abused its accreditation power to turn law…
 
-[查看原文](https://x.com/elonmusk/status/2130946791520764323)
-
 ---
 
 ## 2026-12-10 16:46:00
@@ -191,9 +189,131 @@ The ABA abused its accreditation power to turn law…
 
 RT @RonDeSantis: Cybercab in Miami yielded without incident as I was getting into the SUV. https://t.co/9zLedsjVKQ
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ-WsabCPonnIWGwqbfA-mnhugJkFhAALDFmsbpCrQVLZEAAHRxzNSlAEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2130947125668429970)
+## 2026-12-10 17:11:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: German Transport Minister said today that he thinks there is a good chance that Europe will approve @Tesla's FSD in the…
+
+[查看原文](https://x.com/elonmusk/status/2130953544908042298)
+
+---
+
+## 2026-12-10 17:20:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BLKMDL3: FSD v15 is incredibly capable, and you feel that when you drive it. 
+
+You can tell how smart it is, of course a bit cautious r…
+
+[查看原文](https://x.com/elonmusk/status/2130955898852155498)
+
+---
+
+## 2026-12-10 17:24:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WolfsheadPress: Today is my last day at Blizzard Entertainment.
+
+For eleven years, I told myself staying on the inside was the best way…
+
+[查看原文](https://x.com/elonmusk/status/2130956800359108728)
+
+---
+
+## 2026-12-10 17:26:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @appodlachia: “You didn't just kill. You racked up a historic score.”  Jesus fucking Christ https://t.co/5M7FfAiDch
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ-msac2YE-kRk32V-TRp0yY7hvOU7AALTFmsbpCrQVAK_OFBB1rHgAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2130957216333386047)
+
+---
+
+## 2026-12-10 17:32:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+🤔
+
+[查看原文](https://x.com/elonmusk/status/2130958776899698881)
+
+---
+
+## 2026-12-10 17:34:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2130959325086785944)
+
+---
+
+## 2026-12-10 17:34:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JessePeltan: It’s SO good.
+
+[查看原文](https://x.com/elonmusk/status/2130959430636449844)
+
+---
+
+## 2026-12-10 17:35:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla FSD allows you to arrive at your destination with no driver fatigue. It’s a big deal.
+
+[查看原文](https://x.com/elonmusk/status/2130959696656031982)
+
+---
+
+## 2026-12-10 17:36:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ScottPresler: I don’t say this lightly, but former DHS Secretary Alejandro Mayorkas is one of the most evil men in American history.…
+
+[查看原文](https://x.com/elonmusk/status/2130959905528189416)
+
+---
+
+## 2026-12-10 17:38:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+We put a lot of effort into ensuring Robotaxi does not run over your pets
+
+[查看原文](https://x.com/elonmusk/status/2130960295254450378)
 
 ---
 
