@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6067 条推文
+> 📊 推文存档 - 共 6068 条推文
 
 ---
 
@@ -75,8 +75,6 @@ RT @ADFIntl: This is deeply concerning.
 
 Ideological journalists at Reuters conducted a year-long “investigation” into ADF, with about 60 i…
 
-[查看原文](https://x.com/elonmusk/status/2131096354789437468)
-
 ---
 
 ## 2026-12-11 02:40:23
@@ -86,8 +84,6 @@ Ideological journalists at Reuters conducted a year-long “investigation” int
 **内容**:
 
 RT @wholemars: If you had invested $10,000 in Apple at their IPO 46 years ago, your investment would now be worth $35.6 million — a 20% ann…
-
-[查看原文](https://x.com/elonmusk/status/2131096705743589825)
 
 ---
 
@@ -99,7 +95,19 @@ RT @wholemars: If you had invested $10,000 in Apple at their IPO 46 years ago, y
 
 RT @ashleevance: Quit my job at Bloomberg two years ago to start @corememory. We got a small group of people together to try and build some…
 
-[查看原文](https://x.com/elonmusk/status/2131099742168072679)
+---
+
+## 2026-12-11 03:08:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NaomiSeibt: 🚨🇩🇪 This is HUGE!!! The new AfD government in Saxony-Anhalt just initiated the cancelation of all STATE MEDIA CONTRACTS!
+
+N…
+
+[查看原文](https://x.com/elonmusk/status/2131103846978236692)
 
 ---
 
