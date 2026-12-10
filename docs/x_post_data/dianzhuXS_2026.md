@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 954 条推文
+> 📊 推文存档 - 共 955 条推文
 
 ---
 
@@ -141,9 +141,27 @@ tags: ["2026"]
 我老婆又做了一回油酥芝麻燒餅
 這次錄了製作過程視頻，還是剪輯後分享在她的油管頻道，我先吃啦，香香的🥰🥰🥰 https://t.co/cL4LT2rvB5
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ_Gsaequ0UNGdh2bPzZBmbHUMaPd0AALoFmsbpCrQVJGfJaf7_e6-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2130965210395824561)
+## 2026-12-10 18:45:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+所有妄圖代表華裔的都是壞逼
+我就是我
+我幹啥我自己決定
+不用任何人代表
+也討厭被任何人代表
+
+看完上面幾句話
+有幾個簡中大V敢正視？
+正視了，廣告費根基就撼動了
+收割誰去？
+哈哈哈🤣😆🤫
+
+[查看原文](https://x.com/dianzhuXS/status/2130977099582488619)
 
 ---
 
