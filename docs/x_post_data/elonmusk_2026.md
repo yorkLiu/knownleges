@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6045 条推文
+> 📊 推文存档 - 共 6047 条推文
 
 ---
 
@@ -71,8 +71,6 @@ RT @spencerpratt: Wow. Watch this doc on Elon’s Neuralink work and compare it 
 
 RT @SawyerMerritt: BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion,…
 
-[查看原文](https://x.com/elonmusk/status/2130932695723311325)
-
 ---
 
 ## 2026-12-10 15:53:42
@@ -82,8 +80,6 @@ RT @SawyerMerritt: BREAKING: The Cochise County Planning and Zoning Commission h
 **内容**:
 
 RT @AnthropicAI: In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model…
-
-[查看原文](https://x.com/elonmusk/status/2130933963904684470)
 
 ---
 
@@ -95,8 +91,6 @@ RT @AnthropicAI: In our new Alignment Science blog post, we present several line
 
 RT @SpaceXMidSouth: A recent study cited by The New York Times was co-authored by a researcher in Massachusetts who is retained by trial la…
 
-[查看原文](https://x.com/elonmusk/status/2130934873502425586)
-
 ---
 
 ## 2026-12-10 15:59:53
@@ -107,10 +101,6 @@ RT @SpaceXMidSouth: A recent study cited by The New York Times was co-authored b
 
 RT @Tesla_Asia: 特斯拉辅助驾驶，现已可在中国大陆所有特斯拉门店体验！🎉 https://t.co/LPmaMasEsa
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ-GsaXZ5Sw6D7ICq0V8d5HAXte9fSAAKXFmsbpCrQVCyQcSqsNKHeAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2130935520440336405)
-
 ---
 
 ## 2026-12-10 16:00:29
@@ -120,10 +110,6 @@ RT @Tesla_Asia: 特斯拉辅助驾驶，现已可在中国大陆所有特斯拉�
 **内容**:
 
 RT @sabrinaandolph0: I’ve joined the Tesla community.. FSD is insane… 🤯 @elonmusk https://t.co/o2N7zZtOhc
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ92saXZvJ7hmA6u70-xaA-3aSAAHqfAAClhZrG6Qq0FT_yYNEUjFijwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2130935672118935923)
 
 ---
 
@@ -137,8 +123,6 @@ RT @a16z: Ben Horowitz on the entrepreneur as the differentiator between a great
 
 "If you look at Tesla... what y…
 
-[查看原文](https://x.com/elonmusk/status/2130935884610691424)
-
 ---
 
 ## 2026-12-10 16:03:37
@@ -148,8 +132,6 @@ RT @a16z: Ben Horowitz on the entrepreneur as the differentiator between a great
 **内容**:
 
 RT @cladnoir: Helen Andrews: "The thing that I find most frustrating about feminists. They have this idea that the patriarchy ruled and opp…
-
-[查看原文](https://x.com/elonmusk/status/2130936459444285547)
 
 ---
 
@@ -161,7 +143,33 @@ RT @cladnoir: Helen Andrews: "The thing that I find most frustrating about femin
 
 Compliment sandwich 😂
 
-[查看原文](https://x.com/elonmusk/status/2130936776105828399)
+---
+
+## 2026-12-10 16:20:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @muskonomy: NEWS: Tesla investor Steve Jurvetson says Waymo will realize its sensor stack is "an albatross"
+
+He said Waymo is "perhaps a…
+
+[查看原文](https://x.com/elonmusk/status/2130940667664970141)
+
+---
+
+## 2026-12-10 16:23:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @robotaxi: 🌴🌴 Miami 🌴🌴
+
+Cybercab rides start 11am EST tomorrow
+
+[查看原文](https://x.com/elonmusk/status/2130941454923215083)
 
 ---
 
