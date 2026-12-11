@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6070 条推文
+> 📊 推文存档 - 共 6072 条推文
 
 ---
 
@@ -127,9 +127,29 @@ RT @Jason: concerning
 
 RT @JimCameron: Thrilled to be part of the Skydance Family https://t.co/sZQvrfKt9l
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ_WsbNy_z14xTGw7-8-tfVU13y-j3AALGKGsbpCrYVKlcxaD7GRCGAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131164074843177396)
+## 2026-12-11 12:06:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @davidellison: Incredibly excited to welcome my good friend and visionary filmmaker James Cameron to the Skydance family.  Holidays came…
+
+[查看原文](https://x.com/elonmusk/status/2131239289816281279)
+
+---
+
+## 2026-12-11 12:07:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Bravo, Gwynne!
+
+[查看原文](https://x.com/elonmusk/status/2131239442853892562)
 
 ---
 
