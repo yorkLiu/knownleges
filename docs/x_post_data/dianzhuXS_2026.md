@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 959 条推文
+> 📊 推文存档 - 共 962 条推文
 
 ---
 
@@ -41,8 +41,6 @@ tags: ["2026"]
 
 RT @dianzhuXS: 這個分析比較靠譜，但對於孫割還是要保持「這貨一切為了流量」的判斷，出了點錢，但要回來一百倍一萬倍才行。牠代表一批大V流量逼的價值觀，也有很多模仿牠的山寨版中V，都是一個套路。…
 
-[查看原文](https://x.com/dianzhuXS/status/2131174697903837237)
-
 ---
 
 ## 2026-12-11 08:03:57
@@ -59,9 +57,67 @@ RT @dianzhuXS: 這個分析比較靠譜，但對於孫割還是要保持「這�
 
 嗯，真有⋯⋯這就是簡中圈，「扎堆慕強」最終逃不開被壞逼和中共綁架代表的命🧐🧐🧐 https://t.co/LegecRzB5U
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ_msbPnU6rLuEyMEd0ZactZVmuL1GAAIJL2sbpCrYVHFKBNAyRnD-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2131178137253994556)
+## 2026-12-11 08:39:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+也許是我定期清理頻道
+保持拉黑常態的原因吧
+
+在我的時間線上
+看到👀大家都很清醒
+我很欣慰
+
+我們不孤單
+我有你們
+你們有我
+正常人類必勝💪💪💪
+
+[查看原文](https://x.com/dianzhuXS/status/2131187156148457751)
+
+---
+
+## 2026-12-11 08:51:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+剛肉身出牆的，別急著來跟大盧抬槓，加強學習，多了解，對你自己沒壞處🧐
+
+[查看原文](https://x.com/dianzhuXS/status/2131190035076784597)
+
+---
+
+## 2026-12-11 09:01:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我們海外華人最大的無奈
+就是背後有一個強大的出生國
+
+很多壞逼忽悠傻逼
+祖國強大了海外華人腰桿就直了
+
+那麼問題來了
+按這個邏輯不是應該都回國嗎？
+那不腰桿就更直了嗎？
+在牆內都直不了
+在牆外怎麼就直了呢？
+
+真相是
+只有脫離你們的管轄
+中國人腰桿才能挺直！
+習近平治下的奴隸制
+精神病國越強大
+
+[查看原文](https://x.com/dianzhuXS/status/2131192626942750793)
 
 ---
 
