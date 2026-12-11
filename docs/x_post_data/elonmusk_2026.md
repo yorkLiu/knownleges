@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6117 条推文
+> 📊 推文存档 - 共 6119 条推文
 
 ---
 
@@ -39,10 +39,6 @@ RT @ModdedQuad: Howdy, y'all! Episode 1 of The Merge is out, and I'm so grateful
 
 RT @PlanetOfMemes: @elonmusk @cb_doge 😈 https://t.co/l7uaBnPuil
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRDGscL_krV0_Db4VRC1Y9N0Th9hx3AAJ2Emsbmh3oVGcZWjxUY0PTAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131437179297841634)
-
 ---
 
 ## 2026-12-12 01:13:35
@@ -52,8 +48,6 @@ RT @PlanetOfMemes: @elonmusk @cb_doge 😈 https://t.co/l7uaBnPuil
 **内容**:
 
 Payola
-
-[查看原文](https://x.com/elonmusk/status/2131437252454588587)
 
 ---
 
@@ -65,7 +59,33 @@ Payola
 
 RT @teslaownersSV: NEWS: AMD used xAI’s Grok Build to develop GPU diagnostic tools in just one week, a task that would normally take one en…
 
-[查看原文](https://x.com/elonmusk/status/2131437968581599531)
+---
+
+## 2026-12-12 01:17:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: The biggest scam in billionaire philanthropy, exposed in two sentences https://t.co/bh4MC02wh9
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRDmscNz5UWde65YKRVq5dx1wgTQjzAAJ_Emsbmh3oVIymVB4IzwTaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131438248396558408)
+
+---
+
+## 2026-12-12 01:22:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @willdepue: remarkably good visual analogy for AI progress https://t.co/GxVsjOkIYY
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRDWscNzzRiKh4UzGBN_bMgkPKhubQAAJ-Emsbmh3oVOO8NhZi0nXnAQADAgADeAADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131439507610161364)
 
 ---
 
