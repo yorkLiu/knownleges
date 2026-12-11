@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6125 条推文
+> 📊 推文存档 - 共 6132 条推文
 
 ---
 
@@ -123,8 +123,6 @@ The Path of Exile 2 Full Release is now live and officially free-to-play!
 
 Discover the conclusion of the cam…
 
-[查看原文](https://x.com/elonmusk/status/2131469660251959710)
-
 ---
 
 ## 2026-12-12 03:24:06
@@ -134,10 +132,6 @@ Discover the conclusion of the cam…
 **内容**:
 
 RT @allegrajacchia: FSD v15 is the craziest thing I’ve experienced in my life. I love living in the future. https://t.co/nZqjEgbcdp
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIREmscVEu0A4SN4Rp7-s6KZdIUyMEpAAKVEmsbmh3oVJAZfKl5A40GAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131470098032640167)
 
 ---
 
@@ -149,7 +143,89 @@ RT @allegrajacchia: FSD v15 is the craziest thing I’ve experienced in my life.
 
 Yeah
 
-[查看原文](https://x.com/elonmusk/status/2131474779664486502)
+---
+
+## 2026-12-12 04:01:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JamesBradleyCA: The Telegraph took $8.3 million from the Gates Foundation across 3 grants, 2017 through 2025, including $2.45 million i…
+
+[查看原文](https://x.com/elonmusk/status/2131479609409482915)
+
+---
+
+## 2026-12-12 04:09:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tyler: Confirmed liar Bill Gates tells another lie.
+
+[查看原文](https://x.com/elonmusk/status/2131481520019735018)
+
+---
+
+## 2026-12-12 04:09:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @christopherrufo: The “great feminization” is a myth
+
+[查看原文](https://x.com/elonmusk/status/2131481616723931234)
+
+---
+
+## 2026-12-12 04:10:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SRBednarek: Starfall is enabling incredible science! Thrilled to be supporting ARPA-H on this initiative to accelerate drug discovery a…
+
+[查看原文](https://x.com/elonmusk/status/2131481767098093857)
+
+---
+
+## 2026-12-12 04:11:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MrAndyNgo: New York City — A black man named Zhordrack Blodywon was indicted in Queens County for the Nov. 6 brutal m—rder and violent…
+
+[查看原文](https://x.com/elonmusk/status/2131481902615859568)
+
+---
+
+## 2026-12-12 04:13:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Agents will use 1000X more tokens than humans within 2 to 3 years
+
+[查看原文](https://x.com/elonmusk/status/2131482624455745896)
+
+---
+
+## 2026-12-12 04:22:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @zerohedge: African Rape Gang Charged With Assaulting Girls As Young As 12 In Vermont https://t.co/jDzNydTyiV
+
+[查看原文](https://x.com/elonmusk/status/2131484714443702429)
 
 ---
 
