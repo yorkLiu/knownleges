@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6143 条推文
+> 📊 推文存档 - 共 6144 条推文
 
 ---
 
@@ -286,10 +286,6 @@ RT @thatsKAIZEN: Every American city should be:
 
 RT @SawyerMerritt: 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRFGscaimiw7groyqH27rujxwa-GPvAAKjEmsbmh3oVG2WGVFnpaoxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131494491840229440)
-
 ---
 
 ## 2026-12-12 05:01:31
@@ -300,8 +296,6 @@ RT @SawyerMerritt: 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMyl
 
 Gates pays them off for positive press
 
-[查看原文](https://x.com/elonmusk/status/2131494613324120068)
-
 ---
 
 ## 2026-12-12 05:07:26
@@ -311,10 +305,6 @@ Gates pays them off for positive press
 **内容**:
 
 RT @DimaZeniuk: SpaceX Starbase 😍 https://t.co/QLpCPsLCOI
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRE2scaib7CxHextuF3IY1L8yY8oq-AAKiEmsbmh3oVH7hGeSJIJ-BAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131496103128281500)
 
 ---
 
@@ -327,8 +317,6 @@ RT @DimaZeniuk: SpaceX Starbase 😍 https://t.co/QLpCPsLCOI
 RT @Monique_X: "Remarkably alive" is putting it lightly. We're thriving.
 
 I get why an AI writer sees AI first, and it's a huge conversatio…
-
-[查看原文](https://x.com/elonmusk/status/2131496187001761896)
 
 ---
 
@@ -343,8 +331,6 @@ RT @Napoleon__Bon: Grok Bot crosses 5 million downloads on the Google Play Store
 • 100K downloads in just 11 days
 • 1M downloads in 33 day…
 
-[查看原文](https://x.com/elonmusk/status/2131497426242462164)
-
 ---
 
 ## 2026-12-12 05:21:42
@@ -355,7 +341,17 @@ RT @Napoleon__Bon: Grok Bot crosses 5 million downloads on the Google Play Store
 
 RT @mayemusk: Thank you for a nice summary of my books and children. 🥰🥰
 
-[查看原文](https://x.com/elonmusk/status/2131499692186021999)
+---
+
+## 2026-12-12 05:26:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DavidSHolz: asking what humans do in the future feels like a misunderstanding of joy and pain. not all joy and pain is equal. pain that…
+
+[查看原文](https://x.com/elonmusk/status/2131501018383065475)
 
 ---
 
