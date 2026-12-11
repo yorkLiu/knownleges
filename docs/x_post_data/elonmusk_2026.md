@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6108 条推文
+> 📊 推文存档 - 共 6110 条推文
 
 ---
 
@@ -516,10 +516,6 @@ RT @altcap: Invest America Act - every child a shareholder.  When America wins -
 
 RT @SpaceX: Falcon 9’s first stage lands on LZ-4 https://t.co/G1mFEr60UQ
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRCWscC6NkcsBRd4DOMqG45KUx2HfSAAJLEmsbmh3oVKu9ca7__FpWAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131392391772778851)
-
 ---
 
 ## 2026-12-11 22:15:49
@@ -529,8 +525,6 @@ RT @SpaceX: Falcon 9’s first stage lands on LZ-4 https://t.co/G1mFEr60UQ
 **内容**:
 
 RT @Gwynne_Shotwell: Robert’s and my SpaceX shares are finally flowing !    Yay!  If you haven’t already — please sign your children up for…
-
-[查看原文](https://x.com/elonmusk/status/2131392515043459334)
 
 ---
 
@@ -544,7 +538,29 @@ RT @JohnCleese: Social engineering is EXACTLY the right term
 
 The purpose of the BBC is to provide the best possible programmes for the Bri…
 
-[查看原文](https://x.com/elonmusk/status/2131392695301972321)
+---
+
+## 2026-12-11 23:04:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WesternLensman: Bill Gates acknowledges that his foundation funded media outlets, but he says he never expected favorable coverage in r…
+
+[查看原文](https://x.com/elonmusk/status/2131404811169943649)
+
+---
+
+## 2026-12-11 23:05:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NotTomBrown: My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million Ameri…
+
+[查看原文](https://x.com/elonmusk/status/2131404913196560649)
 
 ---
 
