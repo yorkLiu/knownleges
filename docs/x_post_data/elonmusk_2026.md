@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6110 条推文
+> 📊 推文存档 - 共 6111 条推文
 
 ---
 
@@ -548,8 +548,6 @@ The purpose of the BBC is to provide the best possible programmes for the Bri…
 
 RT @WesternLensman: Bill Gates acknowledges that his foundation funded media outlets, but he says he never expected favorable coverage in r…
 
-[查看原文](https://x.com/elonmusk/status/2131404811169943649)
-
 ---
 
 ## 2026-12-11 23:05:05
@@ -560,7 +558,19 @@ RT @WesternLensman: Bill Gates acknowledges that his foundation funded media out
 
 RT @NotTomBrown: My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million Ameri…
 
-[查看原文](https://x.com/elonmusk/status/2131404913196560649)
+---
+
+## 2026-12-11 23:30:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AtelierMissor_: We spoke with the President about the urgency of building a Classical Futurist world. https://t.co/gNeJlLInRX
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRCmscGi5QgxEFN457qxafUOliyTW1AAJdEmsbmh3oVMqSItKi6MzGAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131411381761294719)
 
 ---
 
