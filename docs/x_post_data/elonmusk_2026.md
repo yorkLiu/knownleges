@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6121 条推文
+> 📊 推文存档 - 共 6122 条推文
 
 ---
 
@@ -89,10 +89,6 @@ RT @willdepue: remarkably good visual analogy for AI progress https://t.co/GxVsj
 
 RT @realDailyWire: https://t.co/bVJInhUn0y
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIREGscPoE5Kubq4fw_uinbGJjQAyI-AAKMEmsbmh3oVNJZoVzIPl3QAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131450632091394274)
-
 ---
 
 ## 2026-12-12 02:07:33
@@ -103,9 +99,19 @@ RT @realDailyWire: https://t.co/bVJInhUn0y
 
 RT @lordlamba1: Elon musk this is witchcraft 😳 https://t.co/7qoofTLaSz
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRD2scPn7G5nTFc6tMBoWb3wXtZjlXAAKLEmsbmh3oVGFTnvfPmbRPAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131450831811588247)
+## 2026-12-12 03:11:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Trust me, this man is who they are afraid of. https://t.co/cylO5dr99y
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIREWscTQZ3-8pj0MMKrquYs_zltQgJAAKTEmsbmh3oVDYG9dTOxBd-AQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131467009263108334)
 
 ---
 
