@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6122 条推文
+> 📊 推文存档 - 共 6125 条推文
 
 ---
 
@@ -109,9 +109,47 @@ RT @lordlamba1: Elon musk this is witchcraft 😳 https://t.co/7qoofTLaSz
 
 RT @cb_doge: Trust me, this man is who they are afraid of. https://t.co/cylO5dr99y
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIREWscTQZ3-8pj0MMKrquYs_zltQgJAAKTEmsbmh3oVDYG9dTOxBd-AQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131467009263108334)
+## 2026-12-12 03:22:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @pathofexile: LOGIN!!!!! 
+
+The Path of Exile 2 Full Release is now live and officially free-to-play!
+
+Discover the conclusion of the cam…
+
+[查看原文](https://x.com/elonmusk/status/2131469660251959710)
+
+---
+
+## 2026-12-12 03:24:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @allegrajacchia: FSD v15 is the craziest thing I’ve experienced in my life. I love living in the future. https://t.co/nZqjEgbcdp
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIREmscVEu0A4SN4Rp7-s6KZdIUyMEpAAKVEmsbmh3oVJAZfKl5A40GAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131470098032640167)
+
+---
+
+## 2026-12-12 03:42:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2131474779664486502)
 
 ---
 
