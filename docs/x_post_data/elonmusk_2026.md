@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6105 条推文
+> 📊 推文存档 - 共 6108 条推文
 
 ---
 
@@ -506,9 +506,45 @@ RT @KatieMiller: The author of this non peer-reviewed “study” is Dean Karlan
 
 RT @altcap: Invest America Act - every child a shareholder.  When America wins - we all win together.  Day 1.  🇺🇸🚀 https://t.co/pqIYnwiTCo
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRCGscBGEagXIbxpKLfSo6MIwdooPNAAJBEmsbmh3oVMXhSeG1Xo8pAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131382897839952158)
+## 2026-12-11 22:15:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Falcon 9’s first stage lands on LZ-4 https://t.co/G1mFEr60UQ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRCWscC6NkcsBRd4DOMqG45KUx2HfSAAJLEmsbmh3oVKu9ca7__FpWAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131392391772778851)
+
+---
+
+## 2026-12-11 22:15:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Gwynne_Shotwell: Robert’s and my SpaceX shares are finally flowing !    Yay!  If you haven’t already — please sign your children up for…
+
+[查看原文](https://x.com/elonmusk/status/2131392515043459334)
+
+---
+
+## 2026-12-11 22:16:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: Social engineering is EXACTLY the right term
+
+The purpose of the BBC is to provide the best possible programmes for the Bri…
+
+[查看原文](https://x.com/elonmusk/status/2131392695301972321)
 
 ---
 
