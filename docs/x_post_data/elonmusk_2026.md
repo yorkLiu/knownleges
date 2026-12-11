@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6077 条推文
+> 📊 推文存档 - 共 6081 条推文
 
 ---
 
@@ -168,8 +168,6 @@ RT @pathofexile: The time has come! Path of Exile 2 is finally leaving Early Acc
 RT @__alpoge__: a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.
 1. abc (o…
 
-[查看原文](https://x.com/elonmusk/status/2131275144165474310)
-
 ---
 
 ## 2026-12-11 14:31:27
@@ -182,8 +180,6 @@ RT @cb_doge: This is what a SpaceX stock certificate looks like in Trump Account
 
 SpaceX shares are now starting to roll out to American…
 
-[查看原文](https://x.com/elonmusk/status/2131275653827960843)
-
 ---
 
 ## 2026-12-11 14:33:57
@@ -193,8 +189,6 @@ SpaceX shares are now starting to roll out to American…
 **内容**:
 
 RT @altcap: Historic!  The amazing gift of 2 M shares to some of America’s neediest kids from @Gwynne_Shotwell &amp; Robert is landing.  2 MILL…
-
-[查看原文](https://x.com/elonmusk/status/2131276282193489977)
 
 ---
 
@@ -206,7 +200,59 @@ RT @altcap: Historic!  The amazing gift of 2 M shares to some of America’s nee
 
 It’s awesome
 
-[查看原文](https://x.com/elonmusk/status/2131276493699657847)
+---
+
+## 2026-12-11 15:36:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DavidSacks: If compute is a national security issue and the goal is to beat China, why are most Democrats and some Republicans trying t…
+
+[查看原文](https://x.com/elonmusk/status/2131292135043576103)
+
+---
+
+## 2026-12-11 15:38:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @robotaxi: Welcome to Vice City https://t.co/HWC2by3Hel
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRAmsbq0_nk26T3qtHPLXB7Uwv2QWIAAKKTmsbpCrYVCIQLYvmSxcpAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131292477718212963)
+
+---
+
+## 2026-12-11 15:39:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I’m still not entirely sure what most people in Miami do
+
+[查看原文](https://x.com/elonmusk/status/2131292739568627783)
+
+---
+
+## 2026-12-11 15:39:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DavidSacks: People in tech love debating their p(doom).
+
+They hardly ever discuss p(Orwell).
+
+Hysteria about the former makes the latte…
+
+[查看原文](https://x.com/elonmusk/status/2131292791338922124)
 
 ---
 
