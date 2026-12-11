@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6144 条推文
+> 📊 推文存档 - 共 6145 条推文
 
 ---
 
@@ -351,7 +351,19 @@ RT @mayemusk: Thank you for a nice summary of my books and children. 🥰🥰
 
 RT @DavidSHolz: asking what humans do in the future feels like a misunderstanding of joy and pain. not all joy and pain is equal. pain that…
 
-[查看原文](https://x.com/elonmusk/status/2131501018383065475)
+---
+
+## 2026-12-12 06:30:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tedcruz: The left loves to demonize Elon Musk, but in one year alone, he paid $11 billion in taxes. 
+
+That’s more in federal taxes than…
+
+[查看原文](https://x.com/elonmusk/status/2131517073646088640)
 
 ---
 
