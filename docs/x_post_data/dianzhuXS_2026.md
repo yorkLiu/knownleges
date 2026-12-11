@@ -7,7 +7,46 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 970 条推文
+> 📊 推文存档 - 共 972 条推文
+
+---
+
+## 2026-12-12 00:50:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @cb_doge Gates is such an evil liar. 
+
+His “foundation” has offices throughout Africa and he has enough money to fund the all…
+
+[查看原文](https://x.com/dianzhuXS/status/2131431363484291298)
+
+---
+
+## 2026-12-12 01:05:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+跟大家分享一下
+我家一般只有吃涮羊肉的時候
+才配這種芝麻油酥燒餅
+我個人認為「涮肉不等於火鍋」
+銅鍋清湯涮羊肉與燒餅是絕配
+對了
+沾料必須麻醬腐乳韭菜花標配
+二八醬亦可但我家有人不喜歡
+辣油隨意
+絕對不能是南派的油碟兒
+與燒餅不配套
+肉最好是手切鮮羊肉
+能翻碟不掉那種
+但條件有限冷凍卷也湊合
+
+[查看原文](https://x.com/dianzhuXS/status/2131435264279191724)
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6114 条推文
+> 📊 推文存档 - 共 6117 条推文
 
 ---
 
@@ -19,8 +19,6 @@ tags: ["2026"]
 
 One of the best games ever
 
-[查看原文](https://x.com/elonmusk/status/2131420499502592452)
-
 ---
 
 ## 2026-12-12 00:07:18
@@ -31,7 +29,43 @@ One of the best games ever
 
 RT @ModdedQuad: Howdy, y'all! Episode 1 of The Merge is out, and I'm so grateful to @ashleevance for all the work he and his team put into…
 
-[查看原文](https://x.com/elonmusk/status/2131420571275497493)
+---
+
+## 2026-12-12 01:13:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PlanetOfMemes: @elonmusk @cb_doge 😈 https://t.co/l7uaBnPuil
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRDGscL_krV0_Db4VRC1Y9N0Th9hx3AAJ2Emsbmh3oVGcZWjxUY0PTAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131437179297841634)
+
+---
+
+## 2026-12-12 01:13:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Payola
+
+[查看原文](https://x.com/elonmusk/status/2131437252454588587)
+
+---
+
+## 2026-12-12 01:16:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: NEWS: AMD used xAI’s Grok Build to develop GPU diagnostic tools in just one week, a task that would normally take one en…
+
+[查看原文](https://x.com/elonmusk/status/2131437968581599531)
 
 ---
 
