@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6073 条推文
+> 📊 推文存档 - 共 6077 条推文
 
 ---
 
@@ -157,7 +157,56 @@ Bravo, Gwynne!
 
 RT @pathofexile: The time has come! Path of Exile 2 is finally leaving Early Access and launching as a free-to-play game tomorrow! We can’t…
 
-[查看原文](https://x.com/elonmusk/status/2131243282764320920)
+---
+
+## 2026-12-11 14:29:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @__alpoge__: a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.
+1. abc (o…
+
+[查看原文](https://x.com/elonmusk/status/2131275144165474310)
+
+---
+
+## 2026-12-11 14:31:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: This is what a SpaceX stock certificate looks like in Trump Accounts.
+
+SpaceX shares are now starting to roll out to American…
+
+[查看原文](https://x.com/elonmusk/status/2131275653827960843)
+
+---
+
+## 2026-12-11 14:33:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @altcap: Historic!  The amazing gift of 2 M shares to some of America’s neediest kids from @Gwynne_Shotwell &amp; Robert is landing.  2 MILL…
+
+[查看原文](https://x.com/elonmusk/status/2131276282193489977)
+
+---
+
+## 2026-12-11 14:34:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+It’s awesome
+
+[查看原文](https://x.com/elonmusk/status/2131276493699657847)
 
 ---
 
