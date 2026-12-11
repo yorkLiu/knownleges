@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6081 条推文
+> 📊 推文存档 - 共 6091 条推文
 
 ---
 
@@ -210,8 +210,6 @@ It’s awesome
 
 RT @DavidSacks: If compute is a national security issue and the goal is to beat China, why are most Democrats and some Republicans trying t…
 
-[查看原文](https://x.com/elonmusk/status/2131292135043576103)
-
 ---
 
 ## 2026-12-11 15:38:18
@@ -222,10 +220,6 @@ RT @DavidSacks: If compute is a national security issue and the goal is to beat 
 
 RT @robotaxi: Welcome to Vice City https://t.co/HWC2by3Hel
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRAmsbq0_nk26T3qtHPLXB7Uwv2QWIAAKKTmsbpCrYVCIQLYvmSxcpAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131292477718212963)
-
 ---
 
 ## 2026-12-11 15:39:21
@@ -235,8 +229,6 @@ RT @robotaxi: Welcome to Vice City https://t.co/HWC2by3Hel
 **内容**:
 
 I’m still not entirely sure what most people in Miami do
-
-[查看原文](https://x.com/elonmusk/status/2131292739568627783)
 
 ---
 
@@ -252,7 +244,141 @@ They hardly ever discuss p(Orwell).
 
 Hysteria about the former makes the latte…
 
-[查看原文](https://x.com/elonmusk/status/2131292791338922124)
+---
+
+## 2026-12-11 15:52:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @lu_sichu: @schisofrenia And the funny never forget the funny
+
+[查看原文](https://x.com/elonmusk/status/2131295985477263553)
+
+---
+
+## 2026-12-11 15:52:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @schisofrenia: https://t.co/FJjC0IFdYZ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRBWsbsqD5-T3N-72pNr8nPHLzkfPQAAKYTmsbpCrYVC7al9vfM4vqAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131296015760179525)
+
+---
+
+## 2026-12-11 15:54:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+DoomerBench 11/10
+
+[查看原文](https://x.com/elonmusk/status/2131296551805104353)
+
+---
+
+## 2026-12-11 15:57:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Ne_pas_couvrir: I love how @herandrews explains the longhouse. https://t.co/LM8ofzWO73
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRBGsbsp1efObOy_rKo9MFWuJSvo_8AAKXTmsbpCrYVICp19HwiyisAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131297395778769392)
+
+---
+
+## 2026-12-11 16:01:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @willdepue: no joke i think we might be fooming. foom soon. kinda scary https://t.co/McQxcvXLkx
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRA2sbspqa_OXi3uNmTYSEq5tdSENiAAKWTmsbpCrYVGzZMpE-VdPQAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131298342437011483)
+
+---
+
+## 2026-12-11 16:06:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Don’t OD on rejuvenation serum or you’ll turn into a baby!
+
+[查看原文](https://x.com/elonmusk/status/2131299666113528020)
+
+---
+
+## 2026-12-11 16:09:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @robsmithonline: Why @robotaxi will DESTROY Uber/Lyft in Miami:
+
+It eliminates DANGERS posed by non-English speaking drivers...
+
+UNSAFE…
+
+[查看原文](https://x.com/elonmusk/status/2131300357334564895)
+
+---
+
+## 2026-12-11 16:12:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dummerspast39: 🚨 Rumors I've been hearing.
+
+Anthropic hit recursive self-improvement on November 10 and freaked out. Model 8 is now loc…
+
+[查看原文](https://x.com/elonmusk/status/2131301031577579985)
+
+---
+
+## 2026-12-11 16:12:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla has superhuman vision
+
+[查看原文](https://x.com/elonmusk/status/2131301200020848782)
+
+---
+
+## 2026-12-11 16:21:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: United’s Starlink rollout just reached 766 aircraft.
+
+• 353 regional jets
+• 401 narrowbody aircraft
+• 12 widebody ai…
+
+[查看原文](https://x.com/elonmusk/status/2131303272505872854)
 
 ---
 
