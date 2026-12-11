@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 968 条推文
+> 📊 推文存档 - 共 970 条推文
 
 ---
 
@@ -187,7 +187,39 @@ RT @dianzhuXS: 這個分析比較靠譜，但對於孫割還是要保持「這�
 
 遊行也霸凌？跟台北「講晚安」一樣🤪🤪🤪
 
-[查看原文](https://x.com/dianzhuXS/status/2131329526236090650)
+---
+
+## 2026-12-11 23:44:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+只做個推演～
+如果美聯儲真的被終結
+那短期內美元就會上天了
+「現金為王」的就真的是「王」
+🤩🤩🤩 https://t.co/IeKqDi3ZVE
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRC2scIXPOKjufsxcdUl_4zE2L2LiDAAJtEmsbmh3oVH-l7ozlzRDsAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2131414753285402850)
+
+---
+
+## 2026-12-11 23:58:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+大家發現沒有
+
+「天」變冷了
+
+😱😱😱
+
+[查看原文](https://x.com/dianzhuXS/status/2131418479354085622)
 
 ---
 

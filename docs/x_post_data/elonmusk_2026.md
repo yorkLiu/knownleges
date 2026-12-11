@@ -7,7 +7,31 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6111 条推文
+> 📊 推文存档 - 共 6114 条推文
+
+---
+
+## 2026-12-12 00:07:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+One of the best games ever
+
+[查看原文](https://x.com/elonmusk/status/2131420499502592452)
+
+---
+
+## 2026-12-12 00:07:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ModdedQuad: Howdy, y'all! Episode 1 of The Merge is out, and I'm so grateful to @ashleevance for all the work he and his team put into…
+
+[查看原文](https://x.com/elonmusk/status/2131420571275497493)
 
 ---
 
@@ -568,9 +592,17 @@ RT @NotTomBrown: My wife Michelle (@_vltn) and I are honored to announce a gift 
 
 RT @AtelierMissor_: We spoke with the President about the urgency of building a Classical Futurist world. https://t.co/gNeJlLInRX
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRCmscGi5QgxEFN457qxafUOliyTW1AAJdEmsbmh3oVMqSItKi6MzGAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131411381761294719)
+## 2026-12-11 23:49:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok Build
+
+[查看原文](https://x.com/elonmusk/status/2131416110457389448)
 
 ---
 
