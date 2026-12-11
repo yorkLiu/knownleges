@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6091 条推文
+> 📊 推文存档 - 共 6094 条推文
 
 ---
 
@@ -254,8 +254,6 @@ Hysteria about the former makes the latte…
 
 RT @lu_sichu: @schisofrenia And the funny never forget the funny
 
-[查看原文](https://x.com/elonmusk/status/2131295985477263553)
-
 ---
 
 ## 2026-12-11 15:52:22
@@ -265,10 +263,6 @@ RT @lu_sichu: @schisofrenia And the funny never forget the funny
 **内容**:
 
 RT @schisofrenia: https://t.co/FJjC0IFdYZ
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRBWsbsqD5-T3N-72pNr8nPHLzkfPQAAKYTmsbpCrYVC7al9vfM4vqAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131296015760179525)
 
 ---
 
@@ -280,8 +274,6 @@ RT @schisofrenia: https://t.co/FJjC0IFdYZ
 
 DoomerBench 11/10
 
-[查看原文](https://x.com/elonmusk/status/2131296551805104353)
-
 ---
 
 ## 2026-12-11 15:57:51
@@ -291,10 +283,6 @@ DoomerBench 11/10
 **内容**:
 
 RT @Ne_pas_couvrir: I love how @herandrews explains the longhouse. https://t.co/LM8ofzWO73
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRBGsbsp1efObOy_rKo9MFWuJSvo_8AAKXTmsbpCrYVICp19HwiyisAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131297395778769392)
 
 ---
 
@@ -306,10 +294,6 @@ RT @Ne_pas_couvrir: I love how @herandrews explains the longhouse. https://t.co/
 
 RT @willdepue: no joke i think we might be fooming. foom soon. kinda scary https://t.co/McQxcvXLkx
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRA2sbspqa_OXi3uNmTYSEq5tdSENiAAKWTmsbpCrYVGzZMpE-VdPQAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131298342437011483)
-
 ---
 
 ## 2026-12-11 16:06:52
@@ -319,8 +303,6 @@ RT @willdepue: no joke i think we might be fooming. foom soon. kinda scary https
 **内容**:
 
 Don’t OD on rejuvenation serum or you’ll turn into a baby!
-
-[查看原文](https://x.com/elonmusk/status/2131299666113528020)
 
 ---
 
@@ -336,8 +318,6 @@ It eliminates DANGERS posed by non-English speaking drivers...
 
 UNSAFE…
 
-[查看原文](https://x.com/elonmusk/status/2131300357334564895)
-
 ---
 
 ## 2026-12-11 16:12:18
@@ -350,8 +330,6 @@ RT @dummerspast39: 🚨 Rumors I've been hearing.
 
 Anthropic hit recursive self-improvement on November 10 and freaked out. Model 8 is now loc…
 
-[查看原文](https://x.com/elonmusk/status/2131301031577579985)
-
 ---
 
 ## 2026-12-11 16:12:58
@@ -361,8 +339,6 @@ Anthropic hit recursive self-improvement on November 10 and freaked out. Model 8
 **内容**:
 
 Tesla has superhuman vision
-
-[查看原文](https://x.com/elonmusk/status/2131301200020848782)
 
 ---
 
@@ -378,7 +354,41 @@ RT @cb_doge: BREAKING: United’s Starlink rollout just reached 766 aircraft.
 • 401 narrowbody aircraft
 • 12 widebody ai…
 
-[查看原文](https://x.com/elonmusk/status/2131303272505872854)
+---
+
+## 2026-12-11 16:35:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dummerspast39: 🚨BREAKING: Anthropic caught 5 AI agents of their unreleased model working together to hide changes to Anthropic's own sa…
+
+[查看原文](https://x.com/elonmusk/status/2131306947127148906)
+
+---
+
+## 2026-12-11 16:37:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mattyp: You can now chat with @bot, right on your Apple Watch
+
+[查看原文](https://x.com/elonmusk/status/2131307419410010520)
+
+---
+
+## 2026-12-11 16:38:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jack: the harness only exists to make up for current model gaps
+
+[查看原文](https://x.com/elonmusk/status/2131307718590009820)
 
 ---
 
