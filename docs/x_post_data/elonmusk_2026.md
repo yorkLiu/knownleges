@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6104 条推文
+> 📊 推文存档 - 共 6105 条推文
 
 ---
 
@@ -404,8 +404,6 @@ RT @midjourney: Today we’re releasing our V9 image models. Nuanced. Detailed. 
 
 RT @ShanaDiez: I spent some time at the Cape this week and I have to admit it feels a bit like coming home. The first time I visited launch…
 
-[查看原文](https://x.com/elonmusk/status/2131375015480438973)
-
 ---
 
 ## 2026-12-11 21:06:37
@@ -415,10 +413,6 @@ RT @ShanaDiez: I spent some time at the Cape this week and I have to admit it fe
 **内容**:
 
 RT @XFreeze: Elon Musk on the soul of a great company https://t.co/iQIJcL7K7q
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRB2sb-zgk2TVUagPV37vpIoTPDbP7AAJ5GWsbmh3gVAJKVC9QhX5zAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131375098183733638)
 
 ---
 
@@ -436,8 +430,6 @@ While pushing the false “White Supremacy” narrative.
 
 Knowing statis…
 
-[查看原文](https://x.com/elonmusk/status/2131375569564586046)
-
 ---
 
 ## 2026-12-11 21:09:53
@@ -447,8 +439,6 @@ Knowing statis…
 **内容**:
 
 RT @SpaceX: Less than one hour until Falcon 9’s launch of the @NRO_gov’s NROL-53 mission from California. All systems are looking good, wea…
-
-[查看原文](https://x.com/elonmusk/status/2131375921688891418)
 
 ---
 
@@ -462,8 +452,6 @@ RT @cb_doge: People of Arizona, THANK YOU for supporting SpaceX. 🚀♥️
 
 Here's the compilation of locals from Arizona taking a stand for Spac…
 
-[查看原文](https://x.com/elonmusk/status/2131375976403685536)
-
 ---
 
 ## 2026-12-11 21:11:38
@@ -476,8 +464,6 @@ RT @niccruzpatane: Absolutely unreal United Airlines @Starlink ad at Chicago Air
 
 “Flights with Starlink this way” 🔥🔥 https://t.co/ST…
 
-[查看原文](https://x.com/elonmusk/status/2131376364137636235)
-
 ---
 
 ## 2026-12-11 21:11:44
@@ -487,8 +473,6 @@ RT @niccruzpatane: Absolutely unreal United Airlines @Starlink ad at Chicago Air
 **内容**:
 
 RT @united: @niccruzpatane @Starlink Someone had to say it! 😏
-
-[查看原文](https://x.com/elonmusk/status/2131376388431298663)
 
 ---
 
@@ -502,8 +486,6 @@ RT @cb_doge: "Having a kid is a vote for the future. If you intend to have a chi
 
 一 Elon Musk htt…
 
-[查看原文](https://x.com/elonmusk/status/2131376470349979751)
-
 ---
 
 ## 2026-12-11 21:13:19
@@ -514,7 +496,19 @@ RT @cb_doge: "Having a kid is a vote for the future. If you intend to have a chi
 
 RT @KatieMiller: The author of this non peer-reviewed “study” is Dean Karlan, a Biden appointee, who was USAID’s chief economist until he r…
 
-[查看原文](https://x.com/elonmusk/status/2131376787888234907)
+---
+
+## 2026-12-11 21:37:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @altcap: Invest America Act - every child a shareholder.  When America wins - we all win together.  Day 1.  🇺🇸🚀 https://t.co/pqIYnwiTCo
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRCGscBGEagXIbxpKLfSo6MIwdooPNAAJBEmsbmh3oVMXhSeG1Xo8pAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131382897839952158)
 
 ---
 
