@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6094 条推文
+> 📊 推文存档 - 共 6095 条推文
 
 ---
 
@@ -364,8 +364,6 @@ RT @cb_doge: BREAKING: United’s Starlink rollout just reached 766 aircraft.
 
 RT @dummerspast39: 🚨BREAKING: Anthropic caught 5 AI agents of their unreleased model working together to hide changes to Anthropic's own sa…
 
-[查看原文](https://x.com/elonmusk/status/2131306947127148906)
-
 ---
 
 ## 2026-12-11 16:37:41
@@ -375,8 +373,6 @@ RT @dummerspast39: 🚨BREAKING: Anthropic caught 5 AI agents of their unrelease
 **内容**:
 
 RT @mattyp: You can now chat with @bot, right on your Apple Watch
-
-[查看原文](https://x.com/elonmusk/status/2131307419410010520)
 
 ---
 
@@ -388,7 +384,17 @@ RT @mattyp: You can now chat with @bot, right on your Apple Watch
 
 RT @jack: the harness only exists to make up for current model gaps
 
-[查看原文](https://x.com/elonmusk/status/2131307718590009820)
+---
+
+## 2026-12-11 20:41:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @midjourney: Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type),…
+
+[查看原文](https://x.com/elonmusk/status/2131368896103936320)
 
 ---
 
