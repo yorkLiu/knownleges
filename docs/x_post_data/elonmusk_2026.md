@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6137 条推文
+> 📊 推文存档 - 共 6143 条推文
 
 ---
 
@@ -224,8 +224,6 @@ RT @zerohedge: African Rape Gang Charged With Assaulting Girls As Young As 12 In
 RT @EndWokeness: &gt; "Representation matters"
 &gt; Zero men on the team
 
-[查看原文](https://x.com/elonmusk/status/2131485419539755228)
-
 ---
 
 ## 2026-12-12 04:49:01
@@ -235,8 +233,6 @@ RT @EndWokeness: &gt; "Representation matters"
 **内容**:
 
 RT @joehansen: Grok Voice 3.0 handles millions of conversations a day in Tesla vehicles, per xAI, and Starlink call centers use Grok Voice…
-
-[查看原文](https://x.com/elonmusk/status/2131491465373114854)
 
 ---
 
@@ -254,8 +250,6 @@ Well, here's Tesla's own testing!
 
 Snow, narrow roads, bus…
 
-[查看原文](https://x.com/elonmusk/status/2131492166157385884)
-
 ---
 
 ## 2026-12-12 04:53:13
@@ -267,8 +261,6 @@ Snow, narrow roads, bus…
 RT @Jason: It looks like payola @BillGates 
 
 You can claim it comes with no strings attached, but anyone looking at this understands (a) yo…
-
-[查看原文](https://x.com/elonmusk/status/2131492523562672458)
 
 ---
 
@@ -284,7 +276,86 @@ RT @thatsKAIZEN: Every American city should be:
 
 2. A place where there are many children…
 
-[查看原文](https://x.com/elonmusk/status/2131492635227623801)
+---
+
+## 2026-12-12 05:01:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: 53 new Tesla Semi trucks spotted in Nevada. https://t.co/OMylxVlcpZ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRFGscaimiw7groyqH27rujxwa-GPvAAKjEmsbmh3oVG2WGVFnpaoxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131494491840229440)
+
+---
+
+## 2026-12-12 05:01:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Gates pays them off for positive press
+
+[查看原文](https://x.com/elonmusk/status/2131494613324120068)
+
+---
+
+## 2026-12-12 05:07:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DimaZeniuk: SpaceX Starbase 😍 https://t.co/QLpCPsLCOI
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRE2scaib7CxHextuF3IY1L8yY8oq-AAKiEmsbmh3oVH7hGeSJIJ-BAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131496103128281500)
+
+---
+
+## 2026-12-12 05:07:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Monique_X: "Remarkably alive" is putting it lightly. We're thriving.
+
+I get why an AI writer sees AI first, and it's a huge conversatio…
+
+[查看原文](https://x.com/elonmusk/status/2131496187001761896)
+
+---
+
+## 2026-12-12 05:12:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Napoleon__Bon: Grok Bot crosses 5 million downloads on the Google Play Store
+
+• 100K downloads in just 11 days
+• 1M downloads in 33 day…
+
+[查看原文](https://x.com/elonmusk/status/2131497426242462164)
+
+---
+
+## 2026-12-12 05:21:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mayemusk: Thank you for a nice summary of my books and children. 🥰🥰
+
+[查看原文](https://x.com/elonmusk/status/2131499692186021999)
 
 ---
 
