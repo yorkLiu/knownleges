@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6132 条推文
+> 📊 推文存档 - 共 6137 条推文
 
 ---
 
@@ -153,8 +153,6 @@ Yeah
 
 RT @JamesBradleyCA: The Telegraph took $8.3 million from the Gates Foundation across 3 grants, 2017 through 2025, including $2.45 million i…
 
-[查看原文](https://x.com/elonmusk/status/2131479609409482915)
-
 ---
 
 ## 2026-12-12 04:09:30
@@ -164,8 +162,6 @@ RT @JamesBradleyCA: The Telegraph took $8.3 million from the Gates Foundation ac
 **内容**:
 
 RT @tyler: Confirmed liar Bill Gates tells another lie.
-
-[查看原文](https://x.com/elonmusk/status/2131481520019735018)
 
 ---
 
@@ -177,8 +173,6 @@ RT @tyler: Confirmed liar Bill Gates tells another lie.
 
 RT @christopherrufo: The “great feminization” is a myth
 
-[查看原文](https://x.com/elonmusk/status/2131481616723931234)
-
 ---
 
 ## 2026-12-12 04:10:28
@@ -188,8 +182,6 @@ RT @christopherrufo: The “great feminization” is a myth
 **内容**:
 
 RT @SRBednarek: Starfall is enabling incredible science! Thrilled to be supporting ARPA-H on this initiative to accelerate drug discovery a…
-
-[查看原文](https://x.com/elonmusk/status/2131481767098093857)
 
 ---
 
@@ -201,8 +193,6 @@ RT @SRBednarek: Starfall is enabling incredible science! Thrilled to be supporti
 
 RT @MrAndyNgo: New York City — A black man named Zhordrack Blodywon was indicted in Queens County for the Nov. 6 brutal m—rder and violent…
 
-[查看原文](https://x.com/elonmusk/status/2131481902615859568)
-
 ---
 
 ## 2026-12-12 04:13:53
@@ -212,8 +202,6 @@ RT @MrAndyNgo: New York City — A black man named Zhordrack Blodywon was indict
 **内容**:
 
 Agents will use 1000X more tokens than humans within 2 to 3 years
-
-[查看原文](https://x.com/elonmusk/status/2131482624455745896)
 
 ---
 
@@ -225,7 +213,78 @@ Agents will use 1000X more tokens than humans within 2 to 3 years
 
 RT @zerohedge: African Rape Gang Charged With Assaulting Girls As Young As 12 In Vermont https://t.co/jDzNydTyiV
 
-[查看原文](https://x.com/elonmusk/status/2131484714443702429)
+---
+
+## 2026-12-12 04:24:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EndWokeness: &gt; "Representation matters"
+&gt; Zero men on the team
+
+[查看原文](https://x.com/elonmusk/status/2131485419539755228)
+
+---
+
+## 2026-12-12 04:49:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @joehansen: Grok Voice 3.0 handles millions of conversations a day in Tesla vehicles, per xAI, and Starlink call centers use Grok Voice…
+
+[查看原文](https://x.com/elonmusk/status/2131491465373114854)
+
+---
+
+## 2026-12-12 04:51:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ShipGeneration: 🚨 FSD TESTING IN NORWAY 🇳🇴
+
+"FSD will never work in Norway»
+
+Well, here's Tesla's own testing!
+
+Snow, narrow roads, bus…
+
+[查看原文](https://x.com/elonmusk/status/2131492166157385884)
+
+---
+
+## 2026-12-12 04:53:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Jason: It looks like payola @BillGates 
+
+You can claim it comes with no strings attached, but anyone looking at this understands (a) yo…
+
+[查看原文](https://x.com/elonmusk/status/2131492523562672458)
+
+---
+
+## 2026-12-12 04:53:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @thatsKAIZEN: Every American city should be:
+
+1. A place women can walk alone safely at night.
+
+2. A place where there are many children…
+
+[查看原文](https://x.com/elonmusk/status/2131492635227623801)
 
 ---
 
