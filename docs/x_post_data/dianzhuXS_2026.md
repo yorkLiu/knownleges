@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 963 条推文
+> 📊 推文存档 - 共 964 条推文
 
 ---
 
@@ -127,7 +127,21 @@ RT @dianzhuXS: 這個分析比較靠譜，但對於孫割還是要保持「這�
 
 希望價值觀一致的朋友們都保持這樣的警惕性。再說一遍，習近平是擁有舉國之力，是有數以億計的續命血罐基本盤，我們每一個正常人都要清晰自己面對的是什麼量級的魔鬼。
 
-[查看原文](https://x.com/dianzhuXS/status/2131214054635266444)
+---
+
+## 2026-12-11 11:01:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+看到了嗎？這就是中共統戰組織的目的。馬姆達尼的道歉姍姍來遲，但重點不在這裡，而在於牠在向誰道歉？
+
+牠不是向全體亞裔美國公民道歉，更不是給豬肝色護照的中國人道歉，而是給「社區領袖」道歉。這是民主黨為了選票而低頭，並不是什麼伸張正義。 https://t.co/i662IFkQrn
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRAAFrG2oPNcSTil9sKaFVRtq2cLwKywACLkhrG6Qq2FTtl6lIF4sTgwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2131222822051844283)
 
 ---
 
