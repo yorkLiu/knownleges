@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 957 条推文
+> 📊 推文存档 - 共 959 条推文
 
 ---
 
@@ -31,7 +31,37 @@ tags: ["2026"]
 
 這個分析比較靠譜，但對於孫割還是要保持「這貨一切為了流量」的判斷，出了點錢，但要回來一百倍一萬倍才行。牠代表一批大V流量逼的價值觀，也有很多模仿牠的山寨版中V，都是一個套路。
 
-[查看原文](https://x.com/dianzhuXS/status/2131076826810470408)
+---
+
+## 2026-12-11 07:50:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dianzhuXS: 這個分析比較靠譜，但對於孫割還是要保持「這貨一切為了流量」的判斷，出了點錢，但要回來一百倍一萬倍才行。牠代表一批大V流量逼的價值觀，也有很多模仿牠的山寨版中V，都是一個套路。…
+
+[查看原文](https://x.com/dianzhuXS/status/2131174697903837237)
+
+---
+
+## 2026-12-11 08:03:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+港真，海外統戰「摘桃子」還是有進步的，至少不發雞蛋了。
+
+免費胡辣湯也算是比牆內忽悠傻逼打疫苗時有創意了
+
+不過就在美國的消費來說，不發點美刀，只喝湯，真會有人去？
+
+嗯，真有⋯⋯這就是簡中圈，「扎堆慕強」最終逃不開被壞逼和中共綁架代表的命🧐🧐🧐 https://t.co/LegecRzB5U
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIQ_msbPnU6rLuEyMEd0ZactZVmuL1GAAIJL2sbpCrYVHFKBNAyRnD-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2131178137253994556)
 
 ---
 
