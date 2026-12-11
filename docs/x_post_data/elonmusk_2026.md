@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6119 条推文
+> 📊 推文存档 - 共 6121 条推文
 
 ---
 
@@ -69,10 +69,6 @@ RT @teslaownersSV: NEWS: AMD used xAI’s Grok Build to develop GPU diagnostic t
 
 RT @XFreeze: The biggest scam in billionaire philanthropy, exposed in two sentences https://t.co/bh4MC02wh9
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRDmscNz5UWde65YKRVq5dx1wgTQjzAAJ_Emsbmh3oVIymVB4IzwTaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131438248396558408)
-
 ---
 
 ## 2026-12-12 01:22:33
@@ -83,9 +79,33 @@ RT @XFreeze: The biggest scam in billionaire philanthropy, exposed in two senten
 
 RT @willdepue: remarkably good visual analogy for AI progress https://t.co/GxVsjOkIYY
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRDWscNzzRiKh4UzGBN_bMgkPKhubQAAJ-Emsbmh3oVOO8NhZi0nXnAQADAgADeAADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131439507610161364)
+## 2026-12-12 02:06:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @realDailyWire: https://t.co/bVJInhUn0y
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIREGscPoE5Kubq4fw_uinbGJjQAyI-AAKMEmsbmh3oVNJZoVzIPl3QAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131450632091394274)
+
+---
+
+## 2026-12-12 02:07:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @lordlamba1: Elon musk this is witchcraft 😳 https://t.co/7qoofTLaSz
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRD2scPn7G5nTFc6tMBoWb3wXtZjlXAAKLEmsbmh3oVGFTnvfPmbRPAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131450831811588247)
 
 ---
 
