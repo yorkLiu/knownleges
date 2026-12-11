@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 964 条推文
+> 📊 推文存档 - 共 965 条推文
 
 ---
 
@@ -139,9 +139,23 @@ RT @dianzhuXS: 這個分析比較靠譜，但對於孫割還是要保持「這�
 
 牠不是向全體亞裔美國公民道歉，更不是給豬肝色護照的中國人道歉，而是給「社區領袖」道歉。這是民主黨為了選票而低頭，並不是什麼伸張正義。 https://t.co/i662IFkQrn
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRAAFrG2oPNcSTil9sKaFVRtq2cLwKywACLkhrG6Qq2FTtl6lIF4sTgwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2131222822051844283)
+## 2026-12-11 14:14:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+預告一下「味兒會變到什麼程度」
+
+我掐指一算
+
+這次12月12日中共統戰全美大聯動，最終會被包裝成「在中國僑領同鄉會領導下，中國人戰勝了美帝國主義，從此站起來了」，出口轉內銷在牆內大內宣，又贏了。 https://t.co/WdKX6gFc73
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRAWsblYVHiH_NQ-X5nWQeinQoDAW3AAJHTmsbpCrYVDmvSXDQqC-6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2131271399981592594)
 
 ---
 
