@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6072 条推文
+> 📊 推文存档 - 共 6073 条推文
 
 ---
 
@@ -137,8 +137,6 @@ RT @JimCameron: Thrilled to be part of the Skydance Family https://t.co/sZQvrfKt
 
 RT @davidellison: Incredibly excited to welcome my good friend and visionary filmmaker James Cameron to the Skydance family.  Holidays came…
 
-[查看原文](https://x.com/elonmusk/status/2131239289816281279)
-
 ---
 
 ## 2026-12-11 12:07:34
@@ -149,7 +147,17 @@ RT @davidellison: Incredibly excited to welcome my good friend and visionary fil
 
 Bravo, Gwynne!
 
-[查看原文](https://x.com/elonmusk/status/2131239442853892562)
+---
+
+## 2026-12-11 12:22:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @pathofexile: The time has come! Path of Exile 2 is finally leaving Early Access and launching as a free-to-play game tomorrow! We can’t…
+
+[查看原文](https://x.com/elonmusk/status/2131243282764320920)
 
 ---
 
