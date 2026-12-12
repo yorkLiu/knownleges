@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6145 条推文
+> 📊 推文存档 - 共 6146 条推文
 
 ---
 
@@ -363,7 +363,17 @@ RT @tedcruz: The left loves to demonize Elon Musk, but in one year alone, he pai
 
 That’s more in federal taxes than…
 
-[查看原文](https://x.com/elonmusk/status/2131517073646088640)
+---
+
+## 2026-12-12 07:52:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @vladtenev: Thank you, @NotTomBrown and @_vltn, for pledging to give nearly 20 million kids a stake in Anthropic through @TrumpAccounts.…
+
+[查看原文](https://x.com/elonmusk/status/2131537584627335365)
 
 ---
 
