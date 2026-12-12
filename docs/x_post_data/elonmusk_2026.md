@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6197 条推文
+> 📊 推文存档 - 共 6200 条推文
 
 ---
 
@@ -213,8 +213,6 @@ Here's some BTS of the last two years of filming…
 
 RT @cb_doge: If Bill Gates is so devastated about USAID cuts, why hasn't he named a single person who died, or written a single check of hi…
 
-[查看原文](https://x.com/elonmusk/status/2131853004311511065)
-
 ---
 
 ## 2026-12-13 05:05:19
@@ -224,8 +222,6 @@ RT @cb_doge: If Bill Gates is so devastated about USAID cuts, why hasn't he name
 **内容**:
 
 RT @mindfullmoods24: hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I…
-
-[查看原文](https://x.com/elonmusk/status/2131857958380151148)
 
 ---
 
@@ -241,7 +237,43 @@ If only we knew how to teach reading...
 
 But we do! Says reading app designer @NeilsHoven. "…
 
-[查看原文](https://x.com/elonmusk/status/2131858120293142711)
+---
+
+## 2026-12-13 05:18:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JayChengSF: The Brooklyn Family Court judge just REFUSED to place the 13 year old who killed Jacky Liang in locked juvenile detention.…
+
+[查看原文](https://x.com/elonmusk/status/2131861375504777265)
+
+---
+
+## 2026-12-13 05:25:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @kimbal: Tesla FSD V15 is next level. Next. Level.
+
+[查看原文](https://x.com/elonmusk/status/2131863081869607057)
+
+---
+
+## 2026-12-13 05:30:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SwiftOnSecurity: How many doors is AI going to find? https://t.co/kRGYGDON7x
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRKGsdv5LHCP83Gqfftudq52t6blC9AAI8GGsbmh3wVFULC__DsKuwAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131864277266874424)
 
 ---
 
