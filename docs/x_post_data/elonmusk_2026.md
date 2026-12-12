@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6146 条推文
+> 📊 推文存档 - 共 6149 条推文
 
 ---
 
@@ -373,7 +373,43 @@ That’s more in federal taxes than…
 
 RT @vladtenev: Thank you, @NotTomBrown and @_vltn, for pledging to give nearly 20 million kids a stake in Anthropic through @TrumpAccounts.…
 
-[查看原文](https://x.com/elonmusk/status/2131537584627335365)
+---
+
+## 2026-12-12 09:15:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tunguz: 2027 is going to be wild. Probably the most unhinged year that any of us have seen.
+
+[查看原文](https://x.com/elonmusk/status/2131558631950909578)
+
+---
+
+## 2026-12-12 09:31:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @brivael: What fascinates me watching this is the story of lidar.
+
+For years, Elon was almost alone defending a crazy idea: you can buil…
+
+[查看原文](https://x.com/elonmusk/status/2131562543344697851)
+
+---
+
+## 2026-12-12 09:32:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dazzeloid: trump accounts and the forthcoming culture of direct giving is going to reshape society more than any other policy from the…
+
+[查看原文](https://x.com/elonmusk/status/2131562806700839095)
 
 ---
 

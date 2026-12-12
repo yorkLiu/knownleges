@@ -7,7 +7,25 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 730 条推文
+> 📊 推文存档 - 共 731 条推文
+
+---
+
+## 2026-12-12 09:32:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I’ve asked GPT-6.3 Astra the mysteries to the universe from $NBIS to $IREN. It cooked.
+
+That being said: “OpenAI is privately signaling… that it aims to go public during H1 2027” (business insider)
+
+Maybe the all-knowing AGI sees a market recovery incoming? https://t.co/lo5O0Nut95
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRFWscpHc_ZYaROtqQqZ1CYU5o88e2AALQEmsbmh3oVLnmJqK-GHpCAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2131562914440265751)
 
 ---
 
