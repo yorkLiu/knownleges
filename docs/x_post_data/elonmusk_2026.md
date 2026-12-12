@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6193 条推文
+> 📊 推文存档 - 共 6194 条推文
 
 ---
 
@@ -141,10 +141,6 @@ Never George Soros, never Bill Gates, never Reid Hoffman, never Michael Bloo…
 
 RT @SpaceX: Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 https://t.co/RpwynDwH40
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRJ2sdlCvgpiEmq4jjpQv4VyOL_xwSAAIsGGsbmh3wVCYQqKdFm2v-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131816531646410858)
-
 ---
 
 ## 2026-12-13 02:21:22
@@ -154,8 +150,6 @@ RT @SpaceX: Full-duration static fire with Super Heavy Booster 23 in advance of 
 **内容**:
 
 Most powerful vehicle of any kind ever made by humans
-
-[查看原文](https://x.com/elonmusk/status/2131816697417924914)
 
 ---
 
@@ -167,8 +161,6 @@ Most powerful vehicle of any kind ever made by humans
 
 RT @elonmusk: @peterrhague Interviewers like this are just actors on a stage. Their questions were written by others and they just read off…
 
-[查看原文](https://x.com/elonmusk/status/2131817064893383107)
-
 ---
 
 ## 2026-12-13 02:23:21
@@ -178,10 +170,6 @@ RT @elonmusk: @peterrhague Interviewers like this are just actors on a stage. Th
 **内容**:
 
 RT @Tesla_India: Camp Mode turns your Tesla into a hotel on wheels 🏕️ https://t.co/oW3ZOSmFVN
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRJmsdlCitU7M60RkO1f5IdtS43ok_AAIrGGsbmh3wVJhyL4L8w3MLAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131817194271228217)
 
 ---
 
@@ -193,10 +181,6 @@ RT @Tesla_India: Camp Mode turns your Tesla into a hotel on wheels 🏕️ https
 
 RT @MattWalshBlog: “The rich” are not the ones stomping your head into the pavement https://t.co/vGvnLz3SS9
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRJWsdlCUhRM8EZd3i05_vfVGXYK1WAAIqGGsbmh3wVM47YS0yq0vbAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131817876956868783)
-
 ---
 
 ## 2026-12-13 02:27:40
@@ -207,7 +191,19 @@ RT @MattWalshBlog: “The rich” are not the ones stomping your head into the p
 
 Funny 😂
 
-[查看原文](https://x.com/elonmusk/status/2131818281640001606)
+---
+
+## 2026-12-13 02:39:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ashleevance: No one else has ever been allowed to film inside of @neuralink before. 
+
+Here's some BTS of the last two years of filming…
+
+[查看原文](https://x.com/elonmusk/status/2131821224502366595)
 
 ---
 
