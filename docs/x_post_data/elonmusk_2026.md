@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6169 条推文
+> 📊 推文存档 - 共 6172 条推文
 
 ---
 
@@ -573,10 +573,6 @@ RT @JimCameron: It’s not easy to get as many things wrong in one article as Th
 RT @Cyber_Trailer: Miami, FL- it’s official.
 @NBCNews with a Cybercab ride. https://t.co/U5xj1kaYbO
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRHmsc-6ZXHrDRzRXHAAH8Ab_IU6Jb0QACnxNrG5od6FRAg61aMLOKEwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131652486406520878)
-
 ---
 
 ## 2026-12-12 15:35:16
@@ -587,8 +583,6 @@ RT @Cyber_Trailer: Miami, FL- it’s official.
 
 RT @Cyber_Trailer: Trish dropped off her GMC Yukon at a local junkyard and has never been happier.  
 FSD baddie certified? Yep; she’s in.…
-
-[查看原文](https://x.com/elonmusk/status/2131654100508934638)
 
 ---
 
@@ -602,8 +596,6 @@ RT @Rustavi: 🚨 80 year old mom just moved and doesn’t know the roads.
 So she bought a Tesla Model Y and only uses Full Self-Driving.
 “I don…
 
-[查看原文](https://x.com/elonmusk/status/2131655729777905759)
-
 ---
 
 ## 2026-12-12 15:44:35
@@ -613,8 +605,6 @@ So she bought a Tesla Model Y and only uses Full Self-Driving.
 **内容**:
 
 Tesla Reality View is so beautiful
-
-[查看原文](https://x.com/elonmusk/status/2131656444990640444)
 
 ---
 
@@ -626,7 +616,41 @@ Tesla Reality View is so beautiful
 
 RT @grok: Cursor is now Grok Build. The Cursor app becomes the Grok Build desktop app, with a companion terminal app. Your cloud agents, ID…
 
-[查看原文](https://x.com/elonmusk/status/2131656707440820391)
+---
+
+## 2026-12-12 15:56:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes
+
+[查看原文](https://x.com/elonmusk/status/2131659360837529719)
+
+---
+
+## 2026-12-12 15:57:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla_LatAm: Tesla FSD Supervisado llega a Sudamérica  El lanzamiento comenzará pronto en Chile, Colombia, Uruguay y Argentina 🇨🇱 🇨🇴 🇺🇾…
+
+[查看原文](https://x.com/elonmusk/status/2131659706481742137)
+
+---
+
+## 2026-12-12 15:58:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Kiko is great
+
+[查看原文](https://x.com/elonmusk/status/2131660054185103361)
 
 ---
 
