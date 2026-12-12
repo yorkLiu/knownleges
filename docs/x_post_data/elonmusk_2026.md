@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6172 条推文
+> 📊 推文存档 - 共 6174 条推文
 
 ---
 
@@ -626,8 +626,6 @@ RT @grok: Cursor is now Grok Build. The Cursor app becomes the Grok Build deskto
 
 Yes
 
-[查看原文](https://x.com/elonmusk/status/2131659360837529719)
-
 ---
 
 ## 2026-12-12 15:57:33
@@ -637,8 +635,6 @@ Yes
 **内容**:
 
 RT @Tesla_LatAm: Tesla FSD Supervisado llega a Sudamérica  El lanzamiento comenzará pronto en Chile, Colombia, Uruguay y Argentina 🇨🇱 🇨🇴 🇺🇾…
-
-[查看原文](https://x.com/elonmusk/status/2131659706481742137)
 
 ---
 
@@ -650,7 +646,31 @@ RT @Tesla_LatAm: Tesla FSD Supervisado llega a Sudamérica  El lanzamiento c
 
 Kiko is great
 
-[查看原文](https://x.com/elonmusk/status/2131660054185103361)
+---
+
+## 2026-12-12 22:45:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Timcast: Stoked to see my flight has Starlink so I can play WoW for the next 3 hours
+
+[查看原文](https://x.com/elonmusk/status/2131762348792926509)
+
+---
+
+## 2026-12-12 22:45:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WallStreetMav: DEI was intentionally designed to take good jobs away from White men.   
+
+When White men cannot find solid employment, t…
+
+[查看原文](https://x.com/elonmusk/status/2131762446780014904)
 
 ---
 
