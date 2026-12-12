@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6163 条推文
+> 📊 推文存档 - 共 6164 条推文
 
 ---
 
@@ -542,8 +542,6 @@ Starlink is awesome
 
 How to find out which airlines have Starlink
 
-[查看原文](https://x.com/elonmusk/status/2131600455297892381)
-
 ---
 
 ## 2026-12-12 12:03:15
@@ -554,7 +552,17 @@ How to find out which airlines have Starlink
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2131600744344404187)
+---
+
+## 2026-12-12 13:03:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JimCameron: It’s not easy to get as many things wrong in one article as The Wrap did in today's piece called “How Disney Lost James Cam…
+
+[查看原文](https://x.com/elonmusk/status/2131615782836576424)
 
 ---
 
