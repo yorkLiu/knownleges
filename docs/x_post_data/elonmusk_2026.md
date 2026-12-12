@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6164 条推文
+> 📊 推文存档 - 共 6169 条推文
 
 ---
 
@@ -562,7 +562,71 @@ True
 
 RT @JimCameron: It’s not easy to get as many things wrong in one article as The Wrap did in today's piece called “How Disney Lost James Cam…
 
-[查看原文](https://x.com/elonmusk/status/2131615782836576424)
+---
+
+## 2026-12-12 15:28:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Cyber_Trailer: Miami, FL- it’s official.
+@NBCNews with a Cybercab ride. https://t.co/U5xj1kaYbO
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRHmsc-6ZXHrDRzRXHAAH8Ab_IU6Jb0QACnxNrG5od6FRAg61aMLOKEwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131652486406520878)
+
+---
+
+## 2026-12-12 15:35:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Cyber_Trailer: Trish dropped off her GMC Yukon at a local junkyard and has never been happier.  
+FSD baddie certified? Yep; she’s in.…
+
+[查看原文](https://x.com/elonmusk/status/2131654100508934638)
+
+---
+
+## 2026-12-12 15:41:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Rustavi: 🚨 80 year old mom just moved and doesn’t know the roads.
+So she bought a Tesla Model Y and only uses Full Self-Driving.
+“I don…
+
+[查看原文](https://x.com/elonmusk/status/2131655729777905759)
+
+---
+
+## 2026-12-12 15:44:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla Reality View is so beautiful
+
+[查看原文](https://x.com/elonmusk/status/2131656444990640444)
+
+---
+
+## 2026-12-12 15:45:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @grok: Cursor is now Grok Build. The Cursor app becomes the Grok Build desktop app, with a companion terminal app. Your cloud agents, ID…
+
+[查看原文](https://x.com/elonmusk/status/2131656707440820391)
 
 ---
 
