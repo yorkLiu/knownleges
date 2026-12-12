@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 984 条推文
+> 📊 推文存档 - 共 985 条推文
 
 ---
 
@@ -268,8 +268,6 @@ RT @dianzhuXS: @HoacHoward 當習近平王朝必須利用暴民打壓地方勢�
 
 油管出鏡直播一下？
 
-[查看原文](https://x.com/dianzhuXS/status/2131659116099875126)
-
 ---
 
 ## 2026-12-12 16:04:51
@@ -289,7 +287,36 @@ RT @dianzhuXS: @HoacHoward 當習近平王朝必須利用暴民打壓地方勢�
 現在都裝的挺媚習的
 吼吼吼🤫🤫🤫
 
-[查看原文](https://x.com/dianzhuXS/status/2131661543616192956)
+---
+
+## 2026-12-12 16:59:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+有些帳號認知不同
+但又沒到撕破臉拉黑的程度
+我一般都是用X的這個功能
+推薦給大家
+拿去不謝🤗🤗🤗
+
+沒必要去人家的帳號底下
+說三道四
+馬雲有一次說的挺對的
+「你連你媽都改變不了⋯⋯」
+
+我的字愛看看
+不愛看滾
+我也絕對不會
+去給別人留言教育別人
+因為又不是他家長
+咱沒這義務
+🤭🤭🤭 https://t.co/y2shHWwyiV
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRH2sdEXOYK4RmHQf2wSWDksXlLyh3AALzFmsbmh3wVFTCBLs0KiczAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2131675373473874377)
 
 ---
 
