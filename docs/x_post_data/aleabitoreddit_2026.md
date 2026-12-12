@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 733 条推文
+> 📊 推文存档 - 共 734 条推文
 
 ---
 
@@ -51,9 +51,23 @@ Maybe Astra sees market conditions favorable entering next year? https://t.co/Qf
 
 日本のヒューマノイド産業には大きな可能性を感じています！ https://t.co/WfCdvvKCcO
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRHWsc0A_V-sc139VE4LNn6BKhNsUIAAJME2sbmh3oVJquN1caQWeWAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2131604098348900376)
+## 2026-12-12 19:08:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.
+
+US hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: 
+
+So I think the world will enter into the Golden Era of Bottlenecks as the https://t.co/3dj8DyAbZG
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRIGsdLoJTrGavLxQehcphxF36sJzwAAIwF2sbmh3wVAoTHWVtbRowAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2131707875428831390)
 
 ---
 
