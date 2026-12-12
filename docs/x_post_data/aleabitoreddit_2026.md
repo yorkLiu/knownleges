@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 734 条推文
+> 📊 推文存档 - 共 735 条推文
 
 ---
 
@@ -65,9 +65,23 @@ US hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe differen
 
 So I think the world will enter into the Golden Era of Bottlenecks as the https://t.co/3dj8DyAbZG
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRIGsdLoJTrGavLxQehcphxF36sJzwAAIwF2sbmh3wVAoTHWVtbRowAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2131707875428831390)
+## 2026-12-12 21:12:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+All right time to do some crowdsourcing for research:
+
+- What’s your favorite private company that you can’t invest in yet? (Eg. Isomorphic, Sambanova, Highlanders, Relativity Space etc)
+
+- What public company do you think markets don’t know about yet? 
+
+Just curious, some of my
+
+[查看原文](https://x.com/aleabitoreddit/status/2131739085182235127)
 
 ---
 
