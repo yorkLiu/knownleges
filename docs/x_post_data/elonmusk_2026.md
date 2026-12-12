@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6200 条推文
+> 📊 推文存档 - 共 6201 条推文
 
 ---
 
@@ -247,8 +247,6 @@ But we do! Says reading app designer @NeilsHoven. "…
 
 RT @JayChengSF: The Brooklyn Family Court judge just REFUSED to place the 13 year old who killed Jacky Liang in locked juvenile detention.…
 
-[查看原文](https://x.com/elonmusk/status/2131861375504777265)
-
 ---
 
 ## 2026-12-13 05:25:41
@@ -258,8 +256,6 @@ RT @JayChengSF: The Brooklyn Family Court judge just REFUSED to place the 13 yea
 **内容**:
 
 RT @kimbal: Tesla FSD V15 is next level. Next. Level.
-
-[查看原文](https://x.com/elonmusk/status/2131863081869607057)
 
 ---
 
@@ -271,9 +267,17 @@ RT @kimbal: Tesla FSD V15 is next level. Next. Level.
 
 RT @SwiftOnSecurity: How many doors is AI going to find? https://t.co/kRGYGDON7x
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRKGsdv5LHCP83Gqfftudq52t6blC9AAI8GGsbmh3wVFULC__DsKuwAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131864277266874424)
+## 2026-12-13 05:49:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PeterDiamandis: I joined @PayneMarketTalk  to break down what life in the singularity actually looks like. The AI revolution is only 3…
+
+[查看原文](https://x.com/elonmusk/status/2131869081183674446)
 
 ---
 
