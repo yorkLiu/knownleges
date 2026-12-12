@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6187 条推文
+> 📊 推文存档 - 共 6193 条推文
 
 ---
 
@@ -119,8 +119,6 @@ It will save you thousands of dollars immediately.
 
 RT @cb_doge: BREAKING: SpaceX’s first annual payment for Starbase Louisiana is nearly 300 TIMES what the undeveloped land would bring in an…
 
-[查看原文](https://x.com/elonmusk/status/2131805137882546619)
-
 ---
 
 ## 2026-12-13 01:35:34
@@ -133,7 +131,83 @@ RT @XFreeze: "Tax the rich" somehow only ever means Elon Musk
 
 Never George Soros, never Bill Gates, never Reid Hoffman, never Michael Bloo…
 
-[查看原文](https://x.com/elonmusk/status/2131805169713394144)
+---
+
+## 2026-12-13 02:20:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 https://t.co/RpwynDwH40
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRJ2sdlCvgpiEmq4jjpQv4VyOL_xwSAAIsGGsbmh3wVCYQqKdFm2v-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131816531646410858)
+
+---
+
+## 2026-12-13 02:21:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Most powerful vehicle of any kind ever made by humans
+
+[查看原文](https://x.com/elonmusk/status/2131816697417924914)
+
+---
+
+## 2026-12-13 02:22:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @peterrhague Interviewers like this are just actors on a stage. Their questions were written by others and they just read off…
+
+[查看原文](https://x.com/elonmusk/status/2131817064893383107)
+
+---
+
+## 2026-12-13 02:23:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla_India: Camp Mode turns your Tesla into a hotel on wheels 🏕️ https://t.co/oW3ZOSmFVN
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRJmsdlCitU7M60RkO1f5IdtS43ok_AAIrGGsbmh3wVJhyL4L8w3MLAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131817194271228217)
+
+---
+
+## 2026-12-13 02:26:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MattWalshBlog: “The rich” are not the ones stomping your head into the pavement https://t.co/vGvnLz3SS9
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRJWsdlCUhRM8EZd3i05_vfVGXYK1WAAIqGGsbmh3wVM47YS0yq0vbAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131817876956868783)
+
+---
+
+## 2026-12-13 02:27:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Funny 😂
+
+[查看原文](https://x.com/elonmusk/status/2131818281640001606)
 
 ---
 
