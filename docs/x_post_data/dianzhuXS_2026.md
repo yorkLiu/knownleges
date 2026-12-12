@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 986 条推文
+> 📊 推文存档 - 共 987 条推文
 
 ---
 
@@ -333,7 +333,17 @@ RT @dianzhuXS: @HoacHoward 當習近平王朝必須利用暴民打壓地方勢�
 以上
 抬槓的滾！
 
-[查看原文](https://x.com/dianzhuXS/status/2131725082934513985)
+---
+
+## 2026-12-12 20:54:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+赤馬紅羊 |  你敢信嗎？實際上每個人都跨越過四維空間！（中） https://t.co/Bu3NarVJlr 來自 @YouTube
+
+[查看原文](https://x.com/dianzhuXS/status/2131734499059011882)
 
 ---
 
