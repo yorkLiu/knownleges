@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6174 条推文
+> 📊 推文存档 - 共 6176 条推文
 
 ---
 
@@ -656,8 +656,6 @@ Kiko is great
 
 RT @Timcast: Stoked to see my flight has Starlink so I can play WoW for the next 3 hours
 
-[查看原文](https://x.com/elonmusk/status/2131762348792926509)
-
 ---
 
 ## 2026-12-12 22:45:48
@@ -670,7 +668,31 @@ RT @WallStreetMav: DEI was intentionally designed to take good jobs away from Wh
 
 When White men cannot find solid employment, t…
 
-[查看原文](https://x.com/elonmusk/status/2131762446780014904)
+---
+
+## 2026-12-12 23:15:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cremieuxrecueil: What happens when you rip up homeless encampments and kick the bums out?
+
+Crime goes down. And it doesn't go anywhere…
+
+[查看原文](https://x.com/elonmusk/status/2131769994895655239)
+
+---
+
+## 2026-12-12 23:16:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @altcap: @torreydawley Opposite of UBI.  UBI creates dependency.  530A accounts - universal capital accounts - create ownership &amp; indepe…
+
+[查看原文](https://x.com/elonmusk/status/2131770218062201187)
 
 ---
 
