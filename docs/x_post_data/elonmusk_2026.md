@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6194 条推文
+> 📊 推文存档 - 共 6197 条推文
 
 ---
 
@@ -203,7 +203,45 @@ RT @ashleevance: No one else has ever been allowed to film inside of @neuralink 
 
 Here's some BTS of the last two years of filming…
 
-[查看原文](https://x.com/elonmusk/status/2131821224502366595)
+---
+
+## 2026-12-13 04:45:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: If Bill Gates is so devastated about USAID cuts, why hasn't he named a single person who died, or written a single check of hi…
+
+[查看原文](https://x.com/elonmusk/status/2131853004311511065)
+
+---
+
+## 2026-12-13 05:05:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mindfullmoods24: hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I…
+
+[查看原文](https://x.com/elonmusk/status/2131857958380151148)
+
+---
+
+## 2026-12-13 05:05:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnStossel: Kids today struggle to read.
+
+If only we knew how to teach reading...
+
+But we do! Says reading app designer @NeilsHoven. "…
+
+[查看原文](https://x.com/elonmusk/status/2131858120293142711)
 
 ---
 
