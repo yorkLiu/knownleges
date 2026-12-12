@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6185 条推文
+> 📊 推文存档 - 共 6187 条推文
 
 ---
 
@@ -109,7 +109,31 @@ Before buying things for your business or home, ask Grok @Bot to research the be
 
 It will save you thousands of dollars immediately.
 
-[查看原文](https://x.com/elonmusk/status/2131804590106431526)
+---
+
+## 2026-12-13 01:35:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: SpaceX’s first annual payment for Starbase Louisiana is nearly 300 TIMES what the undeveloped land would bring in an…
+
+[查看原文](https://x.com/elonmusk/status/2131805137882546619)
+
+---
+
+## 2026-12-13 01:35:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: "Tax the rich" somehow only ever means Elon Musk
+
+Never George Soros, never Bill Gates, never Reid Hoffman, never Michael Bloo…
+
+[查看原文](https://x.com/elonmusk/status/2131805169713394144)
 
 ---
 
