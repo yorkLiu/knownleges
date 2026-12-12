@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6177 条推文
+> 📊 推文存档 - 共 6184 条推文
 
 ---
 
@@ -19,7 +19,103 @@ tags: ["2026"]
 
 Interesting
 
-[查看原文](https://x.com/elonmusk/status/2131787148231667930)
+---
+
+## 2026-12-13 00:39:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Bill Gates attacking DOGE over USAID reminds me of Elon’s PayPal lesson:
+
+“Do you know who complained the loudest? Fraudsters.…
+
+[查看原文](https://x.com/elonmusk/status/2131791021918814244)
+
+---
+
+## 2026-12-13 00:40:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @CesarCidG: #Fsd en Chile!! @Tesla @elonmusk  probando #Fsd en Chile!!! https://t.co/EEFxhrYYqw
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRJGsdfmeWUqkwjVZmtOOExTqhyvPnAAIdGGsbmh3wVHVQJacaR1YhAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131791231818846452)
+
+---
+
+## 2026-12-13 00:41:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @max_west: responding to this instagram users baseless claims https://t.co/Pw9OKNguHp
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRI2sdfmT0xQ2fWaJyPezq-auV4IvaAAIcGGsbmh3wVAprMio5B_2HAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131791503991169534)
+
+---
+
+## 2026-12-13 00:44:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @max_west: responding to this influencers inaccurate claims and fear mongering. https://t.co/fHqd6kEe25
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRImsdfmCPlwkQnCOBZuWSTnhcEk4aAAIbGGsbmh3wVDaRaOa5-iQJAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131792392105673149)
+
+---
+
+## 2026-12-13 00:46:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SuperMariossss: HMD Trucking CEO took delivery of 50 @Tesla Semis.
+
+His estimate: about $50,000 a year in savings per truck vs diesel.…
+
+[查看原文](https://x.com/elonmusk/status/2131792938417995804)
+
+---
+
+## 2026-12-13 00:57:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SXSIcom: six models got in a room and wrote a song about the others
+
+"I Know About the Others" by @happy__eng
+
+https://t.co/0KTlpY2PCS…
+
+[查看原文](https://x.com/elonmusk/status/2131795542099575056)
+
+---
+
+## 2026-12-13 00:59:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Nothing is sacred to SI 😂
+
+[查看原文](https://x.com/elonmusk/status/2131796049769513259)
 
 ---
 
