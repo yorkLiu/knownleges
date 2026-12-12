@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 978 条推文
+> 📊 推文存档 - 共 979 条推文
 
 ---
 
@@ -155,10 +155,6 @@ His “foundation” has offices throughout Africa and he has enough money to fu
 不分膚色
 就也是畜生 https://t.co/Hp54jGHNUl
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRG2scswdeflHXBc2AflyV2N86ArPEAAIgE2sbmh3oVMIie_VpyvEdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2131574642829918629)
-
 ---
 
 ## 2026-12-12 10:30:17
@@ -170,10 +166,6 @@ His “foundation” has offices throughout Africa and he has enough money to fu
 內塔尼亞胡下台了
 😱😱😱 https://t.co/9hlC159GtW
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRGmscswSTPg6uvVhM9cUEUR2yWemmAAIfE2sbmh3oVPve2lpF5hqjAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2131577349665898530)
-
 ---
 
 ## 2026-12-12 10:34:24
@@ -184,7 +176,34 @@ His “foundation” has offices throughout Africa and he has enough money to fu
 
 RT @dianzhuXS: @xuxiuluan767031 關鍵是誰給畜生的勇氣肆無忌憚的禍害人，奧巴團夥民主黨和少數共和黨建制派才是「人類公敵」
 
-[查看原文](https://x.com/dianzhuXS/status/2131578384182567067)
+---
+
+## 2026-12-12 12:08:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+得感謝戰狼外交
+精神病國仇日教育
+「神助攻」
+
+日本國防開支增加50%
+絕對支持👍👍👍
+這才是「清醒的鄰居」
+
+面對習近平奴隸制獨裁國
+「恢復軍事正常化」
+保證國家安全
+才是日本當前的核心
+
+用槍炮跟流氓講道理
+牠們才聽得懂！
+「東升西降」真實不虛
+論綜合指數
+東亞制衡中共擴張唯有日本
+
+[查看原文](https://x.com/dianzhuXS/status/2131602108533391696)
 
 ---
 
