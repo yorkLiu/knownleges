@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6161 条推文
+> 📊 推文存档 - 共 6163 条推文
 
 ---
 
@@ -512,8 +512,6 @@ RT @SawyerMerritt: My SpaceX Raptor V3 bell just arrived. It's really nice.
 
 RT @willchamberlain: No, we don’t. Self-driving is here, you are going to be able to take an unsupervised cybercab to your destination well…
 
-[查看原文](https://x.com/elonmusk/status/2131587700394545385)
-
 ---
 
 ## 2026-12-12 11:11:44
@@ -523,10 +521,6 @@ RT @willchamberlain: No, we don’t. Self-driving is here, you are going to be a
 **内容**:
 
 RT @BoosterTribe: SpaceX Super Heavy Booster 23 static fire!  🇺🇸🚀🛰️🧑‍🚀 https://t.co/3zv1IwRUrW
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRHGscwYW5Wb9eD39M2i-OSD6rvHR0AAI5E2sbmh3oVL7OSVm_3dFzAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131587779570311451)
 
 ---
 
@@ -538,7 +532,29 @@ RT @BoosterTribe: SpaceX Super Heavy Booster 23 static fire!  🇺🇸🚀🛰�
 
 Starlink is awesome
 
-[查看原文](https://x.com/elonmusk/status/2131587883739861226)
+---
+
+## 2026-12-12 12:02:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+How to find out which airlines have Starlink
+
+[查看原文](https://x.com/elonmusk/status/2131600455297892381)
+
+---
+
+## 2026-12-12 12:03:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2131600744344404187)
 
 ---
 
