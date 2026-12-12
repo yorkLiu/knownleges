@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 972 条推文
+> 📊 推文存档 - 共 973 条推文
 
 ---
 
@@ -20,8 +20,6 @@ tags: ["2026"]
 RT @elonmusk: @cb_doge Gates is such an evil liar. 
 
 His “foundation” has offices throughout Africa and he has enough money to fund the all…
-
-[查看原文](https://x.com/dianzhuXS/status/2131431363484291298)
 
 ---
 
@@ -46,7 +44,34 @@ His “foundation” has offices throughout Africa and he has enough money to fu
 能翻碟不掉那種
 但條件有限冷凍卷也湊合
 
-[查看原文](https://x.com/dianzhuXS/status/2131435264279191724)
+---
+
+## 2026-12-12 09:01:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+有些「人」會發現
+剛關注我就被拉黑了
+這是為什麼呢？
+
+因為你們太懶了
+妝化的太熟悉了
+
+我總說網絡上有「賭場明燈」
+比如這次中共統戰全美大聯動
+我只看二孫子二孫子王菊花支持
+我就反對多簡單
+
+中共統戰也是真懶
+換一下肉喇叭工具人
+效果會好很多
+真當海外網友都兩秒鐘記憶嗎？
+
+你們這幫玩意做事
+
+[查看原文](https://x.com/dianzhuXS/status/2131555129849737219)
 
 ---
 
