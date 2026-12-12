@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 985 条推文
+> 📊 推文存档 - 共 986 条推文
 
 ---
 
@@ -314,9 +314,26 @@ RT @dianzhuXS: @HoacHoward 當習近平王朝必須利用暴民打壓地方勢�
 咱沒這義務
 🤭🤭🤭 https://t.co/y2shHWwyiV
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRH2sdEXOYK4RmHQf2wSWDksXlLyh3AALzFmsbmh3wVFTCBLs0KiczAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2131675373473874377)
+## 2026-12-12 20:17:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我能理解
+已經肉身自由的群體
+為了避免麻煩
+不公開「反共」以求自保
+但你不能睜眼說瞎話「舔共」
+我也能接受
+說中國人裡有好人這個事實
+但你不能否認畜生眾多的現實
+以上
+抬槓的滾！
+
+[查看原文](https://x.com/dianzhuXS/status/2131725082934513985)
 
 ---
 
