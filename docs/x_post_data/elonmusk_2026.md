@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6158 条推文
+> 📊 推文存档 - 共 6161 条推文
 
 ---
 
@@ -475,8 +475,6 @@ RT @RGVaerialphotos: Booster 23 Static Fire! https://t.co/vJZCDpUqiq
 
 Boring Company adds two more stations in Vegas!
 
-[查看原文](https://x.com/elonmusk/status/2131583150673322473)
-
 ---
 
 ## 2026-12-12 10:57:27
@@ -486,8 +484,6 @@ Boring Company adds two more stations in Vegas!
 **内容**:
 
 RT @StephenFleming: As I’ve posted here before: Elon was absolutely right on lidar/sensor-fusion, and I was absolutely wrong. Smart guy…
-
-[查看原文](https://x.com/elonmusk/status/2131584186163068975)
 
 ---
 
@@ -506,7 +502,43 @@ RT @SawyerMerritt: My SpaceX Raptor V3 bell just arrived. It's really nice.
 
 "Cre…
 
-[查看原文](https://x.com/elonmusk/status/2131585011845398995)
+---
+
+## 2026-12-12 11:11:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @willchamberlain: No, we don’t. Self-driving is here, you are going to be able to take an unsupervised cybercab to your destination well…
+
+[查看原文](https://x.com/elonmusk/status/2131587700394545385)
+
+---
+
+## 2026-12-12 11:11:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BoosterTribe: SpaceX Super Heavy Booster 23 static fire!  🇺🇸🚀🛰️🧑‍🚀 https://t.co/3zv1IwRUrW
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRHGscwYW5Wb9eD39M2i-OSD6rvHR0AAI5E2sbmh3oVL7OSVm_3dFzAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131587779570311451)
+
+---
+
+## 2026-12-12 11:12:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink is awesome
+
+[查看原文](https://x.com/elonmusk/status/2131587883739861226)
 
 ---
 
