@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6155 条推文
+> 📊 推文存档 - 共 6158 条推文
 
 ---
 
@@ -455,10 +455,6 @@ RT @Starlink: With tougher materials, a redesigned enclosure, and an IP67 rating
 
 RT @EvaLovesDesign: We stand with you Elon ⚔️🖤 https://t.co/nMBDzcOydL
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRGWscswABqrzVyNrgfOxqghbAHtP5BgACHhNrG5od6FRE8z74kTFPrgEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131571251357618586)
-
 ---
 
 ## 2026-12-12 10:09:40
@@ -469,9 +465,48 @@ RT @EvaLovesDesign: We stand with you Elon ⚔️🖤 https://t.co/nMBDzcOydL
 
 RT @RGVaerialphotos: Booster 23 Static Fire! https://t.co/vJZCDpUqiq
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRGGscsv0e6Hw-yODJSnDUYizkBB3qAAIdE2sbmh3oVLpySNJntg5QAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131572162364678625)
+## 2026-12-12 10:53:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Boring Company adds two more stations in Vegas!
+
+[查看原文](https://x.com/elonmusk/status/2131583150673322473)
+
+---
+
+## 2026-12-12 10:57:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @StephenFleming: As I’ve posted here before: Elon was absolutely right on lidar/sensor-fusion, and I was absolutely wrong. Smart guy…
+
+[查看原文](https://x.com/elonmusk/status/2131584186163068975)
+
+---
+
+## 2026-12-12 11:00:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: My SpaceX Raptor V3 bell just arrived. It's really nice.
+
+• 7" tall
+• Weighs 2.6 lbs (1,180g)
+• Metal
+• 1:16 scale
+
+"Cre…
+
+[查看原文](https://x.com/elonmusk/status/2131585011845398995)
 
 ---
 
