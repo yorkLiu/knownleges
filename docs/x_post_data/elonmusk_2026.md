@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6149 条推文
+> 📊 推文存档 - 共 6153 条推文
 
 ---
 
@@ -383,8 +383,6 @@ RT @vladtenev: Thank you, @NotTomBrown and @_vltn, for pledging to give nearly 2
 
 RT @tunguz: 2027 is going to be wild. Probably the most unhinged year that any of us have seen.
 
-[查看原文](https://x.com/elonmusk/status/2131558631950909578)
-
 ---
 
 ## 2026-12-12 09:31:27
@@ -397,8 +395,6 @@ RT @brivael: What fascinates me watching this is the story of lidar.
 
 For years, Elon was almost alone defending a crazy idea: you can buil…
 
-[查看原文](https://x.com/elonmusk/status/2131562543344697851)
-
 ---
 
 ## 2026-12-12 09:32:30
@@ -409,7 +405,53 @@ For years, Elon was almost alone defending a crazy idea: you can buil…
 
 RT @dazzeloid: trump accounts and the forthcoming culture of direct giving is going to reshape society more than any other policy from the…
 
-[查看原文](https://x.com/elonmusk/status/2131562806700839095)
+---
+
+## 2026-12-12 09:34:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ResisttheMS: Elon Musk: "The test of friendship is who supports you when the chips are down and the times are tough and everyone is aga…
+
+[查看原文](https://x.com/elonmusk/status/2131563326933233825)
+
+---
+
+## 2026-12-12 09:37:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!
+
+[查看原文](https://x.com/elonmusk/status/2131564147037114842)
+
+---
+
+## 2026-12-12 10:01:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!
+
+[查看原文](https://x.com/elonmusk/status/2131569983473991818)
+
+---
+
+## 2026-12-12 10:01:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Starlink: With tougher materials, a redesigned enclosure, and an IP67 rating, Mini 2 is built to keep you connected, with or without a…
+
+[查看原文](https://x.com/elonmusk/status/2131569994278261058)
 
 ---
 
