@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 975 条推文
+> 📊 推文存档 - 共 978 条推文
 
 ---
 
@@ -127,7 +127,64 @@ His “foundation” has offices throughout Africa and he has enough money to fu
 不分膚色
 就也是畜生
 
-[查看原文](https://x.com/dianzhuXS/status/2131567964835201112)
+---
+
+## 2026-12-12 10:19:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+是的
+我同意黑人也有純樸善良的
+這就不是膚色黑白黃的事
+
+還是川普總統說的精闢
+「那小子就是個畜生」
+
+這是一場人類和畜生的較量
+跟小粉紅戰狼就是畜生一樣
+
+黑人白人黃種人
+都要跟畜生劃清界線
+
+黑畜生在美國殺了人就要償命
+黃畜生在日本殺了人就要償命
+
+為畜生殺人開脫的
+不分膚色
+就也是畜生 https://t.co/Hp54jGHNUl
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRG2scswdeflHXBc2AflyV2N86ArPEAAIgE2sbmh3oVMIie_VpyvEdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2131574642829918629)
+
+---
+
+## 2026-12-12 10:30:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+內塔尼亞胡下台了
+😱😱😱 https://t.co/9hlC159GtW
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRGmscswSTPg6uvVhM9cUEUR2yWemmAAIfE2sbmh3oVPve2lpF5hqjAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2131577349665898530)
+
+---
+
+## 2026-12-12 10:34:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dianzhuXS: @xuxiuluan767031 關鍵是誰給畜生的勇氣肆無忌憚的禍害人，奧巴團夥民主黨和少數共和黨建制派才是「人類公敵」
+
+[查看原文](https://x.com/dianzhuXS/status/2131578384182567067)
 
 ---
 

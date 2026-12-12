@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6153 条推文
+> 📊 推文存档 - 共 6155 条推文
 
 ---
 
@@ -415,8 +415,6 @@ RT @dazzeloid: trump accounts and the forthcoming culture of direct giving is go
 
 RT @ResisttheMS: Elon Musk: "The test of friendship is who supports you when the chips are down and the times are tough and everyone is aga…
 
-[查看原文](https://x.com/elonmusk/status/2131563326933233825)
-
 ---
 
 ## 2026-12-12 09:37:49
@@ -426,8 +424,6 @@ RT @ResisttheMS: Elon Musk: "The test of friendship is who supports you when the
 **内容**:
 
 Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!
-
-[查看原文](https://x.com/elonmusk/status/2131564147037114842)
 
 ---
 
@@ -439,8 +435,6 @@ Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in 
 
 RT @elonmusk: Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!
 
-[查看原文](https://x.com/elonmusk/status/2131569983473991818)
-
 ---
 
 ## 2026-12-12 10:01:03
@@ -451,7 +445,33 @@ RT @elonmusk: Starlink Mini 2 gives you incredible Internet anywhere, powered by
 
 RT @Starlink: With tougher materials, a redesigned enclosure, and an IP67 rating, Mini 2 is built to keep you connected, with or without a…
 
-[查看原文](https://x.com/elonmusk/status/2131569994278261058)
+---
+
+## 2026-12-12 10:06:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EvaLovesDesign: We stand with you Elon ⚔️🖤 https://t.co/nMBDzcOydL
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRGWscswABqrzVyNrgfOxqghbAHtP5BgACHhNrG5od6FRE8z74kTFPrgEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131571251357618586)
+
+---
+
+## 2026-12-12 10:09:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @RGVaerialphotos: Booster 23 Static Fire! https://t.co/vJZCDpUqiq
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRGGscsv0e6Hw-yODJSnDUYizkBB3qAAIdE2sbmh3oVLpySNJntg5QAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131572162364678625)
 
 ---
 
