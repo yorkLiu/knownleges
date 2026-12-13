@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6202 条推文
+> 📊 推文存档 - 共 6205 条推文
 
 ---
 
@@ -287,7 +287,46 @@ RT @PeterDiamandis: I joined @PayneMarketTalk  to break down what life in the si
 
 RT @KatieMiller: “Just in the last five years, by one estimate, Musk has directly injected close to $340 billion into the US economy — jobs…
 
-[查看原文](https://x.com/elonmusk/status/2131921518128967840)
+---
+
+## 2026-12-13 10:38:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Rustavi: 🚨 “The car’s smarter than I am.”
+An older couple just taking a ride with Tesla FSD.
+Papa was a little worried at first, then r…
+
+[查看原文](https://x.com/elonmusk/status/2131941751589876048)
+
+---
+
+## 2026-12-13 10:41:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @anabology: ok it makes sense to be a doomer. they've always lied to us, nothing ever works out.. but what if.. just this one time.. eve…
+
+[查看原文](https://x.com/elonmusk/status/2131942663574237395)
+
+---
+
+## 2026-12-13 10:45:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Cyber_Trailer: Miami, FL (DEC.10.2026)-
+Ready for launch? ‘The Gold Rush’ as reported by (🎥@CBSMiami). 
+
+So far, lots of support for th…
+
+[查看原文](https://x.com/elonmusk/status/2131943565068566576)
 
 ---
 
