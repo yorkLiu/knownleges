@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6218 条推文
+> 📊 推文存档 - 共 6219 条推文
+
+---
+
+## 2026-12-14 00:30:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BollFILMS: Gates is just so full of shit!  You see when he talks that he is not believing himself what he is saying!
+
+https://t.co/nxjJ…
+
+[查看原文](https://x.com/elonmusk/status/2132151158802403591)
 
 ---
 
