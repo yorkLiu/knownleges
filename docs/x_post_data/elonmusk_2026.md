@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6221 条推文
+> 📊 推文存档 - 共 6222 条推文
 
 ---
 
@@ -34,8 +34,6 @@ RT @XFreeze: There is no freaking way humans should still be driving at this poi
 ​Look at the windshield vs the screen
 ​Tesla Vision is…
 
-[查看原文](https://x.com/elonmusk/status/2132184521164353797)
-
 ---
 
 ## 2026-12-14 02:43:38
@@ -46,9 +44,17 @@ RT @XFreeze: There is no freaking way humans should still be driving at this poi
 
 RT @max_west: responding to the inaccurate claims of an instagram user https://t.co/OmhUZqvPgO
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRNGse6UqYShQJ62IaA1lGH4T_Ek75AAIaFGsbOsD5VFM7VMeZ-jM6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2132184687108079711)
+## 2026-12-14 03:35:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @OurOwnNation: Post on TikTok of a normal woman describing her feelings after seeing videos of Black behavior and comments online https:…
+
+[查看原文](https://x.com/elonmusk/status/2132197787613745563)
 
 ---
 
