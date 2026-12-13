@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6208 条推文
+> 📊 推文存档 - 共 6209 条推文
 
 ---
 
@@ -355,9 +355,19 @@ I'M AFRAID WE CAN. https://t.c…
 
 RT @SpookdBlog: Socialism at its best https://t.co/PHa2W1CkBc
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRLGseHgXLhVsWzj0zyWspYC-zJg6RAAJwE2sbOsDxVEmba0O5AuyaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2131960740252910037)
+## 2026-12-13 12:31:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NovaGamingX4: The complete Path of Exile 2 1.0 beginner's guide, level 1 to endgame. The full 57 minutes, right here:
+
+1. Day 1 setting…
+
+[查看原文](https://x.com/elonmusk/status/2131970294336061650)
 
 ---
 
