@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6234 条推文
+> 📊 推文存档 - 共 6236 条推文
 
 ---
 
@@ -182,9 +182,33 @@ RT @SawyerMerritt: Starship Super Heavy Booster has made it to Florida.
 
 What a sight https://t.co/RWnxQcfyfr
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRNmsfFOnQ1jMOo-0TdtiHG5UZn470AAIoFGsbOsD5VJtv8Y2-zx8IAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2132225985474879708)
+## 2026-12-14 07:04:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TechEveryDaily: This is wild. Marc Andreessen says one Colbert show appearance cracked the entire censorship regime⁣
+⁣
+Entrepreneur Mar…
+
+[查看原文](https://x.com/elonmusk/status/2132250230431134097)
+
+---
+
+## 2026-12-14 07:07:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @RobotaxiRadar: Influencer Cybercab reviews are reaching massive audiences 😯🎥📱
+
+Jordan Egbert's Cybercab review just hit 4.6M views on I…
+
+[查看原文](https://x.com/elonmusk/status/2132251198115770621)
 
 ---
 
