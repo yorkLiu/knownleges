@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1001 条推文
+> 📊 推文存档 - 共 1004 条推文
 
 ---
 
@@ -232,8 +232,6 @@ RT @dianzhuXS: 希望各位有良心的簡中大中小V
 看我的嘴型
 Q~N~M~B
 
-[查看原文](https://x.com/dianzhuXS/status/2132039183493644614)
-
 ---
 
 ## 2026-12-13 17:26:12
@@ -247,7 +245,45 @@ Q~N~M~B
 你會發現
 還TM不如奧巴馬
 
-[查看原文](https://x.com/dianzhuXS/status/2132044404131344714)
+---
+
+## 2026-12-13 17:34:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+下一話題，今年聖誕節怎麼過？
+
+去台灣過如何？
+
+[查看原文](https://x.com/dianzhuXS/status/2132046548544745965)
+
+---
+
+## 2026-12-13 17:45:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+今天直播中提到的「小妙招」 https://t.co/GfDnYtRThB
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRMGsebc25lY_F6ZxaxS1XG_L1u5jdAALVE2sbOsDxVMSqko1TY8dgAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132049161088606538)
+
+---
+
+## 2026-12-13 18:04:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+大家拿多倫多，驚現「華人之恥」
+
+[查看原文](https://x.com/dianzhuXS/status/2132054085893521531)
 
 ---
 
