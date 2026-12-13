@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6201 条推文
+> 📊 推文存档 - 共 6202 条推文
 
 ---
 
@@ -277,7 +277,17 @@ RT @SwiftOnSecurity: How many doors is AI going to find? https://t.co/kRGYGDON7x
 
 RT @PeterDiamandis: I joined @PayneMarketTalk  to break down what life in the singularity actually looks like. The AI revolution is only 3…
 
-[查看原文](https://x.com/elonmusk/status/2131869081183674446)
+---
+
+## 2026-12-13 09:17:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: “Just in the last five years, by one estimate, Musk has directly injected close to $340 billion into the US economy — jobs…
+
+[查看原文](https://x.com/elonmusk/status/2131921518128967840)
 
 ---
 
