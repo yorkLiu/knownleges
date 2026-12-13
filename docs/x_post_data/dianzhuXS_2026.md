@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1004 条推文
+> 📊 推文存档 - 共 1006 条推文
 
 ---
 
@@ -257,8 +257,6 @@ Q~N~M~B
 
 去台灣過如何？
 
-[查看原文](https://x.com/dianzhuXS/status/2132046548544745965)
-
 ---
 
 ## 2026-12-13 17:45:06
@@ -268,10 +266,6 @@ Q~N~M~B
 **内容**:
 
 今天直播中提到的「小妙招」 https://t.co/GfDnYtRThB
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRMGsebc25lY_F6ZxaxS1XG_L1u5jdAALVE2sbOsDxVMSqko1TY8dgAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2132049161088606538)
 
 ---
 
@@ -283,7 +277,31 @@ Q~N~M~B
 
 大家拿多倫多，驚現「華人之恥」
 
-[查看原文](https://x.com/dianzhuXS/status/2132054085893521531)
+---
+
+## 2026-12-13 20:54:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+酒醒了，這是主要話題，其他的刪了🤪🤪🤪
+
+[查看原文](https://x.com/dianzhuXS/status/2132096789167915266)
+
+---
+
+## 2026-12-13 21:04:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+中國人「特供」豬肉 https://t.co/v8Tl4dH9yr
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRMmsemWCemOhcgvxIiiEX6zCe2V-hAAJmE2sbOsD5VAZHzOHKRit9AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132099225043525633)
 
 ---
 
