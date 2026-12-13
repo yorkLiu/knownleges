@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6207 条推文
+> 📊 推文存档 - 共 6208 条推文
 
 ---
 
@@ -332,10 +332,6 @@ So far, lots of support for th…
 
 RT @JesseBWatters: BREAKING: 17-Year-Old Suspect FACING MURDER CHARGES in NYC had 7 PRIORS. 🚨 https://t.co/nd7Dv1VVUi
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRK2seFsKmCd9IVFA0UusdbvTB52rZAAJjE2sbOsDxVB75C8T3-7AOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131957879653425349)
-
 ---
 
 ## 2026-12-13 11:44:16
@@ -349,7 +345,19 @@ Some of you have asked if we can really do this.
 
 I'M AFRAID WE CAN. https://t.c…
 
-[查看原文](https://x.com/elonmusk/status/2131958353769214435)
+---
+
+## 2026-12-13 11:53:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpookdBlog: Socialism at its best https://t.co/PHa2W1CkBc
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRLGseHgXLhVsWzj0zyWspYC-zJg6RAAJwE2sbOsDxVEmba0O5AuyaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131960740252910037)
 
 ---
 
