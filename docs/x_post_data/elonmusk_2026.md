@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6209 条推文
+> 📊 推文存档 - 共 6210 条推文
 
 ---
 
@@ -367,7 +367,21 @@ RT @NovaGamingX4: The complete Path of Exile 2 1.0 beginner's guide, level 1 to 
 
 1. Day 1 setting…
 
-[查看原文](https://x.com/elonmusk/status/2131970294336061650)
+---
+
+## 2026-12-13 13:13:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Scobleizer: Autonomous news thanks to @grok and @tesla FSD 15.
+
+We get into geopolitical breakdowns of AI and autonomous driving. 
+
+And…
+
+[查看原文](https://x.com/elonmusk/status/2131980878725226595)
 
 ---
 
