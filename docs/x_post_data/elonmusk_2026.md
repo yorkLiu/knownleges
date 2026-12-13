@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6205 条推文
+> 📊 推文存档 - 共 6207 条推文
 
 ---
 
@@ -299,8 +299,6 @@ RT @Rustavi: 🚨 “The car’s smarter than I am.”
 An older couple just taking a ride with Tesla FSD.
 Papa was a little worried at first, then r…
 
-[查看原文](https://x.com/elonmusk/status/2131941751589876048)
-
 ---
 
 ## 2026-12-13 10:41:55
@@ -310,8 +308,6 @@ Papa was a little worried at first, then r…
 **内容**:
 
 RT @anabology: ok it makes sense to be a doomer. they've always lied to us, nothing ever works out.. but what if.. just this one time.. eve…
-
-[查看原文](https://x.com/elonmusk/status/2131942663574237395)
 
 ---
 
@@ -326,7 +322,34 @@ Ready for launch? ‘The Gold Rush’ as reported by (🎥@CBSMiami).
 
 So far, lots of support for th…
 
-[查看原文](https://x.com/elonmusk/status/2131943565068566576)
+---
+
+## 2026-12-13 11:42:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JesseBWatters: BREAKING: 17-Year-Old Suspect FACING MURDER CHARGES in NYC had 7 PRIORS. 🚨 https://t.co/nd7Dv1VVUi
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRK2seFsKmCd9IVFA0UusdbvTB52rZAAJjE2sbOsDxVB75C8T3-7AOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2131957879653425349)
+
+---
+
+## 2026-12-13 11:44:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tetsuoai: Good evening. This is your captain speaking.
+Some of you have asked if we can really do this.
+
+I'M AFRAID WE CAN. https://t.c…
+
+[查看原文](https://x.com/elonmusk/status/2131958353769214435)
 
 ---
 
