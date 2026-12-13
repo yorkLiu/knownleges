@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6233 条推文
+> 📊 推文存档 - 共 6234 条推文
 
 ---
 
@@ -64,8 +64,6 @@ RT @OurOwnNation: Post on TikTok of a normal woman describing her feelings after
 
 Tesla Super Vision
 
-[查看原文](https://x.com/elonmusk/status/2132219277780328545)
-
 ---
 
 ## 2026-12-14 05:07:59
@@ -78,8 +76,6 @@ RT @AsherWeisberger: I’m realizing something more and more while using V15 FSD
 
 Even though the visualizations are slightly de…
 
-[查看原文](https://x.com/elonmusk/status/2132221013584646267)
-
 ---
 
 ## 2026-12-14 05:09:07
@@ -89,10 +85,6 @@ Even though the visualizations are slightly de…
 **内容**:
 
 RT @KeithNHumphreys: If ever you've made a bad prediction, take heart, it could be worse. https://t.co/WwzYnr9UDK
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRNWsfDaZkG-KPC8Brm_Ba1TE9rqX9AAIlFGsbOsD5VI_icEXYxCywAQADAgADeAADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2132221298927706314)
 
 ---
 
@@ -104,8 +96,6 @@ RT @KeithNHumphreys: If ever you've made a bad prediction, take heart, it could 
 
 More fake news
 
-[查看原文](https://x.com/elonmusk/status/2132222880838561898)
-
 ---
 
 ## 2026-12-14 05:16:02
@@ -115,8 +105,6 @@ More fake news
 **内容**:
 
 This is how their scam works
-
-[查看原文](https://x.com/elonmusk/status/2132223042386608430)
 
 ---
 
@@ -130,8 +118,6 @@ RT @tnertz: A full capacity 11 car commuter train takes away 550 rideshare drive
 
 @Metra runs 700 trains per day so 385,000 ridesha…
 
-[查看原文](https://x.com/elonmusk/status/2132224133543100521)
-
 ---
 
 ## 2026-12-14 05:20:40
@@ -141,8 +127,6 @@ RT @tnertz: A full capacity 11 car commuter train takes away 550 rideshare drive
 **内容**:
 
 Tesla makes great cars
-
-[查看原文](https://x.com/elonmusk/status/2132224206087577651)
 
 ---
 
@@ -154,8 +138,6 @@ Tesla makes great cars
 
 Humans love mining
 
-[查看原文](https://x.com/elonmusk/status/2132225010202738769)
-
 ---
 
 ## 2026-12-14 05:25:21
@@ -166,8 +148,6 @@ Humans love mining
 
 RT @elonmusk: @JohnLeFevre As I said many years ago, manually driving a combustion engine car will be like riding a horse while using a fli…
 
-[查看原文](https://x.com/elonmusk/status/2132225387103125523)
-
 ---
 
 ## 2026-12-14 05:25:37
@@ -177,8 +157,6 @@ RT @elonmusk: @JohnLeFevre As I said many years ago, manually driving a combusti
 **内容**:
 
 RT @FutureJurvetson: @elonmusk @JohnLeFevre Every major advancement of Elon’s has been boldly claimed to be impossible by incumbents and th…
-
-[查看原文](https://x.com/elonmusk/status/2132225455117992167)
 
 ---
 
@@ -192,7 +170,21 @@ RT @cb_doge: Korean Air’s Starlink Wi-Fi handled FOUR video streams at once wi
 
 A newly published onboard review of a Boe…
 
-[查看原文](https://x.com/elonmusk/status/2132225544561299954)
+---
+
+## 2026-12-14 05:27:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Starship Super Heavy Booster has made it to Florida.
+
+What a sight https://t.co/RWnxQcfyfr
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRNmsfFOnQ1jMOo-0TdtiHG5UZn470AAIoFGsbOsD5VJtv8Y2-zx8IAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2132225985474879708)
 
 ---
 
