@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6217 条推文
+> 📊 推文存档 - 共 6218 条推文
 
 ---
 
@@ -391,8 +391,6 @@ And…
 
 RT @robotaxi: Giving blind people back their mobility &amp; freedom
 
-[查看原文](https://x.com/elonmusk/status/2131984900286734564)
-
 ---
 
 ## 2026-12-13 13:34:52
@@ -404,10 +402,6 @@ RT @robotaxi: Giving blind people back their mobility &amp; freedom
 RT @SawyerMerritt: Imagine thinking saving lives is not a "tangible benefit."
 
 Absolute garbage article https://t.co/LXxGi8idQk
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRLWseM6d_yzN4SMiYO3RqT7gm5uGtAAKHE2sbOsDxVGsaNhwnhOZUAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2131986190362698015)
 
 ---
 
@@ -421,8 +415,6 @@ RT @ArthurMacwaters: Starship is the only vehicle in human history that has the 
 
 also the a…
 
-[查看原文](https://x.com/elonmusk/status/2131986532001329267)
-
 ---
 
 ## 2026-12-13 13:37:03
@@ -435,8 +427,6 @@ RT @samyok: this new tesla reality view is crazy, it’s running a diffusion mod
 
 the blue line…
 
-[查看原文](https://x.com/elonmusk/status/2131986736603365807)
-
 ---
 
 ## 2026-12-13 13:49:39
@@ -447,8 +437,6 @@ the blue line…
 
 RT @heavypulp: @elonmusk @bot Can confirm. I’ve become an absolute Grok Bot maximalist for Christmas shopping this year. Now I can’t go bac…
 
-[查看原文](https://x.com/elonmusk/status/2131989909267431698)
-
 ---
 
 ## 2026-12-13 13:53:59
@@ -458,8 +446,6 @@ RT @heavypulp: @elonmusk @bot Can confirm. I’ve become an absolute Grok Bot ma
 **内容**:
 
 RT @Scobleizer: @jasonablack I'm writing to you from a Model Y right now. It's an amazing vehicle. Best purchase of my life.
-
-[查看原文](https://x.com/elonmusk/status/2131990999744557520)
 
 ---
 
@@ -473,7 +459,19 @@ RT @XFreeze: Back in April 2017, Elon Musk explained how Tesla's camera-only aut
 
 "…
 
-[查看原文](https://x.com/elonmusk/status/2131991662746550666)
+---
+
+## 2026-12-13 23:42:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @hagaetc: The Tesla charging network is Musk’s most underrated achievement.
+
+So critical to good EV experience and even 15 years later w…
+
+[查看原文](https://x.com/elonmusk/status/2132139068461035724)
 
 ---
 
