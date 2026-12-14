@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6248 条推文
+> 📊 推文存档 - 共 6249 条推文
 
 ---
 
@@ -331,7 +331,19 @@ Simulations all the way down until you reach the 1 bit universe
 
 Great game
 
-[查看原文](https://x.com/elonmusk/status/2132333253755609523)
+---
+
+## 2026-12-14 14:11:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @wmorrill3: Cybertruck leads reliability of all trucks, not just the EVs.
+
+No need to take my word for it, the warranty terms should giv…
+
+[查看原文](https://x.com/elonmusk/status/2132357824458223745)
 
 ---
 
