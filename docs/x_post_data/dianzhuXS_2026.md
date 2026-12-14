@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1019 条推文
+> 📊 推文存档 - 共 1022 条推文
 
 ---
 
@@ -173,9 +173,65 @@ https://t.co/1bRXdYNxOa
 
 不過以中共戰狼外交的神助攻 https://t.co/FlIN5leuBt
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRPmsfpjqY0UUKTXuCr1UqsfqJTiGAAALeFWsbOsABVToqJKV59-GOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132383223812599938)
+## 2026-12-14 17:00:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+中國人最傻逼的民俗就是
+「家醜不可外揚」
+不外揚？
+心裡有鬼的才最怕事情鬧大
+你心裡沒鬼怕什麼？
+更傻逼的是
+有「中國人」標籤的帶入感
+不給境外勢力遞刀子
+你就是世世代代奴隸！
+當然，爆光了你也還是奴隸
+但至少全世界都知道了
+你們是奴隸這件事
+不會認為你們還活的像個人
+
+[查看原文](https://x.com/dianzhuXS/status/2132400372220322303)
+
+---
+
+## 2026-12-14 17:08:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+經常有粉紅傻逼問
+
+「你這麼支黑，還是中國人嗎？」
+
+我是多麼希望回答「我不是！」
+
+自此學習語言的動力已成
+
+做實體創造就業崗位的動力
+
+已成！
+
+[查看原文](https://x.com/dianzhuXS/status/2132402441765470301)
+
+---
+
+## 2026-12-14 17:19:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+86%還是72%？ https://t.co/B4crk5alYe
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRP2sftWqo6cg1426jqs3D2sRKS_ydAAL2FWsbOsABVTcL1Xb39nrrAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132405156360957974)
 
 ---
 
