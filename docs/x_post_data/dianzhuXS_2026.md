@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1012 条推文
+> 📊 推文存档 - 共 1013 条推文
 
 ---
 
@@ -49,7 +49,27 @@ tags: ["2026"]
 
 還是美國的梯子合適
 
-[查看原文](https://x.com/dianzhuXS/status/2132306626619347164)
+---
+
+## 2026-12-14 11:33:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+推薦聽聽散人這期
+未來五到十年日本軍事展望
+把習近平拖入東亞區域性軍備競賽
+是「鄰居們」無奈中的必選項
+大家支持日貨吧
+儘量把錢花在日本
+節目中提到了韓國
+韓國的軍事排名如下
+要不哪天我試著聊下韓國？ https://t.co/0kdZJEInDJ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIROWsfZNkzpf-OOFD22HIYUfY5wII6AAKjFGsbOsD5VPhAKcxWNXOaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132318032311754798)
 
 ---
 
