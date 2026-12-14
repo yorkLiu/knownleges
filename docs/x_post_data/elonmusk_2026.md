@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6276 条推文
+> 📊 推文存档 - 共 6279 条推文
 
 ---
 
@@ -155,7 +155,43 @@ RT @cb_doge: SpaceX just announced Starship Flight 16 is targeting launch as ear
 
 Sp…
 
-[查看原文](https://x.com/elonmusk/status/2132590520517964085)
+---
+
+## 2026-12-15 06:25:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Next flight will aim to catch both booster &amp; ship
+
+[查看原文](https://x.com/elonmusk/status/2132602904376680898)
+
+---
+
+## 2026-12-15 06:35:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JessePeltan: @PhiPho @tphuang New electricity is primarily solar.
+
+Coal is flat (down slightly).
+
+[查看原文](https://x.com/elonmusk/status/2132605482304987227)
+
+---
+
+## 2026-12-15 06:43:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar
+
+[查看原文](https://x.com/elonmusk/status/2132607433767895185)
 
 ---
 
