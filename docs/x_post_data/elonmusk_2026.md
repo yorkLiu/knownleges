@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6246 条推文
+> 📊 推文存档 - 共 6247 条推文
 
 ---
 
@@ -311,7 +311,17 @@ RT @hddndoors: Elon says monarchy might be underrated, and Asmongold explains wh
 
 Access your Grok Bots from your Tesla!
 
-[查看原文](https://x.com/elonmusk/status/2132311336210035130)
+---
+
+## 2026-12-14 11:54:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Simulations all the way down until you reach the 1 bit universe
+
+[查看原文](https://x.com/elonmusk/status/2132323382628884840)
 
 ---
 
