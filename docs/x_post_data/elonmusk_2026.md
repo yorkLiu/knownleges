@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6275 条推文
+> 📊 推文存档 - 共 6276 条推文
 
 ---
 
@@ -117,8 +117,6 @@ RT @cb_doge: BREAKING: SpaceX is now shipping Starlink Mini 2 to its first U.S. 
 
 • Removable 71Wh battery with up to 4.5 hours o…
 
-[查看原文](https://x.com/elonmusk/status/2132557645722583113)
-
 ---
 
 ## 2026-12-15 03:26:48
@@ -130,8 +128,6 @@ RT @cb_doge: BREAKING: SpaceX is now shipping Starlink Mini 2 to its first U.S. 
 RT @GavinSBaker: Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models.
 
 A 5-player frontier…
-
-[查看原文](https://x.com/elonmusk/status/2132557938967601219)
 
 ---
 
@@ -147,7 +143,19 @@ But Musk creates things.
 
 At least one Democrat, @SenFettermanPA agrees s…
 
-[查看原文](https://x.com/elonmusk/status/2132558683955716546)
+---
+
+## 2026-12-15 05:36:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: SpaceX just announced Starship Flight 16 is targeting launch as early as Sunday, December 20, pending regulatory approval.
+
+Sp…
+
+[查看原文](https://x.com/elonmusk/status/2132590520517964085)
 
 ---
 
