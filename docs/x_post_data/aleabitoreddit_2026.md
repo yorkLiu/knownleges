@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 735 条推文
+> 📊 推文存档 - 共 736 条推文
+
+---
+
+## 2026-12-14 16:11:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first:
+
+Such your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just
+
+[查看原文](https://x.com/aleabitoreddit/status/2132387979599712460)
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1018 条推文
+> 📊 推文存档 - 共 1019 条推文
 
 ---
 
@@ -124,10 +124,6 @@ tags: ["2026"]
 
 牠们的「剩世」與你我他無關 https://t.co/qVHi97wN8b
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRPWsfnvwkT0Xkip9HYX9rwh3XILLXAALNFWsbOsABVW5Esax23i_-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2132374899964682265)
-
 ---
 
 ## 2026-12-14 15:29:50
@@ -142,10 +138,6 @@ tags: ["2026"]
 我就想問
 【習近平什麼時候下罪己詔】 https://t.co/0o2RlYMmp5
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRPGsfnvm_wtl-cyPfVWINMTT12kRyAALMFWsbOsABVe-TGmoHwfWBAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2132377509870338559)
-
 ---
 
 ## 2026-12-14 15:31:54
@@ -156,9 +148,34 @@ tags: ["2026"]
 
 https://t.co/1bRXdYNxOa
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRO2sfnvaejiZzsJbfaSYOmmbszyERAALLFWsbOsABVe3sPxmssZ6aAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132378031260061838)
+## 2026-12-14 15:52:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+這就對了
+昨天咱們直播還在說
+2027東亞的地緣政治
+一個看點是日本有沒有決心
+跟中國大市場進一步脫鉤
+停供光刻膠絕對是
+打蛇打七寸撕破臉啦
+
+但面對中國的各種反制
+日本如何應對
+能不能扛過去
+日本國內小業主能不能認識到
+「習王朝」的危險性
+是高市內閣的勝負手
+
+不過以中共戰狼外交的神助攻 https://t.co/FlIN5leuBt
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRPmsfpjqY0UUKTXuCr1UqsfqJTiGAAALeFWsbOsABVToqJKV59-GOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132383223812599938)
 
 ---
 
