@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6240 条推文
+> 📊 推文存档 - 共 6244 条推文
 
 ---
 
@@ -216,8 +216,6 @@ Jordan Egbert's Cybercab review just hit 4.6M views on I…
 
 Starship’s Super Heavy booster has arrived at the Cape
 
-[查看原文](https://x.com/elonmusk/status/2132265538122297585)
-
 ---
 
 ## 2026-12-14 08:05:14
@@ -230,8 +228,6 @@ RT @teslaeurope: @EU_Commission 💯
 
 Ready to contribute
 
-[查看原文](https://x.com/elonmusk/status/2132265622243537070)
-
 ---
 
 ## 2026-12-14 08:20:09
@@ -241,8 +237,6 @@ Ready to contribute
 **内容**:
 
 💯😂
-
-[查看原文](https://x.com/elonmusk/status/2132269376476741969)
 
 ---
 
@@ -254,7 +248,57 @@ Ready to contribute
 
 Well said!
 
-[查看原文](https://x.com/elonmusk/status/2132270276008153198)
+---
+
+## 2026-12-14 08:43:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cyber Miami
+
+[查看原文](https://x.com/elonmusk/status/2132275169418952805)
+
+---
+
+## 2026-12-14 08:43:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Magnificent Magnitude https://t.co/SS6MGqpjzm
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIROGsfQIFrN7AyFrfRjaARacy8D1oJAAJLFGsbOsD5VB5PT9ZkDOPsAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2132275296040558768)
+
+---
+
+## 2026-12-14 08:52:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DirtyTesLa: Holiday update with FSD 15.1.1 is downloading! 
+
+The release notes added Home Garage to Arrival Options! https://t.co/8JFWB…
+
+[查看原文](https://x.com/elonmusk/status/2132277440063971438)
+
+---
+
+## 2026-12-14 08:58:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.
+
+[查看原文](https://x.com/elonmusk/status/2132279060260642980)
 
 ---
 
