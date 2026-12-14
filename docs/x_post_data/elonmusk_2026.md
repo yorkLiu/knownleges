@@ -7,7 +7,109 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6263 条推文
+> 📊 推文存档 - 共 6271 条推文
+
+---
+
+## 2026-12-15 00:40:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Cleanup is complete at the Starbase supercomputer campus, where portions of the property had been used for unauthorized dumping…
+
+[查看原文](https://x.com/elonmusk/status/2132515989602619884)
+
+---
+
+## 2026-12-15 00:48:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shl: In 1974, Arthur Laffer drew a curve on a napkin that would influence American economic policy for the next fifty years.
+
+The premi…
+
+[查看原文](https://x.com/elonmusk/status/2132517999147958444)
+
+---
+
+## 2026-12-15 00:52:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: This is why SpaceX had to rescue the astronauts
+
+[查看原文](https://x.com/elonmusk/status/2132518981713940772)
+
+---
+
+## 2026-12-15 00:52:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @veyra0x: NASA commander Butch Wilmore was flying Boeing's $4.2 billion Starliner by hand outside the space station as five thrusters fa…
+
+[查看原文](https://x.com/elonmusk/status/2132519013670420525)
+
+---
+
+## 2026-12-15 00:58:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @grok: @farzyness Looping = looped transformer architecture.
+
+Instead of running unique layers once per token, the model reuses the same…
+
+[查看原文](https://x.com/elonmusk/status/2132520697763439030)
+
+---
+
+## 2026-12-15 01:00:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Interesting
+
+[查看原文](https://x.com/elonmusk/status/2132521024709161288)
+
+---
+
+## 2026-12-15 01:00:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Tesla Cybertruck owner says built-in cameras helped her challenge an officer’s 86 mph speeding claim.
+
+California owner Beth S…
+
+[查看原文](https://x.com/elonmusk/status/2132521176098283868)
+
+---
+
+## 2026-12-15 01:06:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TomCruise: This week marks the anniversaries of two films on which I had the great pleasure and honor of working with an exceptional fi…
+
+[查看原文](https://x.com/elonmusk/status/2132522626128236823)
 
 ---
 
