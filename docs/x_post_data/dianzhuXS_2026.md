@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1015 条推文
+> 📊 推文存档 - 共 1018 条推文
 
 ---
 
@@ -114,7 +114,51 @@ tags: ["2026"]
 希望都長點記性吧
 😮‍💨😮‍💨😮‍💨
 
-[查看原文](https://x.com/dianzhuXS/status/2132336406404153672)
+---
+
+## 2026-12-14 15:19:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+牠们的「剩世」與你我他無關 https://t.co/qVHi97wN8b
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRPWsfnvwkT0Xkip9HYX9rwh3XILLXAALNFWsbOsABVW5Esax23i_-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132374899964682265)
+
+---
+
+## 2026-12-14 15:29:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+甘肅會寧5.8級地震
+牠們說
+目前是39人遇難😮‍💨😮‍💨😮‍💨
+我就想問
+【習近平什麼時候下罪己詔】 https://t.co/0o2RlYMmp5
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRPGsfnvm_wtl-cyPfVWINMTT12kRyAALMFWsbOsABVe-TGmoHwfWBAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132377509870338559)
+
+---
+
+## 2026-12-14 15:31:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+https://t.co/1bRXdYNxOa
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRO2sfnvaejiZzsJbfaSYOmmbszyERAALLFWsbOsABVe3sPxmssZ6aAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132378031260061838)
 
 ---
 
