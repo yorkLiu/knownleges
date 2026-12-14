@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6283 条推文
+> 📊 推文存档 - 共 6284 条推文
 
 ---
 
@@ -197,8 +197,6 @@ Many people are still under the false impression that China is increasing power 
 
 RT @davidellison: The Hunt begins here. The Lord of the Rings: The Hunt for Gollum - only in theaters December 17, 2027. https://t.co/5oMwU…
 
-[查看原文](https://x.com/elonmusk/status/2132608947328573682)
-
 ---
 
 ## 2026-12-15 07:15:19
@@ -210,8 +208,6 @@ RT @davidellison: The Hunt begins here. The Lord of the Rings: The Hunt for Goll
 Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!
 
 This is because large, stationary electricity generators have far higher thermal efficiency than
-
-[查看原文](https://x.com/elonmusk/status/2132615448730509378)
 
 ---
 
@@ -225,8 +221,6 @@ RT @rauchg: The best agent interface, @bot, now supported by the best deployment
 
 A team of @bot⁠s can now build…
 
-[查看原文](https://x.com/elonmusk/status/2132615496201638383)
-
 ---
 
 ## 2026-12-15 07:17:19
@@ -239,7 +233,21 @@ RT @MdeZegher: Robotaxis need a daily charge with dependable, low capex, low ope
 
 We'r…
 
-[查看原文](https://x.com/elonmusk/status/2132615952642777309)
+---
+
+## 2026-12-15 07:25:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @JessePeltan Exactly! 
+
+Automotive engines have extremely constrained mass &amp; volume compared to giant power plants. 
+
+Moreove…
+
+[查看原文](https://x.com/elonmusk/status/2132618050448863713)
 
 ---
 
