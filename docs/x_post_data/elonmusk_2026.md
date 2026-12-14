@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6261 条推文
+> 📊 推文存档 - 共 6263 条推文
 
 ---
 
@@ -419,8 +419,6 @@ You will be found out.
 
 Perhap…
 
-[查看原文](https://x.com/elonmusk/status/2132368479105745353)
-
 ---
 
 ## 2026-12-14 15:01:18
@@ -430,8 +428,6 @@ Perhap…
 **内容**:
 
 RT @zephyr_z9: Terry Tao finally capitulated
-
-[查看原文](https://x.com/elonmusk/status/2132370326822506989)
 
 ---
 
@@ -443,8 +439,6 @@ RT @zephyr_z9: Terry Tao finally capitulated
 
 RT @TRobinsonNewEra: Devastating images out of the Oxfordshire village Noke this morning as St Giles' Church, which has stood for 756 years…
 
-[查看原文](https://x.com/elonmusk/status/2132370795611480550)
-
 ---
 
 ## 2026-12-14 15:04:37
@@ -455,8 +449,6 @@ RT @TRobinsonNewEra: Devastating images out of the Oxfordshire village Noke this
 
 RT @nicbstme: Almost every day, a different founder reaches out to me privately to tell me something they can’t tell their employees or the…
 
-[查看原文](https://x.com/elonmusk/status/2132371163846516943)
-
 ---
 
 ## 2026-12-14 15:04:59
@@ -466,8 +458,6 @@ RT @nicbstme: Almost every day, a different founder reaches out to me privately 
 **内容**:
 
 RT @SawyerMerritt: Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone…
-
-[查看原文](https://x.com/elonmusk/status/2132371253801697337)
 
 ---
 
@@ -482,7 +472,29 @@ RT @a16z: Token prices got way cheaper, but we're using so many more of them tha
 Since April:
 - Tokens used up…
 
-[查看原文](https://x.com/elonmusk/status/2132372272425886191)
+---
+
+## 2026-12-14 23:41:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Get @Starlink at your home or business
+
+[查看原文](https://x.com/elonmusk/status/2132501349380001919)
+
+---
+
+## 2026-12-14 23:51:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This is why SpaceX had to rescue the astronauts
+
+[查看原文](https://x.com/elonmusk/status/2132503881372356832)
 
 ---
 
