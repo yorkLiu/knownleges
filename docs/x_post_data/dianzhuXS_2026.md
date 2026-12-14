@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1013 条推文
+> 📊 推文存档 - 共 1014 条推文
 
 ---
 
@@ -67,9 +67,33 @@ tags: ["2026"]
 韓國的軍事排名如下
 要不哪天我試著聊下韓國？ https://t.co/0kdZJEInDJ
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIROWsfZNkzpf-OOFD22HIYUfY5wII6AAKjFGsbOsD5VPhAKcxWNXOaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132318032311754798)
+## 2026-12-14 12:20:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我說兩句很多人不愛聽的
+
+其实梁傑財被害這事
+如果發生在他的出生國中國
+都上不了熱搜
+也絕對不會有這樣
+全國範圍的遊行
+家屬不被消失就不錯了
+
+中國老百姓最不被尊重的地方
+不是在美國而是在中國
+你們同鄉會華裔社區領袖
+給想想辦法爭取一下唄
+
+不愛聽吧
+你們不愛聽就對了
+滾！
+
+[查看原文](https://x.com/dianzhuXS/status/2132329803831558526)
 
 ---
 
