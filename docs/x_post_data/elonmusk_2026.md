@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6249 条推文
+> 📊 推文存档 - 共 6255 条推文
 
 ---
 
@@ -343,7 +343,79 @@ RT @wmorrill3: Cybertruck leads reliability of all trucks, not just the EVs.
 
 No need to take my word for it, the warranty terms should giv…
 
-[查看原文](https://x.com/elonmusk/status/2132357824458223745)
+---
+
+## 2026-12-14 14:18:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla Christmas/Holiday Update
+
+[查看原文](https://x.com/elonmusk/status/2132359523713376745)
+
+---
+
+## 2026-12-14 14:18:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the…
+
+[查看原文](https://x.com/elonmusk/status/2132359625122906532)
+
+---
+
+## 2026-12-14 14:19:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @FischerKing64: Quick Sunday drive to the store, flip on NPR for a few minutes - and catch a program encouraging black jurors to refuse…
+
+[查看原文](https://x.com/elonmusk/status/2132359708334080322)
+
+---
+
+## 2026-12-14 14:20:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+We are in the Singularity
+
+[查看原文](https://x.com/elonmusk/status/2132360079894528453)
+
+---
+
+## 2026-12-14 14:30:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JessePeltan: 5 GW of solar can power 1 million Cybercabs, saving &gt;2 billion gallons of fuel per year.
+
+solar + EVs + autonomy will crat…
+
+[查看原文](https://x.com/elonmusk/status/2132362592261976539)
+
+---
+
+## 2026-12-14 14:30:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PeterDiamandis: The airport curb will convert more people to robotaxis than any ad campaign. California regulators voted 5 to 0 to open…
+
+[查看原文](https://x.com/elonmusk/status/2132362680761487643)
 
 ---
 
