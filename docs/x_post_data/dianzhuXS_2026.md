@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1022 条推文
+> 📊 推文存档 - 共 1023 条推文
 
 ---
 
@@ -195,8 +195,6 @@ https://t.co/1bRXdYNxOa
 你們是奴隸這件事
 不會認為你們還活的像個人
 
-[查看原文](https://x.com/dianzhuXS/status/2132400372220322303)
-
 ---
 
 ## 2026-12-14 17:08:54
@@ -217,8 +215,6 @@ https://t.co/1bRXdYNxOa
 
 已成！
 
-[查看原文](https://x.com/dianzhuXS/status/2132402441765470301)
-
 ---
 
 ## 2026-12-14 17:19:42
@@ -229,9 +225,19 @@ https://t.co/1bRXdYNxOa
 
 86%還是72%？ https://t.co/B4crk5alYe
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRP2sftWqo6cg1426jqs3D2sRKS_ydAAL2FWsbOsABVTcL1Xb39nrrAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132405156360957974)
+## 2026-12-14 17:27:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+不好意思，超出了意料 https://t.co/K8DWyjl4Th
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRQGsfvLHNeqMZwvpCEke6dcZMCVWdAAIGFmsbOsABVRaZXY67T6r-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132407161611550791)
 
 ---
 
