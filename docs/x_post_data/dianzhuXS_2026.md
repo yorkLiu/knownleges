@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1023 条推文
+> 📊 推文存档 - 共 1026 条推文
 
 ---
 
@@ -235,9 +235,52 @@ https://t.co/1bRXdYNxOa
 
 不好意思，超出了意料 https://t.co/K8DWyjl4Th
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRQGsfvLHNeqMZwvpCEke6dcZMCVWdAAIGFmsbOsABVRaZXY67T6r-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132407161611550791)
+## 2026-12-14 17:54:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+這個比美國地鐵如何？
+有遊行的嗎？
+
+[查看原文](https://x.com/dianzhuXS/status/2132413799768740295)
+
+---
+
+## 2026-12-14 18:09:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+最拿中國人不當人的地方是中國
+最應該出現「華裔社區領袖」的地方是在中國！
+華人同鄉會應該在中國廣泛擴散
+最應該全國大聯動遊行的是在中國
+同意的請舉手✋
+
+[查看原文](https://x.com/dianzhuXS/status/2132417717806432701)
+
+---
+
+## 2026-12-14 18:20:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+咱就說
+這個烤山芋
+能給多少分吧
+流蜜了都
+😎😎😎 https://t.co/ECKBtjnvFx
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRQWsfw_J_bjTyPKKoZcju3iYg1hhyAAIYFmsbOsABVccFxX2mC39AAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132420450429047162)
 
 ---
 
