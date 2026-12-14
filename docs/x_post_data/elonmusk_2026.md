@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6272 条推文
+> 📊 推文存档 - 共 6275 条推文
 
 ---
 
@@ -105,7 +105,49 @@ RT @TomCruise: This week marks the anniversaries of two films on which I had the
 
 This still has old Model S/X cars in the mix. Tesla maintenance cost today are already much lower.
 
-[查看原文](https://x.com/elonmusk/status/2132544101979664398)
+---
+
+## 2026-12-15 03:25:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: SpaceX is now shipping Starlink Mini 2 to its first U.S. customers.
+
+• Removable 71Wh battery with up to 4.5 hours o…
+
+[查看原文](https://x.com/elonmusk/status/2132557645722583113)
+
+---
+
+## 2026-12-15 03:26:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GavinSBaker: Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models.
+
+A 5-player frontier…
+
+[查看原文](https://x.com/elonmusk/status/2132557938967601219)
+
+---
+
+## 2026-12-15 03:29:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnStossel: Progressives complain about @elonmusk's wealth.
+
+But Musk creates things.
+
+At least one Democrat, @SenFettermanPA agrees s…
+
+[查看原文](https://x.com/elonmusk/status/2132558683955716546)
 
 ---
 
