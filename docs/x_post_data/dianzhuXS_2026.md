@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1026 条推文
+> 📊 推文存档 - 共 1028 条推文
 
 ---
 
@@ -246,8 +246,6 @@ https://t.co/1bRXdYNxOa
 這個比美國地鐵如何？
 有遊行的嗎？
 
-[查看原文](https://x.com/dianzhuXS/status/2132413799768740295)
-
 ---
 
 ## 2026-12-14 18:09:36
@@ -261,8 +259,6 @@ https://t.co/1bRXdYNxOa
 華人同鄉會應該在中國廣泛擴散
 最應該全國大聯動遊行的是在中國
 同意的請舉手✋
-
-[查看原文](https://x.com/dianzhuXS/status/2132417717806432701)
 
 ---
 
@@ -278,9 +274,31 @@ https://t.co/1bRXdYNxOa
 流蜜了都
 😎😎😎 https://t.co/ECKBtjnvFx
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRQWsfw_J_bjTyPKKoZcju3iYg1hhyAAIYFmsbOsABVccFxX2mC39AAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132420450429047162)
+## 2026-12-14 19:41:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+配戴維尼熊算是「與本次活動無關的政治訴求」嗎？
+
+[查看原文](https://x.com/dianzhuXS/status/2132440803712839973)
+
+---
+
+## 2026-12-14 19:54:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+不能，他們會說東北人裡也有好人，你不能用個別東北人販賣病死豬肉的行為（多年經營已形成產業鏈），抹黑整體東北人這個「神聖的標籤」。
+
+所以你必須去有關部門求得詳細資料，指名道姓的說清楚人名，這事雖然在中國發生，雖然東北是發源地，但你不能說中國，不能說東北，只能說張三李四王二麻子😮‍💨😮‍💨😮‍💨
+
+[查看原文](https://x.com/dianzhuXS/status/2132444127082209444)
 
 ---
 
