@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1011 条推文
+> 📊 推文存档 - 共 1012 条推文
 
 ---
 
@@ -39,9 +39,17 @@ tags: ["2026"]
 
 誰幹的呢？ https://t.co/DliVcw051J
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRN2sfHC6f2pKWAz8q_d-zxMGaYA4dAAItFGsbOsD5VGaIDYG_TaBIAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132236371112951866)
+## 2026-12-14 10:48:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+還是美國的梯子合適
+
+[查看原文](https://x.com/dianzhuXS/status/2132306626619347164)
 
 ---
 

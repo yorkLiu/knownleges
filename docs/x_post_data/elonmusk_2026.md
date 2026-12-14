@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6245 条推文
+> 📊 推文存档 - 共 6246 条推文
 
 ---
 
@@ -301,7 +301,17 @@ Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All c
 RT @hddndoors: Elon says monarchy might be underrated, and Asmongold explains who he thinks shouldn't be allowed to vote
 “It's finally happ…
 
-[查看原文](https://x.com/elonmusk/status/2132286880611803300)
+---
+
+## 2026-12-14 11:06:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Access your Grok Bots from your Tesla!
+
+[查看原文](https://x.com/elonmusk/status/2132311336210035130)
 
 ---
 
