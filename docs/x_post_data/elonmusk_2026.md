@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6255 条推文
+> 📊 推文存档 - 共 6261 条推文
 
 ---
 
@@ -353,8 +353,6 @@ No need to take my word for it, the warranty terms should giv…
 
 Tesla Christmas/Holiday Update
 
-[查看原文](https://x.com/elonmusk/status/2132359523713376745)
-
 ---
 
 ## 2026-12-14 14:18:46
@@ -364,8 +362,6 @@ Tesla Christmas/Holiday Update
 **内容**:
 
 RT @SawyerMerritt: UPDATE: NBC 6 has deleted their misleading post on 𝕏 and updated their article headline to indicate that it was not the…
-
-[查看原文](https://x.com/elonmusk/status/2132359625122906532)
 
 ---
 
@@ -377,8 +373,6 @@ RT @SawyerMerritt: UPDATE: NBC 6 has deleted their misleading post on 𝕏 and u
 
 RT @FischerKing64: Quick Sunday drive to the store, flip on NPR for a few minutes - and catch a program encouraging black jurors to refuse…
 
-[查看原文](https://x.com/elonmusk/status/2132359708334080322)
-
 ---
 
 ## 2026-12-14 14:20:35
@@ -388,8 +382,6 @@ RT @FischerKing64: Quick Sunday drive to the store, flip on NPR for a few minute
 **内容**:
 
 We are in the Singularity
-
-[查看原文](https://x.com/elonmusk/status/2132360079894528453)
 
 ---
 
@@ -403,8 +395,6 @@ RT @JessePeltan: 5 GW of solar can power 1 million Cybercabs, saving &gt;2 billi
 
 solar + EVs + autonomy will crat…
 
-[查看原文](https://x.com/elonmusk/status/2132362592261976539)
-
 ---
 
 ## 2026-12-14 14:30:55
@@ -415,7 +405,84 @@ solar + EVs + autonomy will crat…
 
 RT @PeterDiamandis: The airport curb will convert more people to robotaxis than any ad campaign. California regulators voted 5 to 0 to open…
 
-[查看原文](https://x.com/elonmusk/status/2132362680761487643)
+---
+
+## 2026-12-14 14:53:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @CJHandmer: So if, hypothetically, you had transgressed the standards of utmost scientific integrity...
+
+You will be found out. 
+
+Perhap…
+
+[查看原文](https://x.com/elonmusk/status/2132368479105745353)
+
+---
+
+## 2026-12-14 15:01:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @zephyr_z9: Terry Tao finally capitulated
+
+[查看原文](https://x.com/elonmusk/status/2132370326822506989)
+
+---
+
+## 2026-12-14 15:03:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TRobinsonNewEra: Devastating images out of the Oxfordshire village Noke this morning as St Giles' Church, which has stood for 756 years…
+
+[查看原文](https://x.com/elonmusk/status/2132370795611480550)
+
+---
+
+## 2026-12-14 15:04:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @nicbstme: Almost every day, a different founder reaches out to me privately to tell me something they can’t tell their employees or the…
+
+[查看原文](https://x.com/elonmusk/status/2132371163846516943)
+
+---
+
+## 2026-12-14 15:04:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone…
+
+[查看原文](https://x.com/elonmusk/status/2132371253801697337)
+
+---
+
+## 2026-12-14 15:09:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @a16z: Token prices got way cheaper, but we're using so many more of them that token spend still tripled
+
+Since April:
+- Tokens used up…
+
+[查看原文](https://x.com/elonmusk/status/2132372272425886191)
 
 ---
 
