@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6244 条推文
+> 📊 推文存档 - 共 6245 条推文
 
 ---
 
@@ -258,8 +258,6 @@ Well said!
 
 Cyber Miami
 
-[查看原文](https://x.com/elonmusk/status/2132275169418952805)
-
 ---
 
 ## 2026-12-14 08:43:40
@@ -269,10 +267,6 @@ Cyber Miami
 **内容**:
 
 Magnificent Magnitude https://t.co/SS6MGqpjzm
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIROGsfQIFrN7AyFrfRjaARacy8D1oJAAJLFGsbOsD5VB5PT9ZkDOPsAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2132275296040558768)
 
 ---
 
@@ -286,8 +280,6 @@ RT @DirtyTesLa: Holiday update with FSD 15.1.1 is downloading!
 
 The release notes added Home Garage to Arrival Options! https://t.co/8JFWB…
 
-[查看原文](https://x.com/elonmusk/status/2132277440063971438)
-
 ---
 
 ## 2026-12-14 08:58:38
@@ -298,7 +290,18 @@ The release notes added Home Garage to Arrival Options! https://t.co/8JFWB…
 
 Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi.
 
-[查看原文](https://x.com/elonmusk/status/2132279060260642980)
+---
+
+## 2026-12-14 09:29:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @hddndoors: Elon says monarchy might be underrated, and Asmongold explains who he thinks shouldn't be allowed to vote
+“It's finally happ…
+
+[查看原文](https://x.com/elonmusk/status/2132286880611803300)
 
 ---
 
