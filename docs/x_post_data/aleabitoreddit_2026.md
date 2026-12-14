@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 736 条推文
+> 📊 推文存档 - 共 737 条推文
 
 ---
 
@@ -21,7 +21,23 @@ I've been waiting for 2027 to share a new cycle of information discovery! That a
 
 Such your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just
 
-[查看原文](https://x.com/aleabitoreddit/status/2132387979599712460)
+---
+
+## 2026-12-14 21:57:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program.
+
+Viasat also has an additional $1B in satellite purchase options. 
+
+Cool to see Flatellite start to scale before Neutron medium lift in 2027… Rocketlab is probably one of the most unique companies out there https://t.co/ZtmdOHvGX8
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRQmsf9tA8XAZvBZp2JQ1XUpMT96SmAAKMF2sbI3wAAVVQOSYefM-dVAEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2132475146422391275)
 
 ---
 
