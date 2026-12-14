@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6236 条推文
+> 📊 推文存档 - 共 6240 条推文
 
 ---
 
@@ -194,8 +194,6 @@ RT @TechEveryDaily: This is wild. Marc Andreessen says one Colbert show appearan
 ⁣
 Entrepreneur Mar…
 
-[查看原文](https://x.com/elonmusk/status/2132250230431134097)
-
 ---
 
 ## 2026-12-14 07:07:55
@@ -208,7 +206,55 @@ RT @RobotaxiRadar: Influencer Cybercab reviews are reaching massive audiences �
 
 Jordan Egbert's Cybercab review just hit 4.6M views on I…
 
-[查看原文](https://x.com/elonmusk/status/2132251198115770621)
+---
+
+## 2026-12-14 08:04:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship’s Super Heavy booster has arrived at the Cape
+
+[查看原文](https://x.com/elonmusk/status/2132265538122297585)
+
+---
+
+## 2026-12-14 08:05:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaeurope: @EU_Commission 💯 
+
+Ready to contribute
+
+[查看原文](https://x.com/elonmusk/status/2132265622243537070)
+
+---
+
+## 2026-12-14 08:20:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+💯😂
+
+[查看原文](https://x.com/elonmusk/status/2132269376476741969)
+
+---
+
+## 2026-12-14 08:23:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Well said!
+
+[查看原文](https://x.com/elonmusk/status/2132270276008153198)
 
 ---
 
