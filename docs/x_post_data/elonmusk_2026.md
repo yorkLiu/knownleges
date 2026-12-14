@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6279 条推文
+> 📊 推文存档 - 共 6283 条推文
 
 ---
 
@@ -165,8 +165,6 @@ Sp…
 
 Next flight will aim to catch both booster &amp; ship
 
-[查看原文](https://x.com/elonmusk/status/2132602904376680898)
-
 ---
 
 ## 2026-12-15 06:35:43
@@ -179,8 +177,6 @@ RT @JessePeltan: @PhiPho @tphuang New electricity is primarily solar.
 
 Coal is flat (down slightly).
 
-[查看原文](https://x.com/elonmusk/status/2132605482304987227)
-
 ---
 
 ## 2026-12-15 06:43:28
@@ -191,7 +187,59 @@ Coal is flat (down slightly).
 
 Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar
 
-[查看原文](https://x.com/elonmusk/status/2132607433767895185)
+---
+
+## 2026-12-15 06:49:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @davidellison: The Hunt begins here. The Lord of the Rings: The Hunt for Gollum - only in theaters December 17, 2027. https://t.co/5oMwU…
+
+[查看原文](https://x.com/elonmusk/status/2132608947328573682)
+
+---
+
+## 2026-12-15 07:15:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!
+
+This is because large, stationary electricity generators have far higher thermal efficiency than
+
+[查看原文](https://x.com/elonmusk/status/2132615448730509378)
+
+---
+
+## 2026-12-15 07:15:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @rauchg: The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. 
+
+A team of @bot⁠s can now build…
+
+[查看原文](https://x.com/elonmusk/status/2132615496201638383)
+
+---
+
+## 2026-12-15 07:17:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MdeZegher: Robotaxis need a daily charge with dependable, low capex, low opex infrastructure to deliver the lowest cost per mile.
+
+We'r…
+
+[查看原文](https://x.com/elonmusk/status/2132615952642777309)
 
 ---
 
