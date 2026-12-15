@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6317 条推文
+> 📊 推文存档 - 共 6322 条推文
 
 ---
 
@@ -185,8 +185,6 @@ This is X Pro.
 
 And in comments I will share everything you need to use to “monitor the s…
 
-[查看原文](https://x.com/elonmusk/status/2132934495993209178)
-
 ---
 
 ## 2026-12-16 04:25:17
@@ -197,7 +195,67 @@ And in comments I will share everything you need to use to “monitor the s…
 
 RT @laralogan: Tell me again how there is no war against white people. I’m listening. And spare me the justification. Just be honest about…
 
-[查看原文](https://x.com/elonmusk/status/2132935043823661195)
+---
+
+## 2026-12-16 05:06:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years
+
+[查看原文](https://x.com/elonmusk/status/2132945397379375451)
+
+---
+
+## 2026-12-16 05:07:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BillboardChris: Switzerland took a girl from her parents because they wouldn't say she was a boy.
+
+Reuters blames @elonmusk and me for…
+
+[查看原文](https://x.com/elonmusk/status/2132945716914127308)
+
+---
+
+## 2026-12-16 05:08:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @eladgil: Agree with this
+
+[查看原文](https://x.com/elonmusk/status/2132945929401733487)
+
+---
+
+## 2026-12-16 05:09:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @wholemars: The Tesla death watch guy who said Tesla would die because it couldn't scale up Roadster is now in denial that Tesla is scal…
+
+[查看原文](https://x.com/elonmusk/status/2132946233551630497)
+
+---
+
+## 2026-12-16 05:09:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tim_cook: A proud milestone for Apple’s U.S. manufacturing, and for the team making it happen.
+
+[查看原文](https://x.com/elonmusk/status/2132946269702414389)
 
 ---
 
