@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6298 条推文
+> 📊 推文存档 - 共 6301 条推文
+
+---
+
+## 2026-12-16 00:11:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called Assisted Driving there)!
+
+Great work by the amazing Tesla team who have put years of intense effort into providing the supporting analyses needed to achieve
+
+[查看原文](https://x.com/elonmusk/status/2132871227039416589)
 
 ---
 
@@ -383,8 +397,6 @@ RT @johnternus: Mac mini is now being assembled in Houston! https://t.co/t4pi5MM
 
 The simulation is especially fond of certain numbers 😂
 
-[查看原文](https://x.com/elonmusk/status/2132862090352247122)
-
 ---
 
 ## 2026-12-15 23:35:43
@@ -394,8 +406,6 @@ The simulation is especially fond of certain numbers 😂
 **内容**:
 
 RT @cb_doge: BREAKING: Elon Musk was seated next to First Lady Melania Trump, President Donald Trump and Chinese President Xi Jinping at to…
-
-[查看原文](https://x.com/elonmusk/status/2132862173076709765)
 
 ---
 
@@ -407,7 +417,31 @@ RT @cb_doge: BREAKING: Elon Musk was seated next to First Lady Melania Trump, Pr
 
 RT @MaxCRoser: This chart documents one of the most surprising things I know about history: average incomes in the United States — a countr…
 
-[查看原文](https://x.com/elonmusk/status/2132862348041859243)
+---
+
+## 2026-12-15 23:56:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tslaming: Skeptics love to say a Tesla on a gas-heavy grid just burns fuel at the power plant.
+
+Elon Musk says the basic math flips tha…
+
+[查看原文](https://x.com/elonmusk/status/2132867403466113027)
+
+---
+
+## 2026-12-15 23:59:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Back in 2013, Elon Musk explained why solar power will eventually become humanity’s primary source of electricity, beating eve…
+
+[查看原文](https://x.com/elonmusk/status/2132868187859362198)
 
 ---
 
