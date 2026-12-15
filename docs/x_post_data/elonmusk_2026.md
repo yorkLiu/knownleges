@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6284 条推文
+> 📊 推文存档 - 共 6285 条推文
 
 ---
 
@@ -247,7 +247,19 @@ Automotive engines have extremely constrained mass &amp; volume compared to gian
 
 Moreove…
 
-[查看原文](https://x.com/elonmusk/status/2132618050448863713)
+---
+
+## 2026-12-15 13:11:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @davelee: Interesting experience today taking Cybercab in Austin.
+
+It was 5:30pm and Cybercab was charging me $13 to get to my destinati…
+
+[查看原文](https://x.com/elonmusk/status/2132705171834810864)
 
 ---
 
