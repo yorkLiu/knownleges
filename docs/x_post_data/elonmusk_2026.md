@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6288 条推文
+> 📊 推文存档 - 共 6291 条推文
 
 ---
 
@@ -274,8 +274,6 @@ We ain’t the same.
 
 🎥 makeupgirleric…
 
-[查看原文](https://x.com/elonmusk/status/2132711515870711960)
-
 ---
 
 ## 2026-12-15 13:52:20
@@ -287,8 +285,6 @@ We ain’t the same.
 RT @peterjhasson: 🚨🚨🚨 
 "The anti-data-center movement is a Communist plot sounds like something you might hear from an AI executive or read…
 
-[查看原文](https://x.com/elonmusk/status/2132715359912292726)
-
 ---
 
 ## 2026-12-15 13:58:44
@@ -299,7 +295,43 @@ RT @peterjhasson: 🚨🚨🚨
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2132716968897634747)
+---
+
+## 2026-12-15 14:11:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @growing_daniel: From the before times
+
+[查看原文](https://x.com/elonmusk/status/2132720265662488823)
+
+---
+
+## 2026-12-15 14:19:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DesireeAmerica4: UNBELIEVABLE WHAT LOS ANGELES IS TURNING INTO.
+
+Four armed men kicked down the bedroom door at The Killers guitarist D…
+
+[查看原文](https://x.com/elonmusk/status/2132722149278326870)
+
+---
+
+## 2026-12-15 14:25:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Dogetothemoon: Elon Musk at TED in 2013, when asked  "most American electricity comes from burning fossil fuels, so how does plugging i…
+
+[查看原文](https://x.com/elonmusk/status/2132723624620720302)
 
 ---
 
