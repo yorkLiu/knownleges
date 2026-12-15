@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6322 条推文
+> 📊 推文存档 - 共 6329 条推文
 
 ---
 
@@ -205,8 +205,6 @@ RT @laralogan: Tell me again how there is no war against white people. I’m lis
 
 The growth rate of solar electricity production in China means that will exceed coal in 3 or 4 years
 
-[查看原文](https://x.com/elonmusk/status/2132945397379375451)
-
 ---
 
 ## 2026-12-16 05:07:41
@@ -219,8 +217,6 @@ RT @BillboardChris: Switzerland took a girl from her parents because they wouldn
 
 Reuters blames @elonmusk and me for…
 
-[查看原文](https://x.com/elonmusk/status/2132945716914127308)
-
 ---
 
 ## 2026-12-16 05:08:32
@@ -230,8 +226,6 @@ Reuters blames @elonmusk and me for…
 **内容**:
 
 RT @eladgil: Agree with this
-
-[查看原文](https://x.com/elonmusk/status/2132945929401733487)
 
 ---
 
@@ -243,8 +237,6 @@ RT @eladgil: Agree with this
 
 RT @wholemars: The Tesla death watch guy who said Tesla would die because it couldn't scale up Roadster is now in denial that Tesla is scal…
 
-[查看原文](https://x.com/elonmusk/status/2132946233551630497)
-
 ---
 
 ## 2026-12-16 05:09:53
@@ -255,7 +247,95 @@ RT @wholemars: The Tesla death watch guy who said Tesla would die because it cou
 
 RT @tim_cook: A proud milestone for Apple’s U.S. manufacturing, and for the team making it happen.
 
-[查看原文](https://x.com/elonmusk/status/2132946269702414389)
+---
+
+## 2026-12-16 06:50:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheJadeWarwick: This is not art. This is evil.
+
+[查看原文](https://x.com/elonmusk/status/2132971683976028425)
+
+---
+
+## 2026-12-16 06:59:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Hoping to start distributing @SpaceX shares to kids in America this week. 
+
+Make sure to sign up your child as soon as possible!
+
+https://t.co/imnop8x2Mr
+
+[查看原文](https://x.com/elonmusk/status/2132973758302548014)
+
+---
+
+## 2026-12-16 06:59:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @poteto: enjoy more efficient bots!
+
+[查看原文](https://x.com/elonmusk/status/2132973934429810833)
+
+---
+
+## 2026-12-16 07:00:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok @Bot upgrades
+
+[查看原文](https://x.com/elonmusk/status/2132974018571681861)
+
+---
+
+## 2026-12-16 07:03:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Important to give kids a stake in the future
+
+[查看原文](https://x.com/elonmusk/status/2132974736019964273)
+
+---
+
+## 2026-12-16 07:03:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: While President Trump is in office, OpenAI is funding efforts to undermine him. 
+
+OpenAI donated to an organization whose…
+
+[查看原文](https://x.com/elonmusk/status/2132974968430555592)
+
+---
+
+## 2026-12-16 07:05:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Definitely
+
+[查看原文](https://x.com/elonmusk/status/2132975366134534633)
 
 ---
 
