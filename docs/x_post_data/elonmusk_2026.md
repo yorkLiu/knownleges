@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6295 条推文
+> 📊 推文存档 - 共 6298 条推文
 
 ---
 
@@ -363,8 +363,6 @@ RT @BasilTheGreat: A grooming gang victim tells her story on LBC
 
 The Police literally arres…
 
-[查看原文](https://x.com/elonmusk/status/2132858486782349534)
-
 ---
 
 ## 2026-12-15 23:21:16
@@ -375,9 +373,41 @@ The Police literally arres…
 
 RT @johnternus: Mac mini is now being assembled in Houston! https://t.co/t4pi5MMm33
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRSGshWxCdbQmpQWry6idIYuDoIDHvAALSFWsbI3wIVWq5uUdSLPSHAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2132858537365893407)
+## 2026-12-15 23:35:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The simulation is especially fond of certain numbers 😂
+
+[查看原文](https://x.com/elonmusk/status/2132862090352247122)
+
+---
+
+## 2026-12-15 23:35:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Elon Musk was seated next to First Lady Melania Trump, President Donald Trump and Chinese President Xi Jinping at to…
+
+[查看原文](https://x.com/elonmusk/status/2132862173076709765)
+
+---
+
+## 2026-12-15 23:36:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MaxCRoser: This chart documents one of the most surprising things I know about history: average incomes in the United States — a countr…
+
+[查看原文](https://x.com/elonmusk/status/2132862348041859243)
 
 ---
 
