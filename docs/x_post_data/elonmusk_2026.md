@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6315 条推文
+> 📊 推文存档 - 共 6317 条推文
 
 ---
 
@@ -147,8 +147,6 @@ RT @sampullara: i am at 99% FSD and that is only 86th percentile https://t.co/ik
 
 RT @boringcompany: How do engineers learn how to run TBMs?  Lots of training!  While Prufrock is mostly autonomous, engineers need to be ab…
 
-[查看原文](https://x.com/elonmusk/status/2132900867829608708)
-
 ---
 
 ## 2026-12-16 02:17:21
@@ -160,10 +158,6 @@ RT @boringcompany: How do engineers learn how to run TBMs?  Lots of training!  W
 RT @BasilTheGreat: Little girls were being raped and the BBC called them prostitutes
 
 Never forget https://t.co/A1OUm3BTDG
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRTWshhqg-cssJTY61fPoLRHuAPZrlAAJIFGsbI3wQVcPnOujF1Yw2AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2132902849541775846)
 
 ---
 
@@ -177,7 +171,33 @@ RT @TRobinsonNewEra: It's now been revealed that the Met Police are now investig
 
 This wa…
 
-[查看原文](https://x.com/elonmusk/status/2132903547859878300)
+---
+
+## 2026-12-16 04:23:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Scobleizer: X is the way to watch the world.
+
+This is X Pro.
+
+And in comments I will share everything you need to use to “monitor the s…
+
+[查看原文](https://x.com/elonmusk/status/2132934495993209178)
+
+---
+
+## 2026-12-16 04:25:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @laralogan: Tell me again how there is no war against white people. I’m listening. And spare me the justification. Just be honest about…
+
+[查看原文](https://x.com/elonmusk/status/2132935043823661195)
 
 ---
 
