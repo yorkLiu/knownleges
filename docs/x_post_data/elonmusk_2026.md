@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6293 条推文
+> 📊 推文存档 - 共 6295 条推文
 
 ---
 
@@ -339,8 +339,6 @@ RT @mazemoore: Remember when the left was saying that Elon Musk could solve worl
 
 Warren Bu…
 
-[查看原文](https://x.com/elonmusk/status/2132729236146577832)
-
 ---
 
 ## 2026-12-15 14:49:23
@@ -351,7 +349,35 @@ Warren Bu…
 
 Make and manage apps with Grok @Bot
 
-[查看原文](https://x.com/elonmusk/status/2132729718835425443)
+---
+
+## 2026-12-15 23:21:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BasilTheGreat: A grooming gang victim tells her story on LBC
+
+"The only man the Police arrested was my Dad"
+
+The Police literally arres…
+
+[查看原文](https://x.com/elonmusk/status/2132858486782349534)
+
+---
+
+## 2026-12-15 23:21:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @johnternus: Mac mini is now being assembled in Houston! https://t.co/t4pi5MMm33
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRSGshWxCdbQmpQWry6idIYuDoIDHvAALSFWsbI3wIVWq5uUdSLPSHAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2132858537365893407)
 
 ---
 
