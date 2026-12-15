@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1039 条推文
+> 📊 推文存档 - 共 1040 条推文
 
 ---
 
@@ -126,9 +126,25 @@ tags: ["2026"]
 
 說到日本人的精細，想起了一件往事。 https://t.co/tUSnmfuEGx
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRR2sg7eMQKnf8s4Lje4HFm1rX3m8cAALfFGsbI3wIVY8RW4JTTY5HAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132735159812387207)
+## 2026-12-15 16:54:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+精闢，同意👍
+
+現在黨中央下令撤退了
+
+如果不是統戰壞逼
+
+就跟中共反著來
+
+我們正常人絕對支持為華裔發聲！
+
+[查看原文](https://x.com/dianzhuXS/status/2132761115998470507)
 
 ---
 
