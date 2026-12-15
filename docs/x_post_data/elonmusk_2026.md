@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6312 条推文
+> 📊 推文存档 - 共 6315 条推文
 
 ---
 
@@ -113,8 +113,6 @@ RT @engineers_feed: Tesla is the most satisfying car brand according to Consumer
 
 RT @SawyerMerritt: Of all European Union member countries that were present for today's vote, none voted against approving @Tesla’s FSD (Te…
 
-[查看原文](https://x.com/elonmusk/status/2132890066213372050)
-
 ---
 
 ## 2026-12-16 01:28:12
@@ -129,8 +127,6 @@ Black people parading around the theatre stage skewering white babies
 
 'Carte noi…
 
-[查看原文](https://x.com/elonmusk/status/2132890482602623063)
-
 ---
 
 ## 2026-12-16 01:56:19
@@ -141,9 +137,47 @@ Black people parading around the theatre stage skewering white babies
 
 RT @sampullara: i am at 99% FSD and that is only 86th percentile https://t.co/ikUZ2t4NKp
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRTGshf2IY27pjJFVdVI5kHF_LmyqtAAIyFGsbI3wQVdp_qoH4DChhAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2132897558586355895)
+## 2026-12-16 02:09:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @boringcompany: How do engineers learn how to run TBMs?  Lots of training!  While Prufrock is mostly autonomous, engineers need to be ab…
+
+[查看原文](https://x.com/elonmusk/status/2132900867829608708)
+
+---
+
+## 2026-12-16 02:17:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BasilTheGreat: Little girls were being raped and the BBC called them prostitutes
+
+Never forget https://t.co/A1OUm3BTDG
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRTWshhqg-cssJTY61fPoLRHuAPZrlAAJIFGsbI3wQVcPnOujF1Yw2AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2132902849541775846)
+
+---
+
+## 2026-12-16 02:20:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TRobinsonNewEra: It's now been revealed that the Met Police are now investigating a possible 9,000 rape gang cases in London. 
+
+This wa…
+
+[查看原文](https://x.com/elonmusk/status/2132903547859878300)
 
 ---
 
