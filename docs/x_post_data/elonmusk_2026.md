@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6285 条推文
+> 📊 推文存档 - 共 6288 条推文
 
 ---
 
@@ -259,7 +259,47 @@ RT @davelee: Interesting experience today taking Cybercab in Austin.
 
 It was 5:30pm and Cybercab was charging me $13 to get to my destinati…
 
-[查看原文](https://x.com/elonmusk/status/2132705171834810864)
+---
+
+## 2026-12-15 13:37:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Cyber_Trailer: On the fence?
+Tesla has Grok (and now Grok Bots)
+Siri can take a permanent nap.  
+We ain’t the same.  
+
+🎥 makeupgirleric…
+
+[查看原文](https://x.com/elonmusk/status/2132711515870711960)
+
+---
+
+## 2026-12-15 13:52:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @peterjhasson: 🚨🚨🚨 
+"The anti-data-center movement is a Communist plot sounds like something you might hear from an AI executive or read…
+
+[查看原文](https://x.com/elonmusk/status/2132715359912292726)
+
+---
+
+## 2026-12-15 13:58:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2132716968897634747)
 
 ---
 
