@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6301 条推文
+> 📊 推文存档 - 共 6309 条推文
 
 ---
 
@@ -21,7 +21,107 @@ Thank you to the European Union member countries who voted overwhelmingly to app
 
 Great work by the amazing Tesla team who have put years of intense effort into providing the supporting analyses needed to achieve
 
-[查看原文](https://x.com/elonmusk/status/2132871227039416589)
+---
+
+## 2026-12-16 01:06:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: Thank you to the European Union member countries who voted overwhelmingly to approve Tesla supervised FSD in Europe (called A…
+
+[查看原文](https://x.com/elonmusk/status/2132884907961782699)
+
+---
+
+## 2026-12-16 01:10:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @trussliz: Bolshevik assault on the family and children. Evil.
+
+[查看原文](https://x.com/elonmusk/status/2132885995670450206)
+
+---
+
+## 2026-12-16 01:11:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TeslaCharging: New Private Supercharger: Austin, TX (96 stalls Robotaxi Only) https://t.co/uy60MaP7DI
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRS2sheCipbHN9ZkLWQavCVck-IoUBAAIqFGsbI3wQVYarN_ZqX79pAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2132886398910988783)
+
+---
+
+## 2026-12-16 01:12:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: For the first time ever, Tesla has announced that it has brought online two new private Superchargers exclusively for th…
+
+[查看原文](https://x.com/elonmusk/status/2132886409170313272)
+
+---
+
+## 2026-12-16 01:15:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: This is how important Elon Musk is to America.
+
+These photos show the respect he’s earned, seated alongside presidents and wor…
+
+[查看原文](https://x.com/elonmusk/status/2132887165486895280)
+
+---
+
+## 2026-12-16 01:15:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+https://t.co/0eWNVhsVfC
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRSmsheCSb8yNYbsXs-TOhQiv_vpTBAAIpFGsbI3wQVcmitSes7BymAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2132887295749722169)
+
+---
+
+## 2026-12-16 01:21:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Tesla also ranks #1 among 29 automotive brands for the lowest maintenance and repair costs over 10 years in Consumer Reports’…
+
+[查看原文](https://x.com/elonmusk/status/2132888896975319385)
+
+---
+
+## 2026-12-16 01:22:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @engineers_feed: Tesla is the most satisfying car brand according to Consumer Reports, with 86% of owners saying they’d buy the same veh…
+
+[查看原文](https://x.com/elonmusk/status/2132889042748662251)
 
 ---
 
