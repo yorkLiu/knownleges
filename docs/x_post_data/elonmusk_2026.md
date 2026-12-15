@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6329 条推文
+> 📊 推文存档 - 共 6332 条推文
 
 ---
 
@@ -257,8 +257,6 @@ RT @tim_cook: A proud milestone for Apple’s U.S. manufacturing, and for the te
 
 RT @TheJadeWarwick: This is not art. This is evil.
 
-[查看原文](https://x.com/elonmusk/status/2132971683976028425)
-
 ---
 
 ## 2026-12-16 06:59:07
@@ -273,8 +271,6 @@ Make sure to sign up your child as soon as possible!
 
 https://t.co/imnop8x2Mr
 
-[查看原文](https://x.com/elonmusk/status/2132973758302548014)
-
 ---
 
 ## 2026-12-16 06:59:49
@@ -284,8 +280,6 @@ https://t.co/imnop8x2Mr
 **内容**:
 
 RT @poteto: enjoy more efficient bots!
-
-[查看原文](https://x.com/elonmusk/status/2132973934429810833)
 
 ---
 
@@ -297,8 +291,6 @@ RT @poteto: enjoy more efficient bots!
 
 Grok @Bot upgrades
 
-[查看原文](https://x.com/elonmusk/status/2132974018571681861)
-
 ---
 
 ## 2026-12-16 07:03:00
@@ -308,8 +300,6 @@ Grok @Bot upgrades
 **内容**:
 
 Important to give kids a stake in the future
-
-[查看原文](https://x.com/elonmusk/status/2132974736019964273)
 
 ---
 
@@ -323,8 +313,6 @@ RT @KatieMiller: While President Trump is in office, OpenAI is funding efforts t
 
 OpenAI donated to an organization whose…
 
-[查看原文](https://x.com/elonmusk/status/2132974968430555592)
-
 ---
 
 ## 2026-12-16 07:05:30
@@ -335,7 +323,41 @@ OpenAI donated to an organization whose…
 
 Definitely
 
-[查看原文](https://x.com/elonmusk/status/2132975366134534633)
+---
+
+## 2026-12-16 07:08:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Electricity generation is a good proxy for industrial might
+
+[查看原文](https://x.com/elonmusk/status/2132976188541022464)
+
+---
+
+## 2026-12-16 07:15:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Rothmus: It’s not complicated. They hate white people and want to genocide them.
+
+[查看原文](https://x.com/elonmusk/status/2132977888098185721)
+
+---
+
+## 2026-12-16 07:24:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+It will be wild ride!
+
+[查看原文](https://x.com/elonmusk/status/2132980224761688469)
 
 ---
 
