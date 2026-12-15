@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6291 条推文
+> 📊 推文存档 - 共 6293 条推文
 
 ---
 
@@ -305,8 +305,6 @@ True
 
 RT @growing_daniel: From the before times
 
-[查看原文](https://x.com/elonmusk/status/2132720265662488823)
-
 ---
 
 ## 2026-12-15 14:19:19
@@ -319,8 +317,6 @@ RT @DesireeAmerica4: UNBELIEVABLE WHAT LOS ANGELES IS TURNING INTO.
 
 Four armed men kicked down the bedroom door at The Killers guitarist D…
 
-[查看原文](https://x.com/elonmusk/status/2132722149278326870)
-
 ---
 
 ## 2026-12-15 14:25:10
@@ -331,7 +327,31 @@ Four armed men kicked down the bedroom door at The Killers guitarist D…
 
 RT @Dogetothemoon: Elon Musk at TED in 2013, when asked  "most American electricity comes from burning fossil fuels, so how does plugging i…
 
-[查看原文](https://x.com/elonmusk/status/2132723624620720302)
+---
+
+## 2026-12-15 14:47:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mazemoore: Remember when the left was saying that Elon Musk could solve world hunger with just six billion of his dollars? 😂
+
+Warren Bu…
+
+[查看原文](https://x.com/elonmusk/status/2132729236146577832)
+
+---
+
+## 2026-12-15 14:49:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Make and manage apps with Grok @Bot
+
+[查看原文](https://x.com/elonmusk/status/2132729718835425443)
 
 ---
 
