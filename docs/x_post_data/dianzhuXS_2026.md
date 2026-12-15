@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1033 条推文
+> 📊 推文存档 - 共 1035 条推文
 
 ---
 
@@ -38,9 +38,40 @@ tags: ["2026"]
 
 支持日貨，從習近平做起 https://t.co/zAS4xPKpfx
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRQ2sglqpvVE0FwbW1BK9so6eImtTKAAJAFGsbI3wIVRmHSBKV8jH4AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132643464101953673)
+## 2026-12-15 09:25:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+又到了大家互相分享的季節
+
+各位老闆
+
+在中國你敢這麼寫嗎？ https://t.co/TSMJAbqZaZ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRRWsgnfF77r6Q1YiHvaZmd1YmGxNHAAJLFGsbI3wIVR4iX1GaOyXdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132648090545054053)
+
+---
+
+## 2026-12-15 09:50:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我覺得吧
+不用過度解讀
+川普總統就是
+單純的【想打牠】 https://t.co/aHzU0KBxoH
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRRGsgne1lju9_bnXYoj0ty6pj2IOVAAJKFGsbI3wIVcoqFx74kffHAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132654542982668695)
 
 ---
 
