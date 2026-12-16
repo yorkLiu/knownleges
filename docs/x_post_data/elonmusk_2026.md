@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6333 条推文
+> 📊 推文存档 - 共 6338 条推文
 
 ---
 
@@ -363,7 +363,69 @@ It will be wild ride!
 
 RT @grok: @johndevor @KeithWoodsYT @stophardy The chart is an approximation, not an official will document. Buffett's ~$157B estate (nearly…
 
-[查看原文](https://x.com/elonmusk/status/2133123390907224253)
+---
+
+## 2026-12-16 16:56:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @docMJP: Warren Buffett. Investor legend. A right of center, free market supporting, 401k holder's hero. Works his whole life and amasse…
+
+[查看原文](https://x.com/elonmusk/status/2133123970438496331)
+
+---
+
+## 2026-12-16 17:13:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ChrisPainterYup: @netcapgirl Here is what I imagine a takeoff that's bad for humanity would actually look like and feel like, from an a…
+
+[查看原文](https://x.com/elonmusk/status/2133128268727660623)
+
+---
+
+## 2026-12-16 17:14:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Teslarati: A Bolivian businessman had an attempt made on his life
+
+His Tesla Cybertruck didn’t allow any of the bullets from multiple g…
+
+[查看原文](https://x.com/elonmusk/status/2133128595094876415)
+
+---
+
+## 2026-12-16 17:15:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PairedWith_P7: I'm living proof.
+
+Using my @neuralink implant, I asked Grok Bot for an app to control my bed. It built one, and I moved…
+
+[查看原文](https://x.com/elonmusk/status/2133128893729317371)
+
+---
+
+## 2026-12-16 17:24:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2133131124851524000)
 
 ---
 
