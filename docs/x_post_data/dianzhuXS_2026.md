@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1047 条推文
+> 📊 推文存档 - 共 1048 条推文
 
 ---
 
@@ -119,7 +119,21 @@ tags: ["2026"]
 
 RT @dianzhuXS: @EllenMeng7 很多校友會一類的華人底層組織，最終都逃不開中共的官方背書的魔咒，因為中國人奉行「向上社交」，跟底層老百姓互相攀比還停留在「提人兒」的層次一樣，牠們的認知裡有了領館背書就相當於「鍍金」，校友會與中共統戰是互相成就。
 
-[查看原文](https://x.com/dianzhuXS/status/2133029179679780935)
+---
+
+## 2026-12-16 10:46:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我在馬來西亞留學時，親眼看見過中共孔子學院，地中海老登院長是怎麼把一個不經世事的小女生，推舉成中國留學生會主席的。
+
+也見證了一個女學生會主席是怎麼混入華人同鄉會，響應領館號召做統戰外圍的。 https://t.co/k3Ecr2aW31
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRUmsiAddVtUUsQS0btSawx7xqRb9UAAJBE2sb35gRVVhWTz1b96F4AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2133030897113067731)
 
 ---
 
