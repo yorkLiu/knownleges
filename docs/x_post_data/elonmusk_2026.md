@@ -7,7 +7,19 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6347 条推文
+> 📊 推文存档 - 共 6357 条推文
+
+---
+
+## 2026-12-17 00:03:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2133231427001167943)
 
 ---
 
@@ -461,8 +473,6 @@ Their yearly payroll…
 
 RT @BillAckman: An insightul must read.
 
-[查看原文](https://x.com/elonmusk/status/2133139293615047167)
-
 ---
 
 ## 2026-12-16 17:57:31
@@ -475,8 +485,6 @@ RT @ArthurMacwaters: China understands a fundamental truth about civilization wh
 
 There is no such thing as a low e…
 
-[查看原文](https://x.com/elonmusk/status/2133139452587540642)
-
 ---
 
 ## 2026-12-16 17:58:24
@@ -486,8 +494,6 @@ There is no such thing as a low e…
 **内容**:
 
 An injustice
-
-[查看原文](https://x.com/elonmusk/status/2133139671651864708)
 
 ---
 
@@ -499,8 +505,6 @@ An injustice
 
 🤦‍♂️
 
-[查看原文](https://x.com/elonmusk/status/2133140803442843692)
-
 ---
 
 ## 2026-12-16 18:03:56
@@ -510,8 +514,6 @@ An injustice
 **内容**:
 
 RT @HKFinalThird: Joe Rogan reveals why Elon Musk was willing to overpay for Twitter, explaining that Musk believed the future of FREE SPEE…
-
-[查看原文](https://x.com/elonmusk/status/2133141067470102670)
 
 ---
 
@@ -523,7 +525,119 @@ RT @HKFinalThird: Joe Rogan reveals why Elon Musk was willing to overpay for Twi
 
 RT @neuralink: Alex used to build with his hands. Now, after suffering a spinal cord injury, he uses his Neuralink implant to build using o…
 
-[查看原文](https://x.com/elonmusk/status/2133146055458128158)
+---
+
+## 2026-12-16 23:43:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @luismbat: Today I learned that one of the biggest bottlenecks in studying ancient history is the shortage of people who can actually re…
+
+[查看原文](https://x.com/elonmusk/status/2133226586359083448)
+
+---
+
+## 2026-12-16 23:46:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2133227361999213027)
+
+---
+
+## 2026-12-16 23:50:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @parkersmith: That's 30% more usage for more tasks!
+
+[查看原文](https://x.com/elonmusk/status/2133228211089866975)
+
+---
+
+## 2026-12-16 23:51:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cool
+
+[查看原文](https://x.com/elonmusk/status/2133228421266522448)
+
+---
+
+## 2026-12-16 23:51:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Bcidesign: I’m grateful to Elon and the whole Neuralink team for helping me get back to what I love: designing parts and building thing…
+
+[查看原文](https://x.com/elonmusk/status/2133228522890264886)
+
+---
+
+## 2026-12-16 23:52:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: Is this really happening ?
+
+[查看原文](https://x.com/elonmusk/status/2133228769729257814)
+
+---
+
+## 2026-12-16 23:55:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @0xaneri: Last night, @poteto's 4.5-hour stream was a masterclass in building with agents. Here's a recap of the best learnings:
+
+1. Nam…
+
+[查看原文](https://x.com/elonmusk/status/2133229639896326248)
+
+---
+
+## 2026-12-16 23:56:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mattyp: TUI Tip: Grok Build supports /goal
+
+Use it to give concrete outcomes for your agents to work towards https://t.co/vCsMN8Hd9V
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRWWsit3i4qHzYZKN6Hglh_yxeY6GxAAL0E2sb35gZVVm_FuraPIjJAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2133229690563493996)
+
+---
+
+## 2026-12-16 23:57:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Agents will drive communication bandwidth requirements up by &gt;1000X. Bodes well for Starlink.
+
+[查看原文](https://x.com/elonmusk/status/2133230161286049800)
 
 ---
 
