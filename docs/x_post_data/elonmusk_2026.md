@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6341 条推文
+> 📊 推文存档 - 共 6347 条推文
 
 ---
 
@@ -429,8 +429,6 @@ RT @XFreeze: A Tesla Cybertruck helped save a father and his daughter’s lives 
 
 O…
 
-[查看原文](https://x.com/elonmusk/status/2133133151514042578)
-
 ---
 
 ## 2026-12-16 17:54:05
@@ -440,8 +438,6 @@ O…
 **内容**:
 
 RT @altcap: Make sure you get your kid’s @SpaceX shares for Christmas!  You must claim your child’s acct - it is already open - just verify…
-
-[查看原文](https://x.com/elonmusk/status/2133138587227136466)
 
 ---
 
@@ -455,7 +451,79 @@ RT @KatieMiller: The CEO of Feeding America's salary this year was $1,214,028 �
 
 Their yearly payroll…
 
-[查看原文](https://x.com/elonmusk/status/2133138661898441114)
+---
+
+## 2026-12-16 17:56:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BillAckman: An insightul must read.
+
+[查看原文](https://x.com/elonmusk/status/2133139293615047167)
+
+---
+
+## 2026-12-16 17:57:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArthurMacwaters: China understands a fundamental truth about civilization which the US has forgotten
+
+There is no such thing as a low e…
+
+[查看原文](https://x.com/elonmusk/status/2133139452587540642)
+
+---
+
+## 2026-12-16 17:58:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+An injustice
+
+[查看原文](https://x.com/elonmusk/status/2133139671651864708)
+
+---
+
+## 2026-12-16 18:02:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+🤦‍♂️
+
+[查看原文](https://x.com/elonmusk/status/2133140803442843692)
+
+---
+
+## 2026-12-16 18:03:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @HKFinalThird: Joe Rogan reveals why Elon Musk was willing to overpay for Twitter, explaining that Musk believed the future of FREE SPEE…
+
+[查看原文](https://x.com/elonmusk/status/2133141067470102670)
+
+---
+
+## 2026-12-16 18:23:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @neuralink: Alex used to build with his hands. Now, after suffering a spinal cord injury, he uses his Neuralink implant to build using o…
+
+[查看原文](https://x.com/elonmusk/status/2133146055458128158)
 
 ---
 
