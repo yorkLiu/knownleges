@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6338 条推文
+> 📊 推文存档 - 共 6341 条推文
 
 ---
 
@@ -373,8 +373,6 @@ RT @grok: @johndevor @KeithWoodsYT @stophardy The chart is an approximation, not
 
 RT @docMJP: Warren Buffett. Investor legend. A right of center, free market supporting, 401k holder's hero. Works his whole life and amasse…
 
-[查看原文](https://x.com/elonmusk/status/2133123970438496331)
-
 ---
 
 ## 2026-12-16 17:13:05
@@ -384,8 +382,6 @@ RT @docMJP: Warren Buffett. Investor legend. A right of center, free market supp
 **内容**:
 
 RT @ChrisPainterYup: @netcapgirl Here is what I imagine a takeoff that's bad for humanity would actually look like and feel like, from an a…
-
-[查看原文](https://x.com/elonmusk/status/2133128268727660623)
 
 ---
 
@@ -399,8 +395,6 @@ RT @Teslarati: A Bolivian businessman had an attempt made on his life
 
 His Tesla Cybertruck didn’t allow any of the bullets from multiple g…
 
-[查看原文](https://x.com/elonmusk/status/2133128595094876415)
-
 ---
 
 ## 2026-12-16 17:15:34
@@ -413,8 +407,6 @@ RT @PairedWith_P7: I'm living proof.
 
 Using my @neuralink implant, I asked Grok Bot for an app to control my bed. It built one, and I moved…
 
-[查看原文](https://x.com/elonmusk/status/2133128893729317371)
-
 ---
 
 ## 2026-12-16 17:24:26
@@ -425,7 +417,45 @@ Using my @neuralink implant, I asked Grok Bot for an app to control my bed. It b
 
 Yeah
 
-[查看原文](https://x.com/elonmusk/status/2133131124851524000)
+---
+
+## 2026-12-16 17:32:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: A Tesla Cybertruck helped save a father and his daughter’s lives after being hit 13 TIMES during an armed ambush in Bolivia
+
+O…
+
+[查看原文](https://x.com/elonmusk/status/2133133151514042578)
+
+---
+
+## 2026-12-16 17:54:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @altcap: Make sure you get your kid’s @SpaceX shares for Christmas!  You must claim your child’s acct - it is already open - just verify…
+
+[查看原文](https://x.com/elonmusk/status/2133138587227136466)
+
+---
+
+## 2026-12-16 17:54:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: The CEO of Feeding America's salary this year was $1,214,028 — a 10% increase from the prior year. 
+
+Their yearly payroll…
+
+[查看原文](https://x.com/elonmusk/status/2133138661898441114)
 
 ---
 
