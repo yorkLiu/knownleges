@@ -7,7 +7,23 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 737 条推文
+> 📊 推文存档 - 共 738 条推文
+
+---
+
+## 2026-12-16 13:38:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Depends on sector; from what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed.
+
+SpaceX supply chains I’ve tracked outperformed, while more popular space names AST/Planet Labs and others seem to be cratering.
+
+Physical AI supply
+
+[查看原文](https://x.com/aleabitoreddit/status/2133074211463913858)
 
 ---
 
