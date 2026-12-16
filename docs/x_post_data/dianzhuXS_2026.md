@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1048 条推文
+> 📊 推文存档 - 共 1049 条推文
 
 ---
 
@@ -131,9 +131,26 @@ RT @dianzhuXS: @EllenMeng7 很多校友會一類的華人底層組織，最終�
 
 也見證了一個女學生會主席是怎麼混入華人同鄉會，響應領館號召做統戰外圍的。 https://t.co/k3Ecr2aW31
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRUmsiAddVtUUsQS0btSawx7xqRb9UAAJBE2sb35gRVVhWTz1b96F4AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2133030897113067731)
+## 2026-12-16 12:02:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+說點正事兒
+
+剛從銀行回來
+
+韓國銀行已經開始上架各種
+【一年期高息定存產品了】
+
+我選了個保本的
+
+自己判斷吧
+
+[查看原文](https://x.com/dianzhuXS/status/2133049996685783158)
 
 ---
 
