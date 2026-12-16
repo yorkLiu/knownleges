@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6359 条推文
+> 📊 推文存档 - 共 6362 条推文
 
 ---
 
@@ -31,8 +31,6 @@ I first met Charlie Munger around 2009, when he invited me to lunch at in LA wit
 
 At the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely
 
-[查看原文](https://x.com/elonmusk/status/2133234026949595541)
-
 ---
 
 ## 2026-12-17 00:19:05
@@ -43,7 +41,42 @@ At the time, I really admired Charlie. He spent the whole lunch telling me that 
 
 About Neuralink
 
-[查看原文](https://x.com/elonmusk/status/2133235475754500318)
+---
+
+## 2026-12-17 01:42:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @benjitaylor: I don’t get everything right (no one does!) but the work the team has done over the last 6-9 months to improve every aspec…
+
+[查看原文](https://x.com/elonmusk/status/2133256343591231603)
+
+---
+
+## 2026-12-17 01:44:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok @Bot upgrades
+
+[查看原文](https://x.com/elonmusk/status/2133257002264740287)
+
+---
+
+## 2026-12-17 02:01:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The SNL sketch that never happened 😂
+https://t.co/cyo2lKKr4o
+
+[查看原文](https://x.com/elonmusk/status/2133261160518738018)
 
 ---
 
