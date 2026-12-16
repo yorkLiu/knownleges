@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1045 条推文
+> 📊 推文存档 - 共 1046 条推文
 
 ---
 
@@ -94,7 +94,24 @@ tags: ["2026"]
 
 趕緊取關我，拉黑最好，我不可能浪費時間跟傻逼交流，你們愛幹啥幹啥，別來跟我說，平行宇宙，懂嗎？
 
-[查看原文](https://x.com/dianzhuXS/status/2133007854940672118)
+---
+
+## 2026-12-16 10:02:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我好像錯了
+川普是這麼打的
+應該是這意思
+簡單兩個字～逗狗
+我又侮辱了狗
+🤭🤭🤭 https://t.co/nZDMWRYIpj
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRUWsh809sAlZWEstPnbTZl6y6Q-61AAKPFGsbI3wQVTCA3ba3oQxQAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2133020017717658101)
 
 ---
 
