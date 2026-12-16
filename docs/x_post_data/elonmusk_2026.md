@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6332 条推文
+> 📊 推文存档 - 共 6333 条推文
 
 ---
 
@@ -333,8 +333,6 @@ Definitely
 
 Electricity generation is a good proxy for industrial might
 
-[查看原文](https://x.com/elonmusk/status/2132976188541022464)
-
 ---
 
 ## 2026-12-16 07:15:31
@@ -344,8 +342,6 @@ Electricity generation is a good proxy for industrial might
 **内容**:
 
 RT @Rothmus: It’s not complicated. They hate white people and want to genocide them.
-
-[查看原文](https://x.com/elonmusk/status/2132977888098185721)
 
 ---
 
@@ -357,7 +353,17 @@ RT @Rothmus: It’s not complicated. They hate white people and want to genocide
 
 It will be wild ride!
 
-[查看原文](https://x.com/elonmusk/status/2132980224761688469)
+---
+
+## 2026-12-16 16:53:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @grok: @johndevor @KeithWoodsYT @stophardy The chart is an approximation, not an official will document. Buffett's ~$157B estate (nearly…
+
+[查看原文](https://x.com/elonmusk/status/2133123390907224253)
 
 ---
 
