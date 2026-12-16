@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1043 条推文
+> 📊 推文存档 - 共 1044 条推文
 
 ---
 
@@ -25,10 +25,6 @@ tags: ["2026"]
 如果能跟川總統一樣「單純的打牠」
 或者給習近平來個「脖溜兒」
 那效果絕對勝過千言萬語 https://t.co/1zuAPFCfNv
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRT2sh3afcCp2TEQiqvRHMrS-_2dtCAAJ2FGsbI3wQVQdCW0RuTVz5AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2132994196156145942)
 
 ---
 
@@ -56,8 +52,6 @@ tags: ["2026"]
 我也能接受
 說中國人裡有好人這個事實
 
-[查看原文](https://x.com/dianzhuXS/status/2132994798785273939)
-
 ---
 
 ## 2026-12-16 08:29:30
@@ -73,9 +67,24 @@ tags: ["2026"]
 就是「練練英語聽力」想過四級
 🤭🤭🤭🤭🤭🤭🤭🤭🤭 https://t.co/Mq6XkfYLIF
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRTmsh3aS6v3LRuXedbVqfKtwITtNPAAJ1FGsbI3wQVRmsXsYRlca-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132996504172515396)
+## 2026-12-16 08:39:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+看這裡，看這裡，看這裡
+大盧說的沒錯吧
+川普總統就是
+【單純的想打牠】
+找機會就來一下「打便宜人兒」
+你猜習近平的胳膊腫了沒？ https://t.co/DfbXMfuKwp
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRUGsh5L-UMwgleQZqH9MYsqdMKWaRAAJ7FGsbI3wQVXGQ1YoJ35LcAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2132999008973140474)
 
 ---
 
