@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 738 条推文
+> 📊 推文存档 - 共 739 条推文
 
 ---
 
@@ -23,7 +23,22 @@ SpaceX supply chains I’ve tracked outperformed, while more popular space names
 
 Physical AI supply
 
-[查看原文](https://x.com/aleabitoreddit/status/2133074211463913858)
+---
+
+## 2026-12-16 14:57:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Nothing about future prices, but I think $AAOI is a good lesson to public AI companies that how you finance growth matters just as much as underlying demand in this environment. 
+
+AOI is a $2.8B company with: 
+
+- $1.5B minimum 800G minimum comment for 2027 alone
+- $700m laser
+
+[查看原文](https://x.com/aleabitoreddit/status/2133094156968874102)
 
 ---
 
