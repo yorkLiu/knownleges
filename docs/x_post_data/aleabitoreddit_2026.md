@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 742 条推文
+> 📊 推文存档 - 共 743 条推文
 
 ---
 
@@ -80,7 +80,21 @@ The vertical integration trend is unholy following $MRVL + $LITE.
 
 OmniVision -&gt; Buys Casela for
 
-[查看原文](https://x.com/aleabitoreddit/status/2133165183002648984)
+---
+
+## 2026-12-16 21:38:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+LOL $JBL: FY27 AI-related revenue growth from +54% -&gt; +92%
+
+Unholy guidance for their supply chain, where's the supposed AI slowdown? https://t.co/HZjzjR0osd
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRVmsimnaDffzMvnax9hl2XlRDFX3cAALHE2sb35gZVRZiAg4UqOXRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2133194978893722015)
 
 ---
 
