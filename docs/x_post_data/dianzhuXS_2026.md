@@ -7,7 +7,46 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1052 条推文
+> 📊 推文存档 - 共 1054 条推文
+
+---
+
+## 2026-12-17 05:59:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+全世界都應該知道「華人同鄉會」，「華人校友會」，「中國留學生會」，現在的各種福建會所，廣東會館⋯⋯是幹什麼的。
+
+牠們就是給習近平幹髒活的🤬🤬🤬 https://t.co/iPC3iXCXr5
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRXWsjDrYlbbXoCyIhS_a8NJPAa0ntAAIZFGsb35gZVcsI8NIx0foPAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2133321034959032601)
+
+---
+
+## 2026-12-17 06:16:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+黃典不清不能進山東
+春黃不滿不能下江南
+當今天下江湖亂道
+啥也不清，啥也不滿
+照樣到處跑「江湖」
+
+華人社團早就沒什麼「黑」了
+全TM是「紅」！
+
+那幫「混不吝」也配稱「黑社會」？ https://t.co/GFQyVrtBwH
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRXGsjDrJ2GHL6UqCgvBqDQJ5ZIrnKAAIYFGsb35gZVa9XTjgcSQewAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2133325313363136544)
 
 ---
 
