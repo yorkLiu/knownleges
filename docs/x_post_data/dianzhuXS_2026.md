@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1044 条推文
+> 📊 推文存档 - 共 1045 条推文
 
 ---
 
@@ -82,9 +82,19 @@ tags: ["2026"]
 找機會就來一下「打便宜人兒」
 你猜習近平的胳膊腫了沒？ https://t.co/DfbXMfuKwp
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRUGsh5L-UMwgleQZqH9MYsqdMKWaRAAJ7FGsbI3wQVXGQ1YoJ35LcAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2132999008973140474)
+## 2026-12-16 09:14:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+還不知道所謂的華人海外同鄉會，什麼會館，社團，僑領，社區華人領袖⋯⋯是中共通過「僑聯」海外統戰的（或者揣著明白裝糊塗的）
+
+趕緊取關我，拉黑最好，我不可能浪費時間跟傻逼交流，你們愛幹啥幹啥，別來跟我說，平行宇宙，懂嗎？
+
+[查看原文](https://x.com/dianzhuXS/status/2133007854940672118)
 
 ---
 
