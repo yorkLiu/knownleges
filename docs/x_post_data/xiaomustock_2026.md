@@ -7,7 +7,23 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 552 条推文
+> 📊 推文存档 - 共 553 条推文
+
+---
+
+## 2026-12-17 00:13:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+英伟达的走势像ai公司已经用AI自主研制出了远强于英伟达最先进芯片数十倍的芯片，
+而且未来这种可能性看起来像必然发生。
+太吓人了，相当于这2年整个ai牛市英伟达一分一毫都没涨。 https://t.co/A6o3AzlyXb
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRWmsivr5zLGSKDuBmteomX1I6wvoiAAMUaxvfmBlVCzHntOxkh9UBAAMCAAN5AAM9BA.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2133234095446761880)
 
 ---
 

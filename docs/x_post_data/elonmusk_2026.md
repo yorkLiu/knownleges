@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6357 条推文
+> 📊 推文存档 - 共 6359 条推文
 
 ---
 
@@ -19,7 +19,31 @@ tags: ["2026"]
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2133231427001167943)
+---
+
+## 2026-12-17 00:13:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. 
+
+At the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely
+
+[查看原文](https://x.com/elonmusk/status/2133234026949595541)
+
+---
+
+## 2026-12-17 00:19:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+About Neuralink
+
+[查看原文](https://x.com/elonmusk/status/2133235475754500318)
 
 ---
 
