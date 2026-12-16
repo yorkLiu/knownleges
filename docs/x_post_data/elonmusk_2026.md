@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6366 条推文
+> 📊 推文存档 - 共 6367 条推文
 
 ---
 
@@ -82,8 +82,6 @@ https://t.co/cyo2lKKr4o
 
 Neuralink
 
-[查看原文](https://x.com/elonmusk/status/2133264056345878737)
-
 ---
 
 ## 2026-12-17 02:13:04
@@ -94,8 +92,6 @@ Neuralink
 
 RT @sundarpichai: Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security…
 
-[查看原文](https://x.com/elonmusk/status/2133264159555068278)
-
 ---
 
 ## 2026-12-17 02:35:07
@@ -105,8 +101,6 @@ RT @sundarpichai: Gemini Titanium is our new frontier cybersecurity model with s
 **内容**:
 
 The world in 2027 will be even wilder
-
-[查看原文](https://x.com/elonmusk/status/2133269709105860750)
 
 ---
 
@@ -120,7 +114,18 @@ RT @visegrad24: 🇬🇧 “The only man they arrested was my father”
 
 A Rotherham Pakistani grooming gang victim has described how police arrested…
 
-[查看原文](https://x.com/elonmusk/status/2133270824677462294)
+---
+
+## 2026-12-17 03:44:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Chesschick01: I know I would be banned by now if Elon never bought Twitter and turned it into X. 
+Actually I was banned and Elon had to…
+
+[查看原文](https://x.com/elonmusk/status/2133287260326174852)
 
 ---
 
