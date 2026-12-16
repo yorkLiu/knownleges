@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6367 条推文
+> 📊 推文存档 - 共 6368 条推文
 
 ---
 
@@ -125,7 +125,19 @@ A Rotherham Pakistani grooming gang victim has described how police arrested…
 RT @Chesschick01: I know I would be banned by now if Elon never bought Twitter and turned it into X. 
 Actually I was banned and Elon had to…
 
-[查看原文](https://x.com/elonmusk/status/2133287260326174852)
+---
+
+## 2026-12-17 03:45:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dwarkesh_sp: A phenomenon we've seen in predictions made by mathematicians over the last few years:
+
+Experts in a field are often quite…
+
+[查看原文](https://x.com/elonmusk/status/2133287494242422925)
 
 ---
 
