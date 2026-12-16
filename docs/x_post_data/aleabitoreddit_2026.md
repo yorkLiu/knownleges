@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 743 条推文
+> 📊 推文存档 - 共 744 条推文
 
 ---
 
@@ -92,9 +92,25 @@ LOL $JBL: FY27 AI-related revenue growth from +54% -&gt; +92%
 
 Unholy guidance for their supply chain, where's the supposed AI slowdown? https://t.co/HZjzjR0osd
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRVmsimnaDffzMvnax9hl2XlRDFX3cAALHE2sb35gZVRZiAg4UqOXRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2133194978893722015)
+## 2026-12-16 23:27:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era
+
+“Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. 
+
+$SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to https://t.co/qt90plJTF0
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRV2sisDbpKWONWomR5JBx6ybOex_6AALvE2sb35gZVXKw6roNkGH9AQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRWGsisDkfDT1h-AejlXkHY5q9pRHLAALwE2sb35gZVfDMkXIHlTVPAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2133222552076243411)
 
 ---
 
