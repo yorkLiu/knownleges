@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 741 条推文
+> 📊 推文存档 - 共 742 条推文
 
 ---
 
@@ -52,10 +52,6 @@ Including optics, I think we'll see acceleration in certain AI-adjacent bottlene
 
 With players like RF https://t.co/AMtsbdHNXz
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRVWsiSoZZp8bAk8UNZXMrhDZ_zsDlAAIUE2sb35gZVVgdpcQIHH9UAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/aleabitoreddit/status/2133108103407362424)
-
 ---
 
 ## 2026-12-16 16:22:44
@@ -70,11 +66,21 @@ Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB
 
 -&gt; Then goes and signs multi billion dollar laser agreement with Amazon LOL https://t.co/a9SnDAMiH5
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRU2siSoHvrEDT2d0twjhRQihd7w_JAAISE2sb35gZVStAsTgAAbp6DAEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRVGsiSoRVm5NfQlMyqqybYkC_IB6TAAITE2sb35gZVZzCo3Avic_4AQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-16 19:39:46
 
-[查看原文](https://x.com/aleabitoreddit/status/2133115598767014310)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. 
+
+The vertical integration trend is unholy following $MRVL + $LITE. 
+
+OmniVision -&gt; Buys Casela for
+
+[查看原文](https://x.com/aleabitoreddit/status/2133165183002648984)
 
 ---
 
