@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1046 条推文
+> 📊 推文存档 - 共 1047 条推文
 
 ---
 
@@ -109,9 +109,17 @@ tags: ["2026"]
 我又侮辱了狗
 🤭🤭🤭 https://t.co/nZDMWRYIpj
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRUWsh809sAlZWEstPnbTZl6y6Q-61AAKPFGsbI3wQVTCA3ba3oQxQAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2133020017717658101)
+## 2026-12-16 10:39:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dianzhuXS: @EllenMeng7 很多校友會一類的華人底層組織，最終都逃不開中共的官方背書的魔咒，因為中國人奉行「向上社交」，跟底層老百姓互相攀比還停留在「提人兒」的層次一樣，牠們的認知裡有了領館背書就相當於「鍍金」，校友會與中共統戰是互相成就。
+
+[查看原文](https://x.com/dianzhuXS/status/2133029179679780935)
 
 ---
 
