@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6374 条推文
+> 📊 推文存档 - 共 6377 条推文
 
 ---
 
@@ -199,7 +199,44 @@ RT @elonmusk: @WOLF_Financial Not true
 
 RT @esherifftv: ALS took Brad's voice, but with Neuralink, he's gotten it back. I was honored to join Brad in his home with his family to l…
 
-[查看原文](https://x.com/elonmusk/status/2133419931211632882)
+---
+
+## 2026-12-17 12:35:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Looks like @USTreasury will most likely distribute the shares on Tuesday
+
+[查看原文](https://x.com/elonmusk/status/2133420759271997677)
+
+---
+
+## 2026-12-17 12:37:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+💯
+
+[查看原文](https://x.com/elonmusk/status/2133421375905992822)
+
+---
+
+## 2026-12-17 12:38:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: What @elonmusk has done for Texas by the numbers:
+
+- Invested over $11.6 billion
+- Created over 50,000 direct and indirect…
+
+[查看原文](https://x.com/elonmusk/status/2133421574514671776)
 
 ---
 
