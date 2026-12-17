@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 746 条推文
+> 📊 推文存档 - 共 747 条推文
 
 ---
 
@@ -37,9 +37,31 @@ Surprised how many familiar faces I saw there! Unfortunately, my follower count 
 
 对了，一直想问，X 在国区 App Store 下架后，中文圈的朋友们都还好吗？ https://t.co/v9WEjDEJ8E
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRX2sjUBdDSRxxCpCNOrGcQCJdmb1-AALeEWsb35ghVb9oP_v5MlyoAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2133392561670848787)
+## 2026-12-17 11:25:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Interesting QC exposure basket:
+
+Semiconductors &amp; servers:
+Nuvoton (4919) - $1.39B
+eMemory (3529) - $7.94B
+$RMBS - $9.42B
+Winbond (2344) - $14.62B
+ASPEED (5274) - $14.65B
+$LSCC - $24.25B
+Thales  - $58.48B
+Infineon - $62.92B
+$NXP - $63.68B
+$MRVL - $139.77B
+$INTC - $285.15B
+$AMD -
+
+[查看原文](https://x.com/aleabitoreddit/status/2133403101831004532)
 
 ---
 
