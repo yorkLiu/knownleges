@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 745 条推文
+> 📊 推文存档 - 共 746 条推文
 
 ---
 
@@ -23,9 +23,23 @@ Think we'll see a lot more domain specific frontier models emerge as seen with T
 
 But nice to see Google team cooking vs. $ANT and OpenAI lately. https://t.co/sY09PPxEEz
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRW2sixgK4wLxxzhD6B9wZMgYvRa87AAIFFGsb35gZVcbqCf7p3zcmAQADAgADeQADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2133242861177200915)
+## 2026-12-17 10:43:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+TIL I'm the 195th most followed person on X at 1.07M followers! 
+
+Surprised how many familiar faces I saw there! Unfortunately, my follower count has been outperforming my AI stocks lately...
+
+对了，一直想问，X 在国区 App Store 下架后，中文圈的朋友们都还好吗？ https://t.co/v9WEjDEJ8E
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRX2sjUBdDSRxxCpCNOrGcQCJdmb1-AALeEWsb35ghVb9oP_v5MlyoAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2133392561670848787)
 
 ---
 

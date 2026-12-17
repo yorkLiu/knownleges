@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6371 条推文
+> 📊 推文存档 - 共 6373 条推文
 
 ---
 
@@ -169,7 +169,29 @@ But one should always assume failure is the default outcome, in order to avoid c
 
 Bureaucracy is essentially entropy
 
-[查看原文](https://x.com/elonmusk/status/2133371382042120486)
+---
+
+## 2026-12-17 10:33:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JessePeltan: @PATCHnHrd Solar is 13% for last 12 months btw. https://t.co/JDUiY03yh1
+
+[查看原文](https://x.com/elonmusk/status/2133390191729807673)
+
+---
+
+## 2026-12-17 10:38:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @WOLF_Financial Not true
+
+[查看原文](https://x.com/elonmusk/status/2133391288448033127)
 
 ---
 
