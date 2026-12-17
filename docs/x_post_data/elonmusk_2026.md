@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6370 条推文
+> 📊 推文存档 - 共 6371 条推文
 
 ---
 
@@ -147,10 +147,6 @@ Experts in a field are often quite…
 
 RT @teslaenergy: From $920 to $93 on his monthly electricity bill – thanks to solar &amp; Powerwall https://t.co/4w6B2KWtCu
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRXmsjMwjtyTV2zj4k1b1OLaf0HH-2AAK1EWsb35ghVQlHdaKp5byHAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2133361840352825719)
-
 ---
 
 ## 2026-12-17 08:45:58
@@ -163,7 +159,17 @@ Interesting analysis.
 
 But one should always assume failure is the default outcome, in order to avoid complacency and entitlement.
 
-[查看原文](https://x.com/elonmusk/status/2133363037746966872)
+---
+
+## 2026-12-17 09:19:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Bureaucracy is essentially entropy
+
+[查看原文](https://x.com/elonmusk/status/2133371382042120486)
 
 ---
 
