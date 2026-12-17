@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6391 条推文
+> 📊 推文存档 - 共 6395 条推文
 
 ---
 
@@ -49,7 +49,55 @@ RT @tetsuoai: Grok Bot made this call for real. It got through the menu, turned 
 
 RT @JohnCleese: How many of them are going up in flames, compared with churches ?
 
-[查看原文](https://x.com/elonmusk/status/2133655272992411816)
+---
+
+## 2026-12-18 06:55:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @eladgil: So much is happening in AI. Some random musings, many probably wrong https://t.co/gwmKv0RS2r
+
+[查看原文](https://x.com/elonmusk/status/2133697537341292596)
+
+---
+
+## 2026-12-18 07:04:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Congratulations, Tesla Megapack team!
+
+[查看原文](https://x.com/elonmusk/status/2133699885652447513)
+
+---
+
+## 2026-12-18 07:05:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @alexmichael: Dario Amodei says Anthropic could have used Mythos to crush its competitors
+
+"That thing would have been minting money, an…
+
+[查看原文](https://x.com/elonmusk/status/2133700065323844046)
+
+---
+
+## 2026-12-18 07:06:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DavidSHolz: starting a new cult called effective optimism
+
+[查看原文](https://x.com/elonmusk/status/2133700451262689688)
 
 ---
 
