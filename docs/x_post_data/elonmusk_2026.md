@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6390 条推文
+> 📊 推文存档 - 共 6391 条推文
 
 ---
 
@@ -19,8 +19,6 @@ tags: ["2026"]
 
 RT @BasilTheGreat: A migrant boy named Omar Badreddin was part of a gang who tortured, repeatedly raped and threatened to murder a 13-year-…
 
-[查看原文](https://x.com/elonmusk/status/2133653205502562457)
-
 ---
 
 ## 2026-12-18 04:00:19
@@ -30,8 +28,6 @@ RT @BasilTheGreat: A migrant boy named Omar Badreddin was part of a gang who tor
 **内容**:
 
 SpaceX shares will be distributed a few days before Christmas
-
-[查看原文](https://x.com/elonmusk/status/2133653537037099196)
 
 ---
 
@@ -43,7 +39,17 @@ SpaceX shares will be distributed a few days before Christmas
 
 RT @tetsuoai: Grok Bot made this call for real. It got through the menu, turned down three upsells, and when it was asked about the weather…
 
-[查看原文](https://x.com/elonmusk/status/2133653627566989389)
+---
+
+## 2026-12-18 04:07:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: How many of them are going up in flames, compared with churches ?
+
+[查看原文](https://x.com/elonmusk/status/2133655272992411816)
 
 ---
 
