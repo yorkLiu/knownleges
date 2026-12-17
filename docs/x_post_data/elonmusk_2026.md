@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6380 条推文
+> 📊 推文存档 - 共 6382 条推文
 
 ---
 
@@ -242,8 +242,6 @@ RT @KatieMiller: What @elonmusk has done for Texas by the numbers:
 
 RT @altcap: Every parent who claims their kid’s 530A stock accounts (https://t.co/SxTlwzYnBd) will be a a direct stockholder in @SpaceX bef…
 
-[查看原文](https://x.com/elonmusk/status/2133467137859879239)
-
 ---
 
 ## 2026-12-17 15:39:54
@@ -253,10 +251,6 @@ RT @altcap: Every parent who claims their kid’s 530A stock accounts (https://t
 **内容**:
 
 https://t.co/4R5w2el9vl
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRYGsjmKoAAYbKOJcd0kbg82mdMR9TOgACoRJrG9-YIVVazgtN6SWyZQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2133467204968669661)
 
 ---
 
@@ -268,7 +262,31 @@ https://t.co/4R5w2el9vl
 
 RT @XFreeze: Elon Musk has been the single biggest force on Earth in accelerating the world's transition to sustainable energy, arguably do…
 
-[查看原文](https://x.com/elonmusk/status/2133468893557756128)
+---
+
+## 2026-12-17 17:04:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will…
+
+[查看原文](https://x.com/elonmusk/status/2133488404042334493)
+
+---
+
+## 2026-12-17 17:04:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Grok Bot is now the #1 search result for “bot” on the US App Store. 🇺🇸 https://t.co/ZALeOyWnIB
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRYWsjpzLApfbXaMA_4CdFPSg569XRAALGEmsb35ghVdyoER8XaSNcAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2133488543544873095)
 
 ---
 
