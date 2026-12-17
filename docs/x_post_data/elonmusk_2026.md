@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6385 条推文
+> 📊 推文存档 - 共 6387 条推文
 
 ---
 
@@ -292,10 +292,6 @@ RT @cb_doge: BREAKING: Grok Bot is now the #1 search result for “bot” on the
 
 RT @JessePeltan: Batteries make electricity cheaper. https://t.co/jARv9dKfGi
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRYmsjvP08iaO96Ci-bbgv2XF5oATmAAL0Emsb35ghVduqg0_-llaGAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2133509053880086831)
-
 ---
 
 ## 2026-12-17 18:38:13
@@ -305,8 +301,6 @@ RT @JessePeltan: Batteries make electricity cheaper. https://t.co/jARv9dKfGi
 **内容**:
 
 RT @venturetwins: All the smartest people I know have LLM psychosis now
-
-[查看原文](https://x.com/elonmusk/status/2133512080045343025)
 
 ---
 
@@ -318,7 +312,30 @@ RT @venturetwins: All the smartest people I know have LLM psychosis now
 
 RT @teslaownersSV: The number of use cases I have for Grok bot is insane. I can do things that previously weren’t possible and get work don…
 
-[查看原文](https://x.com/elonmusk/status/2133512167748169875)
+---
+
+## 2026-12-17 18:45:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @petersellis: One of the red pills of personal injury law is how significant the repeat client rate is.
+
+[查看原文](https://x.com/elonmusk/status/2133513983227568544)
+
+---
+
+## 2026-12-17 18:47:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: Their argument, echoed by Byline Times, is that if we hush up
+rape-gang atrocities, people will not be so angry about the r…
+
+[查看原文](https://x.com/elonmusk/status/2133514325751189811)
 
 ---
 

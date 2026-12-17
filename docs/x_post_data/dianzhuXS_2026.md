@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1057 条推文
+> 📊 推文存档 - 共 1058 条推文
 
 ---
 
@@ -85,7 +85,23 @@ tags: ["2026"]
 血比油貨源還充足
 😮‍💨😮‍💨😮‍💨
 
-[查看原文](https://x.com/dianzhuXS/status/2133456391813972216)
+---
+
+## 2026-12-17 19:01:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我兒子放假了
+為了讓他幹正事
+別閒極生事
+我寫了點玄學的稿子
+讓他聯手做視頻編輯 https://t.co/FCf6IvE7WV
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRZGsjxEJIP6d0VMzT-PaoTkBObiXZAAIeE2sb35ghVf3E0dwSX6MQAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2133518056773296236)
 
 ---
 
