@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6382 条推文
+> 📊 推文存档 - 共 6385 条推文
 
 ---
 
@@ -272,8 +272,6 @@ RT @XFreeze: Elon Musk has been the single biggest force on Earth in acceleratin
 
 RT @SpaceX: Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will…
 
-[查看原文](https://x.com/elonmusk/status/2133488404042334493)
-
 ---
 
 ## 2026-12-17 17:04:41
@@ -284,9 +282,43 @@ RT @SpaceX: Super Heavy Booster 24 is vertical and undergoing pre-test processin
 
 RT @cb_doge: BREAKING: Grok Bot is now the #1 search result for “bot” on the US App Store. 🇺🇸 https://t.co/ZALeOyWnIB
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRYWsjpzLApfbXaMA_4CdFPSg569XRAALGEmsb35ghVdyoER8XaSNcAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2133488543544873095)
+## 2026-12-17 18:26:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JessePeltan: Batteries make electricity cheaper. https://t.co/jARv9dKfGi
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRYmsjvP08iaO96Ci-bbgv2XF5oATmAAL0Emsb35ghVduqg0_-llaGAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2133509053880086831)
+
+---
+
+## 2026-12-17 18:38:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @venturetwins: All the smartest people I know have LLM psychosis now
+
+[查看原文](https://x.com/elonmusk/status/2133512080045343025)
+
+---
+
+## 2026-12-17 18:38:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: The number of use cases I have for Grok bot is insane. I can do things that previously weren’t possible and get work don…
+
+[查看原文](https://x.com/elonmusk/status/2133512167748169875)
 
 ---
 

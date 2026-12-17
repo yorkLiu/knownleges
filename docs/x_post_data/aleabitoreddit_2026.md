@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 747 条推文
+> 📊 推文存档 - 共 748 条推文
 
 ---
 
@@ -61,7 +61,27 @@ $MRVL - $139.77B
 $INTC - $285.15B
 $AMD -
 
-[查看原文](https://x.com/aleabitoreddit/status/2133403101831004532)
+---
+
+## 2026-12-17 18:38:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+It's been a rough ride... but you're going to need a lot of lasers, FAUs, substrates, microlens, and passive components to go from:
+
+133M CW DFB units in 2025 -&gt; 4.071 Billion by 2031
+
+and
+
+3.49M optical engines in 2027 -&gt; 62.9M by 2028 from Trendforce projections. 
+
+We'll https://t.co/eHpCYTlAcA
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRY2sjvQGs0bOYxYpK-YBxg-rgzrFEAAL1Emsb35ghVUvHc-z2kRktAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2133512043135131871)
 
 ---
 
