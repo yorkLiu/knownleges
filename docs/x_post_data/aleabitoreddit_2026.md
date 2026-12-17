@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 748 条推文
+> 📊 推文存档 - 共 749 条推文
 
 ---
 
@@ -79,9 +79,25 @@ and
 
 We'll https://t.co/eHpCYTlAcA
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRY2sjvQGs0bOYxYpK-YBxg-rgzrFEAAL1Emsb35ghVUvHc-z2kRktAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2133512043135131871)
+## 2026-12-17 22:30:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Woah this caught me off guard: $MU takes a $200M equity investment in $WOLF. 
+
+Then announces a $600M deal. 
+
+- "multi-year agreement focuses on developing 300mm silicon carbide solutions to address thermal challenges in advanced packaging"
+
+- "Separately, Micron and Wolfspeed https://t.co/1S7ee2LjyU
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRZWsj9x5a0uGVrLVTksGLCtjPk3tIAAJsFmsbYUchVTGNeIA7N2LCAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2133570433459106072)
 
 ---
 
