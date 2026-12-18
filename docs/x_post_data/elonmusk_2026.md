@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6398 条推文
+> 📊 推文存档 - 共 6403 条推文
 
 ---
 
@@ -111,8 +111,6 @@ RT @DarioAmodei: In my past career in biology, I was struck by how much more pro
 
 RT @nfergus: I was criticized in 2004 for warning that Muslim immigration and Europe’s declining birth rate would transform the Continent.…
 
-[查看原文](https://x.com/elonmusk/status/2133714265894953119)
-
 ---
 
 ## 2026-12-18 08:05:57
@@ -123,7 +121,69 @@ RT @nfergus: I was criticized in 2004 for warning that Muslim immigration and Eu
 
 RT @MIT_CSAIL: The computing capacity of AI chips sold globally each quarter is doubling every ~9 months, according to @EpochAIResearch. ht…
 
-[查看原文](https://x.com/elonmusk/status/2133715354090144155)
+---
+
+## 2026-12-18 08:22:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes
+
+[查看原文](https://x.com/elonmusk/status/2133719528102383956)
+
+---
+
+## 2026-12-18 08:28:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @niccruzpatane: Used Tesla prices are continuing to rise, more than any other major automaker on the market.
+
+Self-Driving is becoming a…
+
+[查看原文](https://x.com/elonmusk/status/2133721152048542083)
+
+---
+
+## 2026-12-18 08:29:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida. The booster will…
+
+[查看原文](https://x.com/elonmusk/status/2133721241567572368)
+
+---
+
+## 2026-12-18 08:29:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TRobinsonNewEra: Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs ol…
+
+[查看原文](https://x.com/elonmusk/status/2133721359217729977)
+
+---
+
+## 2026-12-18 08:29:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”
+
+ “As you a…
+
+[查看原文](https://x.com/elonmusk/status/2133721397407211897)
 
 ---
 
