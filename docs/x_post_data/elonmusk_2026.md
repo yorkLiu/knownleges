@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6470 条推文
+> 📊 推文存档 - 共 6473 条推文
 
 ---
 
@@ -492,7 +492,41 @@ There is only one race in the West that it is acceptable to attack, dehu…
 
 Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world
 
-[查看原文](https://x.com/elonmusk/status/2134054864523051380)
+---
+
+## 2026-12-19 06:56:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @neuralink: Alex, a Neuralink clinical trial participant, shares how he uses his implant to design and build things with his mind. https…
+
+[查看原文](https://x.com/elonmusk/status/2134060215356346729)
+
+---
+
+## 2026-12-19 06:56:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Neuralink is helping people who have lost the connection from their mind to their body
+
+[查看原文](https://x.com/elonmusk/status/2134060384978186638)
+
+---
+
+## 2026-12-19 07:08:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WOLF_Financial: NEIL DEGRASSE TYSON SAYS BEFORE ELON MUSK'S SPACEX, GOING TO SPACE WAS LIKE PUSHING A 747 OFF A CLIFF AFTER EVERY FLIGH…
+
+[查看原文](https://x.com/elonmusk/status/2134063191009141108)
 
 ---
 
