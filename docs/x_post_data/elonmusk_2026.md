@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6451 条推文
+> 📊 推文存档 - 共 6452 条推文
 
 ---
 
@@ -265,8 +265,6 @@ Another day and another two invaders conv…
 
 RT @CollinRugg: New York City judges release two teens who carved a sleeping 62-year-old's face with a scalpel just 6 days after Jacky Lian…
 
-[查看原文](https://x.com/elonmusk/status/2133992757748203694)
-
 ---
 
 ## 2026-12-19 02:31:08
@@ -276,8 +274,6 @@ RT @CollinRugg: New York City judges release two teens who carved a sleeping 62-
 **内容**:
 
 RT @teslaownersSV: In November 2021, @elonmusk joined the National Academies Space Studies Board to present Starship with 18-month-old Lil…
-
-[查看原文](https://x.com/elonmusk/status/2133993482519797814)
 
 ---
 
@@ -289,7 +285,17 @@ RT @teslaownersSV: In November 2021, @elonmusk joined the National Academies Spa
 
 In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects
 
-[查看原文](https://x.com/elonmusk/status/2133993902692548961)
+---
+
+## 2026-12-19 04:26:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cool
+
+[查看原文](https://x.com/elonmusk/status/2134022440145560008)
 
 ---
 
