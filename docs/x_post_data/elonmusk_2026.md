@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6396 条推文
+> 📊 推文存档 - 共 6398 条推文
 
 ---
 
@@ -101,7 +101,29 @@ RT @DavidSHolz: starting a new cult called effective optimism
 
 RT @DarioAmodei: In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patt…
 
-[查看原文](https://x.com/elonmusk/status/2133707903119052926)
+---
+
+## 2026-12-18 08:01:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @nfergus: I was criticized in 2004 for warning that Muslim immigration and Europe’s declining birth rate would transform the Continent.…
+
+[查看原文](https://x.com/elonmusk/status/2133714265894953119)
+
+---
+
+## 2026-12-18 08:05:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MIT_CSAIL: The computing capacity of AI chips sold globally each quarter is doubling every ~9 months, according to @EpochAIResearch. ht…
+
+[查看原文](https://x.com/elonmusk/status/2133715354090144155)
 
 ---
 
