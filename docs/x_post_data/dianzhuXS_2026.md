@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1062 条推文
+> 📊 推文存档 - 共 1063 条推文
 
 ---
 
@@ -63,10 +63,6 @@ tags: ["2026"]
 能算「入流的城市」
 他說的對嗎？ https://t.co/SdoCCOQqmO
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRaGskl0aV6uPMx1kMzXBQ_MjEZEjYAAKOE2sbYUcpVeukE51ondyLAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2133741517709971473)
-
 ---
 
 ## 2026-12-18 09:59:33
@@ -77,7 +73,17 @@ tags: ["2026"]
 
 跟很多香港人北上消費一樣。人不值錢，加上底層互害內卷惡意競爭，什麼都便宜，尤其高端產品短期內死亡式暴跌，吸引了很多還有點錢的海華回國享受。既然想當「人上人」那就不能得罪中共，不能說中國人的劣根性，不能讓韭菜醒。
 
-[查看原文](https://x.com/dianzhuXS/status/2133743941061390442)
+---
+
+## 2026-12-18 13:24:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dianzhuXS: @soon_eddy 跟「趙家人」不一樣，很多海外中產的回精神病國當「人上人」夢想，就是通過壓榨牆國普通勞動者實現的，其實說到底還是「底層互害」
+
+[查看原文](https://x.com/dianzhuXS/status/2133795450834817316)
 
 ---
 

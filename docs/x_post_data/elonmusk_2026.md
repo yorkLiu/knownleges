@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6420 条推文
+> 📊 推文存档 - 共 6421 条推文
 
 ---
 
@@ -334,8 +334,6 @@ A smart employee…
 
 Tesla Reality View turns any scene into a winter wonderland
 
-[查看原文](https://x.com/elonmusk/status/2133792828463489118)
-
 ---
 
 ## 2026-12-18 13:14:35
@@ -348,8 +346,6 @@ RT @muskonomy: NEWS: Apollo Partner Reed Rayman says Apollo is "super bullish Sp
 
 He said SpaceX's AI…
 
-[查看原文](https://x.com/elonmusk/status/2133793022450245835)
-
 ---
 
 ## 2026-12-18 13:14:47
@@ -360,9 +356,19 @@ He said SpaceX's AI…
 
 RT @Tesla: Flake it till you make it ❄️ https://t.co/PngGkAmR1K
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRbGskwtnkOskr-79VtzjU2vcSfBKBAALGE2sbYUcpVZVz3RjRPQP6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2133793074295738419)
+## 2026-12-18 13:25:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3.
+
+Optimus also sits on the back of the sleigh and po…
+
+[查看原文](https://x.com/elonmusk/status/2133795777302368552)
 
 ---
 
