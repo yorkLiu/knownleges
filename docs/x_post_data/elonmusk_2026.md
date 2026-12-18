@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6411 条推文
+> 📊 推文存档 - 共 6414 条推文
 
 ---
 
@@ -260,7 +260,45 @@ RT @GuntherEagleman: SO AWESOME.
 
 Parents were worried that if they didn't activate their kid's Trump Account before next week, their child…
 
-[查看原文](https://x.com/elonmusk/status/2133763329210654819)
+---
+
+## 2026-12-18 11:18:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Elon Musk with Prime Minister of India, Narendra Modi during the G20 dinner. https://t.co/Zro2low6Ys
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRaWskrRGL6hLtefuU3qELB5bKIfxjAAKhE2sbYUcpVT3-Z5wJ1Au8AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2133763707855372603)
+
+---
+
+## 2026-12-18 11:18:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+https://t.co/oT0uiPONQa
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRaWskrRGL6hLtefuU3qELB5bKIfxjAAKhE2sbYUcpVT3-Z5wJ1Au8AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2133763730282536970)
+
+---
+
+## 2026-12-18 11:19:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @beffjezos: Who's building love bench?
+
+[查看原文](https://x.com/elonmusk/status/2133764102711546365)
 
 ---
 
