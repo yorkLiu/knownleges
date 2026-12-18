@@ -7,7 +7,27 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 749 条推文
+> 📊 推文存档 - 共 750 条推文
+
+---
+
+## 2026-12-18 12:12:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Anduril is now reportedly targeting a $105B+ valuation for a Q1 2027 fundraising round (source: BI).
+
+Going up ~1,000x+ from $88m seed valuation in 2017 -&gt; $105B-$120B is kinda nutty ngl. 
+
+Kinda feels like the $SPCX of the defense sector rn... judging by how many people want https://t.co/rXojW2eA8d
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRamsktFMK6Peg0UwCU1-u44ucBqbLAAKsE2sbYUcpVcu0yEMbBricAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRa2sktFaA4pXWvX9-6EesmcQLq2Q5AAKtE2sbYUcpVX4svz-ZnXLIAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2133777518586921295)
 
 ---
 
