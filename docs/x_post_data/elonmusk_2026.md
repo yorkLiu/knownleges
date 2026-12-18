@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6410 条推文
+> 📊 推文存档 - 共 6411 条推文
 
 ---
 
@@ -217,8 +217,6 @@ RT @EmilyForlini: It’s been nearly 5 months since OpenAI’s models hacked Hug
 
 RT @ZiaYusufUK: Today, the rape gang inquiry had to hear from a victim’s mother, because the victim was no longer with us to receive the ju…
 
-[查看原文](https://x.com/elonmusk/status/2133748127840776383)
-
 ---
 
 ## 2026-12-18 10:19:55
@@ -230,8 +228,6 @@ RT @ZiaYusufUK: Today, the rape gang inquiry had to hear from a victim’s mothe
 RT @Not_the_Bee: Two gay men who helped thousands of migrants get out of ICE detention have been charged with raping boys
 https://t.co/OLT7…
 
-[查看原文](https://x.com/elonmusk/status/2133749068631326925)
-
 ---
 
 ## 2026-12-18 10:22:47
@@ -241,8 +237,6 @@ https://t.co/OLT7…
 **内容**:
 
 SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts
-
-[查看原文](https://x.com/elonmusk/status/2133749787044540649)
 
 ---
 
@@ -254,7 +248,19 @@ SpaceX and I will donate incremental shares every month as more parents activate
 
 The 3.6T will train from the beginning with double the context length of the 1.8T and hopefully almost double the unique tokens
 
-[查看原文](https://x.com/elonmusk/status/2133751013802668205)
+---
+
+## 2026-12-18 11:16:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GuntherEagleman: SO AWESOME.
+
+Parents were worried that if they didn't activate their kid's Trump Account before next week, their child…
+
+[查看原文](https://x.com/elonmusk/status/2133763329210654819)
 
 ---
 
