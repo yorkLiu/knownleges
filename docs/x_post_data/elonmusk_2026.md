@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6469 条推文
+> 📊 推文存档 - 共 6470 条推文
 
 ---
 
@@ -341,8 +341,6 @@ RT @vitrupo: Dario Amodei says Anthropic already waits 14 days before using a ne
 
 "I have V5 of my model a…
 
-[查看原文](https://x.com/elonmusk/status/2134036763832111140)
-
 ---
 
 ## 2026-12-19 05:23:14
@@ -352,10 +350,6 @@ RT @vitrupo: Dario Amodei says Anthropic already waits 14 days before using a ne
 **内容**:
 
 RT @SpaceX: Super Heavy moved to the pad at Starbase ahead of Starship Flight 16 https://t.co/PXZgbcP9oy
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRdWslq2jaeaW2Ec65HZmCC1G30L_BAALVE2sbYUcxVWXW9j1ER87yAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2134036793729183767)
 
 ---
 
@@ -367,8 +361,6 @@ RT @SpaceX: Super Heavy moved to the pad at Starbase ahead of Starship Flight 16
 
 RT @SBA_Kelly: And don’t forget: employers can also contribute to their employees’ children’s Trump Accounts - up to $2,500 per year, per e…
 
-[查看原文](https://x.com/elonmusk/status/2134037017482670311)
-
 ---
 
 ## 2026-12-19 05:25:11
@@ -378,8 +370,6 @@ RT @SBA_Kelly: And don’t forget: employers can also contribute to their employ
 **内容**:
 
 RT @HKFinalThird: Joe Rogan responds to Lewis Hamilton's criticism of Elon Musk's enormous wealth, explaining why he'd rather see Musk inve…
-
-[查看原文](https://x.com/elonmusk/status/2134037284098072630)
 
 ---
 
@@ -391,10 +381,6 @@ RT @HKFinalThird: Joe Rogan responds to Lewis Hamilton's criticism of Elon Musk'
 
 RT @FirstLadyOffice: G20 // Mar-a-Lago 2026
 Behind the Scenes https://t.co/iwTlPaDYqr
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRdGslq2Z0-vqJA0cRowtdbBwt-NQTAALUE2sbYUcxVXt16O92rA93AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2134037402264154518)
 
 ---
 
@@ -410,8 +396,6 @@ Scam Altman之前国会证词：“我的薪水只够支付医疗保险，我在
 
 这和马斯克采访的测试是鲜明对比啊！ https…
 
-[查看原文](https://x.com/elonmusk/status/2134037588881387553)
-
 ---
 
 ## 2026-12-19 05:28:49
@@ -422,10 +406,6 @@ Scam Altman之前国会证词：“我的薪水只够支付医疗保险，我在
 
 RT @jasoncrandall96: I love my new Tesla YL https://t.co/K28TpG7osP
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRc2slq2JOg8z5tTLudcrJbpWJpKlWAALTE2sbYUcxVZD8E2tWKs0xAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2134038195935535570)
-
 ---
 
 ## 2026-12-19 05:31:31
@@ -435,8 +415,6 @@ RT @jasoncrandall96: I love my new Tesla YL https://t.co/K28TpG7osP
 **内容**:
 
 RT @garrxttt: Konstantin Kisin defends Elon Musk’s takeover of Twitter, condemning the suppression of the Hunter Biden laptop story as dama…
-
-[查看原文](https://x.com/elonmusk/status/2134038876893434029)
 
 ---
 
@@ -450,8 +428,6 @@ RT @Cyber_Trailer: Grok @bot in the car doing work.
 So let me get this straight…
 You have a full-time chauffeur along with a group of dig…
 
-[查看原文](https://x.com/elonmusk/status/2134038945633894645)
-
 ---
 
 ## 2026-12-19 05:35:19
@@ -462,10 +438,6 @@ You have a full-time chauffeur along with a group of dig…
 
 RT @Rainmaker1973: «The decline of a civilization» https://t.co/EGyKqdUvga
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRcmslq2CHqbdlqwNefTBGzQKhaCjCAALSE2sbYUcxVQHAMVOm6kUIAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2134039834775920782)
-
 ---
 
 ## 2026-12-19 05:36:08
@@ -475,8 +447,6 @@ RT @Rainmaker1973: «The decline of a civilization» https://t.co/EGyKqdUvga
 **内容**:
 
 RT @SawyerMerritt: Ford was the most recalled automaker in the US in 2026 so far, while @Tesla was one of the least. Tesla’s recall count i…
-
-[查看原文](https://x.com/elonmusk/status/2134040037595676858)
 
 ---
 
@@ -490,8 +460,6 @@ Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4
 
 An original Tesla Roadster in good condition costs more than it did new.
 
-[查看原文](https://x.com/elonmusk/status/2134042361693143042)
-
 ---
 
 ## 2026-12-19 05:46:10
@@ -501,10 +469,6 @@ An original Tesla Roadster in good condition costs more than it did new.
 **内容**:
 
 RT @SawyerMerritt: Driving next to a lake at sunset with Tesla’s new snowy Santa Mode in FSD V15.1.3 https://t.co/o5NXvsyFpl
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRcWslq1wWpaOfMdxdhYjpN8gCiNMHAALRE2sbYUcxVbsufqIEH8ttAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2134042563917037956)
 
 ---
 
@@ -518,7 +482,17 @@ RT @Rothmus: "As long as you're white, you're not human (to us)!"
 
 There is only one race in the West that it is acceptable to attack, dehu…
 
-[查看原文](https://x.com/elonmusk/status/2134042624327618600)
+---
+
+## 2026-12-19 06:35:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world
+
+[查看原文](https://x.com/elonmusk/status/2134054864523051380)
 
 ---
 
