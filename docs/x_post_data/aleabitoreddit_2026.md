@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 751 条推文
+> 📊 推文存档 - 共 752 条推文
 
 ---
 
@@ -37,9 +37,21 @@ Not only do you go from 133M lasers -&gt; 4.071B CW laser demand in the span of 
 
 The more interesting nuance behind this https://t.co/FLMGQGrF0K
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRbmsk7nIJmbI4p_Df5rzK19acWno8AAIKFGsbYUcpVZhxHB2V3rOeAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2133840917153079801)
+## 2026-12-18 23:21:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+TBH not sure how $ANT is going to hold up in the long run anymore with Sergey Brin full porting $GOOGL's resources into RSI. 
+
+And not listening to Dario's calls for his competition to "Slow Down"
+
+I think Google ultimately comes out on top
+
+[查看原文](https://x.com/aleabitoreddit/status/2133945817891573762)
 
 ---
 
