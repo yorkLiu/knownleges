@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @JonathanDi3614
 
-> 📊 推文存档 - 共 97 条推文
+> 📊 推文存档 - 共 98 条推文
 
 ---
 
@@ -20,9 +20,21 @@ tags: ["2026"]
 今日布局：华秦科技
 外围递了梯子，A股却缩量冲高回落。很多人一看就泄气，说行情又没戏了。但真正的信号，恰恰藏在这根回落里——市场不是没底气，而是在等主动进攻的号角。 https://t.co/mIrfYU2Nz4
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRZmskFCsbblTjrEFjOrOsnFiP45SGAAL3EmsbYUcpVW2oBWWXrSFMAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/JonathanDi3614/status/2133600693202395502)
+## 2026-12-18 15:21:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+外围向好却没能共振，轮动太散让人难受——但别急着灰心，变盘往往就藏在这种磨人里。
+
+今天盘面确实磨人。外围氛围不差，竞价开局也不错。本来只要资金合力聚焦一两条主线，赚钱效应很容易打出来。可惜量能不足，资金到处点火，来回拉扯，最后谁也没走出持续。 https://t.co/8GpiSMr0El
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRbWsk3-hjWhmbbb-23SyDQH-0WpMlAAL4E2sbYUcpVd8VMNHY_lwXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/JonathanDi3614/status/2133824987706659221)
 
 ---
 
