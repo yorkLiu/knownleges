@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6406 条推文
+> 📊 推文存档 - 共 6410 条推文
 
 ---
 
@@ -187,10 +187,6 @@ Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Gr
 
 Grok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs https://t.co/admjNNcma6
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRZ2skl0K6HrVwF97MQLN3vhutWcHoAAKNE2sbYUcpVQnBWmP84JszAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2133743338071212488)
-
 ---
 
 ## 2026-12-18 09:58:29
@@ -200,8 +196,6 @@ Grok 1.8T, which is looped and has much improved data, finishes training next we
 **内容**:
 
 Starship Super Heavy on the new launchpad at the Cape in Florida
-
-[查看原文](https://x.com/elonmusk/status/2133743674165182500)
 
 ---
 
@@ -213,7 +207,54 @@ Starship Super Heavy on the new launchpad at the Cape in Florida
 
 RT @EmilyForlini: It’s been nearly 5 months since OpenAI’s models hacked Hugging Face, and we’re still learning more  about what happened.…
 
-[查看原文](https://x.com/elonmusk/status/2133744741837611283)
+---
+
+## 2026-12-18 10:16:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ZiaYusufUK: Today, the rape gang inquiry had to hear from a victim’s mother, because the victim was no longer with us to receive the ju…
+
+[查看原文](https://x.com/elonmusk/status/2133748127840776383)
+
+---
+
+## 2026-12-18 10:19:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Not_the_Bee: Two gay men who helped thousands of migrants get out of ICE detention have been charged with raping boys
+https://t.co/OLT7…
+
+[查看原文](https://x.com/elonmusk/status/2133749068631326925)
+
+---
+
+## 2026-12-18 10:22:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts
+
+[查看原文](https://x.com/elonmusk/status/2133749787044540649)
+
+---
+
+## 2026-12-18 10:27:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The 3.6T will train from the beginning with double the context length of the 1.8T and hopefully almost double the unique tokens
+
+[查看原文](https://x.com/elonmusk/status/2133751013802668205)
 
 ---
 
