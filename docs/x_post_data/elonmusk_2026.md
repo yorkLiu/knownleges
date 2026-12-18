@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6452 条推文
+> 📊 推文存档 - 共 6455 条推文
 
 ---
 
@@ -295,7 +295,45 @@ In case you’re wondering why Starship is made of stainless steel, which most p
 
 Cool
 
-[查看原文](https://x.com/elonmusk/status/2134022440145560008)
+---
+
+## 2026-12-19 05:00:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: SpaceXSI has added 6 new Grok Bot guides, bringing the total to 47 guides across 9 categories
+
+The latest 6 guides show you ho…
+
+[查看原文](https://x.com/elonmusk/status/2134030951718260873)
+
+---
+
+## 2026-12-19 05:19:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @HKFinalThird: Joe Rogan reveals he's become a HUGE fan of Elon Musk's Tesla self-driving technology after initially resisting it, expla…
+
+[查看原文](https://x.com/elonmusk/status/2134035752535376145)
+
+---
+
+## 2026-12-19 05:21:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Texas_Twins_Dad: Grok Bot can now see your screen, no more screenshots.
+
+Just press Option + Space, hover over what you want it to see…
+
+[查看原文](https://x.com/elonmusk/status/2134036234192425445)
 
 ---
 
