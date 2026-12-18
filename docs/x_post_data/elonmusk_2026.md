@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6417 条推文
+> 📊 推文存档 - 共 6420 条推文
 
 ---
 
@@ -300,8 +300,6 @@ RT @beffjezos: Who's building love bench?
 
 At the G20
 
-[查看原文](https://x.com/elonmusk/status/2133783773720330638)
-
 ---
 
 ## 2026-12-18 12:41:12
@@ -311,8 +309,6 @@ At the G20
 **内容**:
 
 Try it out! @Bot
-
-[查看原文](https://x.com/elonmusk/status/2133784622580527429)
 
 ---
 
@@ -328,7 +324,45 @@ Most people hand it one task and never manage it
 
 A smart employee…
 
-[查看原文](https://x.com/elonmusk/status/2133785827058896939)
+---
+
+## 2026-12-18 13:13:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla Reality View turns any scene into a winter wonderland
+
+[查看原文](https://x.com/elonmusk/status/2133792828463489118)
+
+---
+
+## 2026-12-18 13:14:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @muskonomy: NEWS: Apollo Partner Reed Rayman says Apollo is "super bullish SpaceX" after its $44 billion financing
+
+He said SpaceX's AI…
+
+[查看原文](https://x.com/elonmusk/status/2133793022450245835)
+
+---
+
+## 2026-12-18 13:14:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: Flake it till you make it ❄️ https://t.co/PngGkAmR1K
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRbGskwtnkOskr-79VtzjU2vcSfBKBAALGE2sbYUcpVZVz3RjRPQP6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2133793074295738419)
 
 ---
 
