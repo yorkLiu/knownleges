@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6448 条推文
+> 📊 推文存档 - 共 6451 条推文
 
 ---
 
@@ -243,8 +243,6 @@ RT @cb_doge: Largest income tax in history: Elon Musk paid over $11 billion in a
 
 Largest direct gift in history: ~$18.6 billi…
 
-[查看原文](https://x.com/elonmusk/status/2133988189769506879)
-
 ---
 
 ## 2026-12-19 02:11:41
@@ -257,7 +255,41 @@ RT @TRobinsonNewEra: Another day and another two invaders jailed for sex attacks
 
 Another day and another two invaders conv…
 
-[查看原文](https://x.com/elonmusk/status/2133988586408083897)
+---
+
+## 2026-12-19 02:28:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @CollinRugg: New York City judges release two teens who carved a sleeping 62-year-old's face with a scalpel just 6 days after Jacky Lian…
+
+[查看原文](https://x.com/elonmusk/status/2133992757748203694)
+
+---
+
+## 2026-12-19 02:31:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: In November 2021, @elonmusk joined the National Academies Space Studies Board to present Starship with 18-month-old Lil…
+
+[查看原文](https://x.com/elonmusk/status/2133993482519797814)
+
+---
+
+## 2026-12-19 02:32:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects
+
+[查看原文](https://x.com/elonmusk/status/2133993902692548961)
 
 ---
 
