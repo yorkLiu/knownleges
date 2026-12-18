@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6440 条推文
+> 📊 推文存档 - 共 6446 条推文
 
 ---
 
@@ -132,8 +132,6 @@ Either that, or it makes the Guardian the most hyster…
 
 Wow
 
-[查看原文](https://x.com/elonmusk/status/2133966557005193281)
-
 ---
 
 ## 2026-12-19 00:46:51
@@ -144,8 +142,6 @@ Wow
 
 RT @demishassabis: Excited to introduce Gemini Helium! Best-in-class intelligence, super fast &amp; token efficient: it’s great for high-volume…
 
-[查看原文](https://x.com/elonmusk/status/2133967238289862957)
-
 ---
 
 ## 2026-12-19 00:56:09
@@ -155,8 +151,6 @@ RT @demishassabis: Excited to introduce Gemini Helium! Best-in-class intelligenc
 **内容**:
 
 RT @IterIntellectus: “democratically” conquered state
-
-[查看原文](https://x.com/elonmusk/status/2133969578896359501)
 
 ---
 
@@ -170,7 +164,84 @@ RT @XFreeze: On May 12, 2003, a 31-year-old Elon Musk was featured in SpaceNews 
 
 SpaceX had…
 
-[查看原文](https://x.com/elonmusk/status/2133971208396025876)
+---
+
+## 2026-12-19 01:16:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TeslaLarry: We just took our Musk Enterprises map worldwide, and the scale of what Elon Musk and his teams have built is even harder to…
+
+[查看原文](https://x.com/elonmusk/status/2133974636652077101)
+
+---
+
+## 2026-12-19 01:18:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: United’s Starlink rollout just reached 788 aircraft, covering 52% of its fleet.
+
+• 355 regional jets
+• 419 narrowbod…
+
+[查看原文](https://x.com/elonmusk/status/2133975211787645209)
+
+---
+
+## 2026-12-19 01:20:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2133975583457747018)
+
+---
+
+## 2026-12-19 01:20:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XieJackie: 不愧是老马！
+
+现在好多人拿GPT-6.3 Astra测谎去看富豪采访，马斯克这次DealBook采访结果：欺骗率0.0%，心率58BPM。
+
+他确实经常画大饼，但那些是他发自内心相信的目标，是他当下真的认定能做成的事，和纯粹为了圈钱的完全不是一回…
+
+[查看原文](https://x.com/elonmusk/status/2133975724096901585)
+
+---
+
+## 2026-12-19 01:22:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This is the right way to view it
+
+[查看原文](https://x.com/elonmusk/status/2133976209784766717)
+
+---
+
+## 2026-12-19 01:23:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+China is the biggest and toughest market in the world
+
+[查看原文](https://x.com/elonmusk/status/2133976424419852688)
 
 ---
 
