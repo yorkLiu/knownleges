@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6446 条推文
+> 📊 推文存档 - 共 6448 条推文
 
 ---
 
@@ -174,8 +174,6 @@ SpaceX had…
 
 RT @TeslaLarry: We just took our Musk Enterprises map worldwide, and the scale of what Elon Musk and his teams have built is even harder to…
 
-[查看原文](https://x.com/elonmusk/status/2133974636652077101)
-
 ---
 
 ## 2026-12-19 01:18:32
@@ -189,8 +187,6 @@ RT @cb_doge: BREAKING: United’s Starlink rollout just reached 788 aircraft, co
 • 355 regional jets
 • 419 narrowbod…
 
-[查看原文](https://x.com/elonmusk/status/2133975211787645209)
-
 ---
 
 ## 2026-12-19 01:20:01
@@ -200,8 +196,6 @@ RT @cb_doge: BREAKING: United’s Starlink rollout just reached 788 aircraft, co
 **内容**:
 
 True
-
-[查看原文](https://x.com/elonmusk/status/2133975583457747018)
 
 ---
 
@@ -217,8 +211,6 @@ RT @XieJackie: 不愧是老马！
 
 他确实经常画大饼，但那些是他发自内心相信的目标，是他当下真的认定能做成的事，和纯粹为了圈钱的完全不是一回…
 
-[查看原文](https://x.com/elonmusk/status/2133975724096901585)
-
 ---
 
 ## 2026-12-19 01:22:30
@@ -228,8 +220,6 @@ RT @XieJackie: 不愧是老马！
 **内容**:
 
 This is the right way to view it
-
-[查看原文](https://x.com/elonmusk/status/2133976209784766717)
 
 ---
 
@@ -241,7 +231,33 @@ This is the right way to view it
 
 China is the biggest and toughest market in the world
 
-[查看原文](https://x.com/elonmusk/status/2133976424419852688)
+---
+
+## 2026-12-19 02:10:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Largest income tax in history: Elon Musk paid over $11 billion in a single year.
+
+Largest direct gift in history: ~$18.6 billi…
+
+[查看原文](https://x.com/elonmusk/status/2133988189769506879)
+
+---
+
+## 2026-12-19 02:11:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TRobinsonNewEra: Another day and another two invaders jailed for sex attacks on our people. 
+
+Another day and another two invaders conv…
+
+[查看原文](https://x.com/elonmusk/status/2133988586408083897)
 
 ---
 
