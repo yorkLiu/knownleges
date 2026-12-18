@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6414 条推文
+> 📊 推文存档 - 共 6417 条推文
 
 ---
 
@@ -270,10 +270,6 @@ Parents were worried that if they didn't activate their kid's Trump Account befo
 
 RT @cb_doge: Elon Musk with Prime Minister of India, Narendra Modi during the G20 dinner. https://t.co/Zro2low6Ys
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRaWskrRGL6hLtefuU3qELB5bKIfxjAAKhE2sbYUcpVT3-Z5wJ1Au8AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2133763707855372603)
-
 ---
 
 ## 2026-12-18 11:18:11
@@ -283,10 +279,6 @@ RT @cb_doge: Elon Musk with Prime Minister of India, Narendra Modi during the G2
 **内容**:
 
 https://t.co/oT0uiPONQa
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRaWskrRGL6hLtefuU3qELB5bKIfxjAAKhE2sbYUcpVT3-Z5wJ1Au8AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2133763730282536970)
 
 ---
 
@@ -298,7 +290,45 @@ https://t.co/oT0uiPONQa
 
 RT @beffjezos: Who's building love bench?
 
-[查看原文](https://x.com/elonmusk/status/2133764102711546365)
+---
+
+## 2026-12-18 12:37:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+At the G20
+
+[查看原文](https://x.com/elonmusk/status/2133783773720330638)
+
+---
+
+## 2026-12-18 12:41:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Try it out! @Bot
+
+[查看原文](https://x.com/elonmusk/status/2133784622580527429)
+
+---
+
+## 2026-12-18 12:45:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @akarixbt: Elon said to treat Grok Bot like a really smart employee
+
+Most people hand it one task and never manage it
+
+A smart employee…
+
+[查看原文](https://x.com/elonmusk/status/2133785827058896939)
 
 ---
 
