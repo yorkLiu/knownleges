@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6421 条推文
+> 📊 推文存档 - 共 6425 条推文
 
 ---
 
@@ -368,7 +368,57 @@ RT @SawyerMerritt: Tesla has added snow in Reality View with Santa Mode in FSD V
 
 Optimus also sits on the back of the sleigh and po…
 
-[查看原文](https://x.com/elonmusk/status/2133795777302368552)
+---
+
+## 2026-12-18 13:58:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: This tells us all we need to know about the shameful bias at the BBC
+
+How care they select the news to promote their woke n…
+
+[查看原文](https://x.com/elonmusk/status/2133804051833729190)
+
+---
+
+## 2026-12-18 14:00:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Winter wonderland mode in the Christmas release https://t.co/poraeeq4h6
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRbGskwtnkOskr-79VtzjU2vcSfBKBAALGE2sbYUcpVZVz3RjRPQP6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2133804453341868472)
+
+---
+
+## 2026-12-18 14:02:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cybercab is something special
+
+[查看原文](https://x.com/elonmusk/status/2133805106453770650)
+
+---
+
+## 2026-12-18 14:13:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @aelluswamy: Prompt: “Let it snow”
+
+[查看原文](https://x.com/elonmusk/status/2133807898425700759)
 
 ---
 
