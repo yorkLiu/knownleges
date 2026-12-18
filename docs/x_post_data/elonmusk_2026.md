@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6403 条推文
+> 📊 推文存档 - 共 6406 条推文
 
 ---
 
@@ -131,8 +131,6 @@ RT @MIT_CSAIL: The computing capacity of AI chips sold globally each quarter is 
 
 Yes
 
-[查看原文](https://x.com/elonmusk/status/2133719528102383956)
-
 ---
 
 ## 2026-12-18 08:28:59
@@ -145,8 +143,6 @@ RT @niccruzpatane: Used Tesla prices are continuing to rise, more than any other
 
 Self-Driving is becoming a…
 
-[查看原文](https://x.com/elonmusk/status/2133721152048542083)
-
 ---
 
 ## 2026-12-18 08:29:21
@@ -157,8 +153,6 @@ Self-Driving is becoming a…
 
 RT @SpaceX: Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida. The booster will…
 
-[查看原文](https://x.com/elonmusk/status/2133721241567572368)
-
 ---
 
 ## 2026-12-18 08:29:49
@@ -168,8 +162,6 @@ RT @SpaceX: Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) a
 **内容**:
 
 RT @TRobinsonNewEra: Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs ol…
-
-[查看原文](https://x.com/elonmusk/status/2133721359217729977)
 
 ---
 
@@ -183,7 +175,45 @@ RT @cb_doge: BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “
 
  “As you a…
 
-[查看原文](https://x.com/elonmusk/status/2133721397407211897)
+---
+
+## 2026-12-18 09:57:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.
+
+Grok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs https://t.co/admjNNcma6
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRZ2skl0K6HrVwF97MQLN3vhutWcHoAAKNE2sbYUcpVQnBWmP84JszAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2133743338071212488)
+
+---
+
+## 2026-12-18 09:58:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship Super Heavy on the new launchpad at the Cape in Florida
+
+[查看原文](https://x.com/elonmusk/status/2133743674165182500)
+
+---
+
+## 2026-12-18 10:02:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EmilyForlini: It’s been nearly 5 months since OpenAI’s models hacked Hugging Face, and we’re still learning more  about what happened.…
+
+[查看原文](https://x.com/elonmusk/status/2133744741837611283)
 
 ---
 
