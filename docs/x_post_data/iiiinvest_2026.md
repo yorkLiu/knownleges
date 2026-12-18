@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @iiiinvest
 
-> 📊 推文存档 - 共 347 条推文
+> 📊 推文存档 - 共 348 条推文
 
 ---
 
@@ -39,7 +39,19 @@ tags: ["2026"]
 
 人的偏见是一座大山！
 
-[查看原文](https://x.com/iiiinvest/status/2133748948800327826)
+---
+
+## 2026-12-18 22:55:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+别问了，10.5万股半导体SOXL，一股没卖！ https://t.co/AWO3PNm4MW
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRb2slTOeaQKz2GpI3wH5lXrRf8BRuAAKfE2sbYUcxVT6Of2iLqdqFAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/iiiinvest/status/2133939295593652293)
 
 ---
 
