@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6436 条推文
+> 📊 推文存档 - 共 6440 条推文
 
 ---
 
@@ -33,8 +33,6 @@ RT @cb_doge: Great moment from the G20 dinner at Mar-a-Lago.
 
 Elon Musk, President Trump, and Mexican President Claudia Sheinbaum sharing a…
 
-[查看原文](https://x.com/elonmusk/status/2133964374742282327)
-
 ---
 
 ## 2026-12-19 00:35:41
@@ -46,10 +44,6 @@ Elon Musk, President Trump, and Mexican President Claudia Sheinbaum sharing a…
 RT @TomCruise: Dunesday. Let the holidays begin. I am all in!
 Who’s coming with me…?! https://t.co/HS8okFJwtR
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRcGslYrMUPkp5rDfiPagrrQABBsY7ZwACrxNrG2FHMVVtH8saLjeN2gEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2133964428395810866)
-
 ---
 
 ## 2026-12-19 00:36:05
@@ -59,8 +53,6 @@ Who’s coming with me…?! https://t.co/HS8okFJwtR
 **内容**:
 
 RT @michaelnicollsx: Any subsidies for connectivity should go directly to the households that need them!
-
-[查看原文](https://x.com/elonmusk/status/2133964528518066234)
 
 ---
 
@@ -72,8 +64,6 @@ RT @michaelnicollsx: Any subsidies for connectivity should go directly to the ho
 
 RT @BrendanCarrFCC: In 2023, Democrats revoked an $885 million award to Starlink, arguing that it would be wrong for the company to take th…
 
-[查看原文](https://x.com/elonmusk/status/2133964589943673168)
-
 ---
 
 ## 2026-12-19 00:36:54
@@ -83,8 +73,6 @@ RT @BrendanCarrFCC: In 2023, Democrats revoked an $885 million award to Starlink
 **内容**:
 
 RT @laralogan: Some girls were raped by dogs while these Pakistani men took bets &amp; filmed it. And that is the tip of the iceberg. Imagine t…
-
-[查看原文](https://x.com/elonmusk/status/2133964734235840766)
 
 ---
 
@@ -100,8 +88,6 @@ Here is the answer:
 
 -…
 
-[查看原文](https://x.com/elonmusk/status/2133965369437987125)
-
 ---
 
 ## 2026-12-19 00:40:09
@@ -111,8 +97,6 @@ Here is the answer:
 **内容**:
 
 RT @JohnCleese: Beautifully put
-
-[查看原文](https://x.com/elonmusk/status/2133965553953816626)
 
 ---
 
@@ -126,8 +110,6 @@ RT @enggirlfriend: the jacky liang case is becoming a true red pill moment for m
 
 when the news first broke out, it was first…
 
-[查看原文](https://x.com/elonmusk/status/2133965840454148395)
-
 ---
 
 ## 2026-12-19 00:42:01
@@ -140,7 +122,55 @@ RT @JohnCleese: That makes me one of the most right-wing British citizens in dec
 
 Either that, or it makes the Guardian the most hyster…
 
-[查看原文](https://x.com/elonmusk/status/2133966020683727236)
+---
+
+## 2026-12-19 00:44:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Wow
+
+[查看原文](https://x.com/elonmusk/status/2133966557005193281)
+
+---
+
+## 2026-12-19 00:46:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @demishassabis: Excited to introduce Gemini Helium! Best-in-class intelligence, super fast &amp; token efficient: it’s great for high-volume…
+
+[查看原文](https://x.com/elonmusk/status/2133967238289862957)
+
+---
+
+## 2026-12-19 00:56:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @IterIntellectus: “democratically” conquered state
+
+[查看原文](https://x.com/elonmusk/status/2133969578896359501)
+
+---
+
+## 2026-12-19 01:02:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: On May 12, 2003, a 31-year-old Elon Musk was featured in SpaceNews under the headline “The Six Million Dollar Man”
+
+SpaceX had…
+
+[查看原文](https://x.com/elonmusk/status/2133971208396025876)
 
 ---
 
