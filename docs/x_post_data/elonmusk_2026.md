@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6490 条推文
+> 📊 推文存档 - 共 6492 条推文
 
 ---
 
@@ -674,8 +674,6 @@ Claude has had robust internal and external safeguards on cryptograp…
 
 RT @Teslarati: 🚨 The Grok team led by the awesome @aidan_bau resolved the complaint with Grok’s responses being too long while texting in y…
 
-[查看原文](https://x.com/elonmusk/status/2134138645825061239)
-
 ---
 
 ## 2026-12-19 12:28:51
@@ -685,8 +683,6 @@ RT @Teslarati: 🚨 The Grok team led by the awesome @aidan_bau resolved the com
 **内容**:
 
 RT @realMaalouf: It’s not “train sex.” It’s child rape. Stop running cover for Muslim pedophiles.
-
-[查看原文](https://x.com/elonmusk/status/2134143902772871469)
 
 ---
 
@@ -700,8 +696,6 @@ RT @niccruzpatane: Used Tesla Cybertrucks are already selling for more than thei
 
 Used prices are up 21% in…
 
-[查看原文](https://x.com/elonmusk/status/2134144318868767207)
-
 ---
 
 ## 2026-12-19 12:35:53
@@ -712,9 +706,33 @@ Used prices are up 21% in…
 
 RT @SirWiseSam: @elonmusk https://t.co/dzFTGx8PR8
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRd2smCdE0TBS4m7xxDmVy5sBgNlF_AAI8Emsbv2wxVUOelQfrNqkeAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2134145673268224021)
+## 2026-12-19 14:46:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @Dogetothemoon @Sam_McCandlish @TimSweeneyEpic Seriously. 
+
+Just “training”, it’s cleaner. 
+
+How can you have pre-training an…
+
+[查看原文](https://x.com/elonmusk/status/2134178649192698324)
+
+---
+
+## 2026-12-19 15:11:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes, this is the way
+
+[查看原文](https://x.com/elonmusk/status/2134184809169829960)
 
 ---
 
