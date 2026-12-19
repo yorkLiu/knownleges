@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6495 条推文
+> 📊 推文存档 - 共 6498 条推文
 
 ---
 
@@ -740,8 +740,6 @@ Yes, this is the way
 
 Yeah
 
-[查看原文](https://x.com/elonmusk/status/2134185595442270462)
-
 ---
 
 ## 2026-12-19 15:15:36
@@ -751,8 +749,6 @@ Yeah
 **内容**:
 
 RT @mtlawton: Thrilled to be partnering with @elonmusk and @neuralink here at @BarrowNeuro ….
-
-[查看原文](https://x.com/elonmusk/status/2134185864645267738)
 
 ---
 
@@ -768,7 +764,45 @@ RT @Jawwwn: Why Palantir CEO Alex Karp is bullish on SpaceX:
 
 "I'm bullish on Space if the person doing it kn…
 
-[查看原文](https://x.com/elonmusk/status/2134186564762927603)
+---
+
+## 2026-12-19 21:39:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Falcon 9’s first stage has landed on the A Shortfall of Gravitas droneship https://t.co/wz8pNbC9ID
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRemsmjHskwI3I15MZ_MR7fBMEHXOEAAJtFmsbv2w5VRFnCqFhm65TAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2134282479918006765)
+
+---
+
+## 2026-12-19 21:49:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mayemusk: Two smart young men uncovering fraud. Proud to do what is best for America. Stay safe❤️🇺🇸
+
+[查看原文](https://x.com/elonmusk/status/2134285095469019308)
+
+---
+
+## 2026-12-19 21:50:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Louisiana Gov. Jeff Landry says SpaceX has the most enthusiastic team he has ever worked with.
+
+“I have never worked with a mo…
+
+[查看原文](https://x.com/elonmusk/status/2134285270967021911)
 
 ---
 
