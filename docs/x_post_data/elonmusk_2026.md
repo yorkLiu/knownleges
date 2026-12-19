@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6492 条推文
+> 📊 推文存档 - 共 6495 条推文
 
 ---
 
@@ -720,8 +720,6 @@ Just “training”, it’s cleaner.
 
 How can you have pre-training an…
 
-[查看原文](https://x.com/elonmusk/status/2134178649192698324)
-
 ---
 
 ## 2026-12-19 15:11:24
@@ -732,7 +730,45 @@ How can you have pre-training an…
 
 Yes, this is the way
 
-[查看原文](https://x.com/elonmusk/status/2134184809169829960)
+---
+
+## 2026-12-19 15:14:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2134185595442270462)
+
+---
+
+## 2026-12-19 15:15:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mtlawton: Thrilled to be partnering with @elonmusk and @neuralink here at @BarrowNeuro ….
+
+[查看原文](https://x.com/elonmusk/status/2134185864645267738)
+
+---
+
+## 2026-12-19 15:18:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Jawwwn: Why Palantir CEO Alex Karp is bullish on SpaceX:
+
+"I'm rooting for @elonmusk."
+
+"I'm bullish on Space if the person doing it kn…
+
+[查看原文](https://x.com/elonmusk/status/2134186564762927603)
 
 ---
 
