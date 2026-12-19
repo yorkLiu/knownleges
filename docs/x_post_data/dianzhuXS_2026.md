@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1072 条推文
+> 📊 推文存档 - 共 1073 条推文
 
 ---
 
@@ -31,7 +31,37 @@ tags: ["2026"]
 轟轟烈烈的中共同鄉會全美大聯動以後
 嗯，意料之中⋯⋯
 
-[查看原文](https://x.com/dianzhuXS/status/2134006809082101884)
+---
+
+## 2026-12-19 13:11:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+大家不用勸我
+庚子月
+甲木是七殺應期
+庚金劈甲必引丁
+咱是主動傷官制殺
+能讓我墊墊牙
+是牠們的造化
+
+喝點水兒
+鮮梨加梨乾
+麥冬玉米鬚
+銀耳百合
+鐵皮石斛
+十五年老香黃
+
+怕沒味兒
+又加了個荔枝乾
+應該不會上火吧
+要不叨逼叨聊會兒？ https://t.co/HrBWzp38Uu
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIReGsmGF2qHzgJL4uKNFuqpLV9zynhAAJyEmsbv2wxVfI9x0fWMv1XAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2134154591306678629)
 
 ---
 
