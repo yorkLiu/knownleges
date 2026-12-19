@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6474 条推文
+> 📊 推文存档 - 共 6476 条推文
 
 ---
 
@@ -532,7 +532,29 @@ RT @WOLF_Financial: NEIL DEGRASSE TYSON SAYS BEFORE ELON MUSK'S SPACEX, GOING TO
 
 RT @MollySOShea: Elad Gil (@eladgil) says every year in AI is now 3 to 5 years in a normal cycle &amp; most of the impact hasn’t even hit yet:…
 
-[查看原文](https://x.com/elonmusk/status/2134073803386818702)
+---
+
+## 2026-12-19 09:11:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla self-driving is incredible
+
+[查看原文](https://x.com/elonmusk/status/2134094124638928985)
+
+---
+
+## 2026-12-19 09:11:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Creator monetization is getting better
+
+[查看原文](https://x.com/elonmusk/status/2134094308823159053)
 
 ---
 
