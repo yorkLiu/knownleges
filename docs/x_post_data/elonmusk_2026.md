@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6476 条推文
+> 📊 推文存档 - 共 6484 条推文
 
 ---
 
@@ -542,8 +542,6 @@ RT @MollySOShea: Elad Gil (@eladgil) says every year in AI is now 3 to 5 years i
 
 Tesla self-driving is incredible
 
-[查看原文](https://x.com/elonmusk/status/2134094124638928985)
-
 ---
 
 ## 2026-12-19 09:11:47
@@ -554,7 +552,107 @@ Tesla self-driving is incredible
 
 Creator monetization is getting better
 
-[查看原文](https://x.com/elonmusk/status/2134094308823159053)
+---
+
+## 2026-12-19 09:39:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starlink gigabit connectivity will also be in commercial airliners
+
+[查看原文](https://x.com/elonmusk/status/2134101343388229731)
+
+---
+
+## 2026-12-19 09:40:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2134101567104294932)
+
+---
+
+## 2026-12-19 09:40:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: SpaceX has just published a 3-page letter responding to the 13 Democratic senators who criticized the Commerce Departmen…
+
+[查看原文](https://x.com/elonmusk/status/2134101577283535132)
+
+---
+
+## 2026-12-19 09:40:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Every American deserves access to affordable, reliable high-speed broadband. 
+ 
+Not only is SpaceX providing ubiquitous broadba…
+
+[查看原文](https://x.com/elonmusk/status/2134101589929406765)
+
+---
+
+## 2026-12-19 09:41:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Taxpayer subsidies are not needed for Starlink
+
+[查看原文](https://x.com/elonmusk/status/2134101691779686578)
+
+---
+
+## 2026-12-19 09:42:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Legacy media will never show you this.
+
+SpaceX is turning down more than $600 million in federal BEAD subsidies, and still off…
+
+[查看原文](https://x.com/elonmusk/status/2134102036945768698)
+
+---
+
+## 2026-12-19 09:42:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ResisttheMS: Big Balls said one of the biggest lessons he learned from Elon Musk was to do what he believed was right.
+
+He described Mu…
+
+[查看原文](https://x.com/elonmusk/status/2134102079304257872)
+
+---
+
+## 2026-12-19 09:44:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @vladtenev: I'd like more kids to learn the word shareholder by being one.
+
+[查看原文](https://x.com/elonmusk/status/2134102550291042486)
 
 ---
 
