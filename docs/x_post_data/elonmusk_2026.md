@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6514 条推文
+> 📊 推文存档 - 共 6520 条推文
 
 ---
 
@@ -93,8 +93,6 @@ RT @SawyerMerritt: Elon's reaction to SpaceX catching Starship for the first tim
 
 Starship Flight 16 preparing for launch on Monday
 
-[查看原文](https://x.com/elonmusk/status/2134415601892540529)
-
 ---
 
 ## 2026-12-20 06:28:47
@@ -105,8 +103,6 @@ Starship Flight 16 preparing for launch on Monday
 
 RT @GrahamStephan: Quick story on Starlink. About a year ago, we moved our podcast into a warehouse that didn't have good internet. We spen…
 
-[查看原文](https://x.com/elonmusk/status/2134415676311822369)
-
 ---
 
 ## 2026-12-20 06:29:50
@@ -116,8 +112,6 @@ RT @GrahamStephan: Quick story on Starlink. About a year ago, we moved our podca
 **内容**:
 
 Please tell anyone you know who has children about this
-
-[查看原文](https://x.com/elonmusk/status/2134415940406440421)
 
 ---
 
@@ -131,8 +125,6 @@ RT @farzyness: Cybertruck will go down as the greatest manually driven vehicle e
 
 It’s just so. Freaking. Good. At. EVERYTHING.
 
-[查看原文](https://x.com/elonmusk/status/2134416230622925274)
-
 ---
 
 ## 2026-12-20 06:31:15
@@ -145,8 +137,6 @@ RT @TheJadeWarwick: Zero remorse, self awareness or decorum.
 
 Evil.
 
-[查看原文](https://x.com/elonmusk/status/2134416297048089037)
-
 ---
 
 ## 2026-12-20 06:32:49
@@ -156,10 +146,6 @@ Evil.
 **内容**:
 
 RT @SpaceX: Liftoff! https://t.co/04wev81aYy
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRfmsnCAV0H6n4deRMeOoIWCIromBKAAIwF2sbv2w5VcEPHK__9-tiAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2134416691954151720)
 
 ---
 
@@ -174,8 +160,6 @@ RT @Dogetothemoon: 18 years apart. Elon Musk keeps making history.
 2008 — Falcon 1 Flight 4 reaches orbit for the first time.
 2026 — Ship…
 
-[查看原文](https://x.com/elonmusk/status/2134416890303029565)
-
 ---
 
 ## 2026-12-20 06:37:14
@@ -188,8 +172,6 @@ RT @GuntherEagleman: BOOM! Elon Musk's reaction inside Mission Control when Spac
 
 Elon r…
 
-[查看原文](https://x.com/elonmusk/status/2134417802224423218)
-
 ---
 
 ## 2026-12-20 06:37:41
@@ -200,7 +182,81 @@ Elon r…
 
 Neuralink
 
-[查看原文](https://x.com/elonmusk/status/2134417915395055924)
+---
+
+## 2026-12-20 07:21:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla’s contribution to Texas
+
+[查看原文](https://x.com/elonmusk/status/2134429057412694233)
+
+---
+
+## 2026-12-20 07:22:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+There is some chance Starship will fly tomorrow if weather trends positive
+
+[查看原文](https://x.com/elonmusk/status/2134429297074925976)
+
+---
+
+## 2026-12-20 07:28:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. 
+
+Both losing money AND not being able to train to make Grok better is obviously unsustainable.
+
+[查看原文](https://x.com/elonmusk/status/2134430783687499789)
+
+---
+
+## 2026-12-20 07:29:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BristolGalt: “Pakistani grooming gangs held guns to White children's heads and made them dig their own graves"
+
+Fixed it for you, @BBCN…
+
+[查看原文](https://x.com/elonmusk/status/2134430972569337965)
+
+---
+
+## 2026-12-20 07:30:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Ren is awesome
+
+[查看原文](https://x.com/elonmusk/status/2134431236328431993)
+
+---
+
+## 2026-12-20 07:31:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @gleesonjm: For your weekend viewing pleasure, the fifth and final episode this year of the Starship documentary 🚀
+
+[查看原文](https://x.com/elonmusk/status/2134431479220650386)
 
 ---
 
