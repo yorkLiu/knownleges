@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1075 条推文
+> 📊 推文存档 - 共 1076 条推文
 
 ---
 
@@ -90,7 +90,19 @@ https://t.co/VolW2u5W3s
 等經歷戰狼外交這段歷史的人
 都飛昇了再說吧
 
-[查看原文](https://x.com/dianzhuXS/status/2134211103794356527)
+---
+
+## 2026-12-19 17:29:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+叨逼叨了，今天聊的有點燒腦，聽不懂就「逍遙」吧，不必用蠻勁兒，來日方長🤗🤗🤗 https://t.co/yryZds2v1a
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIReWsmUoWc6brW_o0dS7SDf66m18G9AAIfE2sbv2wxVfYz2O1s8R38AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2134219639681110343)
 
 ---
 
