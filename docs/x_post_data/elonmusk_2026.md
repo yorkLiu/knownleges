@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6502 条推文
+> 📊 推文存档 - 共 6504 条推文
 
 ---
 
@@ -19,8 +19,6 @@ tags: ["2026"]
 
 Next episode of the @SpaceX documentary: Catching the Ship!
 
-[查看原文](https://x.com/elonmusk/status/2134322845324808310)
-
 ---
 
 ## 2026-12-20 00:24:17
@@ -30,8 +28,6 @@ Next episode of the @SpaceX documentary: Catching the Ship!
 **内容**:
 
 Bandwidth upgrades coming to Starlink
-
-[查看原文](https://x.com/elonmusk/status/2134323945314886002)
 
 ---
 
@@ -43,8 +39,6 @@ Bandwidth upgrades coming to Starlink
 
 RT @elonmusk: Next episode of the @SpaceX documentary: Catching the Ship!
 
-[查看原文](https://x.com/elonmusk/status/2134324077149946135)
-
 ---
 
 ## 2026-12-20 00:24:51
@@ -55,7 +49,35 @@ RT @elonmusk: Next episode of the @SpaceX documentary: Catching the Ship!
 
 RT @SpaceX: Full and rapid reusability of rockets is one of the most daunting engineering challenges humanity has ever undertaken, where ge…
 
-[查看原文](https://x.com/elonmusk/status/2134324090765001112)
+---
+
+## 2026-12-20 02:04:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: 𝕏 is the only platform where you can reach presidents, CEOs, and the world’s most powerful people. https://t.co/g5i6UkyptU
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRfGsmzeJMsHYdfwABPnll4qwUWvLOvwAC5BZrG79sOVXqHLbUUk9r8wEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2134349188066644400)
+
+---
+
+## 2026-12-20 02:04:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EndWokeness: 9 months ago, Alexander Kazanowski was beaten to death in Chicago
+
+0 arrests made https://t.co/fnfT1vNyoT
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRe2smzd5wpVaNMRXs1Xxfwho64ovOAALjFmsbv2w5VXYB6cyjsa5PAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2134349218907349194)
 
 ---
 
