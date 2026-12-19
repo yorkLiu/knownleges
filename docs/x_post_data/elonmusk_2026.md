@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6504 条推文
+> 📊 推文存档 - 共 6505 条推文
 
 ---
 
@@ -59,10 +59,6 @@ RT @SpaceX: Full and rapid reusability of rockets is one of the most daunting en
 
 RT @cb_doge: 𝕏 is the only platform where you can reach presidents, CEOs, and the world’s most powerful people. https://t.co/g5i6UkyptU
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRfGsmzeJMsHYdfwABPnll4qwUWvLOvwAC5BZrG79sOVXqHLbUUk9r8wEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2134349188066644400)
-
 ---
 
 ## 2026-12-20 02:04:42
@@ -75,9 +71,21 @@ RT @EndWokeness: 9 months ago, Alexander Kazanowski was beaten to death in Chica
 
 0 arrests made https://t.co/fnfT1vNyoT
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRe2smzd5wpVaNMRXs1Xxfwho64ovOAALjFmsbv2w5VXYB6cyjsa5PAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2134349218907349194)
+## 2026-12-20 04:55:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Elon's reaction to SpaceX catching Starship for the first time ever:
+
+"Oh my fucking god" https://t.co/0Wh5jdlEYJ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRfWsm8jmFapL5WfukFz0GiQWk8lBiAAIoF2sbv2w5VbNRGfKGikFZAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2134392223173382546)
 
 ---
 
