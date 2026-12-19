@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6484 条推文
+> 📊 推文存档 - 共 6485 条推文
 
 ---
 
@@ -562,8 +562,6 @@ Creator monetization is getting better
 
 Starlink gigabit connectivity will also be in commercial airliners
 
-[查看原文](https://x.com/elonmusk/status/2134101343388229731)
-
 ---
 
 ## 2026-12-19 09:40:37
@@ -574,8 +572,6 @@ Starlink gigabit connectivity will also be in commercial airliners
 
 Yeah
 
-[查看原文](https://x.com/elonmusk/status/2134101567104294932)
-
 ---
 
 ## 2026-12-19 09:40:40
@@ -585,8 +581,6 @@ Yeah
 **内容**:
 
 RT @SawyerMerritt: SpaceX has just published a 3-page letter responding to the 13 Democratic senators who criticized the Commerce Departmen…
-
-[查看原文](https://x.com/elonmusk/status/2134101577283535132)
 
 ---
 
@@ -600,8 +594,6 @@ RT @SpaceX: Every American deserves access to affordable, reliable high-speed br
  
 Not only is SpaceX providing ubiquitous broadba…
 
-[查看原文](https://x.com/elonmusk/status/2134101589929406765)
-
 ---
 
 ## 2026-12-19 09:41:07
@@ -611,8 +603,6 @@ Not only is SpaceX providing ubiquitous broadba…
 **内容**:
 
 Taxpayer subsidies are not needed for Starlink
-
-[查看原文](https://x.com/elonmusk/status/2134101691779686578)
 
 ---
 
@@ -626,8 +616,6 @@ RT @cb_doge: Legacy media will never show you this.
 
 SpaceX is turning down more than $600 million in federal BEAD subsidies, and still off…
 
-[查看原文](https://x.com/elonmusk/status/2134102036945768698)
-
 ---
 
 ## 2026-12-19 09:42:40
@@ -640,8 +628,6 @@ RT @ResisttheMS: Big Balls said one of the biggest lessons he learned from Elon 
 
 He described Mu…
 
-[查看原文](https://x.com/elonmusk/status/2134102079304257872)
-
 ---
 
 ## 2026-12-19 09:44:32
@@ -652,7 +638,21 @@ He described Mu…
 
 RT @vladtenev: I'd like more kids to learn the word shareholder by being one.
 
-[查看原文](https://x.com/elonmusk/status/2134102550291042486)
+---
+
+## 2026-12-19 10:09:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @a16z: Only 6% of US households are paying for AI
+
+Spend per 100 households is $178 per month, up from $67 in January
+
+Charts of the Wee…
+
+[查看原文](https://x.com/elonmusk/status/2134108756359164069)
 
 ---
 
