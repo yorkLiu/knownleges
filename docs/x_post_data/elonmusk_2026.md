@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6505 条推文
+> 📊 推文存档 - 共 6514 条推文
 
 ---
 
@@ -83,9 +83,124 @@ RT @SawyerMerritt: Elon's reaction to SpaceX catching Starship for the first tim
 
 "Oh my fucking god" https://t.co/0Wh5jdlEYJ
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRfWsm8jmFapL5WfukFz0GiQWk8lBiAAIoF2sbv2w5VbNRGfKGikFZAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2134392223173382546)
+## 2026-12-20 06:28:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship Flight 16 preparing for launch on Monday
+
+[查看原文](https://x.com/elonmusk/status/2134415601892540529)
+
+---
+
+## 2026-12-20 06:28:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GrahamStephan: Quick story on Starlink. About a year ago, we moved our podcast into a warehouse that didn't have good internet. We spen…
+
+[查看原文](https://x.com/elonmusk/status/2134415676311822369)
+
+---
+
+## 2026-12-20 06:29:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Please tell anyone you know who has children about this
+
+[查看原文](https://x.com/elonmusk/status/2134415940406440421)
+
+---
+
+## 2026-12-20 06:30:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @farzyness: Cybertruck will go down as the greatest manually driven vehicle ever made.
+
+It’s just so. Freaking. Good. At. EVERYTHING.
+
+[查看原文](https://x.com/elonmusk/status/2134416230622925274)
+
+---
+
+## 2026-12-20 06:31:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheJadeWarwick: Zero remorse, self awareness or decorum. 
+
+Evil.
+
+[查看原文](https://x.com/elonmusk/status/2134416297048089037)
+
+---
+
+## 2026-12-20 06:32:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Liftoff! https://t.co/04wev81aYy
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRfmsnCAV0H6n4deRMeOoIWCIromBKAAIwF2sbv2w5VcEPHK__9-tiAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2134416691954151720)
+
+---
+
+## 2026-12-20 06:33:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Dogetothemoon: 18 years apart. Elon Musk keeps making history.
+
+2008 — Falcon 1 Flight 4 reaches orbit for the first time.
+2026 — Ship…
+
+[查看原文](https://x.com/elonmusk/status/2134416890303029565)
+
+---
+
+## 2026-12-20 06:37:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GuntherEagleman: BOOM! Elon Musk's reaction inside Mission Control when SpaceX caught Starship for the FIRST TIME EVER is EPIC!
+
+Elon r…
+
+[查看原文](https://x.com/elonmusk/status/2134417802224423218)
+
+---
+
+## 2026-12-20 06:37:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Neuralink
+
+[查看原文](https://x.com/elonmusk/status/2134417915395055924)
 
 ---
 
