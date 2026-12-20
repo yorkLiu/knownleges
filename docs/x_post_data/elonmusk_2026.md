@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6531 条推文
+> 📊 推文存档 - 共 6532 条推文
 
 ---
 
@@ -367,7 +367,19 @@ RT @XFreeze: Grok Bot has made my life so much easier that I'm literally using i
 
 RT @firesidealpha: David Friedberg says tax-exempt status should be revoked for every organization in the US, pointing to Harvard's $68 bil…
 
-[查看原文](https://x.com/elonmusk/status/2134491332169077115)
+---
+
+## 2026-12-20 13:10:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dinkin_flickaa: Grok Bot phone calls has changed my life https://t.co/XCZucXMUNh
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRgmsnZnqhoFPK244TjnBuK3xJEW23AAKyF2sbv2w5Vb8sSeP-K9GtAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2134516665199002090)
 
 ---
 
