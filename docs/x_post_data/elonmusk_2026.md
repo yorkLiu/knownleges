@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6534 条推文
+> 📊 推文存档 - 共 6537 条推文
 
 ---
 
@@ -387,8 +387,6 @@ RT @dinkin_flickaa: Grok Bot phone calls has changed my life https://t.co/XCZucX
 
 Grok
 
-[查看原文](https://x.com/elonmusk/status/2134523494780051622)
-
 ---
 
 ## 2026-12-20 13:51:12
@@ -399,7 +397,47 @@ Grok
 
 Treat Grok @Bot like a smart person
 
-[查看原文](https://x.com/elonmusk/status/2134527014333821401)
+---
+
+## 2026-12-20 23:18:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2134669738123121053)
+
+---
+
+## 2026-12-20 23:23:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. 
+
+It’s like Tesla FSD:
+
+We don’t need another million easy examples where the AI/SI gets everything right.
+
+What we need to improve Grok Bot are cases
+
+[查看原文](https://x.com/elonmusk/status/2134671113447731499)
+
+---
+
+## 2026-12-20 23:24:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True 😂
+
+[查看原文](https://x.com/elonmusk/status/2134671198437159063)
 
 ---
 
