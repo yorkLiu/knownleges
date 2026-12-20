@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6549 条推文
+> 📊 推文存档 - 共 6550 条推文
 
 ---
 
@@ -113,8 +113,6 @@ RT @KettlebellDan: Grok Bot is increasingly useful to humanity which is the ulti
 
 RT @SpaceX: Go for propellant load. Teams will soon begin loading Starship with ~12 million pounds of liquid oxygen and liquid methane
 
-[查看原文](https://x.com/elonmusk/status/2134744767259165024)
-
 ---
 
 ## 2026-12-21 04:21:30
@@ -124,8 +122,6 @@ RT @SpaceX: Go for propellant load. Teams will soon begin loading Starship with 
 **内容**:
 
 Thanks!
-
-[查看原文](https://x.com/elonmusk/status/2134746030876889172)
 
 ---
 
@@ -137,7 +133,17 @@ Thanks!
 
 RT @yunta_tsai: @XMoney is amazing. It works when my other annual-fee credit cards fail.
 
-[查看原文](https://x.com/elonmusk/status/2134746167745638668)
+---
+
+## 2026-12-21 04:28:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @realMaalouf: Growing up is realizing that Hitler being labeled “right wing” is the result of decades of far-left academic propaganda.…
+
+[查看原文](https://x.com/elonmusk/status/2134747705075478660)
 
 ---
 
