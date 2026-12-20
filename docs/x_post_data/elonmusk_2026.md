@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6530 条推文
+> 📊 推文存档 - 共 6531 条推文
 
 ---
 
@@ -280,8 +280,6 @@ You're in control. https://t.co/dotcK8BhWw
 
 RT @cb_doge: Grok Bot is ridiculously useful.
 
-[查看原文](https://x.com/elonmusk/status/2134473734736220368)
-
 ---
 
 ## 2026-12-20 10:23:09
@@ -297,8 +295,6 @@ RT @niccruzpatane: EVs that gained the most value in 2026:
 
 EVs that…
 
-[查看原文](https://x.com/elonmusk/status/2134474657839653301)
-
 ---
 
 ## 2026-12-20 10:23:43
@@ -308,8 +304,6 @@ EVs that…
 **内容**:
 
 RT @NaomiSeibt: @elonmusk @SawyerMerritt I upgraded to Grok Bit ultra and have no regrets. Worth the investment. It saves me countless hour…
-
-[查看原文](https://x.com/elonmusk/status/2134474799271305642)
 
 ---
 
@@ -321,8 +315,6 @@ RT @NaomiSeibt: @elonmusk @SawyerMerritt I upgraded to Grok Bit ultra and have n
 
 RT @SpaceX: SpaceX Cape team has conducted the first propellant loading operation with Super Heavy Booster 24 on the Starship pad at LC-39A…
 
-[查看原文](https://x.com/elonmusk/status/2134475018369454530)
-
 ---
 
 ## 2026-12-20 10:29:39
@@ -332,8 +324,6 @@ RT @SpaceX: SpaceX Cape team has conducted the first propellant loading operatio
 **内容**:
 
 RT @yunta_tsai: On Earth's history scale, humans are special. The y-axis shows the density of intelligence, appearing vertical on the Earth…
-
-[查看原文](https://x.com/elonmusk/status/2134476293706281243)
 
 ---
 
@@ -347,8 +337,6 @@ RT @XFreeze: I know the one thing every Grok Bot user wants right now is MORE US
 
 Turns out there's a way to get up to $500 worth of a…
 
-[查看原文](https://x.com/elonmusk/status/2134476472978964567)
-
 ---
 
 ## 2026-12-20 10:32:49
@@ -358,8 +346,6 @@ Turns out there's a way to get up to $500 worth of a…
 **内容**:
 
 All Teslas made in the last ~5 years can do this
-
-[查看原文](https://x.com/elonmusk/status/2134477091307446503)
 
 ---
 
@@ -371,7 +357,17 @@ All Teslas made in the last ~5 years can do this
 
 RT @XFreeze: Grok Bot has made my life so much easier that I'm literally using it to book almost everything these days, even for my family…
 
-[查看原文](https://x.com/elonmusk/status/2134479767680188448)
+---
+
+## 2026-12-20 11:29:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @firesidealpha: David Friedberg says tax-exempt status should be revoked for every organization in the US, pointing to Harvard's $68 bil…
+
+[查看原文](https://x.com/elonmusk/status/2134491332169077115)
 
 ---
 
