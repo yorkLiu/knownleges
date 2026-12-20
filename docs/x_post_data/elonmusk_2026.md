@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6522 条推文
+> 📊 推文存档 - 共 6530 条推文
 
 ---
 
@@ -258,8 +258,6 @@ RT @WallStreetApes: JUST IN 🚨 Professor Gad Saad told AmericaFest that open b
 
 He answere…
 
-[查看原文](https://x.com/elonmusk/status/2134438222189260955)
-
 ---
 
 ## 2026-12-20 08:02:14
@@ -272,9 +270,108 @@ RT @djseo: Telepathy user interface.
 
 You're in control. https://t.co/dotcK8BhWw
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRf2snHdKP2xUpBHnK61N8h8kjV2XhAAI4F2sbv2w5VZ_erXU8Ak-7AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2134439192419582238)
+## 2026-12-20 10:19:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Grok Bot is ridiculously useful.
+
+[查看原文](https://x.com/elonmusk/status/2134473734736220368)
+
+---
+
+## 2026-12-20 10:23:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @niccruzpatane: EVs that gained the most value in 2026:
+• Tesla Model X: +20%
+• Tesla Cybertruck: +20%
+• Tesla Model 3/Y: +19%
+
+EVs that…
+
+[查看原文](https://x.com/elonmusk/status/2134474657839653301)
+
+---
+
+## 2026-12-20 10:23:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NaomiSeibt: @elonmusk @SawyerMerritt I upgraded to Grok Bit ultra and have no regrets. Worth the investment. It saves me countless hour…
+
+[查看原文](https://x.com/elonmusk/status/2134474799271305642)
+
+---
+
+## 2026-12-20 10:24:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: SpaceX Cape team has conducted the first propellant loading operation with Super Heavy Booster 24 on the Starship pad at LC-39A…
+
+[查看原文](https://x.com/elonmusk/status/2134475018369454530)
+
+---
+
+## 2026-12-20 10:29:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @yunta_tsai: On Earth's history scale, humans are special. The y-axis shows the density of intelligence, appearing vertical on the Earth…
+
+[查看原文](https://x.com/elonmusk/status/2134476293706281243)
+
+---
+
+## 2026-12-20 10:30:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: I know the one thing every Grok Bot user wants right now is MORE USAGE 😂
+
+Turns out there's a way to get up to $500 worth of a…
+
+[查看原文](https://x.com/elonmusk/status/2134476472978964567)
+
+---
+
+## 2026-12-20 10:32:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+All Teslas made in the last ~5 years can do this
+
+[查看原文](https://x.com/elonmusk/status/2134477091307446503)
+
+---
+
+## 2026-12-20 10:43:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Grok Bot has made my life so much easier that I'm literally using it to book almost everything these days, even for my family…
+
+[查看原文](https://x.com/elonmusk/status/2134479767680188448)
 
 ---
 
