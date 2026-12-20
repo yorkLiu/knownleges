@@ -7,7 +7,25 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 553 条推文
+> 📊 推文存档 - 共 554 条推文
+
+---
+
+## 2026-12-20 11:58:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+没几天快到明年了，
+明年ai生物医药大爆发，这家公司作为合成蛋白质验证从ai猜想到落地的第一环，
+ $TWST  才80亿美金，
+很可能在明年能收获很多倍，
+像去年的闪迪一样。 https://t.co/PujDCfXa7V
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRgWsnV_EYNrDCpS2KLSuzcOiLvG0GAAKWF2sbv2w5VZlQqiLDxwMrAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2134498736948846737)
 
 ---
 
