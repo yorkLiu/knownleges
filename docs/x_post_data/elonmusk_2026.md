@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6550 条推文
+> 📊 推文存档 - 共 6551 条推文
 
 ---
 
@@ -143,7 +143,19 @@ RT @yunta_tsai: @XMoney is amazing. It works when my other annual-fee credit car
 
 RT @realMaalouf: Growing up is realizing that Hitler being labeled “right wing” is the result of decades of far-left academic propaganda.…
 
-[查看原文](https://x.com/elonmusk/status/2134747705075478660)
+---
+
+## 2026-12-21 05:04:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Postponing Starship launch to tomorrow. 
+
+Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.
+
+[查看原文](https://x.com/elonmusk/status/2134756778826990060)
 
 ---
 
