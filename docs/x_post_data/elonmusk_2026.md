@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6544 条推文
+> 📊 推文存档 - 共 6545 条推文
 
 ---
 
@@ -81,7 +81,19 @@ Much appreciated!
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2134707795870327004)
+---
+
+## 2026-12-21 02:31:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Allowing us to improve Grok Bot would be super appreciated!
+
+On Wednesday this week, I will do an hour of Q&amp;A with the SpaceX team about what we can do to make Bot more useful.
+
+[查看原文](https://x.com/elonmusk/status/2134718289553346720)
 
 ---
 
