@@ -7,7 +7,45 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6537 条推文
+> 📊 推文存档 - 共 6540 条推文
+
+---
+
+## 2026-12-21 00:12:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, ra…
+
+[查看原文](https://x.com/elonmusk/status/2134683397276516747)
+
+---
+
+## 2026-12-21 00:12:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Tesla FSD (Supervised) recorded a 67% LOWER collision rate than manual driving across 12 EU countries 🇪🇺
+
+Tesla’s European saf…
+
+[查看原文](https://x.com/elonmusk/status/2134683479459905812)
+
+---
+
+## 2026-12-21 00:14:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production to include Cyber…
+
+[查看原文](https://x.com/elonmusk/status/2134683856402014637)
 
 ---
 
