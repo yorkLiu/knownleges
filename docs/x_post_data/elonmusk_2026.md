@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6532 条推文
+> 📊 推文存档 - 共 6534 条推文
 
 ---
 
@@ -377,9 +377,29 @@ RT @firesidealpha: David Friedberg says tax-exempt status should be revoked for 
 
 RT @dinkin_flickaa: Grok Bot phone calls has changed my life https://t.co/XCZucXMUNh
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRgmsnZnqhoFPK244TjnBuK3xJEW23AAKyF2sbv2w5Vb8sSeP-K9GtAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2134516665199002090)
+## 2026-12-20 13:37:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok
+
+[查看原文](https://x.com/elonmusk/status/2134523494780051622)
+
+---
+
+## 2026-12-20 13:51:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Treat Grok @Bot like a smart person
+
+[查看原文](https://x.com/elonmusk/status/2134527014333821401)
 
 ---
 

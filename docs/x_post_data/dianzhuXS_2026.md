@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1079 条推文
+> 📊 推文存档 - 共 1080 条推文
 
 ---
 
@@ -35,9 +35,23 @@ tags: ["2026"]
 油管主頻道直播
 都來嗎？ https://t.co/cJJViGWzEl
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRgGsnLFzW8ExhpGwEpgknUBMebdOEAAI7F2sbv2w5VW8jirP3bDcXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2134452835454783766)
+## 2026-12-20 13:29:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+直播變錄播了，已能看
+點讚在哪裡？
+評論在哪裡？
+轉發在哪裡？
+熱推在哪裡？
+
+紅羊年變局將至！「天山遁卦」揭示玄機：「遁」與「遯」，一字之別命運迥異！ https://t.co/By49bqRidz 來自 @YouTube
+
+[查看原文](https://x.com/dianzhuXS/status/2134521548187025873)
 
 ---
 
