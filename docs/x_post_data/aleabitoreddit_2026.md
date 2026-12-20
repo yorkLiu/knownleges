@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 753 条推文
+> 📊 推文存档 - 共 754 条推文
+
+---
+
+## 2026-12-20 22:40:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I think all the $ANT longs are on a timer.
+
+A horse can only live for so long.
+
+[查看原文](https://x.com/aleabitoreddit/status/2134660335105978408)
 
 ---
 
