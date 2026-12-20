@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6543 条推文
+> 📊 推文存档 - 共 6544 条推文
 
 ---
 
@@ -51,8 +51,6 @@ RT @SawyerMerritt: Tesla plans to hire thousands of additional workers at its Gi
 
 Interesting
 
-[查看原文](https://x.com/elonmusk/status/2134704626389708824)
-
 ---
 
 ## 2026-12-21 01:42:46
@@ -62,8 +60,6 @@ Interesting
 **内容**:
 
 /btw
-
-[查看原文](https://x.com/elonmusk/status/2134706087546749340)
 
 ---
 
@@ -75,7 +71,17 @@ Interesting
 
 Much appreciated!
 
-[查看原文](https://x.com/elonmusk/status/2134706994510532962)
+---
+
+## 2026-12-21 01:49:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2134707795870327004)
 
 ---
 
