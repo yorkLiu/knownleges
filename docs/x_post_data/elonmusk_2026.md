@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6520 条推文
+> 📊 推文存档 - 共 6522 条推文
 
 ---
 
@@ -192,8 +192,6 @@ Neuralink
 
 Tesla’s contribution to Texas
 
-[查看原文](https://x.com/elonmusk/status/2134429057412694233)
-
 ---
 
 ## 2026-12-20 07:22:54
@@ -203,8 +201,6 @@ Tesla’s contribution to Texas
 **内容**:
 
 There is some chance Starship will fly tomorrow if weather trends positive
-
-[查看原文](https://x.com/elonmusk/status/2134429297074925976)
 
 ---
 
@@ -218,8 +214,6 @@ Regarding Grok Bot usage limits, we are operating under the principle that eithe
 
 Both losing money AND not being able to train to make Grok better is obviously unsustainable.
 
-[查看原文](https://x.com/elonmusk/status/2134430783687499789)
-
 ---
 
 ## 2026-12-20 07:29:34
@@ -232,8 +226,6 @@ RT @BristolGalt: “Pakistani grooming gangs held guns to White children's heads
 
 Fixed it for you, @BBCN…
 
-[查看原文](https://x.com/elonmusk/status/2134430972569337965)
-
 ---
 
 ## 2026-12-20 07:30:37
@@ -243,8 +235,6 @@ Fixed it for you, @BBCN…
 **内容**:
 
 Ren is awesome
-
-[查看原文](https://x.com/elonmusk/status/2134431236328431993)
 
 ---
 
@@ -256,7 +246,35 @@ Ren is awesome
 
 RT @gleesonjm: For your weekend viewing pleasure, the fifth and final episode this year of the Starship documentary 🚀
 
-[查看原文](https://x.com/elonmusk/status/2134431479220650386)
+---
+
+## 2026-12-20 07:58:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WallStreetApes: JUST IN 🚨 Professor Gad Saad told AmericaFest that open borders are the most fatal form of suicidal empathy
+
+He answere…
+
+[查看原文](https://x.com/elonmusk/status/2134438222189260955)
+
+---
+
+## 2026-12-20 08:02:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @djseo: Telepathy user interface.
+
+You're in control. https://t.co/dotcK8BhWw
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRf2snHdKP2xUpBHnK61N8h8kjV2XhAAI4F2sbv2w5VZ_erXU8Ak-7AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2134439192419582238)
 
 ---
 
