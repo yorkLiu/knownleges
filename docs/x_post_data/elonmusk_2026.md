@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6596 条推文
+> 📊 推文存档 - 共 6597 条推文
 
 ---
 
@@ -205,8 +205,6 @@ Starship T-0 in 2 minutes
 
 We caught the Booster!! 🚀🚀❤️❤️
 
-[查看原文](https://x.com/elonmusk/status/2135124215925707195)
-
 ---
 
 ## 2026-12-22 05:25:23
@@ -216,8 +214,6 @@ We caught the Booster!! 🚀🚀❤️❤️
 **内容**:
 
 Starship launch livestream
-
-[查看原文](https://x.com/elonmusk/status/2135124498743464277)
 
 ---
 
@@ -229,10 +225,6 @@ Starship launch livestream
 
 RT @SpaceX: Liftoff of Starship! https://t.co/yumdoNmyGE
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRj2spnZ_FzKH7ubF8G6rI3d7Or1GgAALTFWsbROVIVaD7tLfRU0RgAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135126371433369876)
-
 ---
 
 ## 2026-12-22 05:33:07
@@ -242,8 +234,6 @@ RT @SpaceX: Liftoff of Starship! https://t.co/yumdoNmyGE
 **内容**:
 
 RT @SpaceX: Starship’s ascent burn is complete. Starship is now on a planned suborbital trajectory as teams check systems to confirm we are…
-
-[查看原文](https://x.com/elonmusk/status/2135126441989697729)
 
 ---
 
@@ -255,8 +245,6 @@ RT @SpaceX: Starship’s ascent burn is complete. Starship is now on a planned s
 
 RT @SpaceX: Hot-staging separation! Starship’s Raptor engines have ignited, and the Super Heavy is boosting back toward Starbase for a catc…
 
-[查看原文](https://x.com/elonmusk/status/2135126478669132045)
-
 ---
 
 ## 2026-12-22 05:33:55
@@ -267,8 +255,6 @@ RT @SpaceX: Hot-staging separation! Starship’s Raptor engines have ignited, an
 
 K3 or bust!
 
-[查看原文](https://x.com/elonmusk/status/2135126646072168483)
-
 ---
 
 ## 2026-12-22 05:34:16
@@ -278,10 +264,6 @@ K3 or bust!
 **内容**:
 
 RT @SawyerMerritt: Just incredible https://t.co/PM65qT3ivE
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRjmspnZw6Zk-b0G2ii1JVyEJl2YDUAALSFWsbROVIVfAfLeWHRm2cAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135126732151636086)
 
 ---
 
@@ -295,8 +277,6 @@ RT @GuyDealership: Having GrokBot make phone calls for you is the most absurd ex
 
 Just showed my wife. She couldn’t believe what s…
 
-[查看原文](https://x.com/elonmusk/status/2135127653967597922)
-
 ---
 
 ## 2026-12-22 05:38:21
@@ -306,8 +286,6 @@ Just showed my wife. She couldn’t believe what s…
 **内容**:
 
 Fourth catch today
-
-[查看原文](https://x.com/elonmusk/status/2135127761740050755)
 
 ---
 
@@ -319,8 +297,6 @@ Fourth catch today
 
 RT @SpaceX: Go for orbit! Starship will soon perform a short burn with a single Raptor engine to enter an ~275 km orbit of Earth https://t.…
 
-[查看原文](https://x.com/elonmusk/status/2135127984743092350)
-
 ---
 
 ## 2026-12-22 05:40:38
@@ -330,10 +306,6 @@ RT @SpaceX: Go for orbit! Starship will soon perform a short burn with a single 
 **内容**:
 
 RT @SpaceX: Super Heavy has been caught by Mechazilla! https://t.co/lqsrIwiS50
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRjWspnZm2GeY0e9cptGHAYwQsiGMuAALRFWsbROVIVU6-l82WuSXxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135128336015757705)
 
 ---
 
@@ -345,7 +317,17 @@ RT @SpaceX: Super Heavy has been caught by Mechazilla! https://t.co/lqsrIwiS50
 
 Starship now in orbit
 
-[查看原文](https://x.com/elonmusk/status/2135128828116611551)
+---
+
+## 2026-12-22 06:00:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Each Starlink V3 satellite has &gt;10X the bandwidth of V2
+
+[查看原文](https://x.com/elonmusk/status/2135133225840472487)
 
 ---
 
