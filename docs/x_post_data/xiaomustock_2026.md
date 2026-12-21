@@ -7,7 +7,23 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 554 条推文
+> 📊 推文存档 - 共 555 条推文
+
+---
+
+## 2026-12-21 14:19:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+这段话写得真好。
+但是遇到很好的人可以跟他们交往一辈子，
+股票也是。 https://t.co/cqScXWamp7
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRhGsoyxW-JD2MFnE60VUwUiF_9ht6AAKRFGsbROVIVWwqth5iMBSmAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2134896465046888764)
 
 ---
 
