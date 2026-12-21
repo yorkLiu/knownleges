@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6558 条推文
+> 📊 推文存档 - 共 6564 条推文
 
 ---
 
@@ -231,7 +231,91 @@ RT @shellenberger: Google says Muslims, Africans, and Asians built the US, but n
 
 Hmm
 
-[查看原文](https://x.com/elonmusk/status/2134907144914821386)
+---
+
+## 2026-12-21 15:25:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Elon Musk on what he wants for Christmas 🎄
+
+“Well, I’ve never wanted anything for Christmas, at least since I was a small chil…
+
+[查看原文](https://x.com/elonmusk/status/2134913071118524906)
+
+---
+
+## 2026-12-21 15:27:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @brivael: Elon Musk vient de résumer en une phrase cinquante ans de manipulation idéologique.
+
+« L'extrême droite ? 😂 C'est globalement…
+
+[查看原文](https://x.com/elonmusk/status/2134913726117707825)
+
+---
+
+## 2026-12-21 15:37:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @C_3C_3: Woah…
+
+Grok is the only politically centered Super Intelligence.
+
+No one else is close.
+
+If you think a Far Left Media is destr…
+
+[查看原文](https://x.com/elonmusk/status/2134916048130355235)
+
+---
+
+## 2026-12-21 15:37:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes
+
+[查看原文](https://x.com/elonmusk/status/2134916098726539762)
+
+---
+
+## 2026-12-21 15:39:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: Maye Musk shared these 2008 photos of Elon and his kids on the SpaceX factory floor when the company first moved into Ha…
+
+[查看原文](https://x.com/elonmusk/status/2134916687317319855)
+
+---
+
+## 2026-12-21 15:43:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: I must admit that it's only recently that I realised that I'm a Fascist
+
+Or... a Nazi
+
+I haven't made my mind up yet, so I'…
+
+[查看原文](https://x.com/elonmusk/status/2134917755090682248)
 
 ---
 
