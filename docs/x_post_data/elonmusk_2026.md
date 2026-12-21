@@ -7,7 +7,137 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6566 条推文
+> 📊 推文存档 - 共 6576 条推文
+
+---
+
+## 2026-12-22 00:10:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Elon Musk and SpaceX's gifted shares have just started arriving in kids' Trump Accounts today, giving eligible American…
+
+[查看原文](https://x.com/elonmusk/status/2135045157229633644)
+
+---
+
+## 2026-12-22 00:10:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @altcap: Years in the making - the American Dream is back!  @SpaceX shares landing in millions of kids’ accts now. The Ownership Society…
+
+[查看原文](https://x.com/elonmusk/status/2135045308249936060)
+
+---
+
+## 2026-12-22 00:22:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Separation confirmed! Dragon will perform one relocation burn to move away from the @Space_Station ahead of redocking at the Ha…
+
+[查看原文](https://x.com/elonmusk/status/2135048266211328003)
+
+---
+
+## 2026-12-22 00:24:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: Have you checked your kids Trump account today? 👀
+
+[查看原文](https://x.com/elonmusk/status/2135048811869503497)
+
+---
+
+## 2026-12-22 00:24:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @charliespiering: My kids are getting a message from @elonmusk in their Trump accounts https://t.co/fpLdG4we6i
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRiWspVSzqtzKX-5JIarPLUpWbd19hAAJJFWsbROVIVcV2UzJaQHGoAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135048823407862262)
+
+---
+
+## 2026-12-22 00:26:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+https://t.co/Nn1n9XjSc8
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRhmspVSI3uRTRmvG7P7Jj2fhLhs_BAAJGFWsbROVIVX6fBmaMalJUAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135049293719314807)
+
+---
+
+## 2026-12-22 00:27:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away
+
+[查看原文](https://x.com/elonmusk/status/2135049463123288355)
+
+---
+
+## 2026-12-22 00:29:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+https://t.co/Xf1e8tJFNN
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRiGspVSkdjviIjP5Z8Zj5RxfA-pFqAAJIFWsbROVIVfW2PiSLmjC3AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135049933073821958)
+
+---
+
+## 2026-12-22 00:31:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Every month, as more children are signed up with accounts, they will each receive two SpaceX shares
+
+[查看原文](https://x.com/elonmusk/status/2135050659636400221)
+
+---
+
+## 2026-12-22 00:32:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: All four of my kids received 2 SpaceX shares. 
+
+Thank you @elonmusk https://t.co/TgD3t8s9pr
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRh2spVSbmsUtIyb7IHVCVoAW1VPTaAAJHFWsbROVIVS4NnjcvZRcqAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135050806344790225)
 
 ---
 
