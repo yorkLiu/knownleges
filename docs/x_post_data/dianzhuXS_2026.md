@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1091 条推文
+> 📊 推文存档 - 共 1092 条推文
 
 ---
 
@@ -73,9 +73,21 @@ tags: ["2026"]
 鏟雪這事
 中國已經全靠人了？ https://t.co/We8Zgo8z0x
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRg2sogm3hEikwDKukeFN7-Gu6-vQTAAJvFWsbROVAVSzANNw-nJGKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2134820334549508514)
+## 2026-12-21 16:41:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+上海還是太含蓄了，直接取締滴滴打車，公安局自己幹三產。
+
+出租車公司必須是國有企業，單車租賃給司機，十萬一個準運證，三千一個特殊行業從業證，然後按月上繳車份。
+
+習近平新時代「駱駝祥子」那不就回歸了嗎？違規者按挖社會主義牆角或者投機倒把罪刑拘⋯⋯
+
+[查看原文](https://x.com/dianzhuXS/status/2134932351121846767)
 
 ---
 
