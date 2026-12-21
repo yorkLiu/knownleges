@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6557 条推文
+> 📊 推文存档 - 共 6558 条推文
 
 ---
 
@@ -201,8 +201,6 @@ RT @sourceryy: "@elonmusk is the only person that truly could be the CEO and CTO
 
 Grok Bot-to-Bot transfer works
 
-[查看原文](https://x.com/elonmusk/status/2134817823499456965)
-
 ---
 
 ## 2026-12-21 09:16:52
@@ -212,8 +210,6 @@ Grok Bot-to-Bot transfer works
 **内容**:
 
 RT @nahjuin: Be upset all you want, but hiding engagement metrics in the main feed should extinguish the groupthink mindset and give smalle…
-
-[查看原文](https://x.com/elonmusk/status/2134820362072567938)
 
 ---
 
@@ -225,7 +221,17 @@ RT @nahjuin: Be upset all you want, but hiding engagement metrics in the main fe
 
 RT @shellenberger: Google says Muslims, Africans, and Asians built the US, but not whites, Christians, or Europeans. Such ugly revisionism…
 
-[查看原文](https://x.com/elonmusk/status/2134820525226492206)
+---
+
+## 2026-12-21 15:01:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Hmm
+
+[查看原文](https://x.com/elonmusk/status/2134907144914821386)
 
 ---
 
