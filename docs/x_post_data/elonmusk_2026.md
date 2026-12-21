@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6551 条推文
+> 📊 推文存档 - 共 6552 条推文
 
 ---
 
@@ -155,7 +155,19 @@ Postponing Starship launch to tomorrow.
 
 Several issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.
 
-[查看原文](https://x.com/elonmusk/status/2134756778826990060)
+---
+
+## 2026-12-21 07:49:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @xenocosmography True. 
+
+“Far right” lmao … that’s basically a normal person from 2010
+
+[查看原文](https://x.com/elonmusk/status/2134798316399735013)
 
 ---
 
