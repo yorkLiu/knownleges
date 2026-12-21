@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1090 条推文
+> 📊 推文存档 - 共 1091 条推文
 
 ---
 
@@ -55,7 +55,27 @@ tags: ["2026"]
 我也沒興趣再去「品頭論足」
 井水不犯河水吧
 
-[查看原文](https://x.com/dianzhuXS/status/2134812896085549220)
+---
+
+## 2026-12-21 09:16:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+擺拍的也太侮辱智商了吧
+
+我們這韓國山區
+都可以用小型推土機
+搞定十里山路
+
+2026年了
+鏟雪這事
+中國已經全靠人了？ https://t.co/We8Zgo8z0x
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRg2sogm3hEikwDKukeFN7-Gu6-vQTAAJvFWsbROVAVSzANNw-nJGKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2134820334549508514)
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6554 条推文
+> 📊 推文存档 - 共 6557 条推文
 
 ---
 
@@ -179,8 +179,6 @@ RT @KettlebellDan: Tuftians would agree. Maximizing the data-pixel ratio means t
 
 The prima…
 
-[查看原文](https://x.com/elonmusk/status/2134802408928854052)
-
 ---
 
 ## 2026-12-21 08:13:32
@@ -193,7 +191,41 @@ RT @sourceryy: "@elonmusk is the only person that truly could be the CEO and CTO
 
 " Nobody else exists like that…
 
-[查看原文](https://x.com/elonmusk/status/2134804424338092430)
+---
+
+## 2026-12-21 09:06:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok Bot-to-Bot transfer works
+
+[查看原文](https://x.com/elonmusk/status/2134817823499456965)
+
+---
+
+## 2026-12-21 09:16:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @nahjuin: Be upset all you want, but hiding engagement metrics in the main feed should extinguish the groupthink mindset and give smalle…
+
+[查看原文](https://x.com/elonmusk/status/2134820362072567938)
+
+---
+
+## 2026-12-21 09:17:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shellenberger: Google says Muslims, Africans, and Asians built the US, but not whites, Christians, or Europeans. Such ugly revisionism…
+
+[查看原文](https://x.com/elonmusk/status/2134820525226492206)
 
 ---
 
