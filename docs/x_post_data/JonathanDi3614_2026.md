@@ -7,7 +7,24 @@ tags: ["2026"]
 
 # @JonathanDi3614
 
-> 📊 推文存档 - 共 98 条推文
+> 📊 推文存档 - 共 99 条推文
+
+---
+
+## 2026-12-22 01:17:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+今日盘中布局：精测电子
+站在当前时点，A股正在走出一种很典型的修复特征：情绪领先指数，筹码结构持续优化。
+
+这往往不是弱反弹的样子，而是结构性行情启动前的铺垫。指数还在犹豫，盘面情绪已经先行回暖，这种背离，很多时候正是变盘前最值得重视的信号。 https://t.co/TSHH8jnYKG
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRimspY6eUzn2VXehhBYwH1iGX8Tj1AAKiFWsbROVIVaPdF1NJCnRWAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/JonathanDi3614/status/2135062165149344110)
 
 ---
 
