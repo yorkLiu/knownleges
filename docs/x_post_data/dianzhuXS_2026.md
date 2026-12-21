@@ -7,7 +7,50 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1092 条推文
+> 📊 推文存档 - 共 1094 条推文
+
+---
+
+## 2026-12-22 07:19:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+這次的教訓
+【直播一定別超過2小時】
+下次聊天室提醒我一下吧
+千萬摟住
+
+https://t.co/1D2h7MbxRe 來自 @YouTube https://t.co/BZIBCgNG0d
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRkWspurWvUaR8EDoRkMUNM_PkDWoxAALJE2sbROVQVeyFvZG1GpmZAQADAgADbQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2135153109861327325)
+
+---
+
+## 2026-12-22 07:35:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+進行到第幾步了？
+還有抬槓的嗎？
+
+記住身在海外
+遇到一切
+高舉「華人」大旗的事
+
+首先提醒自己
+第一了解「人性」
+第二警惕「中共」
+
+希望
+傻白甜們能長點記性吧
+
+[查看原文](https://x.com/dianzhuXS/status/2135157345835765982)
 
 ---
 
