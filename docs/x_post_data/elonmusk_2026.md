@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6580 条推文
+> 📊 推文存档 - 共 6584 条推文
 
 ---
 
@@ -121,8 +121,6 @@ Thank you @elonmusk https://t.co/TgD3t8s9pr
 
 Starship liftoff in 45 minutes!
 
-[查看原文](https://x.com/elonmusk/status/2135109466072957273)
-
 ---
 
 ## 2026-12-22 04:28:46
@@ -132,8 +130,6 @@ Starship liftoff in 45 minutes!
 **内容**:
 
 RT @yunta_tsai: The Starship documentary is probably the best film I've ever seen. It's pure realism with no acting, and hard tasks need no…
-
-[查看原文](https://x.com/elonmusk/status/2135110249010880715)
 
 ---
 
@@ -149,10 +145,6 @@ Got these screenshots from Becky.
 
 So awesome. https://t.co/Fd2verFm7p
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRjGspjxWR7sGyyvHoTtlFqzPqIc_fAALMFWsbROVIVb_m7cJdH7iuAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135110470096785796)
-
 ---
 
 ## 2026-12-22 04:29:51
@@ -163,9 +155,53 @@ So awesome. https://t.co/Fd2verFm7p
 
 RT @shivon: Sign your children up to participate in the future! https://t.co/dsJpr4q4Mo
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRi2spjxJbmQoQAn_PwZDbh6gVjEWWAALLFWsbROVIVciR_hsUlzNiAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2135110519879094557)
+## 2026-12-22 05:03:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @vladtenev: America is raising a generation of owners. Every child with a claimed account has just received two shares of @SpaceX throug…
+
+[查看原文](https://x.com/elonmusk/status/2135118936756904021)
+
+---
+
+## 2026-12-22 05:07:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Today’s flight will deploy 24 @Starlink V3 satellites, furthering our goal of Starlink becoming 51% of the internet https://t.c…
+
+[查看原文](https://x.com/elonmusk/status/2135120024314446208)
+
+---
+
+## 2026-12-22 05:07:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NateLorenzen: Fun fact: Musk and SpaceX's combined contribution is the largest direct philanthropic distribution of privately held weal…
+
+[查看原文](https://x.com/elonmusk/status/2135120076353175906)
+
+---
+
+## 2026-12-22 05:08:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship T-0 in 2 minutes
+
+[查看原文](https://x.com/elonmusk/status/2135120199313657889)
 
 ---
 
