@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6584 条推文
+> 📊 推文存档 - 共 6596 条推文
 
 ---
 
@@ -165,8 +165,6 @@ RT @shivon: Sign your children up to participate in the future! https://t.co/dsJ
 
 RT @vladtenev: America is raising a generation of owners. Every child with a claimed account has just received two shares of @SpaceX throug…
 
-[查看原文](https://x.com/elonmusk/status/2135118936756904021)
-
 ---
 
 ## 2026-12-22 05:07:37
@@ -176,8 +174,6 @@ RT @vladtenev: America is raising a generation of owners. Every child with a cla
 **内容**:
 
 RT @SpaceX: Today’s flight will deploy 24 @Starlink V3 satellites, furthering our goal of Starlink becoming 51% of the internet https://t.c…
-
-[查看原文](https://x.com/elonmusk/status/2135120024314446208)
 
 ---
 
@@ -189,8 +185,6 @@ RT @SpaceX: Today’s flight will deploy 24 @Starlink V3 satellites, furthering 
 
 RT @NateLorenzen: Fun fact: Musk and SpaceX's combined contribution is the largest direct philanthropic distribution of privately held weal…
 
-[查看原文](https://x.com/elonmusk/status/2135120076353175906)
-
 ---
 
 ## 2026-12-22 05:08:18
@@ -201,7 +195,157 @@ RT @NateLorenzen: Fun fact: Musk and SpaceX's combined contribution is the large
 
 Starship T-0 in 2 minutes
 
-[查看原文](https://x.com/elonmusk/status/2135120199313657889)
+---
+
+## 2026-12-22 05:24:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+We caught the Booster!! 🚀🚀❤️❤️
+
+[查看原文](https://x.com/elonmusk/status/2135124215925707195)
+
+---
+
+## 2026-12-22 05:25:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship launch livestream
+
+[查看原文](https://x.com/elonmusk/status/2135124498743464277)
+
+---
+
+## 2026-12-22 05:32:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Liftoff of Starship! https://t.co/yumdoNmyGE
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRj2spnZ_FzKH7ubF8G6rI3d7Or1GgAALTFWsbROVIVaD7tLfRU0RgAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135126371433369876)
+
+---
+
+## 2026-12-22 05:33:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Starship’s ascent burn is complete. Starship is now on a planned suborbital trajectory as teams check systems to confirm we are…
+
+[查看原文](https://x.com/elonmusk/status/2135126441989697729)
+
+---
+
+## 2026-12-22 05:33:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Hot-staging separation! Starship’s Raptor engines have ignited, and the Super Heavy is boosting back toward Starbase for a catc…
+
+[查看原文](https://x.com/elonmusk/status/2135126478669132045)
+
+---
+
+## 2026-12-22 05:33:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+K3 or bust!
+
+[查看原文](https://x.com/elonmusk/status/2135126646072168483)
+
+---
+
+## 2026-12-22 05:34:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Just incredible https://t.co/PM65qT3ivE
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRjmspnZw6Zk-b0G2ii1JVyEJl2YDUAALSFWsbROVIVfAfLeWHRm2cAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135126732151636086)
+
+---
+
+## 2026-12-22 05:37:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GuyDealership: Having GrokBot make phone calls for you is the most absurd experience.
+
+Just showed my wife. She couldn’t believe what s…
+
+[查看原文](https://x.com/elonmusk/status/2135127653967597922)
+
+---
+
+## 2026-12-22 05:38:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Fourth catch today
+
+[查看原文](https://x.com/elonmusk/status/2135127761740050755)
+
+---
+
+## 2026-12-22 05:39:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Go for orbit! Starship will soon perform a short burn with a single Raptor engine to enter an ~275 km orbit of Earth https://t.…
+
+[查看原文](https://x.com/elonmusk/status/2135127984743092350)
+
+---
+
+## 2026-12-22 05:40:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Super Heavy has been caught by Mechazilla! https://t.co/lqsrIwiS50
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRjWspnZm2GeY0e9cptGHAYwQsiGMuAALRFWsbROVIVU6-l82WuSXxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135128336015757705)
+
+---
+
+## 2026-12-22 05:42:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship now in orbit
+
+[查看原文](https://x.com/elonmusk/status/2135128828116611551)
 
 ---
 
