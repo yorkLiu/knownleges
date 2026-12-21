@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6552 条推文
+> 📊 推文存档 - 共 6554 条推文
 
 ---
 
@@ -167,7 +167,33 @@ RT @elonmusk: @xenocosmography True.
 
 “Far right” lmao … that’s basically a normal person from 2010
 
-[查看原文](https://x.com/elonmusk/status/2134798316399735013)
+---
+
+## 2026-12-21 08:05:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KettlebellDan: Tuftians would agree. Maximizing the data-pixel ratio means treating engagement metrics as secondary metadata
+
+The prima…
+
+[查看原文](https://x.com/elonmusk/status/2134802408928854052)
+
+---
+
+## 2026-12-21 08:13:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sourceryy: "@elonmusk is the only person that truly could be the CEO and CTO of a company like SpaceX."
+
+" Nobody else exists like that…
+
+[查看原文](https://x.com/elonmusk/status/2134804424338092430)
 
 ---
 
