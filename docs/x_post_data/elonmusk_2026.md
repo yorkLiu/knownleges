@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6668 条推文
+> 📊 推文存档 - 共 6674 条推文
 
 ---
 
@@ -258,8 +258,6 @@ RT @SpaceX: Watch Starship Flight 16 https://t.co/Hn6kdGP8w2
 
 Text your @Bot!
 
-[查看原文](https://x.com/elonmusk/status/2135443345250148566)
-
 ---
 
 ## 2026-12-23 02:36:21
@@ -269,8 +267,6 @@ Text your @Bot!
 **内容**:
 
 Super easy
-
-[查看原文](https://x.com/elonmusk/status/2135444348007301356)
 
 ---
 
@@ -284,8 +280,6 @@ RT @JasonBud: Christmas is the perfect time to share Grok @Bot with your family.
 
 No download required, just add Bot to any group chat
 
-[查看原文](https://x.com/elonmusk/status/2135444358967218394)
-
 ---
 
 ## 2026-12-23 02:38:46
@@ -295,8 +289,6 @@ No download required, just add Bot to any group chat
 **内容**:
 
 RT @RapidResponse47: "A Christmas present for our nation's youngest Americans. @SpaceX shares officially landed in your kids' @TrumpAccount…
-
-[查看原文](https://x.com/elonmusk/status/2135444956068372780)
 
 ---
 
@@ -308,8 +300,6 @@ RT @RapidResponse47: "A Christmas present for our nation's youngest Americans. @
 
 RT @ShanaDiez: Booster has cleared the way and Ship 43 is steadily on its way back to Starbase. A little gusty but within bounds right now.…
 
-[查看原文](https://x.com/elonmusk/status/2135445711621890323)
-
 ---
 
 ## 2026-12-23 02:42:45
@@ -320,10 +310,6 @@ RT @ShanaDiez: Booster has cleared the way and Ship 43 is steadily on its way ba
 
 RT @nayibbukele: ¡Feliz Navidad! https://t.co/qeVuHtwRFp
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRo2sqx3QzLyyyRZhXKBU4qb2yrY_MAAIkF2sb8JRYVXELEytMSMlmAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135445955600056570)
-
 ---
 
 ## 2026-12-23 02:42:52
@@ -333,8 +319,6 @@ RT @nayibbukele: ¡Feliz Navidad! https://t.co/qeVuHtwRFp
 **内容**:
 
 RT @milichab: Today, start texting with @bot in iMessage. Bot can join your group chats, send and receive audio messages, and send pages to…
-
-[查看原文](https://x.com/elonmusk/status/2135445987028353154)
 
 ---
 
@@ -348,8 +332,6 @@ RT @teddyschleifer: Some of the backstory about how Elon Musk came to make one o
 
 https://t.co/0Z…
 
-[查看原文](https://x.com/elonmusk/status/2135446259984978210)
-
 ---
 
 ## 2026-12-23 02:45:06
@@ -361,8 +343,6 @@ https://t.co/0Z…
 RT @e_matsyuk: The new X Calls are here. Faster, more reliable, and with a lot more features.
 Everything a call should be. https://t.co/VGt…
 
-[查看原文](https://x.com/elonmusk/status/2135446549400522759)
-
 ---
 
 ## 2026-12-23 02:45:18
@@ -372,8 +352,6 @@ Everything a call should be. https://t.co/VGt…
 **内容**:
 
 RT @SpaceX: After being in orbit for ~21 hours, Starship is preparing for its deorbit burn and reentry for a return to launch site catch at…
-
-[查看原文](https://x.com/elonmusk/status/2135446597085352292)
 
 ---
 
@@ -387,7 +365,83 @@ RT @sourceryy: Elon biographer @ashleevance says @elonmusk is the only one build
 
 “Between Tesla, SpaceX, even Neu…
 
-[查看原文](https://x.com/elonmusk/status/2135447387959394533)
+---
+
+## 2026-12-23 02:56:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: The idea behind muticulturalism is NOT to have one culture dominating all the others
+
+[查看原文](https://x.com/elonmusk/status/2135449381159780374)
+
+---
+
+## 2026-12-23 03:02:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Neuralink is many leagues ahead of any other brain interface technology. 
+
+It is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.
+
+[查看原文](https://x.com/elonmusk/status/2135450804199043284)
+
+---
+
+## 2026-12-23 03:06:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. 
+
+It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.
+
+[查看原文](https://x.com/elonmusk/status/2135451845967634938)
+
+---
+
+## 2026-12-23 03:07:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Nate_Esparza: Starlink Mini with a built-in battery is wild, you can literally post on 𝕏 from anywhere on earth now 🚀
+
+[查看原文](https://x.com/elonmusk/status/2135452281596264616)
+
+---
+
+## 2026-12-23 03:07:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2135452303075512483)
+
+---
+
+## 2026-12-23 03:10:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PsyopAnime: Mission success https://t.co/7MG6Tfwn40
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRpGsqzreoct0FSFY5pl9Yoc_UFJYGAAIlF2sb8JRYVa2zYnyO9206AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135452980912828433)
 
 ---
 
