@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6686 条推文
+> 📊 推文存档 - 共 6694 条推文
 
 ---
 
@@ -493,10 +493,6 @@ RT @SpaceX: This flight marks the first time an orbital launch vehicle was fully
 
 RT @poteto: One small catch for mankind https://t.co/I7kZUOTcAq
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRqWsq5GWT46xxmCpm9TuyQdrPfMQeAAIrF2sb8JRYVa7elb01L5LCAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135474323435446652)
-
 ---
 
 ## 2026-12-23 04:35:54
@@ -507,10 +503,6 @@ RT @poteto: One small catch for mankind https://t.co/I7kZUOTcAq
 
 Catch as catch can  https://t.co/qqgi5gF8yZ
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRqGsq5GMUC9kX9nB4Z8hLw6mmY8TNAAIqF2sb8JRYVTukvUo5OxcVAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135474433292898325)
-
 ---
 
 ## 2026-12-23 04:36:38
@@ -520,8 +512,6 @@ Catch as catch can  https://t.co/qqgi5gF8yZ
 **内容**:
 
 RT @ABC: JUST IN: SpaceX has achieved a historic "double catch." Starship returned to the launch site in Texas and was successfully caught…
-
-[查看原文](https://x.com/elonmusk/status/2135474617397739889)
 
 ---
 
@@ -535,10 +525,6 @@ RT @cspan: "The holy grail!"
  
 @SpaceX starship is caught/recovered. https://t.co/HeljFpzQmN
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRp2sq5GCosMorsKDuX05h_vBzL7dzAAIpF2sb8JRYVZFWNlKzX30nAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135474880154136860)
-
 ---
 
 ## 2026-12-23 04:38:08
@@ -549,8 +535,6 @@ RT @cspan: "The holy grail!"
 
 RT @NASASpaceflight: Starship Flight 16 - Ship 43 has been CAUGHT after Booster 23 was also CAUGHT. The entire orbital-class launch vehicle…
 
-[查看原文](https://x.com/elonmusk/status/2135474993312264221)
-
 ---
 
 ## 2026-12-23 04:39:13
@@ -560,10 +544,6 @@ RT @NASASpaceflight: Starship Flight 16 - Ship 43 has been CAUGHT after Booster 
 **内容**:
 
 RT @cb_doge: Liftoff, booster catch, Starship catch, all in one incredible flight. 🔥 https://t.co/itk0sZbD5w
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRpmsq5F0qKQ48lquDCa3PzAPD05E-AAIoF2sb8JRYVUUxD2Sk9RcrAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135475266306691300)
 
 ---
 
@@ -577,7 +557,106 @@ RT @sourceryy: Neuralink’s brain implant is the size of a quarter, wireless, &
 
 @ashleevance says the device itself…
 
-[查看原文](https://x.com/elonmusk/status/2135475456463757361)
+---
+
+## 2026-12-23 05:02:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @beffjezos: Let the records show humans achieved the gating node in the tech tree to become multiplanetary before any serious AIs existe…
+
+[查看原文](https://x.com/elonmusk/status/2135481182855000216)
+
+---
+
+## 2026-12-23 05:03:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sciam: SpaceX just did what no one has done before: return an entire orbital rocket to Earth. Starship’s Flight 16 was a historic succe…
+
+[查看原文](https://x.com/elonmusk/status/2135481266715685130)
+
+---
+
+## 2026-12-23 05:07:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @FutureJurvetson: For the first time in human history, an orbital rocket was fully recovered.
+
+The booster, and now the upper starship s…
+
+[查看原文](https://x.com/elonmusk/status/2135482370329600205)
+
+---
+
+## 2026-12-23 05:10:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @billlee: +1 humanity.  well done @elonmusk @spacex
+
+[查看原文](https://x.com/elonmusk/status/2135483144447168877)
+
+---
+
+## 2026-12-23 05:11:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Not_the_Bee: SpaceX accomplishes double catch of Starship and Super Heavy booster 🥳
+https://t.co/VD0hqP1eXi
+
+[查看原文](https://x.com/elonmusk/status/2135483504854991335)
+
+---
+
+## 2026-12-23 05:14:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DaanBarnard: My Uber driver in Texas asked me the other day where my accent was from. When I said South Africa, she asked if what Presi…
+
+[查看原文](https://x.com/elonmusk/status/2135484088970871197)
+
+---
+
+## 2026-12-23 05:14:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: How it started.   v/s   How it's going https://t.co/VVGTGL3gb3
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRqmsq66J9Tr26YqnbhDx_6XzFNEqzAAIsF2sb8JRYVbMhbx18xuyLAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135484220055175450)
+
+---
+
+## 2026-12-23 05:24:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yes
+
+[查看原文](https://x.com/elonmusk/status/2135486753809310146)
 
 ---
 
