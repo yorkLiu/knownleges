@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1096 条推文
+> 📊 推文存档 - 共 1097 条推文
 
 ---
 
@@ -62,10 +62,6 @@ https://t.co/1D2h7MbxRe 來自 @YouTube https://t.co/BZIBCgNG0d
 
 美籍黃種人，日籍黃種人，香港人，台灣人，中國大陸人⋯⋯ https://t.co/yyidWrCWp6
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRlGspwfXfIU6DHPi9ITLweKM9ywvrAALRE2sbROVQVd4H__KMp2fsAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2135163979236589727)
-
 ---
 
 ## 2026-12-22 08:18:39
@@ -81,9 +77,24 @@ https://t.co/1D2h7MbxRe 來自 @YouTube https://t.co/BZIBCgNG0d
 啥事不往心裡擱
 👍👍👍 https://t.co/GFJpuK2xCl
 
+---
+
+## 2026-12-22 08:19:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+老三的狗生太逍遙了
+一天天的
+「三個飽兒兩個倒兒」
+該吃吃該喝喝
+啥事不往心裡擱
+👍👍👍 https://t.co/6DxC42iYQr
+
 <img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRk2spwfMU_Ajbj0GufTh7OLvQfHppAALQE2sbROVQVeYW5xHh1-N_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
 
-[查看原文](https://x.com/dianzhuXS/status/2135168101528576219)
+[查看原文](https://x.com/dianzhuXS/status/2135168330625679829)
 
 ---
 
