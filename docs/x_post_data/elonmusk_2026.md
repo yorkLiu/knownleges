@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6606 条推文
+> 📊 推文存档 - 共 6607 条推文
 
 ---
 
@@ -339,8 +339,6 @@ RT @KatieMiller: The company that 9.2 American children now own a part of did th
 
 Go @SpaceX, Go America.
 
-[查看原文](https://x.com/elonmusk/status/2135147539632373879)
-
 ---
 
 ## 2026-12-22 06:57:04
@@ -350,8 +348,6 @@ Go @SpaceX, Go America.
 **内容**:
 
 RT @SawyerMerritt: SpaceX's Starlink V3 satellites being deployed into space today with live 4K views provided by Starlink (at 20x speed).…
-
-[查看原文](https://x.com/elonmusk/status/2135147569298780358)
 
 ---
 
@@ -363,8 +359,6 @@ RT @SawyerMerritt: SpaceX's Starlink V3 satellites being deployed into space tod
 
 What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species
 
-[查看原文](https://x.com/elonmusk/status/2135148038163190229)
-
 ---
 
 ## 2026-12-22 06:59:09
@@ -375,8 +369,6 @@ What make catching both Starship and its booster so profoundly important is that
 
 RT @sourceryy: Elon Musk (@elonmusk) &amp; SpaceX are giving 2 SpaceX shares per child to Trump Accounts, up to $21.5B if all eligible US kids…
 
-[查看原文](https://x.com/elonmusk/status/2135148095847420129)
-
 ---
 
 ## 2026-12-22 06:59:18
@@ -386,10 +378,6 @@ RT @sourceryy: Elon Musk (@elonmusk) &amp; SpaceX are giving 2 SpaceX shares per
 **内容**:
 
 RT @SpaceX: Payload deploy complete. All 24 @Starlink V3 satellites are in orbit https://t.co/sUH9bq9PJj
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRkGsps2op1iKOmNWVQz3ff2z2i_JyAALfFWsbROVIVS5AlsjxZdDHAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135148134074589274)
 
 ---
 
@@ -403,8 +391,6 @@ RT @shaunmmaguire: We were maybe 2-3 decades late
 
 But it's the ultimate science fiction dream that Starship is happening at the same time…
 
-[查看原文](https://x.com/elonmusk/status/2135148211815997891)
-
 ---
 
 ## 2026-12-22 06:59:45
@@ -417,8 +403,6 @@ RT @TrumpAccounts: Two shares of SpaceX stock from @elonmusk and @SpaceX have be
 
 With…
 
-[查看原文](https://x.com/elonmusk/status/2135148246913647009)
-
 ---
 
 ## 2026-12-22 07:00:04
@@ -428,8 +412,6 @@ With…
 **内容**:
 
 🇺🇸🇺🇸
-
-[查看原文](https://x.com/elonmusk/status/2135148326664495266)
 
 ---
 
@@ -441,7 +423,19 @@ With…
 
 RT @Starlink: Starlink enabling real-time video streaming from orbit 🛰️🚀
 
-[查看原文](https://x.com/elonmusk/status/2135148378598396261)
+---
+
+## 2026-12-22 07:55:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Richard_Harambe: Shareholder Kids watching spacex launches now https://t.co/OLx2RikMqE
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRkmspwe7a6cO7WukfeqMnGlFLZqIiAALPE2sbROVQVcnVsO0qC6KRAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135162256224657719)
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1094 条推文
+> 📊 推文存档 - 共 1096 条推文
 
 ---
 
@@ -23,10 +23,6 @@ tags: ["2026"]
 千萬摟住
 
 https://t.co/1D2h7MbxRe 來自 @YouTube https://t.co/BZIBCgNG0d
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRkWspurWvUaR8EDoRkMUNM_PkDWoxAALJE2sbROVQVeyFvZG1GpmZAQADAgADbQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2135153109861327325)
 
 ---
 
@@ -50,7 +46,44 @@ https://t.co/1D2h7MbxRe 來自 @YouTube https://t.co/BZIBCgNG0d
 希望
 傻白甜們能長點記性吧
 
-[查看原文](https://x.com/dianzhuXS/status/2135157345835765982)
+---
+
+## 2026-12-22 08:02:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+一不留神又聊出了「金句」
+
+提「華人」這個詞的，不是想代表別人，就是想被別人代表。
+
+如果按海外正常人的「公序良俗」。「華人」一詞，就是中共統戰的「口袋罪」。
+
+美籍黃種人，日籍黃種人，香港人，台灣人，中國大陸人⋯⋯ https://t.co/yyidWrCWp6
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRlGspwfXfIU6DHPi9ITLweKM9ywvrAALRE2sbROVQVd4H__KMp2fsAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2135163979236589727)
+
+---
+
+## 2026-12-22 08:18:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+三老三的狗生太逍遙了
+一天天的
+「三個飽兒兩個倒兒」
+該吃吃該喝喝
+啥事不往心裡擱
+👍👍👍 https://t.co/GFJpuK2xCl
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRk2spwfMU_Ajbj0GufTh7OLvQfHppAALQE2sbROVQVeYW5xHh1-N_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2135168101528576219)
 
 ---
 
