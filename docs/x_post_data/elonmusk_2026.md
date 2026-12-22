@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6642 条推文
+> 📊 推文存档 - 共 6652 条推文
 
 ---
 
@@ -29,8 +29,6 @@ RT @SpaceX: Arizona Attorney General Kris Mayes continues to mislead Arizonans a
 
 RT @FoxNews: “People told me for two years this was impossible. But with the help of Elon and Gwen Shotwell, we made the impossible possibl…
 
-[查看原文](https://x.com/elonmusk/status/2135410195169726827)
-
 ---
 
 ## 2026-12-23 00:21:06
@@ -40,8 +38,6 @@ RT @FoxNews: “People told me for two years this was impossible. But with the h
 **内容**:
 
 RT @SawyerMerritt: In about 4.5 hours, SpaceX will attempt to catch Starship. Huge moment for SpaceX, humanity and our ambitions to become…
-
-[查看原文](https://x.com/elonmusk/status/2135410311121285334)
 
 ---
 
@@ -53,8 +49,6 @@ RT @SawyerMerritt: In about 4.5 hours, SpaceX will attempt to catch Starship. Hu
 
 Please inform friends &amp; family about this
 
-[查看原文](https://x.com/elonmusk/status/2135411044046835886)
-
 ---
 
 ## 2026-12-23 00:35:44
@@ -64,8 +58,6 @@ Please inform friends &amp; family about this
 **内容**:
 
 Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month
-
-[查看原文](https://x.com/elonmusk/status/2135413992436748494)
 
 ---
 
@@ -77,8 +69,6 @@ Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payloa
 
 Model Y is the best-selling car in the world, despite costing more than the cars in second and third place
 
-[查看原文](https://x.com/elonmusk/status/2135414355638563304)
-
 ---
 
 ## 2026-12-23 00:37:32
@@ -89,7 +79,144 @@ Model Y is the best-selling car in the world, despite costing more than the cars
 
 RT @iliketeslas: This is the nicest thing anyone has ever done for American kids and families https://t.co/AJZHYhFbpH
 
-[查看原文](https://x.com/elonmusk/status/2135414445786497310)
+---
+
+## 2026-12-23 01:02:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @javiernegre10: En Sudáfrica 3 hombres confiesan en cámara que asaltaron una granja de una familia blanca, asesinaron al padre y metiero…
+
+[查看原文](https://x.com/elonmusk/status/2135420710382428321)
+
+---
+
+## 2026-12-23 01:03:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @aaronburnett: SpaceX investors are a bunch of babies
+
+[查看原文](https://x.com/elonmusk/status/2135420877458296923)
+
+---
+
+## 2026-12-23 01:03:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: All 16 Starship Launches
+
+Flight 1: Apr 20 2023
+Flight 2: Nov 18 2023
+Flight 3: Mar 14 2024
+Flight 4: Jun 6 2024
+Flight 5: Oct…
+
+[查看原文](https://x.com/elonmusk/status/2135421033389633912)
+
+---
+
+## 2026-12-23 01:04:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @adonispara: Almost every crisis in the West right now is literally sitting inside this one paragraph from Plutarch. https://t.co/OYDoIp…
+
+[查看原文](https://x.com/elonmusk/status/2135421182153249077)
+
+---
+
+## 2026-12-23 01:04:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dkmitc: $SPCX Stock Certificates printed and framed! Thank you again @SpaceX and @elonmusk.
+
+I had Grok Bot take my Screenshots and imp…
+
+[查看原文](https://x.com/elonmusk/status/2135421267972915544)
+
+---
+
+## 2026-12-23 01:07:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla self-driving is awesome
+
+[查看原文](https://x.com/elonmusk/status/2135422058850816395)
+
+---
+
+## 2026-12-23 01:15:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @_sholtodouglas: @SenWarren This is bad policy - it won't help anything.
+
+Your focus should be on the guardrails around AI development a…
+
+[查看原文](https://x.com/elonmusk/status/2135423945838858249)
+
+---
+
+## 2026-12-23 01:16:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AntonioGracias: Please allow me to add
+Extremely good person 🙏
+Extremely good friend 💙
+Extremely good Dad 🧑‍🍼
+
+[查看原文](https://x.com/elonmusk/status/2135424254489612599)
+
+---
+
+## 2026-12-23 01:16:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BillyM2k: remember it only costs 5.6 billion dollars to end world hunger according to all the people screaming at elon musk about it
+
+w…
+
+[查看原文](https://x.com/elonmusk/status/2135424348509065598)
+
+---
+
+## 2026-12-23 01:17:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AdaLluch: We are not talking enough about what is happening in South Africa.
+
+This is infuriating.
+
+Can you imagine what would happen i…
+
+[查看原文](https://x.com/elonmusk/status/2135424401340236172)
 
 ---
 
