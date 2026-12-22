@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6625 条推文
+> 📊 推文存档 - 共 6630 条推文
 
 ---
 
@@ -545,8 +545,6 @@ RT @AutisticClip: Asmongold was blown away watching another successful SpaceX St
 
 RT @michaelnicollsx: Bastrop is the place for space
 
-[查看原文](https://x.com/elonmusk/status/2135246523340554318)
-
 ---
 
 ## 2026-12-22 13:30:24
@@ -556,8 +554,6 @@ RT @michaelnicollsx: Bastrop is the place for space
 **内容**:
 
 RT @vladtenev: Grok is this true
-
-[查看原文](https://x.com/elonmusk/status/2135246554047135756)
 
 ---
 
@@ -573,8 +569,6 @@ Elon just gave millions of kids SpaceX stock through Trump accounts.
 
 One is a ponzi doome…
 
-[查看原文](https://x.com/elonmusk/status/2135246762902433937)
-
 ---
 
 ## 2026-12-22 13:31:34
@@ -586,8 +580,6 @@ One is a ponzi doome…
 RT @brivael: Usually, I say no.
 
 When a product asks to use my data to "improve the service," I almost always decline. Not out of paranoia.…
-
-[查看原文](https://x.com/elonmusk/status/2135246848063689162)
 
 ---
 
@@ -601,10 +593,6 @@ RT @techgreg: Young @SpaceX engineers making critical decisions in real time.
 
 Great behind-the-scenes footage. https://t.co/RQYuCrigWM
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRmGsqEd0eMq-iIAq1n9P8bs_9Xr_kAAJmFmsb8JRQVXzgI9v7IBmvAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135246954464760119)
-
 ---
 
 ## 2026-12-22 13:34:16
@@ -614,8 +602,6 @@ Great behind-the-scenes footage. https://t.co/RQYuCrigWM
 **内容**:
 
 Cool
-
-[查看原文](https://x.com/elonmusk/status/2135247530057220493)
 
 ---
 
@@ -627,8 +613,6 @@ Cool
 
 Yeah
 
-[查看原文](https://x.com/elonmusk/status/2135251831257223350)
-
 ---
 
 ## 2026-12-22 13:55:42
@@ -639,7 +623,75 @@ Yeah
 
 Made on Earth by humans
 
-[查看原文](https://x.com/elonmusk/status/2135252921277177887)
+---
+
+## 2026-12-22 14:04:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: SpaceX’s Dan Huot just shared an incredible animation showing how rocket reusability completely transformed the frequency of s…
+
+[查看原文](https://x.com/elonmusk/status/2135255206136811570)
+
+---
+
+## 2026-12-22 14:05:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AJamesMcCarthy: I just looked at some of the photos from my remote cameras I left near the pad, and WOW! 
+
+Look at the pattern of the e…
+
+[查看原文](https://x.com/elonmusk/status/2135255472685076918)
+
+---
+
+## 2026-12-22 14:08:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArthurMacwaters: day in the life during the singularity 
+
+&gt; wake up 
+&gt; openai releases insane model 
+&gt; anthropic releases insane model…
+
+[查看原文](https://x.com/elonmusk/status/2135256145409302701)
+
+---
+
+## 2026-12-22 14:14:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Rothmus: Christmas came early. My kids each got 2 shares of $SPCX in their Trump accounts.
+
+Merry Christmas @elonmusk and @SpaceX! ✝️🎄🎅…
+
+[查看原文](https://x.com/elonmusk/status/2135257529169158499)
+
+---
+
+## 2026-12-22 14:19:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Cyber_Trailer: Tesla is not a luxury brand.
+
+Sterling just paid extra money so that he could shit can his Mercedes S class before the l…
+
+[查看原文](https://x.com/elonmusk/status/2135258806812823955)
 
 ---
 
