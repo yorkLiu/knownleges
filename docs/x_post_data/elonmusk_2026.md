@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6613 条推文
+> 📊 推文存档 - 共 6617 条推文
 
 ---
 
@@ -495,7 +495,55 @@ RT @SpaceX: Starship performs its orbital insertion burn and is now orbiting Ear
 
 RT @willdepue: maybe the best argument for this is Elon is basically never wrong on his repeated predictions, just early, and only early us…
 
-[查看原文](https://x.com/elonmusk/status/2135216120252465509)
+---
+
+## 2026-12-22 12:30:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WalterIsaacson: Musk in 2023, with his son X holding his legs, staring at the launch tower after a meeting on how the mechazilla arms w…
+
+[查看原文](https://x.com/elonmusk/status/2135231563612999969)
+
+---
+
+## 2026-12-22 12:31:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @michaelnicollsx: March of the terabits! https://t.co/pfQ40fOlbh
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRl2sqA1Jbm5cfuvZWu7B_qDUV_F7YAALpFWsb8JRQVRNG25eX94XUAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135231660027236721)
+
+---
+
+## 2026-12-22 12:32:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @willdepue: remember: everyone who sounded insane 5 years ago, talking about AIs replacing software engineers and breaking encryption an…
+
+[查看原文](https://x.com/elonmusk/status/2135231874054438920)
+
+---
+
+## 2026-12-22 12:35:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AutisticClip: Asmongold was blown away watching another successful SpaceX Starship launch and V3 Super Heavy booster catch https://t.co…
+
+[查看原文](https://x.com/elonmusk/status/2135232680396718080)
 
 ---
 
