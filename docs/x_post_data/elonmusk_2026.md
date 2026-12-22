@@ -7,7 +7,19 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6635 条推文
+> 📊 推文存档 - 共 6636 条推文
+
+---
+
+## 2026-12-23 00:12:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Arizona Attorney General Kris Mayes continues to mislead Arizonans about SpaceX’s proposed supercomputer project in Cochise Cou…
+
+[查看原文](https://x.com/elonmusk/status/2135408235431514258)
 
 ---
 
