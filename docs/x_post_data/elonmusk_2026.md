@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6677 条推文
+> 📊 推文存档 - 共 6679 条推文
 
 ---
 
@@ -439,10 +439,6 @@ RT @PsyopAnime: Mission success https://t.co/7MG6Tfwn40
 
 Starship entering the atmosphere  https://t.co/XEhvIlaet7
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRpWsq1fsQMmkdBWvGdDLZoaKDM_nPAAInF2sb8JRYVZeqgcM3rgFXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135458009702666748)
-
 ---
 
 ## 2026-12-23 03:30:58
@@ -455,8 +451,6 @@ RT @SMB_Attorney: Grok Bot ordered Ramen takeout for me tonight.
 
 Unfortunately, when I showed up, they hadn’t prepared the order b/c they…
 
-[查看原文](https://x.com/elonmusk/status/2135458092158787834)
-
 ---
 
 ## 2026-12-23 03:39:40
@@ -467,7 +461,31 @@ Unfortunately, when I showed up, they hadn’t prepared the order b/c they…
 
 RT @zerohedge: Watch Live: SpaceX Goes For "Holy Grail Of Rocketry" With Historic Starship Catch Attempt https://t.co/aPpEjOHNlj
 
-[查看原文](https://x.com/elonmusk/status/2135460280796602662)
+---
+
+## 2026-12-23 04:02:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Today marks the first time in history that an orbital rocket has been recovered in its entirety!!
+
+Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,
+
+[查看原文](https://x.com/elonmusk/status/2135465970013499459)
+
+---
+
+## 2026-12-23 04:11:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the e…
+
+[查看原文](https://x.com/elonmusk/status/2135468295092342931)
 
 ---
 
