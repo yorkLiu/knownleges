@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6657 条推文
+> 📊 推文存档 - 共 6668 条推文
 
 ---
 
@@ -208,10 +208,6 @@ Can you imagine what would happen i…
 
 RT @KettlebellDan: time to shut down the data centers  https://t.co/XQaXTojBAi
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRomsqwDJ4seTH_oBDXRnWLDGt8_ikAAIiF2sb8JRYVQABPy-24uRX5QEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135435113030894031)
-
 ---
 
 ## 2026-12-23 02:02:31
@@ -221,10 +217,6 @@ RT @KettlebellDan: time to shut down the data centers  https://t.co/XQaXTojBAi
 **内容**:
 
 RT @DJSnM: SpaceX just confirmed we're go for a tower catch: https://t.co/uRsMxHHVH3
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRoWsqwC9EEtTjJGOh8Lw7sr1N-Ro0AAIhF2sb8JRYVRTR99XkgcWMAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135435830412063015)
 
 ---
 
@@ -236,8 +228,6 @@ RT @DJSnM: SpaceX just confirmed we're go for a tower catch: https://t.co/uRsMxH
 
 Starship is about to reentry the atmosphere and attempt to be caught by the tower!
 
-[查看原文](https://x.com/elonmusk/status/2135436168946676112)
-
 ---
 
 ## 2026-12-23 02:04:07
@@ -247,8 +237,6 @@ Starship is about to reentry the atmosphere and attempt to be caught by the towe
 **内容**:
 
 RT @elonmusk: Starship is about to reentry the atmosphere and attempt to be caught by the tower!
-
-[查看原文](https://x.com/elonmusk/status/2135436235976143086)
 
 ---
 
@@ -260,7 +248,146 @@ RT @elonmusk: Starship is about to reentry the atmosphere and attempt to be caug
 
 RT @SpaceX: Watch Starship Flight 16 https://t.co/Hn6kdGP8w2
 
-[查看原文](https://x.com/elonmusk/status/2135436244632953307)
+---
+
+## 2026-12-23 02:32:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Text your @Bot!
+
+[查看原文](https://x.com/elonmusk/status/2135443345250148566)
+
+---
+
+## 2026-12-23 02:36:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Super easy
+
+[查看原文](https://x.com/elonmusk/status/2135444348007301356)
+
+---
+
+## 2026-12-23 02:36:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JasonBud: Christmas is the perfect time to share Grok @Bot with your family. 
+
+No download required, just add Bot to any group chat
+
+[查看原文](https://x.com/elonmusk/status/2135444358967218394)
+
+---
+
+## 2026-12-23 02:38:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @RapidResponse47: "A Christmas present for our nation's youngest Americans. @SpaceX shares officially landed in your kids' @TrumpAccount…
+
+[查看原文](https://x.com/elonmusk/status/2135444956068372780)
+
+---
+
+## 2026-12-23 02:41:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ShanaDiez: Booster has cleared the way and Ship 43 is steadily on its way back to Starbase. A little gusty but within bounds right now.…
+
+[查看原文](https://x.com/elonmusk/status/2135445711621890323)
+
+---
+
+## 2026-12-23 02:42:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @nayibbukele: ¡Feliz Navidad! https://t.co/qeVuHtwRFp
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRo2sqx3QzLyyyRZhXKBU4qb2yrY_MAAIkF2sb8JRYVXELEytMSMlmAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135445955600056570)
+
+---
+
+## 2026-12-23 02:42:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @milichab: Today, start texting with @bot in iMessage. Bot can join your group chats, send and receive audio messages, and send pages to…
+
+[查看原文](https://x.com/elonmusk/status/2135445987028353154)
+
+---
+
+## 2026-12-23 02:43:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teddyschleifer: Some of the backstory about how Elon Musk came to make one of America's largest ever charitable gifts.
+
+https://t.co/0Z…
+
+[查看原文](https://x.com/elonmusk/status/2135446259984978210)
+
+---
+
+## 2026-12-23 02:45:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @e_matsyuk: The new X Calls are here. Faster, more reliable, and with a lot more features.
+Everything a call should be. https://t.co/VGt…
+
+[查看原文](https://x.com/elonmusk/status/2135446549400522759)
+
+---
+
+## 2026-12-23 02:45:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: After being in orbit for ~21 hours, Starship is preparing for its deorbit burn and reentry for a return to launch site catch at…
+
+[查看原文](https://x.com/elonmusk/status/2135446597085352292)
+
+---
+
+## 2026-12-23 02:48:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sourceryy: Elon biographer @ashleevance says @elonmusk is the only one building at China-level scale:
+
+“Between Tesla, SpaceX, even Neu…
+
+[查看原文](https://x.com/elonmusk/status/2135447387959394533)
 
 ---
 
