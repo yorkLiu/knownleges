@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6695 条推文
+> 📊 推文存档 - 共 6704 条推文
 
 ---
 
@@ -650,7 +650,124 @@ Yes
 
 RT @dhh: Anyone who owns a Model Y knows what exactly why. This is simply a spectacular car. I just had it drive me from Malibu to the airp…
 
-[查看原文](https://x.com/elonmusk/status/2135494597732376634)
+---
+
+## 2026-12-23 07:13:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+✨To the Stars ✨
+
+[查看原文](https://x.com/elonmusk/status/2135514014935302604)
+
+---
+
+## 2026-12-23 07:23:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jstyer: Starbase, TX, USA
+
+As the man says… Built on Earth, by humans. https://t.co/rYjKujSY7C
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRq2srCLEHPT0BO4-Q8THPssUXp-CYAAIuF2sb8JRYVbh6CeiT25oyAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135516620495696117)
+
+---
+
+## 2026-12-23 07:24:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Gift Grok @Bot to your friends &amp; family. They will love it!
+
+[查看原文](https://x.com/elonmusk/status/2135516928831574522)
+
+---
+
+## 2026-12-23 07:25:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TrungTPhan: Elon calling the Starship chopsticks catch almost exactly 5 years ago today:
+
+"Instead of putting landing legs on the boost…
+
+[查看原文](https://x.com/elonmusk/status/2135517064538226884)
+
+---
+
+## 2026-12-23 07:25:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+🇺🇸🇺🇸
+
+[查看原文](https://x.com/elonmusk/status/2135517130615595143)
+
+---
+
+## 2026-12-23 07:26:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Not_the_Bee: NYPD: Illegal alien rapes, strangles woman after being released from jail 38 times since February 2025
+https://t.co/ZILZ9d…
+
+[查看原文](https://x.com/elonmusk/status/2135517347129545073)
+
+---
+
+## 2026-12-23 07:26:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Aura_Explora: MODEL Y is the best selling car in the world and the only fully electric vehicle in the top 10, here's the ranking for 20…
+
+[查看原文](https://x.com/elonmusk/status/2135517465702699275)
+
+---
+
+## 2026-12-23 07:28:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArkkDaily: REUSABLE ROCKETS ARE CHANGING THE ECONOMICS OF SPACE
+
+@neiltyson explains how reusable launches and mass-produced satellites…
+
+[查看原文](https://x.com/elonmusk/status/2135517896734314707)
+
+---
+
+## 2026-12-23 07:30:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: "He's a really wonderful person and an inspiration to a lot of us."
+
+Dr. Michelle Thaller on @elonmusk https://t.co/cJQv…
+
+[查看原文](https://x.com/elonmusk/status/2135518402659680656)
 
 ---
 
