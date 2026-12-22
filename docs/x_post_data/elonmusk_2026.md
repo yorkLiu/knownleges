@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6617 条推文
+> 📊 推文存档 - 共 6625 条推文
 
 ---
 
@@ -505,8 +505,6 @@ RT @willdepue: maybe the best argument for this is Elon is basically never wrong
 
 RT @WalterIsaacson: Musk in 2023, with his son X holding his legs, staring at the launch tower after a meeting on how the mechazilla arms w…
 
-[查看原文](https://x.com/elonmusk/status/2135231563612999969)
-
 ---
 
 ## 2026-12-22 12:31:13
@@ -516,10 +514,6 @@ RT @WalterIsaacson: Musk in 2023, with his son X holding his legs, staring at th
 **内容**:
 
 RT @michaelnicollsx: March of the terabits! https://t.co/pfQ40fOlbh
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRl2sqA1Jbm5cfuvZWu7B_qDUV_F7YAALpFWsb8JRQVRNG25eX94XUAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135231660027236721)
 
 ---
 
@@ -531,8 +525,6 @@ RT @michaelnicollsx: March of the terabits! https://t.co/pfQ40fOlbh
 
 RT @willdepue: remember: everyone who sounded insane 5 years ago, talking about AIs replacing software engineers and breaking encryption an…
 
-[查看原文](https://x.com/elonmusk/status/2135231874054438920)
-
 ---
 
 ## 2026-12-22 12:35:16
@@ -543,7 +535,111 @@ RT @willdepue: remember: everyone who sounded insane 5 years ago, talking about 
 
 RT @AutisticClip: Asmongold was blown away watching another successful SpaceX Starship launch and V3 Super Heavy booster catch https://t.co…
 
-[查看原文](https://x.com/elonmusk/status/2135232680396718080)
+---
+
+## 2026-12-22 13:30:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @michaelnicollsx: Bastrop is the place for space
+
+[查看原文](https://x.com/elonmusk/status/2135246523340554318)
+
+---
+
+## 2026-12-22 13:30:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @vladtenev: Grok is this true
+
+[查看原文](https://x.com/elonmusk/status/2135246554047135756)
+
+---
+
+## 2026-12-22 13:31:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Rothmus: Social Security runs dry by 2032. 
+
+Elon just gave millions of kids SpaceX stock through Trump accounts.
+
+One is a ponzi doome…
+
+[查看原文](https://x.com/elonmusk/status/2135246762902433937)
+
+---
+
+## 2026-12-22 13:31:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @brivael: Usually, I say no.
+
+When a product asks to use my data to "improve the service," I almost always decline. Not out of paranoia.…
+
+[查看原文](https://x.com/elonmusk/status/2135246848063689162)
+
+---
+
+## 2026-12-22 13:31:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @techgreg: Young @SpaceX engineers making critical decisions in real time.
+
+Great behind-the-scenes footage. https://t.co/RQYuCrigWM
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRmGsqEd0eMq-iIAq1n9P8bs_9Xr_kAAJmFmsb8JRQVXzgI9v7IBmvAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135246954464760119)
+
+---
+
+## 2026-12-22 13:34:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cool
+
+[查看原文](https://x.com/elonmusk/status/2135247530057220493)
+
+---
+
+## 2026-12-22 13:51:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2135251831257223350)
+
+---
+
+## 2026-12-22 13:55:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Made on Earth by humans
+
+[查看原文](https://x.com/elonmusk/status/2135252921277177887)
 
 ---
 
