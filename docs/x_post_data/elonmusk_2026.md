@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6694 条推文
+> 📊 推文存档 - 共 6695 条推文
 
 ---
 
@@ -567,8 +567,6 @@ RT @sourceryy: Neuralink’s brain implant is the size of a quarter, wireless, &
 
 RT @beffjezos: Let the records show humans achieved the gating node in the tech tree to become multiplanetary before any serious AIs existe…
 
-[查看原文](https://x.com/elonmusk/status/2135481182855000216)
-
 ---
 
 ## 2026-12-23 05:03:03
@@ -578,8 +576,6 @@ RT @beffjezos: Let the records show humans achieved the gating node in the tech 
 **内容**:
 
 RT @sciam: SpaceX just did what no one has done before: return an entire orbital rocket to Earth. Starship’s Flight 16 was a historic succe…
-
-[查看原文](https://x.com/elonmusk/status/2135481266715685130)
 
 ---
 
@@ -593,8 +589,6 @@ RT @FutureJurvetson: For the first time in human history, an orbital rocket was 
 
 The booster, and now the upper starship s…
 
-[查看原文](https://x.com/elonmusk/status/2135482370329600205)
-
 ---
 
 ## 2026-12-23 05:10:31
@@ -604,8 +598,6 @@ The booster, and now the upper starship s…
 **内容**:
 
 RT @billlee: +1 humanity.  well done @elonmusk @spacex
-
-[查看原文](https://x.com/elonmusk/status/2135483144447168877)
 
 ---
 
@@ -618,8 +610,6 @@ RT @billlee: +1 humanity.  well done @elonmusk @spacex
 RT @Not_the_Bee: SpaceX accomplishes double catch of Starship and Super Heavy booster 🥳
 https://t.co/VD0hqP1eXi
 
-[查看原文](https://x.com/elonmusk/status/2135483504854991335)
-
 ---
 
 ## 2026-12-23 05:14:16
@@ -629,8 +619,6 @@ https://t.co/VD0hqP1eXi
 **内容**:
 
 RT @DaanBarnard: My Uber driver in Texas asked me the other day where my accent was from. When I said South Africa, she asked if what Presi…
-
-[查看原文](https://x.com/elonmusk/status/2135484088970871197)
 
 ---
 
@@ -642,10 +630,6 @@ RT @DaanBarnard: My Uber driver in Texas asked me the other day where my accent 
 
 RT @cb_doge: How it started.   v/s   How it's going https://t.co/VVGTGL3gb3
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRqmsq66J9Tr26YqnbhDx_6XzFNEqzAAIsF2sb8JRYVbMhbx18xuyLAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135484220055175450)
-
 ---
 
 ## 2026-12-23 05:24:52
@@ -656,7 +640,17 @@ RT @cb_doge: How it started.   v/s   How it's going https://t.co/VVGTGL3gb3
 
 Yes
 
-[查看原文](https://x.com/elonmusk/status/2135486753809310146)
+---
+
+## 2026-12-23 05:56:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dhh: Anyone who owns a Model Y knows what exactly why. This is simply a spectacular car. I just had it drive me from Malibu to the airp…
+
+[查看原文](https://x.com/elonmusk/status/2135494597732376634)
 
 ---
 
