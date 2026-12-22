@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6607 条推文
+> 📊 推文存档 - 共 6608 条推文
 
 ---
 
@@ -433,9 +433,19 @@ RT @Starlink: Starlink enabling real-time video streaming from orbit 🛰️🚀
 
 RT @Richard_Harambe: Shareholder Kids watching spacex launches now https://t.co/OLx2RikMqE
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRkmspwe7a6cO7WukfeqMnGlFLZqIiAALPE2sbROVQVcnVsO0qC6KRAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2135162256224657719)
+## 2026-12-22 09:20:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @johnarnold: Huge respect to Airbnb co-founder @jgebbia, who continues to show what DOGE could have and should have been.
+
+Now America's…
+
+[查看原文](https://x.com/elonmusk/status/2135183710659969375)
 
 ---
 
