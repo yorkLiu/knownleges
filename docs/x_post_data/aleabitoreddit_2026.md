@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 756 条推文
+> 📊 推文存档 - 共 757 条推文
 
 ---
 
@@ -39,11 +39,27 @@ Even if aggregate AI capex moderates, we’ll see acceleration in certain upstre
 
 Upstream supply chains &gt; aggregate AI https://t.co/KxOuOujUK5
 
+---
+
+## 2026-12-22 17:06:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Wow, Ibiden capacity is nearly sold out nearly through 2035.
+
+Close to an entire decade of demand visibility is insane, with $NVDA doing a lot of work.
+
+Even if aggregate AI capex moderates, we’ll see acceleration in certain upstream bottlenecks.
+
+Upstream supply chains &gt; https://t.co/KveZfjbzq8
+
 <img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRm2sqPXd1PotlmN3svgg27K2rD0iIAAJpFmsb8JRYVXqnVTJsBW6DAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
 
 <img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRnGsqPXvgrYSAJKhCRu6hx9QMLmWkAAJqFmsb8JRYVY1HQgHjhfknAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
 
-[查看原文](https://x.com/aleabitoreddit/status/2135300763605938426)
+[查看原文](https://x.com/aleabitoreddit/status/2135300813413355548)
 
 ---
 

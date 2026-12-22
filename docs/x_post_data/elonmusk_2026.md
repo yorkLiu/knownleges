@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6630 条推文
+> 📊 推文存档 - 共 6632 条推文
 
 ---
 
@@ -633,8 +633,6 @@ Made on Earth by humans
 
 RT @XFreeze: SpaceX’s Dan Huot just shared an incredible animation showing how rocket reusability completely transformed the frequency of s…
 
-[查看原文](https://x.com/elonmusk/status/2135255206136811570)
-
 ---
 
 ## 2026-12-22 14:05:50
@@ -646,8 +644,6 @@ RT @XFreeze: SpaceX’s Dan Huot just shared an incredible animation showing how
 RT @AJamesMcCarthy: I just looked at some of the photos from my remote cameras I left near the pad, and WOW! 
 
 Look at the pattern of the e…
-
-[查看原文](https://x.com/elonmusk/status/2135255472685076918)
 
 ---
 
@@ -663,8 +659,6 @@ RT @ArthurMacwaters: day in the life during the singularity
 &gt; openai releases insane model 
 &gt; anthropic releases insane model…
 
-[查看原文](https://x.com/elonmusk/status/2135256145409302701)
-
 ---
 
 ## 2026-12-22 14:14:00
@@ -676,8 +670,6 @@ RT @ArthurMacwaters: day in the life during the singularity
 RT @Rothmus: Christmas came early. My kids each got 2 shares of $SPCX in their Trump accounts.
 
 Merry Christmas @elonmusk and @SpaceX! ✝️🎄🎅…
-
-[查看原文](https://x.com/elonmusk/status/2135257529169158499)
 
 ---
 
@@ -691,7 +683,31 @@ RT @Cyber_Trailer: Tesla is not a luxury brand.
 
 Sterling just paid extra money so that he could shit can his Mercedes S class before the l…
 
-[查看原文](https://x.com/elonmusk/status/2135258806812823955)
+---
+
+## 2026-12-22 17:24:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @eddylazzarin: Glad that Elon is finally giving something back.
+
+He only brought us the complete reinvention of safe electric cars, self…
+
+[查看原文](https://x.com/elonmusk/status/2135305399838347668)
+
+---
+
+## 2026-12-22 17:28:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @bp22: FYSA: I told a friend always have @grok in your adversarial review team, because it doesn't have group think, and when doing crit…
+
+[查看原文](https://x.com/elonmusk/status/2135306560893047215)
 
 ---
 
