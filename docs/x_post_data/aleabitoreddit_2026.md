@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 755 条推文
+> 📊 推文存档 - 共 756 条推文
 
 ---
 
@@ -23,9 +23,27 @@ The 100mW lasers are expected to go into multiple optical module manufacturers, 
 
 I really don't think markets know what's up and coming yet https://t.co/gY3RbCOzaP
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRmWsqLu3Y6kqpct8sDashypE5c2RiAAJJFmsb8JRYVbALB0ltu9fGAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2135280826011291827)
+## 2026-12-22 17:05:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Wow, Ibiden capacity is nearly sold out nearly through 2035.
+
+Close to an entire demand visibility is insane, with $NVDA doing a lot of work.
+
+Even if aggregate AI capex moderates, we’ll see acceleration in certain upstream bottlenecks.
+
+Upstream supply chains &gt; aggregate AI https://t.co/KxOuOujUK5
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRm2sqPXd1PotlmN3svgg27K2rD0iIAAJpFmsb8JRYVXqnVTJsBW6DAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRnGsqPXvgrYSAJKhCRu6hx9QMLmWkAAJqFmsb8JRYVY1HQgHjhfknAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2135300763605938426)
 
 ---
 
