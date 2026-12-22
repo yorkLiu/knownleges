@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6679 条推文
+> 📊 推文存档 - 共 6686 条推文
 
 ---
 
@@ -473,8 +473,6 @@ Today marks the first time in history that an orbital rocket has been recovered 
 
 Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,
 
-[查看原文](https://x.com/elonmusk/status/2135465970013499459)
-
 ---
 
 ## 2026-12-23 04:11:31
@@ -485,7 +483,101 @@ Both ship and booster are in good shape and will be reflown. Reusability is the 
 
 RT @SpaceX: This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the e…
 
-[查看原文](https://x.com/elonmusk/status/2135468295092342931)
+---
+
+## 2026-12-23 04:35:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @poteto: One small catch for mankind https://t.co/I7kZUOTcAq
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRqWsq5GWT46xxmCpm9TuyQdrPfMQeAAIrF2sb8JRYVa7elb01L5LCAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135474323435446652)
+
+---
+
+## 2026-12-23 04:35:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Catch as catch can  https://t.co/qqgi5gF8yZ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRqGsq5GMUC9kX9nB4Z8hLw6mmY8TNAAIqF2sb8JRYVTukvUo5OxcVAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135474433292898325)
+
+---
+
+## 2026-12-23 04:36:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ABC: JUST IN: SpaceX has achieved a historic "double catch." Starship returned to the launch site in Texas and was successfully caught…
+
+[查看原文](https://x.com/elonmusk/status/2135474617397739889)
+
+---
+
+## 2026-12-23 04:37:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cspan: "The holy grail!"
+ 
+@SpaceX starship is caught/recovered. https://t.co/HeljFpzQmN
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRp2sq5GCosMorsKDuX05h_vBzL7dzAAIpF2sb8JRYVZFWNlKzX30nAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135474880154136860)
+
+---
+
+## 2026-12-23 04:38:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NASASpaceflight: Starship Flight 16 - Ship 43 has been CAUGHT after Booster 23 was also CAUGHT. The entire orbital-class launch vehicle…
+
+[查看原文](https://x.com/elonmusk/status/2135474993312264221)
+
+---
+
+## 2026-12-23 04:39:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Liftoff, booster catch, Starship catch, all in one incredible flight. 🔥 https://t.co/itk0sZbD5w
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRpmsq5F0qKQ48lquDCa3PzAPD05E-AAIoF2sb8JRYVUUxD2Sk9RcrAQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135475266306691300)
+
+---
+
+## 2026-12-23 04:39:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sourceryy: Neuralink’s brain implant is the size of a quarter, wireless, &amp; hidden under your hair
+
+@ashleevance says the device itself…
+
+[查看原文](https://x.com/elonmusk/status/2135475456463757361)
 
 ---
 
