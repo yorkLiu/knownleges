@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6652 条推文
+> 📊 推文存档 - 共 6657 条推文
 
 ---
 
@@ -89,8 +89,6 @@ RT @iliketeslas: This is the nicest thing anyone has ever done for American kids
 
 RT @javiernegre10: En Sudáfrica 3 hombres confiesan en cámara que asaltaron una granja de una familia blanca, asesinaron al padre y metiero…
 
-[查看原文](https://x.com/elonmusk/status/2135420710382428321)
-
 ---
 
 ## 2026-12-23 01:03:06
@@ -100,8 +98,6 @@ RT @javiernegre10: En Sudáfrica 3 hombres confiesan en cámara que asaltaron un
 **内容**:
 
 RT @aaronburnett: SpaceX investors are a bunch of babies
-
-[查看原文](https://x.com/elonmusk/status/2135420877458296923)
 
 ---
 
@@ -119,8 +115,6 @@ Flight 3: Mar 14 2024
 Flight 4: Jun 6 2024
 Flight 5: Oct…
 
-[查看原文](https://x.com/elonmusk/status/2135421033389633912)
-
 ---
 
 ## 2026-12-23 01:04:18
@@ -130,8 +124,6 @@ Flight 5: Oct…
 **内容**:
 
 RT @adonispara: Almost every crisis in the West right now is literally sitting inside this one paragraph from Plutarch. https://t.co/OYDoIp…
-
-[查看原文](https://x.com/elonmusk/status/2135421182153249077)
 
 ---
 
@@ -145,8 +137,6 @@ RT @dkmitc: $SPCX Stock Certificates printed and framed! Thank you again @SpaceX
 
 I had Grok Bot take my Screenshots and imp…
 
-[查看原文](https://x.com/elonmusk/status/2135421267972915544)
-
 ---
 
 ## 2026-12-23 01:07:47
@@ -156,8 +146,6 @@ I had Grok Bot take my Screenshots and imp…
 **内容**:
 
 Tesla self-driving is awesome
-
-[查看原文](https://x.com/elonmusk/status/2135422058850816395)
 
 ---
 
@@ -170,8 +158,6 @@ Tesla self-driving is awesome
 RT @_sholtodouglas: @SenWarren This is bad policy - it won't help anything.
 
 Your focus should be on the guardrails around AI development a…
-
-[查看原文](https://x.com/elonmusk/status/2135423945838858249)
 
 ---
 
@@ -186,8 +172,6 @@ Extremely good person 🙏
 Extremely good friend 💙
 Extremely good Dad 🧑‍🍼
 
-[查看原文](https://x.com/elonmusk/status/2135424254489612599)
-
 ---
 
 ## 2026-12-23 01:16:53
@@ -199,8 +183,6 @@ Extremely good Dad 🧑‍🍼
 RT @BillyM2k: remember it only costs 5.6 billion dollars to end world hunger according to all the people screaming at elon musk about it
 
 w…
-
-[查看原文](https://x.com/elonmusk/status/2135424348509065598)
 
 ---
 
@@ -216,7 +198,69 @@ This is infuriating.
 
 Can you imagine what would happen i…
 
-[查看原文](https://x.com/elonmusk/status/2135424401340236172)
+---
+
+## 2026-12-23 01:59:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KettlebellDan: time to shut down the data centers  https://t.co/XQaXTojBAi
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRomsqwDJ4seTH_oBDXRnWLDGt8_ikAAIiF2sb8JRYVQABPy-24uRX5QEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135435113030894031)
+
+---
+
+## 2026-12-23 02:02:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DJSnM: SpaceX just confirmed we're go for a tower catch: https://t.co/uRsMxHHVH3
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRoWsqwC9EEtTjJGOh8Lw7sr1N-Ro0AAIhF2sb8JRYVRTR99XkgcWMAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135435830412063015)
+
+---
+
+## 2026-12-23 02:03:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship is about to reentry the atmosphere and attempt to be caught by the tower!
+
+[查看原文](https://x.com/elonmusk/status/2135436168946676112)
+
+---
+
+## 2026-12-23 02:04:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: Starship is about to reentry the atmosphere and attempt to be caught by the tower!
+
+[查看原文](https://x.com/elonmusk/status/2135436235976143086)
+
+---
+
+## 2026-12-23 02:04:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Watch Starship Flight 16 https://t.co/Hn6kdGP8w2
+
+[查看原文](https://x.com/elonmusk/status/2135436244632953307)
 
 ---
 
