@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 758 条推文
+> 📊 推文存档 - 共 759 条推文
 
 ---
 
@@ -23,11 +23,23 @@ and subsequently analyzed by financial brokers in Japanese. But good time to bri
 
 1. Re: recent market https://t.co/hShaEBhqXd
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRnmsqoyHGqr73ol1JpzTpBAUWnVdcAAILF2sb8JRYVZx0-WaiDUDCAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRn2sqoyWz0hsIG-P6mbVVT0eFV1ZoAAIMF2sb8JRYVWcQJ7rlpAJYAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-23 01:35:25
 
-[查看原文](https://x.com/aleabitoreddit/status/2135408593386324239)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I'm glad $AGLT is up +171% this past month and it's been my favorite public US humanoid name. 
+
+I shared my longer term ideas on physical AI very early on; as seen with Agility, Leaderdrive, Unitree, and Harmonic Drive.
+
+But Humanoids/Physical AI has definitely become more https://t.co/DF0V9FPvIh
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRoGsquOyp1-Jsz71AyTa1f5q1Rnv-AAIeF2sb8JRYVb1yjHuIiOG_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2135429011136549040)
 
 ---
 
