@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6632 条推文
+> 📊 推文存档 - 共 6635 条推文
 
 ---
 
@@ -695,8 +695,6 @@ RT @eddylazzarin: Glad that Elon is finally giving something back.
 
 He only brought us the complete reinvention of safe electric cars, self…
 
-[查看原文](https://x.com/elonmusk/status/2135305399838347668)
-
 ---
 
 ## 2026-12-22 17:28:50
@@ -707,7 +705,44 @@ He only brought us the complete reinvention of safe electric cars, self…
 
 RT @bp22: FYSA: I told a friend always have @grok in your adversarial review team, because it doesn't have group think, and when doing crit…
 
-[查看原文](https://x.com/elonmusk/status/2135306560893047215)
+---
+
+## 2026-12-22 18:21:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them r…
+
+[查看原文](https://x.com/elonmusk/status/2135319883927699552)
+
+---
+
+## 2026-12-22 18:23:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PhilipJohnston: Hardly anyone has internalised this yet. A half filled Starship is about to have done $300 per kg to LEO 😱
+
+[查看原文](https://x.com/elonmusk/status/2135320377706361119)
+
+---
+
+## 2026-12-22 18:27:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Timboo: I don’t think people fully appreciate what Starship + Starlink V3 means for $SPCX.
+
+Flight 14: 26 V3s = 26 Tbps
+Flight 15: 26 V…
+
+[查看原文](https://x.com/elonmusk/status/2135321240919236881)
 
 ---
 
