@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6674 条推文
+> 📊 推文存档 - 共 6677 条推文
 
 ---
 
@@ -375,8 +375,6 @@ RT @sourceryy: Elon biographer @ashleevance says @elonmusk is the only one build
 
 RT @JohnCleese: The idea behind muticulturalism is NOT to have one culture dominating all the others
 
-[查看原文](https://x.com/elonmusk/status/2135449381159780374)
-
 ---
 
 ## 2026-12-23 03:02:01
@@ -388,8 +386,6 @@ RT @JohnCleese: The idea behind muticulturalism is NOT to have one culture domin
 Neuralink is many leagues ahead of any other brain interface technology. 
 
 It is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.
-
-[查看原文](https://x.com/elonmusk/status/2135450804199043284)
 
 ---
 
@@ -403,8 +399,6 @@ Neuralink Blindsight is ready for the first human implant, just awaiting FDA app
 
 It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.
 
-[查看原文](https://x.com/elonmusk/status/2135451845967634938)
-
 ---
 
 ## 2026-12-23 03:07:53
@@ -414,8 +408,6 @@ It is capable of restoring sight to people who are completely blind and has alre
 **内容**:
 
 RT @Nate_Esparza: Starlink Mini with a built-in battery is wild, you can literally post on 𝕏 from anywhere on earth now 🚀
-
-[查看原文](https://x.com/elonmusk/status/2135452281596264616)
 
 ---
 
@@ -427,8 +419,6 @@ RT @Nate_Esparza: Starlink Mini with a built-in battery is wild, you can literal
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2135452303075512483)
-
 ---
 
 ## 2026-12-23 03:10:40
@@ -439,9 +429,45 @@ True
 
 RT @PsyopAnime: Mission success https://t.co/7MG6Tfwn40
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRpGsqzreoct0FSFY5pl9Yoc_UFJYGAAIlF2sb8JRYVa2zYnyO9206AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2135452980912828433)
+## 2026-12-23 03:30:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship entering the atmosphere  https://t.co/XEhvIlaet7
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRpWsq1fsQMmkdBWvGdDLZoaKDM_nPAAInF2sb8JRYVZeqgcM3rgFXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135458009702666748)
+
+---
+
+## 2026-12-23 03:30:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SMB_Attorney: Grok Bot ordered Ramen takeout for me tonight.
+
+Unfortunately, when I showed up, they hadn’t prepared the order b/c they…
+
+[查看原文](https://x.com/elonmusk/status/2135458092158787834)
+
+---
+
+## 2026-12-23 03:39:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @zerohedge: Watch Live: SpaceX Goes For "Holy Grail Of Rocketry" With Historic Starship Catch Attempt https://t.co/aPpEjOHNlj
+
+[查看原文](https://x.com/elonmusk/status/2135460280796602662)
 
 ---
 
