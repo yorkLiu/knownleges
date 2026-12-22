@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6612 条推文
+> 📊 推文存档 - 共 6613 条推文
 
 ---
 
@@ -465,8 +465,6 @@ RT @SpaceX: Starship is changing how humanity launches to space. Full and rapid 
 
 Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028
 
-[查看原文](https://x.com/elonmusk/status/2135210947665125883)
-
 ---
 
 ## 2026-12-22 11:20:38
@@ -476,10 +474,6 @@ Increases in both Starship payload capacity and Starlink satellite bandwidth wil
 **内容**:
 
 RT @SpaceX: Liftoff and return of Super Heavy Booster 23, the first V3 booster to launch and return for catch https://t.co/A0xVIIPper
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRlmsp7Yp86PDX3G6IZZUMjamOtbV6AAJBFGsbROVQVddh91bOCyNSAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135213896973664585)
 
 ---
 
@@ -491,9 +485,17 @@ RT @SpaceX: Liftoff and return of Super Heavy Booster 23, the first V3 booster t
 
 RT @SpaceX: Starship performs its orbital insertion burn and is now orbiting Earth https://t.co/p1FQZWPc4W
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRlWsp7YdZdMVWvO5rE6wtCmwuX9WNAAJAFGsbROVQVb6NR74a3McYAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2135214852591456723)
+## 2026-12-22 11:29:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @willdepue: maybe the best argument for this is Elon is basically never wrong on his repeated predictions, just early, and only early us…
+
+[查看原文](https://x.com/elonmusk/status/2135216120252465509)
 
 ---
 
