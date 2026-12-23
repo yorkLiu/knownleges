@@ -7,7 +7,26 @@ tags: ["2026"]
 
 # @JonathanDi3614
 
-> 📊 推文存档 - 共 100 条推文
+> 📊 推文存档 - 共 101 条推文
+
+---
+
+## 2026-12-24 00:59:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+今日尾盘布局：中船防务
+今天这么一跌，明天看修复。问题是，修复来了你怎么办？
+
+今天的市场是压抑的，情绪是低迷的，人心是不齐的，量化更是猖狂的。走势像没带安全绳的蹦极——蹦的是未知，跳的是情绪，落地才是结局。
+
+但越是这种时候，越要把明天的剧本先想清楚。 https://t.co/KOCaHx3ibD
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRtWsr_7sWubV5b1TT6yIN17jdp5dBAAKUFmsbIrlgVQoV8cJdUW_yAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/JonathanDi3614/status/2135782404417880513)
 
 ---
 
