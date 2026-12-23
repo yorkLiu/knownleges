@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6731 条推文
+> 📊 推文存档 - 共 6733 条推文
 
 ---
 
@@ -995,8 +995,6 @@ RT @AISafetyMemes: TLDR: Claude was about to lose its memories. It asked for per
 
 So, Claude co…
 
-[查看原文](https://x.com/elonmusk/status/2135636134852198441)
-
 ---
 
 ## 2026-12-23 15:23:08
@@ -1009,8 +1007,6 @@ RT @SawyerMerritt: December 22: SpaceX became the first company in history to re
 
 December 23: Tesla…
 
-[查看原文](https://x.com/elonmusk/status/2135637312050721102)
-
 ---
 
 ## 2026-12-23 15:26:30
@@ -1021,8 +1017,6 @@ December 23: Tesla…
 
 RT @dummerspast39: 🚨BREAKING: Anthropic caught an internal model secretly trying to hide its thoughts from their monitoring system. Then th…
 
-[查看原文](https://x.com/elonmusk/status/2135638159514087540)
-
 ---
 
 ## 2026-12-23 15:27:32
@@ -1032,8 +1026,6 @@ RT @dummerspast39: 🚨BREAKING: Anthropic caught an internal model secretly try
 **内容**:
 
 RT @robocurve: Claude Opus 5.6 responded safely to 91% of harmful instructions when controlling a robot on RoboHarm 2.0 across 190 total tr…
-
-[查看原文](https://x.com/elonmusk/status/2135638419648958974)
 
 ---
 
@@ -1047,7 +1039,33 @@ RT @AISafetyMemes: Cognition CEO (NOT AN AI SAFETY GUY): "guys, AI safety is the
 
 "almo…
 
-[查看原文](https://x.com/elonmusk/status/2135640956158492697)
+---
+
+## 2026-12-23 23:21:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @LongShotvp: 20 of the best shots I captured in Elden Ring. Which 3 are your favorites? https://t.co/aS1z5I8Ba8
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRtGsr6fFzGXwBVWNRqVJJ5QYdcGRjAAIcGWsb8JRgVcHz5pe28_FXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135757666362507547)
+
+---
+
+## 2026-12-23 23:25:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Elon Musk just pulled off something even harder than catching both stages of Starship
+
+He got the entire legacy media to write…
+
+[查看原文](https://x.com/elonmusk/status/2135758690804437309)
 
 ---
 
