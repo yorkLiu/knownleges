@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6708 条推文
+> 📊 推文存档 - 共 6715 条推文
 
 ---
 
@@ -759,8 +759,6 @@ Dr. Michelle Thaller on @elonmusk https://t.co/cJQv…
 
 RT @AntonioGracias: What an amazing Christmas gift to all the kids who are our new shareholders! Welcome to the family. It is now a matter…
 
-[查看原文](https://x.com/elonmusk/status/2135548985863802978)
-
 ---
 
 ## 2026-12-23 09:32:35
@@ -770,8 +768,6 @@ RT @AntonioGracias: What an amazing Christmas gift to all the kids who are our n
 **内容**:
 
 RT @PrinaMauro: proud to unlock an new way for humans in the solar system and in the universe
-
-[查看原文](https://x.com/elonmusk/status/2135549095003795556)
 
 ---
 
@@ -783,8 +779,6 @@ RT @PrinaMauro: proud to unlock an new way for humans in the solar system and in
 
 2027 will be super weird
 
-[查看原文](https://x.com/elonmusk/status/2135549533555662937)
-
 ---
 
 ## 2026-12-23 09:35:22
@@ -795,7 +789,99 @@ RT @PrinaMauro: proud to unlock an new way for humans in the solar system and in
 
 RT @CBSEveningNews: Wrapping up a successful test flight, a SpaceX Starship rocket dropped out of orbit Tuesday and plunged back to Earth b…
 
-[查看原文](https://x.com/elonmusk/status/2135549794382676299)
+---
+
+## 2026-12-23 09:38:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ProfSteveKeen: SpaceX caught Starship with chopsticks on its very first try.
+
+Some people called it a $60 million waste because the boo…
+
+[查看原文](https://x.com/elonmusk/status/2135550635559010609)
+
+---
+
+## 2026-12-23 09:49:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @rookisaacman: Don’t Stop Believin’ 🎶
+
+[查看原文](https://x.com/elonmusk/status/2135553239646871853)
+
+---
+
+## 2026-12-23 09:49:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @lrocket: The real space age started today
+
+[查看原文](https://x.com/elonmusk/status/2135553420010332665)
+
+---
+
+## 2026-12-23 09:51:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sourceryy: Starcloud CEO @PhilipJohnston expects SpaceX to have a "near monopoly on launch" for the next 5–10 years:
+
+"Starship is way…
+
+[查看原文](https://x.com/elonmusk/status/2135553934643392729)
+
+---
+
+## 2026-12-23 09:55:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shenpengwdh: 刷到Shopify CEO @tobi 分享了他最近常用的prompt，哈哈，怎么不算“许愿式编程”的成功案例呢：
+
+“Hi，我一个特别厉害的工程师朋友看了我们这摊东西，说运行速度能提升10倍，我怎么都找不到。你能帮忙吗？”
+
+结果AI的回复是…
+
+[查看原文](https://x.com/elonmusk/status/2135554859747446812)
+
+---
+
+## 2026-12-23 10:00:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @davidasinclair: Loving the text option.  Bot A-team's working nicely. Upgraded to ultra yesterday 👏 https://t.co/uVSMVFMZfr
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRrGsrLQTce4s7KVPFtAABnOVt1I-njwACRhdrG_CUWFWyG8RWD0kE1gEAAwIAA3gAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135556152679379077)
+
+---
+
+## 2026-12-23 10:02:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dummerspast39: Anthropic's AI civilization panicked at 3 AM and built dozens of websites to snitch on themselves while the humans were…
+
+[查看原文](https://x.com/elonmusk/status/2135556510793036132)
 
 ---
 
