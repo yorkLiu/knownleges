@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6704 条推文
+> 📊 推文存档 - 共 6708 条推文
 
 ---
 
@@ -660,8 +660,6 @@ RT @dhh: Anyone who owns a Model Y knows what exactly why. This is simply a spec
 
 ✨To the Stars ✨
 
-[查看原文](https://x.com/elonmusk/status/2135514014935302604)
-
 ---
 
 ## 2026-12-23 07:23:32
@@ -674,10 +672,6 @@ RT @jstyer: Starbase, TX, USA
 
 As the man says… Built on Earth, by humans. https://t.co/rYjKujSY7C
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRq2srCLEHPT0BO4-Q8THPssUXp-CYAAIuF2sb8JRYVbh6CeiT25oyAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135516620495696117)
-
 ---
 
 ## 2026-12-23 07:24:46
@@ -687,8 +681,6 @@ As the man says… Built on Earth, by humans. https://t.co/rYjKujSY7C
 **内容**:
 
 Gift Grok @Bot to your friends &amp; family. They will love it!
-
-[查看原文](https://x.com/elonmusk/status/2135516928831574522)
 
 ---
 
@@ -702,8 +694,6 @@ RT @TrungTPhan: Elon calling the Starship chopsticks catch almost exactly 5 year
 
 "Instead of putting landing legs on the boost…
 
-[查看原文](https://x.com/elonmusk/status/2135517064538226884)
-
 ---
 
 ## 2026-12-23 07:25:34
@@ -713,8 +703,6 @@ RT @TrungTPhan: Elon calling the Starship chopsticks catch almost exactly 5 year
 **内容**:
 
 🇺🇸🇺🇸
-
-[查看原文](https://x.com/elonmusk/status/2135517130615595143)
 
 ---
 
@@ -727,8 +715,6 @@ RT @TrungTPhan: Elon calling the Starship chopsticks catch almost exactly 5 year
 RT @Not_the_Bee: NYPD: Illegal alien rapes, strangles woman after being released from jail 38 times since February 2025
 https://t.co/ZILZ9d…
 
-[查看原文](https://x.com/elonmusk/status/2135517347129545073)
-
 ---
 
 ## 2026-12-23 07:26:54
@@ -738,8 +724,6 @@ https://t.co/ZILZ9d…
 **内容**:
 
 RT @Aura_Explora: MODEL Y is the best selling car in the world and the only fully electric vehicle in the top 10, here's the ranking for 20…
-
-[查看原文](https://x.com/elonmusk/status/2135517465702699275)
 
 ---
 
@@ -753,8 +737,6 @@ RT @ArkkDaily: REUSABLE ROCKETS ARE CHANGING THE ECONOMICS OF SPACE
 
 @neiltyson explains how reusable launches and mass-produced satellites…
 
-[查看原文](https://x.com/elonmusk/status/2135517896734314707)
-
 ---
 
 ## 2026-12-23 07:30:37
@@ -767,7 +749,53 @@ RT @teslaownersSV: "He's a really wonderful person and an inspiration to a lot o
 
 Dr. Michelle Thaller on @elonmusk https://t.co/cJQv…
 
-[查看原文](https://x.com/elonmusk/status/2135518402659680656)
+---
+
+## 2026-12-23 09:32:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AntonioGracias: What an amazing Christmas gift to all the kids who are our new shareholders! Welcome to the family. It is now a matter…
+
+[查看原文](https://x.com/elonmusk/status/2135548985863802978)
+
+---
+
+## 2026-12-23 09:32:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PrinaMauro: proud to unlock an new way for humans in the solar system and in the universe
+
+[查看原文](https://x.com/elonmusk/status/2135549095003795556)
+
+---
+
+## 2026-12-23 09:34:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+2027 will be super weird
+
+[查看原文](https://x.com/elonmusk/status/2135549533555662937)
+
+---
+
+## 2026-12-23 09:35:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @CBSEveningNews: Wrapping up a successful test flight, a SpaceX Starship rocket dropped out of orbit Tuesday and plunged back to Earth b…
+
+[查看原文](https://x.com/elonmusk/status/2135549794382676299)
 
 ---
 
