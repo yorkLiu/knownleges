@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6740 条推文
+> 📊 推文存档 - 共 6742 条推文
 
 ---
 
@@ -39,8 +39,6 @@ Yup
 
 RT @SawyerMerritt: SpaceX has just released a statement clarifying its involvement and support for Ukraine, and to address misinformation a…
 
-[查看原文](https://x.com/elonmusk/status/2135776917307744552)
-
 ---
 
 ## 2026-12-24 00:38:53
@@ -50,8 +48,6 @@ RT @SawyerMerritt: SpaceX has just released a statement clarifying its involveme
 **内容**:
 
 Catching Super Heavy
-
-[查看原文](https://x.com/elonmusk/status/2135777174116589917)
 
 ---
 
@@ -63,8 +59,6 @@ Catching Super Heavy
 
 RT @hubermanlab: Amazing. For decades at the various vision &amp; regeneration conferences people would debate if molecular or engineered devic…
 
-[查看原文](https://x.com/elonmusk/status/2135779173285454338)
-
 ---
 
 ## 2026-12-24 01:07:07
@@ -75,7 +69,31 @@ RT @hubermanlab: Amazing. For decades at the various vision &amp; regeneration c
 
 First Cybercab delivery to an external customer
 
-[查看原文](https://x.com/elonmusk/status/2135784277367533998)
+---
+
+## 2026-12-24 01:11:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+It delivered itself, naturally
+
+[查看原文](https://x.com/elonmusk/status/2135785442687795521)
+
+---
+
+## 2026-12-24 01:12:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shaunmmaguire: @DarioCpx *** THIS IS NOT INVESTMENT ADVICE ***
+
+The world has never seen a company like SpaceX. I think you're underest…
+
+[查看原文](https://x.com/elonmusk/status/2135785628608733406)
 
 ---
 
