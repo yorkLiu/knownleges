@@ -7,7 +7,25 @@ tags: ["2026"]
 
 # @JonathanDi3614
 
-> 📊 推文存档 - 共 99 条推文
+> 📊 推文存档 - 共 100 条推文
+
+---
+
+## 2026-12-23 11:39:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+分歧，就是给低吸留的门。
+
+大阳线大概率在1到3天内出来，这个预判我放在这里。但比“来不来”更关键的，是别站错队。
+
+指数杀跌不可怕，可怕的是大盘真弹了，你手上拿的却不是资金认的方向。别人吃肉，你连汤都喝不上。上错车，比空仓难受十倍。 https://t.co/4RbRwJWNGV
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRrWsrQtAm76eroFRrWNOEhcd8n07GAAKhFmsb8JRgVTz095-NTUbbAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/JonathanDi3614/status/2135581101204853024)
 
 ---
 
