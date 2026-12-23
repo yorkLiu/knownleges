@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6756 条推文
+> 📊 推文存档 - 共 6757 条推文
 
 ---
 
@@ -239,7 +239,18 @@ Be sure to claim accounts for your kids!
 
 RT @jayplemons: Joe Rogan celebrates SpaceX catching both the booster and Starship: “This is the thing that no one’s been able to achieve b…
 
-[查看原文](https://x.com/elonmusk/status/2135826489371431223)
+---
+
+## 2026-12-24 07:02:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @neuralink: We’re excited to share that the first participant of the LINK Pivotal Study has received their Neuralink implant. 
+We look f…
+
+[查看原文](https://x.com/elonmusk/status/2135873835257995269)
 
 ---
 
