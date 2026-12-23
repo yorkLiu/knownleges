@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6755 条推文
+> 📊 推文存档 - 共 6756 条推文
 
 ---
 
@@ -165,10 +165,6 @@ Today, we’re figuring out how to leave the planet https://t.…
 
 RT @OPteemyst: Important to clarify 4 years ago this tweet saved the world and no one noticed https://t.co/L7m7m8yohP
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRuGssFY_jWJxlP-i5M4JhT7FyPnLqAAKoFmsbIrlgVQV1-JypxFANAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135800130087583786)
-
 ---
 
 ## 2026-12-24 02:27:02
@@ -178,8 +174,6 @@ RT @OPteemyst: Important to clarify 4 years ago this tweet saved the world and n
 **内容**:
 
 RT @anomsiiwa: Of the five vice presidents leading different parts of SpaceX's Starship and Raptor programmes, you might expect at least so…
-
-[查看原文](https://x.com/elonmusk/status/2135804390527377479)
 
 ---
 
@@ -191,8 +185,6 @@ RT @anomsiiwa: Of the five vice presidents leading different parts of SpaceX's S
 
 Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon
 
-[查看原文](https://x.com/elonmusk/status/2135805341401329983)
-
 ---
 
 ## 2026-12-24 02:32:01
@@ -202,10 +194,6 @@ Just three Starship early production flights, carrying about half standard load,
 **内容**:
 
 RT @k9_reaper: One of the greatest short documentaries ever made on South Africa https://t.co/ZMX0uVuItK
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRt2ssFYsH5XUUduUboVvizJzY0qMLAAKnFmsbIrlgVUGYGjikOfYYAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135805643475038436)
 
 ---
 
@@ -219,8 +207,6 @@ RT @aelluswamy: Cybercab delivering itself to its owner. Beginning of a new era.
 
 Congratulations and Merry Christmas!
 
-[查看原文](https://x.com/elonmusk/status/2135805978595742003)
-
 ---
 
 ## 2026-12-24 02:35:56
@@ -233,8 +219,6 @@ RT @parisingh: Sergey Brin, GG, Jamie, Miyuki and I saw Starship's Flight 15 shi
 
 Honestly, we all teared up when ship…
 
-[查看原文](https://x.com/elonmusk/status/2135806627433631981)
-
 ---
 
 ## 2026-12-24 02:39:47
@@ -245,7 +229,17 @@ Honestly, we all teared up when ship…
 
 Be sure to claim accounts for your kids!
 
-[查看原文](https://x.com/elonmusk/status/2135807600482742397)
+---
+
+## 2026-12-24 03:54:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jayplemons: Joe Rogan celebrates SpaceX catching both the booster and Starship: “This is the thing that no one’s been able to achieve b…
+
+[查看原文](https://x.com/elonmusk/status/2135826489371431223)
 
 ---
 
