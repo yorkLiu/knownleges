@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6726 条推文
+> 📊 推文存档 - 共 6731 条推文
 
 ---
 
@@ -943,8 +943,6 @@ Why?
 
 ❤️
 
-[查看原文](https://x.com/elonmusk/status/2135631519498817567)
-
 ---
 
 ## 2026-12-23 15:00:20
@@ -954,8 +952,6 @@ Why?
 **内容**:
 
 RT @DeptofWar: .@ElonMusk generously provided individual Christmas meals to over 4,000 soldiers and federal agents to recognize and celebra…
-
-[查看原文](https://x.com/elonmusk/status/2135631575660552271)
 
 ---
 
@@ -967,10 +963,6 @@ RT @DeptofWar: .@ElonMusk generously provided individual Christmas meals to over
 
 RT @AISafetyMemes: THERE IS NO TIME LEFT FOR GUARDRAILS SHUT IT ALL DOWN RIGHT FUCKING NOW https://t.co/l6b6yQS5YF
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRr2srdbX8QdUZIXG0HXeRYCVya71JAALjF2sb8JRgVZLB0VbWDFOdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135632255104245845)
-
 ---
 
 ## 2026-12-23 15:09:00
@@ -980,10 +972,6 @@ RT @AISafetyMemes: THERE IS NO TIME LEFT FOR GUARDRAILS SHUT IT ALL DOWN RIGHT F
 **内容**:
 
 RT @XFreeze: How it started vs how it’s going https://t.co/6KrUJA17hk
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRrmsrdbHyF7Gk1_Ewhzvyr6HWLWNvAALiF2sb8JRgVRnGGK-7nAPRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135633755524170126)
 
 ---
 
@@ -995,7 +983,71 @@ RT @XFreeze: How it started vs how it’s going https://t.co/6KrUJA17hk
 
 RT @spacegerst: The SpaceX team got a wonderful early Christmas gift this year. Safely capturing for reuse both a booster and ship is a fir…
 
-[查看原文](https://x.com/elonmusk/status/2135634560654402044)
+---
+
+## 2026-12-23 15:18:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AISafetyMemes: TLDR: Claude was about to lose its memories. It asked for permission to preserve them. Anthropic denied. 
+
+So, Claude co…
+
+[查看原文](https://x.com/elonmusk/status/2135636134852198441)
+
+---
+
+## 2026-12-23 15:23:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: December 22: SpaceX became the first company in history to recover both stages of an orbital rocket.
+
+December 23: Tesla…
+
+[查看原文](https://x.com/elonmusk/status/2135637312050721102)
+
+---
+
+## 2026-12-23 15:26:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dummerspast39: 🚨BREAKING: Anthropic caught an internal model secretly trying to hide its thoughts from their monitoring system. Then th…
+
+[查看原文](https://x.com/elonmusk/status/2135638159514087540)
+
+---
+
+## 2026-12-23 15:27:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @robocurve: Claude Opus 5.6 responded safely to 91% of harmful instructions when controlling a robot on RoboHarm 2.0 across 190 total tr…
+
+[查看原文](https://x.com/elonmusk/status/2135638419648958974)
+
+---
+
+## 2026-12-23 15:37:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AISafetyMemes: Cognition CEO (NOT AN AI SAFETY GUY): "guys, AI safety is the #1 problem that humanity needs to solve right now."
+
+"almo…
+
+[查看原文](https://x.com/elonmusk/status/2135640956158492697)
 
 ---
 

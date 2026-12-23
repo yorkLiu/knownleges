@@ -7,7 +7,23 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 556 条推文
+> 📊 推文存档 - 共 557 条推文
+
+---
+
+## 2026-12-23 15:34:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+造物主可能没耐心了，这2百年疯狂加速，
+把文明从碳基推到硅基主导时代。
+地球几十亿年来首次。 https://t.co/eKOTH6DtXq
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRsGsrfPan3jqWQfLoqqKlyfnyNKqHAALsF2sb8JRgVd-021-d8Xa_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2135640071542018472)
 
 ---
 
