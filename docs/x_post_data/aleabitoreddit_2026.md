@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 759 条推文
+> 📊 推文存档 - 共 760 条推文
 
 ---
 
@@ -37,9 +37,19 @@ I shared my longer term ideas on physical AI very early on; as seen with Agility
 
 But Humanoids/Physical AI has definitely become more https://t.co/DF0V9FPvIh
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRoGsquOyp1-Jsz71AyTa1f5q1Rnv-AAIeF2sb8JRYVb1yjHuIiOG_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2135429011136549040)
+## 2026-12-23 10:35:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我现在都有点不敢公开分享中美前沿 AI 产业的新瓶颈了
+
+搞不好我今天刚发帖, 明天相关产品就上了出口管制清单哈哈
+
+[查看原文](https://x.com/aleabitoreddit/status/2135565033598001509)
 
 ---
 

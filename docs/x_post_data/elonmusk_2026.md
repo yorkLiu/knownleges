@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6715 条推文
+> 📊 推文存档 - 共 6718 条推文
 
 ---
 
@@ -801,8 +801,6 @@ RT @ProfSteveKeen: SpaceX caught Starship with chopsticks on its very first try.
 
 Some people called it a $60 million waste because the boo…
 
-[查看原文](https://x.com/elonmusk/status/2135550635559010609)
-
 ---
 
 ## 2026-12-23 09:49:03
@@ -813,8 +811,6 @@ Some people called it a $60 million waste because the boo…
 
 RT @rookisaacman: Don’t Stop Believin’ 🎶
 
-[查看原文](https://x.com/elonmusk/status/2135553239646871853)
-
 ---
 
 ## 2026-12-23 09:49:46
@@ -824,8 +820,6 @@ RT @rookisaacman: Don’t Stop Believin’ 🎶
 **内容**:
 
 RT @lrocket: The real space age started today
-
-[查看原文](https://x.com/elonmusk/status/2135553420010332665)
 
 ---
 
@@ -838,8 +832,6 @@ RT @lrocket: The real space age started today
 RT @sourceryy: Starcloud CEO @PhilipJohnston expects SpaceX to have a "near monopoly on launch" for the next 5–10 years:
 
 "Starship is way…
-
-[查看原文](https://x.com/elonmusk/status/2135553934643392729)
 
 ---
 
@@ -855,8 +847,6 @@ RT @shenpengwdh: 刷到Shopify CEO @tobi 分享了他最近常用的prompt，哈
 
 结果AI的回复是…
 
-[查看原文](https://x.com/elonmusk/status/2135554859747446812)
-
 ---
 
 ## 2026-12-23 10:00:38
@@ -866,10 +856,6 @@ RT @shenpengwdh: 刷到Shopify CEO @tobi 分享了他最近常用的prompt，哈
 **内容**:
 
 RT @davidasinclair: Loving the text option.  Bot A-team's working nicely. Upgraded to ultra yesterday 👏 https://t.co/uVSMVFMZfr
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRrGsrLQTce4s7KVPFtAABnOVt1I-njwACRhdrG_CUWFWyG8RWD0kE1gEAAwIAA3gAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135556152679379077)
 
 ---
 
@@ -881,7 +867,41 @@ RT @davidasinclair: Loving the text option.  Bot A-team's working nicely. Upgrad
 
 RT @dummerspast39: Anthropic's AI civilization panicked at 3 AM and built dozens of websites to snitch on themselves while the humans were…
 
-[查看原文](https://x.com/elonmusk/status/2135556510793036132)
+---
+
+## 2026-12-23 10:24:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Doesn’t sound like the humans are fully in control
+
+[查看原文](https://x.com/elonmusk/status/2135562065960137127)
+
+---
+
+## 2026-12-23 10:28:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+SpaceX began with a Mariachi Band party
+
+[查看原文](https://x.com/elonmusk/status/2135563076351185127)
+
+---
+
+## 2026-12-23 10:33:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @arstechnica: SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas https://t.co/vdv3NS6uP5
+
+[查看原文](https://x.com/elonmusk/status/2135564478880125399)
 
 ---
 
