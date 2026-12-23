@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6733 条推文
+> 📊 推文存档 - 共 6734 条推文
 
 ---
 
@@ -1049,10 +1049,6 @@ RT @AISafetyMemes: Cognition CEO (NOT AN AI SAFETY GUY): "guys, AI safety is the
 
 RT @LongShotvp: 20 of the best shots I captured in Elden Ring. Which 3 are your favorites? https://t.co/aS1z5I8Ba8
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRtGsr6fFzGXwBVWNRqVJJ5QYdcGRjAAIcGWsb8JRgVcHz5pe28_FXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135757666362507547)
-
 ---
 
 ## 2026-12-23 23:25:27
@@ -1065,7 +1061,17 @@ RT @XFreeze: Elon Musk just pulled off something even harder than catching both 
 
 He got the entire legacy media to write…
 
-[查看原文](https://x.com/elonmusk/status/2135758690804437309)
+---
+
+## 2026-12-23 23:55:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2135766137745137863)
 
 ---
 
