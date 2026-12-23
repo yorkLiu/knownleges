@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6742 条推文
+> 📊 推文存档 - 共 6748 条推文
 
 ---
 
@@ -79,8 +79,6 @@ First Cybercab delivery to an external customer
 
 It delivered itself, naturally
 
-[查看原文](https://x.com/elonmusk/status/2135785442687795521)
-
 ---
 
 ## 2026-12-24 01:12:29
@@ -93,7 +91,83 @@ RT @shaunmmaguire: @DarioCpx *** THIS IS NOT INVESTMENT ADVICE ***
 
 The world has never seen a company like SpaceX. I think you're underest…
 
-[查看原文](https://x.com/elonmusk/status/2135785628608733406)
+---
+
+## 2026-12-24 01:46:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Made by humans before digital super intelligence
+
+[查看原文](https://x.com/elonmusk/status/2135794243004502515)
+
+---
+
+## 2026-12-24 01:49:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MKBHD: Got my Cybercab VIN for “delivery” next week https://t.co/WkVFu35oP4
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRtmssDkTbj2L-6jqSKYosRNB6m24EAAKhFmsbIrlgVSzbOmL2aztKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135794938126463051)
+
+---
+
+## 2026-12-24 02:07:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TimBuzza64: Congratulations @elonmusk on creating the world’s first rapid reusable launch vehicle. BTW best boss ever! https://t.co/9cR…
+
+[查看原文](https://x.com/elonmusk/status/2135799415663382711)
+
+---
+
+## 2026-12-24 02:08:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: MKBHD said he'd shave his head on camera if Tesla delivered a Cybercab for under $30,000 before 2027.
+
+Today, Tesla delivered…
+
+[查看原文](https://x.com/elonmusk/status/2135799603706622182)
+
+---
+
+## 2026-12-24 02:08:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PeterDiamandis: Someone born in 1925 could have seen a Model T on the road and lived to watch Starship fly. Ray Kurzweil thinks we coul…
+
+[查看原文](https://x.com/elonmusk/status/2135799633855352910)
+
+---
+
+## 2026-12-24 02:08:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: 123 years ago, humanity was figuring out how to leave the ground
+
+Today, we’re figuring out how to leave the planet https://t.…
+
+[查看原文](https://x.com/elonmusk/status/2135799848658145426)
 
 ---
 
