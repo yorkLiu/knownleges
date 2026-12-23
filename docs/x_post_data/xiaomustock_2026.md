@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 557 条推文
+> 📊 推文存档 - 共 558 条推文
 
 ---
 
@@ -21,9 +21,23 @@ tags: ["2026"]
 把文明从碳基推到硅基主导时代。
 地球几十亿年来首次。 https://t.co/eKOTH6DtXq
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRsGsrfPan3jqWQfLoqqKlyfnyNKqHAALsF2sb8JRgVd-021-d8Xa_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2135640071542018472)
+## 2026-12-23 15:57:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+马斯克说我们身处在模拟器最大的证据就是暗物质。
+它看不见测不着人类至今也不知道它的粒子形态，但是却提供宇宙99%的质量。
+所有星云转速不符合观测用暗物质都能做到拟合。
+所有恒星间都有巨大的间隙，一场空旷，留白，
+非常利于渲染和建模。 https://t.co/kwHJXyCa1B
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRsWsrhDnFyeKh9aIbN_dBZiNiHo1OAAL4F2sb8JRgVfIUEV5hHYAXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2135646073947562250)
 
 ---
 
