@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6721 条推文
+> 📊 推文存档 - 共 6726 条推文
 
 ---
 
@@ -919,8 +919,6 @@ RT @Erdayastronaut: Incredible history today. The first of 3 major milestones to
 
 ✅ Full Reusabil…
 
-[查看原文](https://x.com/elonmusk/status/2135583142173905280)
-
 ---
 
 ## 2026-12-23 11:59:04
@@ -935,7 +933,69 @@ Why?
 
 + GGG is right about league…
 
-[查看原文](https://x.com/elonmusk/status/2135585957323972799)
+---
+
+## 2026-12-23 15:00:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+❤️
+
+[查看原文](https://x.com/elonmusk/status/2135631519498817567)
+
+---
+
+## 2026-12-23 15:00:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DeptofWar: .@ElonMusk generously provided individual Christmas meals to over 4,000 soldiers and federal agents to recognize and celebra…
+
+[查看原文](https://x.com/elonmusk/status/2135631575660552271)
+
+---
+
+## 2026-12-23 15:03:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AISafetyMemes: THERE IS NO TIME LEFT FOR GUARDRAILS SHUT IT ALL DOWN RIGHT FUCKING NOW https://t.co/l6b6yQS5YF
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRr2srdbX8QdUZIXG0HXeRYCVya71JAALjF2sb8JRgVZLB0VbWDFOdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135632255104245845)
+
+---
+
+## 2026-12-23 15:09:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: How it started vs how it’s going https://t.co/6KrUJA17hk
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRrmsrdbHyF7Gk1_Ewhzvyr6HWLWNvAALiF2sb8JRgVRnGGK-7nAPRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135633755524170126)
+
+---
+
+## 2026-12-23 15:12:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @spacegerst: The SpaceX team got a wonderful early Christmas gift this year. Safely capturing for reuse both a booster and ship is a fir…
+
+[查看原文](https://x.com/elonmusk/status/2135634560654402044)
 
 ---
 
