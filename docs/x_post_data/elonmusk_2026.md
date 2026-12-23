@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6748 条推文
+> 📊 推文存档 - 共 6755 条推文
 
 ---
 
@@ -101,8 +101,6 @@ The world has never seen a company like SpaceX. I think you're underest…
 
 Made by humans before digital super intelligence
 
-[查看原文](https://x.com/elonmusk/status/2135794243004502515)
-
 ---
 
 ## 2026-12-24 01:49:29
@@ -113,10 +111,6 @@ Made by humans before digital super intelligence
 
 RT @MKBHD: Got my Cybercab VIN for “delivery” next week https://t.co/WkVFu35oP4
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRtmssDkTbj2L-6jqSKYosRNB6m24EAAKhFmsbIrlgVSzbOmL2aztKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2135794938126463051)
-
 ---
 
 ## 2026-12-24 02:07:16
@@ -126,8 +120,6 @@ RT @MKBHD: Got my Cybercab VIN for “delivery” next week https://t.co/WkVFu35
 **内容**:
 
 RT @TimBuzza64: Congratulations @elonmusk on creating the world’s first rapid reusable launch vehicle. BTW best boss ever! https://t.co/9cR…
-
-[查看原文](https://x.com/elonmusk/status/2135799415663382711)
 
 ---
 
@@ -141,8 +133,6 @@ RT @cb_doge: MKBHD said he'd shave his head on camera if Tesla delivered a Cyber
 
 Today, Tesla delivered…
 
-[查看原文](https://x.com/elonmusk/status/2135799603706622182)
-
 ---
 
 ## 2026-12-24 02:08:08
@@ -152,8 +142,6 @@ Today, Tesla delivered…
 **内容**:
 
 RT @PeterDiamandis: Someone born in 1925 could have seen a Model T on the road and lived to watch Starship fly. Ray Kurzweil thinks we coul…
-
-[查看原文](https://x.com/elonmusk/status/2135799633855352910)
 
 ---
 
@@ -167,7 +155,97 @@ RT @XFreeze: 123 years ago, humanity was figuring out how to leave the ground
 
 Today, we’re figuring out how to leave the planet https://t.…
 
-[查看原文](https://x.com/elonmusk/status/2135799848658145426)
+---
+
+## 2026-12-24 02:10:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @OPteemyst: Important to clarify 4 years ago this tweet saved the world and no one noticed https://t.co/L7m7m8yohP
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRuGssFY_jWJxlP-i5M4JhT7FyPnLqAAKoFmsbIrlgVQV1-JypxFANAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135800130087583786)
+
+---
+
+## 2026-12-24 02:27:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @anomsiiwa: Of the five vice presidents leading different parts of SpaceX's Starship and Raptor programmes, you might expect at least so…
+
+[查看原文](https://x.com/elonmusk/status/2135804390527377479)
+
+---
+
+## 2026-12-24 02:30:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon
+
+[查看原文](https://x.com/elonmusk/status/2135805341401329983)
+
+---
+
+## 2026-12-24 02:32:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @k9_reaper: One of the greatest short documentaries ever made on South Africa https://t.co/ZMX0uVuItK
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRt2ssFYsH5XUUduUboVvizJzY0qMLAAKnFmsbIrlgVUGYGjikOfYYAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135805643475038436)
+
+---
+
+## 2026-12-24 02:33:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @aelluswamy: Cybercab delivering itself to its owner. Beginning of a new era.
+
+Congratulations and Merry Christmas!
+
+[查看原文](https://x.com/elonmusk/status/2135805978595742003)
+
+---
+
+## 2026-12-24 02:35:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @parisingh: Sergey Brin, GG, Jamie, Miyuki and I saw Starship's Flight 15 ship catch at Starbase.
+
+Honestly, we all teared up when ship…
+
+[查看原文](https://x.com/elonmusk/status/2135806627433631981)
+
+---
+
+## 2026-12-24 02:39:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Be sure to claim accounts for your kids!
+
+[查看原文](https://x.com/elonmusk/status/2135807600482742397)
 
 ---
 
