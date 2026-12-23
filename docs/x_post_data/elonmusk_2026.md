@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6718 条推文
+> 📊 推文存档 - 共 6719 条推文
 
 ---
 
@@ -877,8 +877,6 @@ RT @dummerspast39: Anthropic's AI civilization panicked at 3 AM and built dozens
 
 Doesn’t sound like the humans are fully in control
 
-[查看原文](https://x.com/elonmusk/status/2135562065960137127)
-
 ---
 
 ## 2026-12-23 10:28:08
@@ -888,8 +886,6 @@ Doesn’t sound like the humans are fully in control
 **内容**:
 
 SpaceX began with a Mariachi Band party
-
-[查看原文](https://x.com/elonmusk/status/2135563076351185127)
 
 ---
 
@@ -901,7 +897,17 @@ SpaceX began with a Mariachi Band party
 
 RT @arstechnica: SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas https://t.co/vdv3NS6uP5
 
-[查看原文](https://x.com/elonmusk/status/2135564478880125399)
+---
+
+## 2026-12-23 10:39:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ItsAllPoliticss: Musk makes American History: Reusable spaceships, 20 billion to American kids through SpaceX shares, Blindsight for th…
+
+[查看原文](https://x.com/elonmusk/status/2135565993967546422)
 
 ---
 
