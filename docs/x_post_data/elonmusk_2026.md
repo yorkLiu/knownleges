@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6719 条推文
+> 📊 推文存档 - 共 6721 条推文
 
 ---
 
@@ -907,7 +907,35 @@ RT @arstechnica: SpaceX just seized the "holy grail" of rocketry on the mudflats
 
 RT @ItsAllPoliticss: Musk makes American History: Reusable spaceships, 20 billion to American kids through SpaceX shares, Blindsight for th…
 
-[查看原文](https://x.com/elonmusk/status/2135565993967546422)
+---
+
+## 2026-12-23 11:47:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Erdayastronaut: Incredible history today. The first of 3 major milestones to unlocking nearly limitless possibilities!
+
+✅ Full Reusabil…
+
+[查看原文](https://x.com/elonmusk/status/2135583142173905280)
+
+---
+
+## 2026-12-23 11:59:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NovaGamingX4: I called Path of Exile 2 1.0 a masterpiece. I still have not made my second character.
+
+Why?
+
++ GGG is right about league…
+
+[查看原文](https://x.com/elonmusk/status/2135585957323972799)
 
 ---
 
