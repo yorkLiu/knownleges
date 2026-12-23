@@ -7,7 +7,31 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6734 条推文
+> 📊 推文存档 - 共 6736 条推文
+
+---
+
+## 2026-12-24 00:09:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Truth is the first casualty in war
+
+[查看原文](https://x.com/elonmusk/status/2135769855626531288)
+
+---
+
+## 2026-12-24 00:27:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yup
+
+[查看原文](https://x.com/elonmusk/status/2135774321775960291)
 
 ---
 
