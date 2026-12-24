@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6790 条推文
+> 📊 推文存档 - 共 6792 条推文
 
 ---
 
@@ -94,8 +94,6 @@ RT @EndWokeness: Clint Eastwood was one of the last ones in Hollywood willing to
 
 Tesla FSD is mindblowing
 
-[查看原文](https://x.com/elonmusk/status/2136151470315872283)
-
 ---
 
 ## 2026-12-25 01:26:58
@@ -108,8 +106,6 @@ RT @altcap: $1 MILLION Christmas Match!
 
 Put your FIRST DEPOSIT of $50 in your kid's Trump Acct stocking &amp; our family will match $50 for…
 
-[查看原文](https://x.com/elonmusk/status/2136151660930154911)
-
 ---
 
 ## 2026-12-25 01:40:24
@@ -121,7 +117,33 @@ Put your FIRST DEPOSIT of $50 in your kid's Trump Acct stocking &amp; our family
 RT @gailalfaratx: Elon has three daughters 🎀
 Azure, Exa (Y), and Arcadia. This is Arcadia (born 2024). She’s named after Arcadia Planitia,…
 
-[查看原文](https://x.com/elonmusk/status/2136155040029266340)
+---
+
+## 2026-12-25 02:59:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @RepJimmyPanetta First of all, you are a traitor to the United States, by the simple definition of someone who puts the inter…
+
+[查看原文](https://x.com/elonmusk/status/2136174982258639034)
+
+---
+
+## 2026-12-25 03:01:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Gfilche: My hot take of the day is Elon is not controversial 
+
+He’s actually just a nerd who goes to work everyday engineering 
+
+The me…
+
+[查看原文](https://x.com/elonmusk/status/2136175419363852677)
 
 ---
 
