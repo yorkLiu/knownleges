@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6769 条推文
+> 📊 推文存档 - 共 6773 条推文
 
 ---
 
@@ -375,8 +375,6 @@ RT @AsFoundX: Elon on controlling superintelligence:
 RT @teslaownersSV: Grok Bot is genuinely life-changing once you see what it actually does.
 It tracks breaking news, cuts and captions video…
 
-[查看原文](https://x.com/elonmusk/status/2135995089877123385)
-
 ---
 
 ## 2026-12-24 15:18:54
@@ -391,7 +389,53 @@ Hans Koenigsmann，2002年加入SpaceX，管过电子、软件、控制系统，
 
 他说自己的德国口音反而是…
 
-[查看原文](https://x.com/elonmusk/status/2135998635934666870)
+---
+
+## 2026-12-24 15:34:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I’d be disappointed if solar didn’t begin volume production within 12 months
+
+[查看原文](https://x.com/elonmusk/status/2136002606157955165)
+
+---
+
+## 2026-12-24 15:41:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @aaronburnett: It’s intellectually dishonest to discuss CapEx without revenues associated with the investment. It’s how all investments…
+
+[查看原文](https://x.com/elonmusk/status/2136004431514882489)
+
+---
+
+## 2026-12-24 15:50:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Give Grok @Bot your hardest jobs
+
+[查看原文](https://x.com/elonmusk/status/2136006621939810703)
+
+---
+
+## 2026-12-24 15:53:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @aaronburnett: In June of 2025, we published an open source SpaceX model with Ark Invest that suggested 2.5T valuation by 2030. People t…
+
+[查看原文](https://x.com/elonmusk/status/2136007455578759421)
 
 ---
 
