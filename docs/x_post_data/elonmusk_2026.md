@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6764 条推文
+> 📊 推文存档 - 共 6765 条推文
 
 ---
 
@@ -328,7 +328,19 @@ How many brand-new upper stages? 165.
 
 N…
 
-[查看原文](https://x.com/elonmusk/status/2135979076766818639)
+---
+
+## 2026-12-24 14:30:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @johnschulman2: Great essay on how oursourcing intellectual work will lead to human disempowerment
+
+&gt; doing the work is how we figure ou…
+
+[查看原文](https://x.com/elonmusk/status/2135986405922984023)
 
 ---
 
