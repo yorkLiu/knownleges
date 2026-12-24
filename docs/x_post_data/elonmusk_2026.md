@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6773 条推文
+> 📊 推文存档 - 共 6777 条推文
 
 ---
 
@@ -399,8 +399,6 @@ Hans Koenigsmann，2002年加入SpaceX，管过电子、软件、控制系统，
 
 I’d be disappointed if solar didn’t begin volume production within 12 months
 
-[查看原文](https://x.com/elonmusk/status/2136002606157955165)
-
 ---
 
 ## 2026-12-24 15:41:56
@@ -410,8 +408,6 @@ I’d be disappointed if solar didn’t begin volume production within 12 months
 **内容**:
 
 RT @aaronburnett: It’s intellectually dishonest to discuss CapEx without revenues associated with the investment. It’s how all investments…
-
-[查看原文](https://x.com/elonmusk/status/2136004431514882489)
 
 ---
 
@@ -423,8 +419,6 @@ RT @aaronburnett: It’s intellectually dishonest to discuss CapEx without reven
 
 Give Grok @Bot your hardest jobs
 
-[查看原文](https://x.com/elonmusk/status/2136006621939810703)
-
 ---
 
 ## 2026-12-24 15:53:57
@@ -435,7 +429,59 @@ Give Grok @Bot your hardest jobs
 
 RT @aaronburnett: In June of 2025, we published an open source SpaceX model with Ark Invest that suggested 2.5T valuation by 2030. People t…
 
-[查看原文](https://x.com/elonmusk/status/2136007455578759421)
+---
+
+## 2026-12-24 16:15:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheJadeWarwick: They love “hunting down white women” and raping them…
+
+South Africa is not a mystery.
+
+It is a case study in what happe…
+
+[查看原文](https://x.com/elonmusk/status/2136012760911892534)
+
+---
+
+## 2026-12-24 16:16:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Anthropic and OpenAI have some incredible models, but when it comes to personal SI agents, Grok Bot is in a league of its own…
+
+[查看原文](https://x.com/elonmusk/status/2136013041548579239)
+
+---
+
+## 2026-12-24 16:17:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ksorbs: White people are being genocided in South Africa but we're not allowed to talk about it. 
+
+In this horrific clip, these black m…
+
+[查看原文](https://x.com/elonmusk/status/2136013309866541218)
+
+---
+
+## 2026-12-24 16:17:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @andst7: I was in a cab in NYC, and the driver didn’t know anything about Elon donating SpaceX shares to children. It’s a bit embarrassi…
+
+[查看原文](https://x.com/elonmusk/status/2136013407388352518)
 
 ---
 
