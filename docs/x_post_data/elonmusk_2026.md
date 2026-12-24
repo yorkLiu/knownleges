@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6793 条推文
+> 📊 推文存档 - 共 6799 条推文
 
 ---
 
@@ -151,9 +151,85 @@ The me…
 
 RT @art_muse: https://t.co/CjluYdHG4K
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRw2sth8GGa_7k98eSUGqCBMaOW6P_AAIaE2sbIrlwVZxzUeKg1M1UAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2136204242365108334)
+## 2026-12-25 05:07:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Just tap where you want you car to go!
+
+[查看原文](https://x.com/elonmusk/status/2136207078473781292)
+
+---
+
+## 2026-12-25 05:18:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GuntherEagleman: FSD has been the greatest invention of this century so far. 
+
+AMAZING.
+
+[查看原文](https://x.com/elonmusk/status/2136209947075792945)
+
+---
+
+## 2026-12-25 05:19:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Here we go! You'll now be able to tap anywhere in Reality View with FSD V15.2 and your Tesla will park in a specific spo…
+
+[查看原文](https://x.com/elonmusk/status/2136210115095146682)
+
+---
+
+## 2026-12-25 05:20:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @digijordan: Why I bought a Tesla… https://t.co/71zuAiUmam
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRxGstjwROUHF3VyrtnJHpHt9b8BwXAAIbE2sbIrlwVc5EBGuipML7AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136210550552162694)
+
+---
+
+## 2026-12-25 05:22:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Welcome to the future!
+
+[查看原文](https://x.com/elonmusk/status/2136210994770927956)
+
+---
+
+## 2026-12-25 05:28:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ProudofusUK: Britain was at peace with all of Europe.
+
+Then it sent a fleet into battle. To free slaves. ⚓
+
+They weren't African. They…
+
+[查看原文](https://x.com/elonmusk/status/2136212519039713645)
 
 ---
 
