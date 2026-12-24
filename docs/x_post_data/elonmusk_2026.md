@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6802 条推文
+> 📊 推文存档 - 共 6806 条推文
 
 ---
 
@@ -229,8 +229,6 @@ RT @EndWokeness: Professor Mtume Gant (SUNY) says we are "overdue for white geno
 
 The hour is later than you think https://t.co/IOxKz…
 
-[查看原文](https://x.com/elonmusk/status/2136214099315097602)
-
 ---
 
 ## 2026-12-25 05:45:08
@@ -243,8 +241,6 @@ Most of China’s incremental energy growth came from solar and coal fell below 
 
 https://t.co/mgzFM2GbwP
 
-[查看原文](https://x.com/elonmusk/status/2136216629285683400)
-
 ---
 
 ## 2026-12-25 05:45:20
@@ -255,7 +251,57 @@ https://t.co/mgzFM2GbwP
 
 RT @shawnyeager: My wife and I explained to our five year old over lunch today that he’s now a @SpaceX shareholder. We walked him through w…
 
-[查看原文](https://x.com/elonmusk/status/2136216683446759668)
+---
+
+## 2026-12-25 06:08:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.
+
+The 3.6T looped model has started training and has a lot more unique
+
+[查看原文](https://x.com/elonmusk/status/2136222634945790377)
+
+---
+
+## 2026-12-25 06:09:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: @elonmusk on why you should reason from first principles rather than by analogy.
+
+"I think it's also important to reason…
+
+[查看原文](https://x.com/elonmusk/status/2136222665996431847)
+
+---
+
+## 2026-12-25 06:09:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @UIbyAdam: Can’t wait for people to try this. It is a massive quality of life improvement.
+
+[查看原文](https://x.com/elonmusk/status/2136222789086711877)
+
+---
+
+## 2026-12-25 06:10:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+China is making a lot of smart moves
+
+[查看原文](https://x.com/elonmusk/status/2136222939192193417)
 
 ---
 
