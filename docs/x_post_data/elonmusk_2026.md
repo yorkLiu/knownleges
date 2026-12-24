@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6778 条推文
+> 📊 推文存档 - 共 6780 条推文
 
 ---
 
@@ -487,7 +487,31 @@ RT @XFreeze: I told my friend to try Grok Bot just once, and she was a little he
 
 Now she absolutely loves it and uses it ev…
 
-[查看原文](https://x.com/elonmusk/status/2136110214374187023)
+---
+
+## 2026-12-24 23:00:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GRYPRX: Joe Rogan SHOCKED to learn that Hollywood is an anti-White propaganda machine. 
+
+Luke Reagan: "There are rules in Hollywood, th…
+
+[查看原文](https://x.com/elonmusk/status/2136114729051697292)
+
+---
+
+## 2026-12-24 23:14:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jayplemons: Joe Rogan mocks new LA mayor Nithya Raman for appointing an all-woman leadership team over homelessness and housing: “Girl…
+
+[查看原文](https://x.com/elonmusk/status/2136118328234274901)
 
 ---
 
