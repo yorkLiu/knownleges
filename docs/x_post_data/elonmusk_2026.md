@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6767 条推文
+> 📊 推文存档 - 共 6769 条推文
 
 ---
 
@@ -352,8 +352,6 @@ RT @firesidealpha: SPACEX: Grok @Bot can now watch the web for you: blog posts, 
 
 "And th…
 
-[查看原文](https://x.com/elonmusk/status/2135989856316870962)
-
 ---
 
 ## 2026-12-24 14:48:44
@@ -366,7 +364,34 @@ RT @AsFoundX: Elon on controlling superintelligence:
 
 "It would be an exercise in vanity for me to think that I would be controlling the su…
 
-[查看原文](https://x.com/elonmusk/status/2135991043585949712)
+---
+
+## 2026-12-24 15:04:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: Grok Bot is genuinely life-changing once you see what it actually does.
+It tracks breaking news, cuts and captions video…
+
+[查看原文](https://x.com/elonmusk/status/2135995089877123385)
+
+---
+
+## 2026-12-24 15:18:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JoeyStocks: 🚀 冷知识！SpaceX的4号工程师是个德国人，他说自己的口音反而让大家更信他！
+
+Hans Koenigsmann，2002年加入SpaceX，管过电子、软件、控制系统，最后管飞行可靠性——发射前说“能不能飞”的人。
+
+他说自己的德国口音反而是…
+
+[查看原文](https://x.com/elonmusk/status/2135998635934666870)
 
 ---
 
