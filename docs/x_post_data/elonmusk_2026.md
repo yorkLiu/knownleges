@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6765 条推文
+> 📊 推文存档 - 共 6767 条推文
 
 ---
 
@@ -340,7 +340,33 @@ RT @johnschulman2: Great essay on how oursourcing intellectual work will lead to
 
 &gt; doing the work is how we figure ou…
 
-[查看原文](https://x.com/elonmusk/status/2135986405922984023)
+---
+
+## 2026-12-24 14:44:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @firesidealpha: SPACEX: Grok @Bot can now watch the web for you: blog posts, filings, security alerts, price drops and restocks
+
+"And th…
+
+[查看原文](https://x.com/elonmusk/status/2135989856316870962)
+
+---
+
+## 2026-12-24 14:48:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AsFoundX: Elon on controlling superintelligence:
+
+"It would be an exercise in vanity for me to think that I would be controlling the su…
+
+[查看原文](https://x.com/elonmusk/status/2135991043585949712)
 
 ---
 
