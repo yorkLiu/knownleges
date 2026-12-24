@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1110 条推文
+> 📊 推文存档 - 共 1111 条推文
 
 ---
 
@@ -80,19 +80,21 @@ tags: ["2026"]
 
 因為那電影我沒看一點，所以到現在也不知道「長津湖」是怎麼回事。抗美援朝知道，牆外叫韓戰，長津湖在那電影之前真的連聽都沒聽過。 https://t.co/TuHhTBPOiH
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRvGstBSsO7ODL0mYeEhmN-142BycHAAJQE2sbIrloVc0NAAFAZDzK-wEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRvWstBS5u1P78xTVrW0UXDJPhHEsHAAJRE2sbIrloVZ9z-RR5cy8-AQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-24 22:46:51
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRvmstBTKVW2ZXQq5Fdn0Fb-NAwfcEAAJSE2sbIrloVcLNvFQkgWTEAQADAgADeQADPQQ.jpg" alt="图片 3" style="max-width:100%;border-radius:8px;margin:8px 0;">
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRv2stBTXSzvk1wGChWuoauRP0B9jQAAJTE2sbIrloVSd8bKwAAbNGfgEAAwIAA3gAAz0E.jpg" alt="图片 4" style="max-width:100%;border-radius:8px;margin:8px 0;">
+**内容**:
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRwGstBThnvNfhHXn0akY7RuoP-3nfAAJUE2sbIrloVSvBK-mdPSUDAQADAgADeQADPQQ.jpg" alt="图片 5" style="max-width:100%;border-radius:8px;margin:8px 0;">
+統一回覆
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRwWstBTqXQWzGvtBxdcgMxwe-fypeAAJVE2sbIrloVT6wQOj_oiZHAQADAgADeAADPQQ.jpg" alt="图片 6" style="max-width:100%;border-radius:8px;margin:8px 0;">
+大家平安快樂
 
-[查看原文](https://x.com/dianzhuXS/status/2136062026288144735)
+😊😊😊
+
+[查看原文](https://x.com/dianzhuXS/status/2136111367254139079)
 
 ---
 

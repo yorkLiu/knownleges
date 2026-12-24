@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6777 条推文
+> 📊 推文存档 - 共 6778 条推文
 
 ---
 
@@ -443,8 +443,6 @@ South Africa is not a mystery.
 
 It is a case study in what happe…
 
-[查看原文](https://x.com/elonmusk/status/2136012760911892534)
-
 ---
 
 ## 2026-12-24 16:16:08
@@ -454,8 +452,6 @@ It is a case study in what happe…
 **内容**:
 
 RT @XFreeze: Anthropic and OpenAI have some incredible models, but when it comes to personal SI agents, Grok Bot is in a league of its own…
-
-[查看原文](https://x.com/elonmusk/status/2136013041548579239)
 
 ---
 
@@ -469,8 +465,6 @@ RT @ksorbs: White people are being genocided in South Africa but we're not allow
 
 In this horrific clip, these black m…
 
-[查看原文](https://x.com/elonmusk/status/2136013309866541218)
-
 ---
 
 ## 2026-12-24 16:17:36
@@ -481,7 +475,19 @@ In this horrific clip, these black m…
 
 RT @andst7: I was in a cab in NYC, and the driver didn’t know anything about Elon donating SpaceX shares to children. It’s a bit embarrassi…
 
-[查看原文](https://x.com/elonmusk/status/2136013407388352518)
+---
+
+## 2026-12-24 22:42:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: I told my friend to try Grok Bot just once, and she was a little hesitant at first
+
+Now she absolutely loves it and uses it ev…
+
+[查看原文](https://x.com/elonmusk/status/2136110214374187023)
 
 ---
 
