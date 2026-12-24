@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6757 条推文
+> 📊 推文存档 - 共 6759 条推文
 
 ---
 
@@ -250,7 +250,31 @@ RT @jayplemons: Joe Rogan celebrates SpaceX catching both the booster and Starsh
 RT @neuralink: We’re excited to share that the first participant of the LINK Pivotal Study has received their Neuralink implant. 
 We look f…
 
-[查看原文](https://x.com/elonmusk/status/2135873835257995269)
+---
+
+## 2026-12-24 11:01:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok @Bot rocks
+
+[查看原文](https://x.com/elonmusk/status/2135933759795122352)
+
+---
+
+## 2026-12-24 11:23:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BocasBrain: Bloomberg beat-down by locals near Starbase LA on facebook : https://t.co/lqQst43tCO
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRuWsskOwsctv62gF5Qj0FRi7UovzFAAJvEmsbIrloVRwSEk3muVGQAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2135939303155085590)
 
 ---
 
