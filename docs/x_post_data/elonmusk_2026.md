@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6787 条推文
+> 📊 推文存档 - 共 6790 条推文
 
 ---
 
@@ -54,8 +54,6 @@ Twice as many people die every year in Japan as are born.
 
 Japan is dying, as are many other countries.
 
-[查看原文](https://x.com/elonmusk/status/2136137127520043098)
-
 ---
 
 ## 2026-12-25 00:30:24
@@ -65,8 +63,6 @@ Japan is dying, as are many other countries.
 **内容**:
 
 RT @XFreeze: SpaceX’s Starship reached orbit just THREE times this year and already ranks #2 in the world for total payload mass delivered…
-
-[查看原文](https://x.com/elonmusk/status/2136137425844118014)
 
 ---
 
@@ -78,8 +74,6 @@ RT @XFreeze: SpaceX’s Starship reached orbit just THREE times this year and al
 
 200 Miles per gallon equivalent might be possible for Cybercab
 
-[查看原文](https://x.com/elonmusk/status/2136138076024140104)
-
 ---
 
 ## 2026-12-25 00:33:07
@@ -90,7 +84,44 @@ RT @XFreeze: SpaceX’s Starship reached orbit just THREE times this year and al
 
 RT @EndWokeness: Clint Eastwood was one of the last ones in Hollywood willing to reject wokeness and denounced the PC culture for 50 years…
 
-[查看原文](https://x.com/elonmusk/status/2136138107795960042)
+---
+
+## 2026-12-25 01:26:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla FSD is mindblowing
+
+[查看原文](https://x.com/elonmusk/status/2136151470315872283)
+
+---
+
+## 2026-12-25 01:26:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @altcap: $1 MILLION Christmas Match!  
+
+Put your FIRST DEPOSIT of $50 in your kid's Trump Acct stocking &amp; our family will match $50 for…
+
+[查看原文](https://x.com/elonmusk/status/2136151660930154911)
+
+---
+
+## 2026-12-25 01:40:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @gailalfaratx: Elon has three daughters 🎀
+Azure, Exa (Y), and Arcadia. This is Arcadia (born 2024). She’s named after Arcadia Planitia,…
+
+[查看原文](https://x.com/elonmusk/status/2136155040029266340)
 
 ---
 
