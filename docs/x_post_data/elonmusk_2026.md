@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6763 条推文
+> 📊 推文存档 - 共 6764 条推文
 
 ---
 
@@ -292,8 +292,6 @@ Will get the video up by the weekend.…
 
 RT @blueemi99: 🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a "daughter" and threw a wedding), and t…
 
-[查看原文](https://x.com/elonmusk/status/2135969563372339621)
-
 ---
 
 ## 2026-12-24 13:25:28
@@ -303,8 +301,6 @@ RT @blueemi99: 🚨 OpenAI just dropped the full report on EIM-1 (the internal A
 **内容**:
 
 RT @GadSaad: The fall of the West captured in these two images.  The guy on the left is now viewed as toxic.  The lady on the right who cri…
-
-[查看原文](https://x.com/elonmusk/status/2135970090172760350)
 
 ---
 
@@ -316,7 +312,23 @@ RT @GadSaad: The fall of the West captured in these two images.  The guy on the 
 
 RT @jerr_rrej: South African blacks tell interviewer that they love hunting down White women to gang r*pe. This is America unless we hurt t…
 
-[查看原文](https://x.com/elonmusk/status/2135970399678775379)
+---
+
+## 2026-12-24 14:01:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KanekoaTheGreat: SpaceX launched Falcon 9 165 times in 2025.
+
+How many brand-new boosters? 8.
+
+How many brand-new upper stages? 165.
+
+N…
+
+[查看原文](https://x.com/elonmusk/status/2135979076766818639)
 
 ---
 
