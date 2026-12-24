@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6760 条推文
+> 📊 推文存档 - 共 6763 条推文
 
 ---
 
@@ -282,7 +282,41 @@ RT @Scobleizer: Just talked with a Chinese AI team building simulators for Chine
 
 Will get the video up by the weekend.…
 
-[查看原文](https://x.com/elonmusk/status/2135952261230796872)
+---
+
+## 2026-12-24 13:23:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @blueemi99: 🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a "daughter" and threw a wedding), and t…
+
+[查看原文](https://x.com/elonmusk/status/2135969563372339621)
+
+---
+
+## 2026-12-24 13:25:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GadSaad: The fall of the West captured in these two images.  The guy on the left is now viewed as toxic.  The lady on the right who cri…
+
+[查看原文](https://x.com/elonmusk/status/2135970090172760350)
+
+---
+
+## 2026-12-24 13:26:42
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jerr_rrej: South African blacks tell interviewer that they love hunting down White women to gang r*pe. This is America unless we hurt t…
+
+[查看原文](https://x.com/elonmusk/status/2135970399678775379)
 
 ---
 
