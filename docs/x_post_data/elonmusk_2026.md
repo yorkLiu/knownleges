@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6824 条推文
+> 📊 推文存档 - 共 6825 条推文
 
 ---
 
@@ -477,8 +477,6 @@ Brian Mosdell在卡纳维拉尔角干了20年，2008年加入SpaceX。第一次�
 
 电话那头有人笑了。他以为自己说错了。… https://…
 
-[查看原文](https://x.com/elonmusk/status/2136309529549865409)
-
 ---
 
 ## 2026-12-25 11:54:55
@@ -491,7 +489,19 @@ RT @Tesla: Tap anywhere in Reality View &amp; FSD will follow: park in a specifi
 
 A hologra…
 
-[查看原文](https://x.com/elonmusk/status/2136309688140529898)
+---
+
+## 2026-12-25 13:12:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @vladtenev: Santa's checking the App Store twice for @TrumpAccounts. https://t.co/QRJVygEXgX
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRymst_AE_xUSHQGwCwlk3FS_pKK47AAJpFGsbFJVxVRmu1l8gLjezAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136329169382392275)
 
 ---
 
