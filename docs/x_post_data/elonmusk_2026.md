@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6844 条推文
+> 📊 推文存档 - 共 6846 条推文
 
 ---
 
@@ -93,8 +93,6 @@ Exponential growth is the most powerful force in the Universe
 
 RT @jeffreytucker: So far as I can tell, @jk_rowling is hated among elites for one reason only: she has publicly stated that there are two…
 
-[查看原文](https://x.com/elonmusk/status/2136518713360687164)
-
 ---
 
 ## 2026-12-26 01:46:50
@@ -104,8 +102,6 @@ RT @jeffreytucker: So far as I can tell, @jk_rowling is hated among elites for o
 **内容**:
 
 🥰
-
-[查看原文](https://x.com/elonmusk/status/2136519047244341643)
 
 ---
 
@@ -118,8 +114,6 @@ RT @jeffreytucker: So far as I can tell, @jk_rowling is hated among elites for o
 RT @iam_smx: Elon Musk explains why SpaceX needed to build Starship.
 
 While Falcon 9’s booster can fly repeatedly, its $10 million upper st…
-
-[查看原文](https://x.com/elonmusk/status/2136521092684546372)
 
 ---
 
@@ -137,8 +131,6 @@ RT @AYi_AInotes: 前 NASA 宇航员加勒特赖斯曼在 SpaceX 跟着马斯克�
 
 但他说那些…
 
-[查看原文](https://x.com/elonmusk/status/2136524216157765941)
-
 ---
 
 ## 2026-12-26 02:07:38
@@ -149,7 +141,31 @@ RT @AYi_AInotes: 前 NASA 宇航员加勒特赖斯曼在 SpaceX 跟着马斯克�
 
 RT @cb_doge: Former NASA astronaut Garrett Reisman, who spent seven years working with Elon Musk at SpaceX, explains what makes @elonmusk s…
 
-[查看原文](https://x.com/elonmusk/status/2136524282440155286)
+---
+
+## 2026-12-26 02:13:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @stats_feed: Annual orbital rocket launches: SpaceX vs. every nation on Earth (1957–2026) 🚀
+
+For 42 years, the Soviet Union's 108 launch…
+
+[查看原文](https://x.com/elonmusk/status/2136525791790055501)
+
+---
+
+## 2026-12-26 02:24:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @ValentinMoshuk I read this first as “merkin” 🤭
+
+[查看原文](https://x.com/elonmusk/status/2136528437107929531)
 
 ---
 
