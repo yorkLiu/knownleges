@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6827 条推文
+> 📊 推文存档 - 共 6828 条推文
 
 ---
 
@@ -509,8 +509,6 @@ RT @vladtenev: Santa's checking the App Store twice for @TrumpAccounts. https://
 
 Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027
 
-[查看原文](https://x.com/elonmusk/status/2136330436267622853)
-
 ---
 
 ## 2026-12-25 13:17:40
@@ -521,7 +519,19 @@ Digital super intelligence will exceed almost all (maybe all) humans at everythi
 
 RT @Tesla: 🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄
 
-[查看原文](https://x.com/elonmusk/status/2136330516307628055)
+---
+
+## 2026-12-25 14:07:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnCleese: You're right
+
+I was very lucky to be doing most of my shows in the late 60s, 70s and 80s, long before the wokes imposed the…
+
+[查看原文](https://x.com/elonmusk/status/2136342931346792528)
 
 ---
 
