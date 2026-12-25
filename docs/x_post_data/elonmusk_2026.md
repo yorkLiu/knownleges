@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6834 条推文
+> 📊 推文存档 - 共 6837 条推文
 
 ---
 
@@ -21,8 +21,6 @@ RT @XFreeze: When Elon Musk was asked what he would wish for if he could have an
 
 “I’d wis…
 
-[查看原文](https://x.com/elonmusk/status/2136495513822232642)
-
 ---
 
 ## 2026-12-26 00:18:48
@@ -33,7 +31,43 @@ RT @XFreeze: When Elon Musk was asked what he would wish for if he could have an
 
 RT @XFreeze: For the first time in history, solar has overtaken coal as China's largest source of installed electricity generation capacity…
 
-[查看原文](https://x.com/elonmusk/status/2136496895295881605)
+---
+
+## 2026-12-26 00:49:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @naval: AI is the death of IP.
+
+[查看原文](https://x.com/elonmusk/status/2136504676409287031)
+
+---
+
+## 2026-12-26 01:03:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. 
+
+With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had
+
+[查看原文](https://x.com/elonmusk/status/2136508265571721228)
+
+---
+
+## 2026-12-26 01:04:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k G…
+
+[查看原文](https://x.com/elonmusk/status/2136508298677612651)
 
 ---
 
