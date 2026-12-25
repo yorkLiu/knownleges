@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6848 条推文
+> 📊 推文存档 - 共 6850 条推文
 
 ---
 
@@ -175,8 +175,6 @@ RT @iam_smx: While in college, Elon Musk and his roommate Adeo Ressi rented a 10
 
 Why would two college students rent a hous…
 
-[查看原文](https://x.com/elonmusk/status/2136533761332269116)
-
 ---
 
 ## 2026-12-26 02:56:10
@@ -187,9 +185,30 @@ Why would two college students rent a hous…
 
 RT @_SnapStars: Did American really landed on the moon in 1969 https://t.co/Idug5LVMAB
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRzGsuwM2ui8NC6yhQ_RfBpa0aF5SxAAJjFmsbFJV5VfA0kGbPkAsFAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2136536496119349347)
+## 2026-12-26 04:06:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @_sholtodouglas: It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing trainin…
+
+[查看原文](https://x.com/elonmusk/status/2136554261697757694)
+
+---
+
+## 2026-12-26 04:13:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @CollinsOmo30163: Did you know Vienna almost became an Ottoman city? 🇦🇹
+In 1683, Vienna was surrounded. The emperor had run away, the wa…
+
+[查看原文](https://x.com/elonmusk/status/2136555886956982672)
 
 ---
 
