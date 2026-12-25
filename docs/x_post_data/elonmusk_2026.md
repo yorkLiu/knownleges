@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6819 条推文
+> 📊 推文存档 - 共 6820 条推文
 
 ---
 
@@ -409,10 +409,6 @@ RT @shawnwows: Women love the safety and security of riding in a driverless Tesl
 
 RT @Jason: Merry Christmas! 🎄  https://t.co/r0FQIe5l7u
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRyGstweB6uQ9QGJQYjGutgiHFDiLPAAIwE2sbIrlwVU1UO7_jggFrAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2136259852142043418)
-
 ---
 
 ## 2026-12-25 08:40:37
@@ -422,8 +418,6 @@ RT @Jason: Merry Christmas! 🎄  https://t.co/r0FQIe5l7u
 **内容**:
 
 You can enable your Tesla to make joyous sounds &amp; greetings
-
-[查看原文](https://x.com/elonmusk/status/2136260792341102917)
 
 ---
 
@@ -435,7 +429,19 @@ You can enable your Tesla to make joyous sounds &amp; greetings
 
 Exactly
 
-[查看原文](https://x.com/elonmusk/status/2136264520033054794)
+---
+
+## 2026-12-25 11:00:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @austin_rief: What was your favorite product you used in 2026? 
+
+Mine was GrokBot
+
+[查看原文](https://x.com/elonmusk/status/2136295948980719977)
 
 ---
 
