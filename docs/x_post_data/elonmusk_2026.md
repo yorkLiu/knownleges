@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6806 条推文
+> 📊 推文存档 - 共 6808 条推文
 
 ---
 
@@ -263,8 +263,6 @@ We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed
 
 The 3.6T looped model has started training and has a lot more unique
 
-[查看原文](https://x.com/elonmusk/status/2136222634945790377)
-
 ---
 
 ## 2026-12-25 06:09:07
@@ -277,8 +275,6 @@ RT @teslaownersSV: @elonmusk on why you should reason from first principles rath
 
 "I think it's also important to reason…
 
-[查看原文](https://x.com/elonmusk/status/2136222665996431847)
-
 ---
 
 ## 2026-12-25 06:09:36
@@ -288,8 +284,6 @@ RT @teslaownersSV: @elonmusk on why you should reason from first principles rath
 **内容**:
 
 RT @UIbyAdam: Can’t wait for people to try this. It is a massive quality of life improvement.
-
-[查看原文](https://x.com/elonmusk/status/2136222789086711877)
 
 ---
 
@@ -301,7 +295,31 @@ RT @UIbyAdam: Can’t wait for people to try this. It is a massive quality of li
 
 China is making a lot of smart moves
 
-[查看原文](https://x.com/elonmusk/status/2136222939192193417)
+---
+
+## 2026-12-25 07:45:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MattDRion: A friend loaned me their @Tesla  for four days. FSD’d most the time. I can’t go back. Between high grok bot utilization for…
+
+[查看原文](https://x.com/elonmusk/status/2136246976576704650)
+
+---
+
+## 2026-12-25 08:02:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://t.co/ukdPBNpjPW
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRxWsts1l4eyoC7-2NiOGzfTcrqvyVAAIlE2sbIrlwVU9GptRpBA0mAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136251151515300060)
 
 ---
 
