@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6808 条推文
+> 📊 推文存档 - 共 6816 条推文
 
 ---
 
@@ -305,8 +305,6 @@ China is making a lot of smart moves
 
 RT @MattDRion: A friend loaned me their @Tesla  for four days. FSD’d most the time. I can’t go back. Between high grok bot utilization for…
 
-[查看原文](https://x.com/elonmusk/status/2136246976576704650)
-
 ---
 
 ## 2026-12-25 08:02:18
@@ -317,9 +315,111 @@ RT @MattDRion: A friend loaned me their @Tesla  for four days. FSD’d most the 
 
 Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://t.co/ukdPBNpjPW
 
+---
+
+## 2026-12-25 08:05:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+⚔️ Kekius Maximus ⚔️
+
+[查看原文](https://x.com/elonmusk/status/2136252029228257632)
+
+---
+
+## 2026-12-25 08:08:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+(Used Grok Bot to compress and speed up the video and add the sound track)
+
+[查看原文](https://x.com/elonmusk/status/2136252695493132309)
+
+---
+
+## 2026-12-25 08:12:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+(While naked and only wearing sandals 👀)
+
+[查看原文](https://x.com/elonmusk/status/2136253634279018677)
+
+---
+
+## 2026-12-25 08:18:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheCaptainEli: Dear Tesla, please stop.
+
+You are shipping holographic tap to park updates in FSD v15.2 every few days while other autom…
+
+[查看原文](https://x.com/elonmusk/status/2136255171638264135)
+
+---
+
+## 2026-12-25 08:18:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TeslaAUNZ: Wishing you a Merry Christmas from us 🛷🎄
+
+Thank you to our owners, supporters &amp; employees 💫 https://t.co/pEXXLS2iQV
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRx2stup8K2jtDxkF8t6y0-jAU4ZfQAAIrE2sbIrlwVa4qsTu8Mx2gAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136255256904270213)
+
+---
+
+## 2026-12-25 08:24:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing &amp; dance: has to be experienced to be believed
+
+[查看原文](https://x.com/elonmusk/status/2136256778761535687)
+
+---
+
+## 2026-12-25 08:24:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: Defeated 1st boss in PoE2 by punching him in the butt 🤣 https://t.co/ukdPBNpjPW
+
 <img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRxWsts1l4eyoC7-2NiOGzfTcrqvyVAAIlE2sbIrlwVU9GptRpBA0mAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
 
-[查看原文](https://x.com/elonmusk/status/2136251151515300060)
+[查看原文](https://x.com/elonmusk/status/2136256812634808480)
+
+---
+
+## 2026-12-25 08:35:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shawnwows: Women love the safety and security of riding in a driverless Tesla Robotaxi https://t.co/vxcEzUHBJD
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRxmstupyObpo-KYnyD1Wd4nJNQnIeAAIqE2sbIrlwVavcfQABi3obuwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136259534305866187)
 
 ---
 
