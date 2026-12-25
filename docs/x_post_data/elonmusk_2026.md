@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6830 条推文
+> 📊 推文存档 - 共 6832 条推文
 
 ---
 
@@ -541,8 +541,6 @@ I was very lucky to be doing most of my shows in the late 60s, 70s and 80s, long
 
 RT @tim_cook: From our Apple family to yours, Merry Christmas!
 
-[查看原文](https://x.com/elonmusk/status/2136480267996967103)
-
 ---
 
 ## 2026-12-25 23:14:44
@@ -553,7 +551,33 @@ RT @tim_cook: From our Apple family to yours, Merry Christmas!
 
 ⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️
 
-[查看原文](https://x.com/elonmusk/status/2136480770621358562)
+---
+
+## 2026-12-25 23:39:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+https://t.co/jyHxt7lExS
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRy2sulTV82GWNVRs3Dg5_Rexa-meVAAIOFmsbFJV5VbShh-EpU2COAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136486906045030598)
+
+---
+
+## 2026-12-25 23:43:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Robin and I, who were friends &amp; physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. 
+
+He continued his studies and I dropped out to start an Internet company (like so many others have done).
+
+[查看原文](https://x.com/elonmusk/status/2136487893002559619)
 
 ---
 
