@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6822 条推文
+> 📊 推文存档 - 共 6824 条推文
 
 ---
 
@@ -453,8 +453,6 @@ RT @HKFinalThird: Joe Rogan explains how dramatically Elon Musk's technology has
 
 ROGA…
 
-[查看原文](https://x.com/elonmusk/status/2136300537100275820)
-
 ---
 
 ## 2026-12-25 11:19:01
@@ -465,7 +463,35 @@ ROGA…
 
 RT @SuperMariossss: He went from his parents stick shift with no AC to saying "take me home" and letting his @Tesla drive him like the movi…
 
-[查看原文](https://x.com/elonmusk/status/2136300656885449176)
+---
+
+## 2026-12-25 11:54:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JoeyStocks: 卧槽，SpaceX没有预算，电话那头直接笑出声！！
+
+Brian Mosdell在卡纳维拉尔角干了20年，2008年加入SpaceX。第一次电话，他认认真真汇报预算、审批流程、人力排期。
+
+电话那头有人笑了。他以为自己说错了。… https://…
+
+[查看原文](https://x.com/elonmusk/status/2136309529549865409)
+
+---
+
+## 2026-12-25 11:54:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: Tap anywhere in Reality View &amp; FSD will follow: park in a specific spot, pull over at the curb or get out of a garage
+
+A hologra…
+
+[查看原文](https://x.com/elonmusk/status/2136309688140529898)
 
 ---
 
