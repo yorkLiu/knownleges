@@ -7,7 +7,23 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 761 条推文
+> 📊 推文存档 - 共 762 条推文
+
+---
+
+## 2026-12-25 08:59:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I think it's actually pretty disgusting Klingelnberg ($KLIN) is likely taken private at a $128M valuation. 
+
+It's a hidden Swiss supplier I've found that likely maps to Unitree, AgiBot, and the humanoid industry. 
+
+And one of the names I silently saved for next year... but will
+
+[查看原文](https://x.com/aleabitoreddit/status/2136265426128818674)
 
 ---
 
