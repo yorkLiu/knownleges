@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6820 条推文
+> 📊 推文存档 - 共 6822 条推文
 
 ---
 
@@ -441,7 +441,31 @@ RT @austin_rief: What was your favorite product you used in 2026?
 
 Mine was GrokBot
 
-[查看原文](https://x.com/elonmusk/status/2136295948980719977)
+---
+
+## 2026-12-25 11:18:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @HKFinalThird: Joe Rogan explains how dramatically Elon Musk's technology has improved since he purchased his first Tesla in 2018.
+
+ROGA…
+
+[查看原文](https://x.com/elonmusk/status/2136300537100275820)
+
+---
+
+## 2026-12-25 11:19:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SuperMariossss: He went from his parents stick shift with no AC to saying "take me home" and letting his @Tesla drive him like the movi…
+
+[查看原文](https://x.com/elonmusk/status/2136300656885449176)
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1115 条推文
+> 📊 推文存档 - 共 1116 条推文
 
 ---
 
@@ -72,9 +72,18 @@ tags: ["2026"]
 紅羊年2027中共又放毒
 這次全世界會對習近平追責嗎？ https://t.co/tmJwpwfpSH
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRyWst17DHY4hT11gK_uDJm1NNSdXyAAJIE2sbIrlwVTLFCiq02HpRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2136286703610671215)
+## 2026-12-25 11:35:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+明天小範圍
+講點「高深」的？
+
+[查看原文](https://x.com/dianzhuXS/status/2136304691520905398)
 
 ---
 
