@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1114 条推文
+> 📊 推文存档 - 共 1115 条推文
 
 ---
 
@@ -43,8 +43,6 @@ tags: ["2026"]
 
 中國假AI產業完蛋了，讓戰狼精神病地球癌細胞「窮下去」，就是最簡單直接的「世界和平」🎉🎉🎉
 
-[查看原文](https://x.com/dianzhuXS/status/2136254044217942208)
-
 ---
 
 ## 2026-12-25 08:35:41
@@ -62,7 +60,21 @@ tags: ["2026"]
 我就是單純想「敲牠們」
 🤭🤭🤭
 
-[查看原文](https://x.com/dianzhuXS/status/2136259549598552199)
+---
+
+## 2026-12-25 10:23:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+如果不幸被大盧說準了
+紅羊年2027中共又放毒
+這次全世界會對習近平追責嗎？ https://t.co/tmJwpwfpSH
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRyWst17DHY4hT11gK_uDJm1NNSdXyAAJIE2sbIrlwVTLFCiq02HpRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2136286703610671215)
 
 ---
 
