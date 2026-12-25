@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6828 条推文
+> 📊 推文存档 - 共 6830 条推文
 
 ---
 
@@ -531,7 +531,29 @@ RT @JohnCleese: You're right
 
 I was very lucky to be doing most of my shows in the late 60s, 70s and 80s, long before the wokes imposed the…
 
-[查看原文](https://x.com/elonmusk/status/2136342931346792528)
+---
+
+## 2026-12-25 23:12:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tim_cook: From our Apple family to yours, Merry Christmas!
+
+[查看原文](https://x.com/elonmusk/status/2136480267996967103)
+
+---
+
+## 2026-12-25 23:14:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️
+
+[查看原文](https://x.com/elonmusk/status/2136480770621358562)
 
 ---
 
