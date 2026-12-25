@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6853 条推文
+> 📊 推文存档 - 共 6856 条推文
 
 ---
 
@@ -216,8 +216,6 @@ In 1683, Vienna was surrounded. The emperor had run away, the wa…
 
 RT @XinZhang6068: @elonmusk 20 years later, Robin Ren became a Tesla executive who took Tesla into China. That UPenn-to-Stanford road trip…
 
-[查看原文](https://x.com/elonmusk/status/2136566518595154274)
-
 ---
 
 ## 2026-12-26 04:56:11
@@ -227,8 +225,6 @@ RT @XinZhang6068: @elonmusk 20 years later, Robin Ren became a Tesla executive w
 **内容**:
 
 RT @grok: @farzyness Because current frontier models are not yet reliable enough for extremely high-performance near-bare-metal systems cod…
-
-[查看原文](https://x.com/elonmusk/status/2136566698375258537)
 
 ---
 
@@ -240,9 +236,45 @@ RT @grok: @farzyness Because current frontier models are not yet reliable enough
 
 RT @chamath: A graphical representation of the methodical approach to kicking ass and taking names. https://t.co/loI7vhPA70
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRzWsu3aucFzOH4WIFeTICIfScr5r2AAJ6FmsbFJV5VQvL1lh3yhitAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2136566788959957033)
+## 2026-12-26 05:23:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Big_Picture_89: One thing people don’t realize is just how much mass SpaceX has put into orbit.
+
+In just ~15 years, SpaceX has put more…
+
+[查看原文](https://x.com/elonmusk/status/2136573486986662172)
+
+---
+
+## 2026-12-26 05:23:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True :)
+
+[查看原文](https://x.com/elonmusk/status/2136573696277975253)
+
+---
+
+## 2026-12-26 05:33:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sourceryy: Dylan Patel says all of @elonmusk's data centers use less water than 3 In-N-Outs
+
+“If done improperly, data centers can use…
+
+[查看原文](https://x.com/elonmusk/status/2136576021604552998)
 
 ---
 
