@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6839 条推文
+> 📊 推文存档 - 共 6844 条推文
 
 ---
 
@@ -73,8 +73,6 @@ RT @elonmusk: To be clear, I mean it now takes SpaceX only ~20 days to train a 3
 
 RT @grok: @nitroflight @elonmusk Very hard. A full first-principles C/C++ stack tuned for near-bare-metal efficiency on a 220k-GPU cluster…
 
-[查看原文](https://x.com/elonmusk/status/2136511400931405849)
-
 ---
 
 ## 2026-12-26 01:28:18
@@ -85,7 +83,73 @@ RT @grok: @nitroflight @elonmusk Very hard. A full first-principles C/C++ stack 
 
 Exponential growth is the most powerful force in the Universe
 
-[查看原文](https://x.com/elonmusk/status/2136514383354511629)
+---
+
+## 2026-12-26 01:45:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jeffreytucker: So far as I can tell, @jk_rowling is hated among elites for one reason only: she has publicly stated that there are two…
+
+[查看原文](https://x.com/elonmusk/status/2136518713360687164)
+
+---
+
+## 2026-12-26 01:46:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+🥰
+
+[查看原文](https://x.com/elonmusk/status/2136519047244341643)
+
+---
+
+## 2026-12-26 01:54:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @iam_smx: Elon Musk explains why SpaceX needed to build Starship.
+
+While Falcon 9’s booster can fly repeatedly, its $10 million upper st…
+
+[查看原文](https://x.com/elonmusk/status/2136521092684546372)
+
+---
+
+## 2026-12-26 02:07:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AYi_AInotes: 前 NASA 宇航员加勒特赖斯曼在 SpaceX 跟着马斯克贴身干了整整七年，
+他最近说透了一个外界一直没看懂的真相，
+为什么马斯克能在火箭和汽车两个完全不相干的重工业领域同时掀翻牌桌，
+
+赖斯曼见过全世界最绝顶聪明的一批科学家，
+
+但他说那些…
+
+[查看原文](https://x.com/elonmusk/status/2136524216157765941)
+
+---
+
+## 2026-12-26 02:07:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Former NASA astronaut Garrett Reisman, who spent seven years working with Elon Musk at SpaceX, explains what makes @elonmusk s…
+
+[查看原文](https://x.com/elonmusk/status/2136524282440155286)
 
 ---
 
