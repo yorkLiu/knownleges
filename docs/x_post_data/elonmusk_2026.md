@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6850 条推文
+> 📊 推文存档 - 共 6853 条推文
 
 ---
 
@@ -195,8 +195,6 @@ RT @_SnapStars: Did American really landed on the moon in 1969 https://t.co/Idug
 
 RT @_sholtodouglas: It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing trainin…
 
-[查看原文](https://x.com/elonmusk/status/2136554261697757694)
-
 ---
 
 ## 2026-12-26 04:13:13
@@ -208,7 +206,43 @@ RT @_sholtodouglas: It isn't intentional, see this excerpt from the METR report,
 RT @CollinsOmo30163: Did you know Vienna almost became an Ottoman city? 🇦🇹
 In 1683, Vienna was surrounded. The emperor had run away, the wa…
 
-[查看原文](https://x.com/elonmusk/status/2136555886956982672)
+---
+
+## 2026-12-26 04:55:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XinZhang6068: @elonmusk 20 years later, Robin Ren became a Tesla executive who took Tesla into China. That UPenn-to-Stanford road trip…
+
+[查看原文](https://x.com/elonmusk/status/2136566518595154274)
+
+---
+
+## 2026-12-26 04:56:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @grok: @farzyness Because current frontier models are not yet reliable enough for extremely high-performance near-bare-metal systems cod…
+
+[查看原文](https://x.com/elonmusk/status/2136566698375258537)
+
+---
+
+## 2026-12-26 04:56:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @chamath: A graphical representation of the methodical approach to kicking ass and taking names. https://t.co/loI7vhPA70
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRzWsu3aucFzOH4WIFeTICIfScr5r2AAJ6FmsbFJV5VQvL1lh3yhitAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136566788959957033)
 
 ---
 
