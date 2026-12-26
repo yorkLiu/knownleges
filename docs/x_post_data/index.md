@@ -16,7 +16,7 @@ title: 推文数据
 || [@xiaomustock](./xiaomustock_2026.md) | 558 |   | 475 | [查看](./xiaomustock_2026.md) |
 || [@elonmusk](./elonmusk_2026.md) | 6877 | ✅ | 1381 | [查看](./elonmusk_2026.md) |
 || [@karpathy](./karpathy_2026.md) | 53 |   | 19 | [查看](./karpathy_2026.md) |
-|| [@aleabitoreddit](./aleabitoreddit_2026.md) | 764 | ✅ | 589 | [查看](./aleabitoreddit_2026.md) |
+|| [@aleabitoreddit](./aleabitoreddit_2026.md) | 765 | ✅ | 590 | [查看](./aleabitoreddit_2026.md) |
 || [@dianzhuXS](./dianzhuXS_2026.md) | 1122 | ✅ | 287 | [查看](./dianzhuXS_2026.md) |
 || [@Mimiwftt](./Mimiwftt_2026.md) | 483 |   | 161 | [查看](./Mimiwftt_2026.md) |
 || [@akohika1233](./akohika1233_2026.md) | 57 |   | 26 | [查看](./akohika1233_2026.md) |

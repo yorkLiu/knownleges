@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 764 条推文
+> 📊 推文存档 - 共 765 条推文
 
 ---
 
@@ -25,7 +25,23 @@ Two more nuances are around timelines + ASPs:
 
 - If $MRVL 6.4T designs, $AVGO Bailly, are 2 FAUs: 1 OE,
 
-[查看原文](https://x.com/aleabitoreddit/status/2136658940708729073)
+---
+
+## 2026-12-26 13:05:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Jensen's revenge arc on $ANT is beginning:
+
+-&gt; $NVDA "is gonna be a frontier AI model company" and confirmed plans to retain ownership of its newest chips, and plans to rent them out
+
+-&gt; Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with https://t.co/7ITcgJFDqL
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR1WsvUew-3EEFKExGUnlY0kP29JXgAAKaFGsbFJWBVahE6QvGqsonAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2136689863915397573)
 
 ---
 
