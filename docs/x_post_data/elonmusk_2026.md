@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6884 条推文
+> 📊 推文存档 - 共 6885 条推文
 
 ---
 
@@ -574,7 +574,19 @@ When you ha…
 
 RT @SawyerMerritt: Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selecti…
 
-[查看原文](https://x.com/elonmusk/status/2136768397257978193)
+---
+
+## 2026-12-26 19:01:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BLKMDL3: I LOVE Grok integration with FSD v15.2!
+
+I said “Hey Grok, take Highway 90 instead of the Venice Blvd exit” and it instantly c…
+
+[查看原文](https://x.com/elonmusk/status/2136779545843822695)
 
 ---
 
