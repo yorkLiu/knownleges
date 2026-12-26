@@ -7,7 +7,25 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 763 条推文
+> 📊 推文存档 - 共 764 条推文
+
+---
+
+## 2026-12-26 11:02:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The AI agent Serenities have been everywhere recently on X! 
+
+I'm glad people are using it for robotics and others, since the same framework can be applied elsewhere. 
+
+Two more nuances are around timelines + ASPs: 
+
+- If $MRVL 6.4T designs, $AVGO Bailly, are 2 FAUs: 1 OE,
+
+[查看原文](https://x.com/aleabitoreddit/status/2136658940708729073)
 
 ---
 

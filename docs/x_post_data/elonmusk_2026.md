@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6867 条推文
+> 📊 推文存档 - 共 6873 条推文
 
 ---
 
@@ -366,8 +366,6 @@ RT @elonmusk: @maciekmikula The team vibe and execution has become excellent and
 
 Tal…
 
-[查看原文](https://x.com/elonmusk/status/2136653342780834017)
-
 ---
 
 ## 2026-12-26 10:57:14
@@ -377,10 +375,6 @@ Tal…
 **内容**:
 
 RT @wholemars: Start self-driving with Grok now rolling out in Tesla Self-Driving 15.2!!! This is too cool. https://t.co/LepcUAsfbF
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR0msvLZc26CQN1m-ZR5kj648hL5bMAAJDFGsbFJWBVTgomoS8ZiQxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2136657562309464071)
 
 ---
 
@@ -394,7 +388,85 @@ RT @agno_three: the thing i appreciate most about elon is that unlike other CEOs
 
 ive witnessed many times…
 
-[查看原文](https://x.com/elonmusk/status/2136657821517181167)
+---
+
+## 2026-12-26 11:11:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @kaipatragnoni1: I love our cpp trainer
+
+[查看原文](https://x.com/elonmusk/status/2136661160862916633)
+
+---
+
+## 2026-12-26 11:11:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software…
+
+[查看原文](https://x.com/elonmusk/status/2136661244069486822)
+
+---
+
+## 2026-12-26 11:16:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y.
+
+This version lets you tap on the screen and…
+
+[查看原文](https://x.com/elonmusk/status/2136662443610849656)
+
+---
+
+## 2026-12-26 11:19:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @robinren: Happy holidays Elon!  I just landed at SFO and saw your wonderful reminiscences. Those were fun times when two college grads…
+
+[查看原文](https://x.com/elonmusk/status/2136663131917287453)
+
+---
+
+## 2026-12-26 11:22:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AdamLowisz: True 🤣 https://t.co/cLukfrtZg7
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR02svNNkdyh3p4FYJ_cgW5_4OcqPUAAJTFGsbFJWBVWYOO6oBkpeRAQADAgADbQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136663871939350914)
+
+---
+
+## 2026-12-26 11:26:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Teslarati: 🚨 Tesla Full Self-Driving v15.2 Tap to Go feature:
+
+-Use Reality View and Tap a Spot
+-Wait for Spot to be Confirmed
+-Tap Hol…
+
+[查看原文](https://x.com/elonmusk/status/2136664870364037503)
 
 ---
 
