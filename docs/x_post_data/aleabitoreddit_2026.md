@@ -7,7 +7,27 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 768 条推文
+> 📊 推文存档 - 共 769 条推文
+
+---
+
+## 2026-12-27 04:26:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cambridge filing on CW lasers this week, for merchant CW laser read through ( $SIVE, Furukawa, and co.): 
+
+- "CW laser chips are currently in short supply, with overall demand exceeding supply." 
+
+- "Given the current shortage of laser chips, commercial procurement agreements https://t.co/H87PwUomhV
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR3GswJ1ywQhnOzWG2-ccommly2t6MAAIvE2sbFNuBVbtBKkUpSC8tAQADAgADeQADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR3WswJ1_l2Yqt6cq1x1UPdUAN-tuEAAIwE2sbFNuBVdSp1UrqjFeGAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2136921672200679919)
 
 ---
 
