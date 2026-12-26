@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6877 条推文
+> 📊 推文存档 - 共 6878 条推文
 
 ---
 
@@ -486,8 +486,6 @@ RT @BLKMDL3: FSD v15.2 tap to park at a supercharger! You can now pick exactly w
 
 RT @Scobleizer: I studied the American consumer for a long time about their attitudes towards buttons, argued with Mercedes-Benz engineers…
 
-[查看原文](https://x.com/elonmusk/status/2136681743839318389)
-
 ---
 
 ## 2026-12-26 12:49:38
@@ -500,7 +498,17 @@ RT @aGim_asf: translating elon's tweet into normal english:
 
 - "3.6t looped (k=2)" = a massive ai brain that runs thoughts through itself t…
 
-[查看原文](https://x.com/elonmusk/status/2136685846657175600)
+---
+
+## 2026-12-26 16:48:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BLKMDL3: With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so. http…
+
+[查看原文](https://x.com/elonmusk/status/2136746059128766540)
 
 ---
 
