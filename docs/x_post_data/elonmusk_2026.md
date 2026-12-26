@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6873 条推文
+> 📊 推文存档 - 共 6875 条推文
 
 ---
 
@@ -398,8 +398,6 @@ ive witnessed many times…
 
 RT @kaipatragnoni1: I love our cpp trainer
 
-[查看原文](https://x.com/elonmusk/status/2136661160862916633)
-
 ---
 
 ## 2026-12-26 11:11:52
@@ -409,8 +407,6 @@ RT @kaipatragnoni1: I love our cpp trainer
 **内容**:
 
 RT @XFreeze: Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software…
-
-[查看原文](https://x.com/elonmusk/status/2136661244069486822)
 
 ---
 
@@ -424,8 +420,6 @@ RT @SawyerMerritt: Tesla FSD V15.2 is now starting to roll out. Downloading now 
 
 This version lets you tap on the screen and…
 
-[查看原文](https://x.com/elonmusk/status/2136662443610849656)
-
 ---
 
 ## 2026-12-26 11:19:22
@@ -436,8 +430,6 @@ This version lets you tap on the screen and…
 
 RT @robinren: Happy holidays Elon!  I just landed at SFO and saw your wonderful reminiscences. Those were fun times when two college grads…
 
-[查看原文](https://x.com/elonmusk/status/2136663131917287453)
-
 ---
 
 ## 2026-12-26 11:22:19
@@ -447,10 +439,6 @@ RT @robinren: Happy holidays Elon!  I just landed at SFO and saw your wonderful 
 **内容**:
 
 RT @AdamLowisz: True 🤣 https://t.co/cLukfrtZg7
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR02svNNkdyh3p4FYJ_cgW5_4OcqPUAAJTFGsbFJWBVWYOO6oBkpeRAQADAgADbQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2136663871939350914)
 
 ---
 
@@ -466,7 +454,33 @@ RT @Teslarati: 🚨 Tesla Full Self-Driving v15.2 Tap to Go feature:
 -Wait for Spot to be Confirmed
 -Tap Hol…
 
-[查看原文](https://x.com/elonmusk/status/2136664870364037503)
+---
+
+## 2026-12-26 11:31:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AI_EmeraldApple: This explains why Grok 4.8 is taking forever to come out, and 4.7 is so old now.
+
+They have been spending time making…
+
+[查看原文](https://x.com/elonmusk/status/2136666298096767311)
+
+---
+
+## 2026-12-26 11:52:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BLKMDL3: FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in https://t.co/eOPDVFTPdm
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR1GsvPB4yZvDgyi6-ropn_Lg3Bh0aAAJaFGsbFJWBVUYKFYSC83QyAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136671501071864005)
 
 ---
 
