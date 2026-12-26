@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6890 条推文
+> 📊 推文存档 - 共 6892 条推文
 
 ---
 
@@ -59,7 +59,33 @@ Use your Grok @Bot like a team of employees with specific roles
 
 Try the latest Tesla self-driving software!
 
-[查看原文](https://x.com/elonmusk/status/2136872354425024760)
+---
+
+## 2026-12-27 01:56:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Join the SpaceX super intelligence team and help build towards a K3 civilization!
+
+We still believe in hiring junior engineers who have demonstrated exceptional ability.
+
+[查看原文](https://x.com/elonmusk/status/2136883838664200474)
+
+---
+
+## 2026-12-27 01:57:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BLKMDL3: 4 drives in with FSD v15.2: 
+
+Tesla cooked. With grok integration you now don’t have to touch anything, you can just say Hey G…
+
+[查看原文](https://x.com/elonmusk/status/2136884042238775442)
 
 ---
 
