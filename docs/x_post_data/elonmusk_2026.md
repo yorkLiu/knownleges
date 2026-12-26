@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6875 条推文
+> 📊 推文存档 - 共 6877 条推文
 
 ---
 
@@ -466,8 +466,6 @@ RT @AI_EmeraldApple: This explains why Grok 4.8 is taking forever to come out, a
 
 They have been spending time making…
 
-[查看原文](https://x.com/elonmusk/status/2136666298096767311)
-
 ---
 
 ## 2026-12-26 11:52:37
@@ -478,9 +476,31 @@ They have been spending time making…
 
 RT @BLKMDL3: FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in https://t.co/eOPDVFTPdm
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR1GsvPB4yZvDgyi6-ropn_Lg3Bh0aAAJaFGsbFJWBVUYKFYSC83QyAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2136671501071864005)
+## 2026-12-26 12:33:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Scobleizer: I studied the American consumer for a long time about their attitudes towards buttons, argued with Mercedes-Benz engineers…
+
+[查看原文](https://x.com/elonmusk/status/2136681743839318389)
+
+---
+
+## 2026-12-26 12:49:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @aGim_asf: translating elon's tweet into normal english:
+
+- "3.6t looped (k=2)" = a massive ai brain that runs thoughts through itself t…
+
+[查看原文](https://x.com/elonmusk/status/2136685846657175600)
 
 ---
 
