@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6878 条推文
+> 📊 推文存档 - 共 6883 条推文
 
 ---
 
@@ -508,7 +508,71 @@ RT @aGim_asf: translating elon's tweet into normal english:
 
 RT @BLKMDL3: With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so. http…
 
-[查看原文](https://x.com/elonmusk/status/2136746059128766540)
+---
+
+## 2026-12-26 17:21:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+You can now talk to your Tesla as if you had a professional chauffeur
+
+[查看原文](https://x.com/elonmusk/status/2136754199035625669)
+
+---
+
+## 2026-12-26 17:25:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @beffjezos: Given that frontier labs will start taxing more heavily and gatekeeping their most frontier models, Elon doesn't have a choi…
+
+[查看原文](https://x.com/elonmusk/status/2136755329694306484)
+
+---
+
+## 2026-12-26 17:26:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model
+
+Elon Musk s…
+
+[查看原文](https://x.com/elonmusk/status/2136755607969599538)
+
+---
+
+## 2026-12-26 17:30:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ResisttheMS: Elon Musk: "I used to be a huge fan of SNL, but… many, if not most of the SNL episodes are kind of a moral lecture on why…
+
+[查看原文](https://x.com/elonmusk/status/2136756507014475923)
+
+---
+
+## 2026-12-26 17:33:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mikepat711: Ok wait nah Tesla COOKED with this. 
+
+Here’s 3 minutes of “go there” abuse without a destination on FSD V15.2.
+
+When you ha…
+
+[查看原文](https://x.com/elonmusk/status/2136757403014049814)
 
 ---
 
