@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6893 条推文
+> 📊 推文存档 - 共 6898 条推文
 
 ---
 
@@ -93,7 +93,67 @@ Tesla cooked. With grok integration you now don’t have to touch anything, you 
 
 RT @SawyerMerritt: Tesla FSD V15.2 eliminates many of the few remaining reasons people would disengage FSD, including choosing a specific p…
 
-[查看原文](https://x.com/elonmusk/status/2136899214068043887)
+---
+
+## 2026-12-27 06:18:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @overton_news: Liberal NYU professor and podcaster Scott Galloway got ROASTED on CNN when the panel went around the table on the most bi…
+
+[查看原文](https://x.com/elonmusk/status/2136949767968051577)
+
+---
+
+## 2026-12-27 06:25:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+You can do this in your Tesla
+
+[查看原文](https://x.com/elonmusk/status/2136951657540014199)
+
+---
+
+## 2026-12-27 06:27:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @vad3rt3sla: I am fully blown away with v15.2 🤯
+
+I just asked Grok to make a right turn at the light and go through a neighborhood back…
+
+[查看原文](https://x.com/elonmusk/status/2136952141596299773)
+
+---
+
+## 2026-12-27 06:30:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Give Grok @Bot your hardest tasks
+
+[查看原文](https://x.com/elonmusk/status/2136952730593948051)
+
+---
+
+## 2026-12-27 06:39:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @satofishi: Even more useful: “Hey Grok, find me a public restroom on the way home,” and it routes you to a Starbucks that only adds 2 m…
+
+[查看原文](https://x.com/elonmusk/status/2136955100224782464)
 
 ---
 
