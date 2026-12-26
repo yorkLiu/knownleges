@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6892 条推文
+> 📊 推文存档 - 共 6893 条推文
 
 ---
 
@@ -71,8 +71,6 @@ Join the SpaceX super intelligence team and help build towards a K3 civilization
 
 We still believe in hiring junior engineers who have demonstrated exceptional ability.
 
-[查看原文](https://x.com/elonmusk/status/2136883838664200474)
-
 ---
 
 ## 2026-12-27 01:57:11
@@ -85,7 +83,17 @@ RT @BLKMDL3: 4 drives in with FSD v15.2:
 
 Tesla cooked. With grok integration you now don’t have to touch anything, you can just say Hey G…
 
-[查看原文](https://x.com/elonmusk/status/2136884042238775442)
+---
+
+## 2026-12-27 02:57:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Tesla FSD V15.2 eliminates many of the few remaining reasons people would disengage FSD, including choosing a specific p…
+
+[查看原文](https://x.com/elonmusk/status/2136899214068043887)
 
 ---
 
