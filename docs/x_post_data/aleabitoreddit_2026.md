@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 767 条推文
+> 📊 推文存档 - 共 768 条推文
 
 ---
 
@@ -65,11 +65,23 @@ I think the Space bottleneck theme is a major one that's relatively undiscovered
 
 As a teaser for my 2027 discovery list (I'll share later in January)...  I shared to subscribers my idea that $SPCX would look to acquire $ATEX for 900mHZ licenses as a potential Space spectrum https://t.co/ZxGZAaJXvN
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR12svjAtZtAI8pJcxsb85n7TUWjKhAAIoFWsbFJWBVdUxVvRarsa-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR2GsvjA4pzja6-L4XAQgg0jrpF5--AAIpFWsbFJWBVc4WpkeA-Xh9AQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-26 21:33:42
 
-[查看原文](https://x.com/aleabitoreddit/status/2136753900489441724)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I'm sorry but can someone tell me why a cat litter company $MTX 
+
+Happens to be America's only calcium metal producer? https://t.co/HGtmZFQH0u
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR2WsvyQESgr1S2dEgKGDPgmfQfypkAAKjFWsbFJWBVS7gSksEQPbvAQADAgADeQADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR2msvyQRbRns7J1xwIMWRMPN4ifgaAAKkFWsbFJWBVQ68pAuZiX2dAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2136817734407381110)
 
 ---
 
