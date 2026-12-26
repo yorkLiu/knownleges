@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 765 条推文
+> 📊 推文存档 - 共 766 条推文
 
 ---
 
@@ -39,9 +39,23 @@ Jensen's revenge arc on $ANT is beginning:
 
 -&gt; Nvidia already leads in physical AI, robotics, driving, and biology and is the frontier, with https://t.co/7ITcgJFDqL
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR1WsvUew-3EEFKExGUnlY0kP29JXgAAKaFGsbFJWBVahE6QvGqsonAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2136689863915397573)
+## 2026-12-26 15:41:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+What is Japan even doing... I took a look at Citizen Watch (TYO: 7762). 
+
+Yes the Watch brand, and turns out they have so much random AI exposure: 
+
+-&gt; probe-pin processing machines have orders through March 2028, now not taking any new orders... companies using Citizens include: https://t.co/iVx6XYuOLI
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR1msvdj-RuWoDbdkp87P938HZDUpeAALdFGsbFJWBVbg_ZRAYQq5MAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2136729066099384785)
 
 ---
 
