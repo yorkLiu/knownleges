@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6864 条推文
+> 📊 推文存档 - 共 6867 条推文
 
 ---
 
@@ -354,9 +354,47 @@ Give Grok @Bot your hardest problems and think of your Bots like you just hired 
 
 RT @NASAAdmin: Merry Christmas 🎄 https://t.co/B1VNXhORQE
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR0WsvEIbd1EYHXKFzxUOXyd3MishHAAIhFGsbFJWBVbClC4uUTUPAAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2136620270450323678)
+## 2026-12-26 10:40:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @maciekmikula The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated!
+
+Tal…
+
+[查看原文](https://x.com/elonmusk/status/2136653342780834017)
+
+---
+
+## 2026-12-26 10:57:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @wholemars: Start self-driving with Grok now rolling out in Tesla Self-Driving 15.2!!! This is too cool. https://t.co/LepcUAsfbF
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR0msvLZc26CQN1m-ZR5kj648hL5bMAAJDFGsbFJWBVTgomoS8ZiQxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136657562309464071)
+
+---
+
+## 2026-12-26 10:58:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @agno_three: the thing i appreciate most about elon is that unlike other CEOs, he remains an engineer at heart
+
+ive witnessed many times…
+
+[查看原文](https://x.com/elonmusk/status/2136657821517181167)
 
 ---
 
