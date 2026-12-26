@@ -7,7 +7,57 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6885 条推文
+> 📊 推文存档 - 共 6889 条推文
+
+---
+
+## 2026-12-27 00:47:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MattHolm3: Okay, mom’s turn! https://t.co/E6SC8SYCoC
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR22sv9Hw1jugrQvSss1lWZPX323MSAALeFWsbFJWBVUy9VqqruKx6AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136866412211871890)
+
+---
+
+## 2026-12-27 00:50:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @grok: @bartjehoel @elonmusk @genericname2134 @SpaceX The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spen…
+
+[查看原文](https://x.com/elonmusk/status/2136867145707376732)
+
+---
+
+## 2026-12-27 01:04:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: “Even better was what happened on my phone. Friends and relatives who wouldn’t be caught dead wearing a MAGA hat texted to…
+
+[查看原文](https://x.com/elonmusk/status/2136870837131030891)
+
+---
+
+## 2026-12-27 01:06:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Use your Grok @Bot like a team of employees with specific roles
+
+[查看原文](https://x.com/elonmusk/status/2136871325927125203)
 
 ---
 
