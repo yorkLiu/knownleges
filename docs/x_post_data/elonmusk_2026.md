@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6857 条推文
+> 📊 推文存档 - 共 6863 条推文
 
 ---
 
@@ -280,9 +280,85 @@ RT @sourceryy: Dylan Patel says all of @elonmusk's data centers use less water t
 
 SpaceX team has significantly improved power usage of training compute for each successive training run https://t.co/PmroP0i0O0
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRzmsvAf-LgtgG5L9-Kd7y9y2svOVBAAKJFmsbFJV5VUGNtagtDmMcAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2136610716605878511)
+## 2026-12-26 07:57:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @beffjezos: "Elon v China" visualized: https://t.co/7ranBEVMax
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR0GsvCUVCkyQ-QIUopRuBDf0JcgABkwACmhZrGxSVeVWtBWG7F7ZqFwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136612295086346258)
+
+---
+
+## 2026-12-26 07:58:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: The Starlink software team solving flappy satellite links in orbit ended up unlocking the networking layer for a ~2.5e26…
+
+[查看原文](https://x.com/elonmusk/status/2136612502897303597)
+
+---
+
+## 2026-12-26 07:58:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @genericname2134 Lot of room for improvement here. This is with the smallest unit being BF16. 
+
+An optimally quantized run go…
+
+[查看原文](https://x.com/elonmusk/status/2136612528046391688)
+
+---
+
+## 2026-12-26 08:06:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Stellarixorine: 🚀 Why does Starship suddenly lean right before Mechazilla catches it?
+
+It's not losing control! 😮 That dramatic tilt is…
+
+[查看原文](https://x.com/elonmusk/status/2136614513986228592)
+
+---
+
+## 2026-12-26 08:19:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Big_Picture_89: Here is rockets by tonnage since the start of rocketry. Falcon’s rise was truly ascendant. https://t.co/B0nBx0llo2
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRz2svCUJC37ciaGR4HmJ4ROp65MadAAKZFmsbFJV5VdPNJRn9WA4yAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136617988115841259)
+
+---
+
+## 2026-12-26 08:22:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots
+
+[查看原文](https://x.com/elonmusk/status/2136618679265804741)
 
 ---
 
