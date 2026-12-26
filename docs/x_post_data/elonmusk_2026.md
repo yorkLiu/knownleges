@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6883 条推文
+> 📊 推文存档 - 共 6884 条推文
 
 ---
 
@@ -518,8 +518,6 @@ RT @BLKMDL3: With FSD v15.2 you can now say, “Hey Grok, turn right at the next
 
 You can now talk to your Tesla as if you had a professional chauffeur
 
-[查看原文](https://x.com/elonmusk/status/2136754199035625669)
-
 ---
 
 ## 2026-12-26 17:25:44
@@ -529,8 +527,6 @@ You can now talk to your Tesla as if you had a professional chauffeur
 **内容**:
 
 RT @beffjezos: Given that frontier labs will start taxing more heavily and gatekeeping their most frontier models, Elon doesn't have a choi…
-
-[查看原文](https://x.com/elonmusk/status/2136755329694306484)
 
 ---
 
@@ -544,8 +540,6 @@ RT @XFreeze: SpaceX is now using 91% of its rated rack power while training Grok
 
 Elon Musk s…
 
-[查看原文](https://x.com/elonmusk/status/2136755607969599538)
-
 ---
 
 ## 2026-12-26 17:30:24
@@ -555,8 +549,6 @@ Elon Musk s…
 **内容**:
 
 RT @ResisttheMS: Elon Musk: "I used to be a huge fan of SNL, but… many, if not most of the SNL episodes are kind of a moral lecture on why…
-
-[查看原文](https://x.com/elonmusk/status/2136756507014475923)
 
 ---
 
@@ -572,7 +564,17 @@ Here’s 3 minutes of “go there” abuse without a destination on FSD V15.2.
 
 When you ha…
 
-[查看原文](https://x.com/elonmusk/status/2136757403014049814)
+---
+
+## 2026-12-26 18:17:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selecti…
+
+[查看原文](https://x.com/elonmusk/status/2136768397257978193)
 
 ---
 
