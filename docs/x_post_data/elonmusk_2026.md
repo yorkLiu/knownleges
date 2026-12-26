@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6863 条推文
+> 📊 推文存档 - 共 6864 条推文
 
 ---
 
@@ -290,10 +290,6 @@ SpaceX team has significantly improved power usage of training compute for each 
 
 RT @beffjezos: "Elon v China" visualized: https://t.co/7ranBEVMax
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR0GsvCUVCkyQ-QIUopRuBDf0JcgABkwACmhZrGxSVeVWtBWG7F7ZqFwEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2136612295086346258)
-
 ---
 
 ## 2026-12-26 07:58:11
@@ -303,8 +299,6 @@ RT @beffjezos: "Elon v China" visualized: https://t.co/7ranBEVMax
 **内容**:
 
 RT @teslaownersSV: The Starlink software team solving flappy satellite links in orbit ended up unlocking the networking layer for a ~2.5e26…
-
-[查看原文](https://x.com/elonmusk/status/2136612502897303597)
 
 ---
 
@@ -318,8 +312,6 @@ RT @elonmusk: @genericname2134 Lot of room for improvement here. This is with th
 
 An optimally quantized run go…
 
-[查看原文](https://x.com/elonmusk/status/2136612528046391688)
-
 ---
 
 ## 2026-12-26 08:06:11
@@ -332,8 +324,6 @@ RT @Stellarixorine: 🚀 Why does Starship suddenly lean right before Mechazilla
 
 It's not losing control! 😮 That dramatic tilt is…
 
-[查看原文](https://x.com/elonmusk/status/2136614513986228592)
-
 ---
 
 ## 2026-12-26 08:19:59
@@ -343,10 +333,6 @@ It's not losing control! 😮 That dramatic tilt is…
 **内容**:
 
 RT @Big_Picture_89: Here is rockets by tonnage since the start of rocketry. Falcon’s rise was truly ascendant. https://t.co/B0nBx0llo2
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIRz2svCUJC37ciaGR4HmJ4ROp65MadAAKZFmsbFJV5VdPNJRn9WA4yAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2136617988115841259)
 
 ---
 
@@ -358,7 +344,19 @@ RT @Big_Picture_89: Here is rockets by tonnage since the start of rocketry. Falc
 
 Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots
 
-[查看原文](https://x.com/elonmusk/status/2136618679265804741)
+---
+
+## 2026-12-26 08:29:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @NASAAdmin: Merry Christmas 🎄 https://t.co/B1VNXhORQE
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR0WsvEIbd1EYHXKFzxUOXyd3MishHAAIhFGsbFJWBVbClC4uUTUPAAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2136620270450323678)
 
 ---
 
