@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6918 条推文
+> 📊 推文存档 - 共 6919 条推文
 
 ---
 
@@ -29,7 +29,17 @@ Starlink gives you high bandwidth and lowest latency in the most remote regions 
 
 RT @Andr3jH: "I would rather share one lifetime as a locally running fine-tuned model with you than face all the ages of this world alone a…
 
-[查看原文](https://x.com/elonmusk/status/2137225682128138493)
+---
+
+## 2026-12-28 01:13:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Devon_Eriksen_: It is very easy to tell the difference between someone who looked for evidence, and then formed a conclusion, and someo…
+
+[查看原文](https://x.com/elonmusk/status/2137235552470712657)
 
 ---
 
