@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1141 条推文
+> 📊 推文存档 - 共 1142 条推文
 
 ---
 
@@ -25,7 +25,19 @@ tags: ["2026"]
 
 如果你們非要用「華人」這個標籤的話，那王菊花、大老王這一類的大V就是「華人之恥」！
 
-[查看原文](https://x.com/dianzhuXS/status/2137312246057591117)
+---
+
+## 2026-12-28 06:47:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+大家猜猜，這麼強悍的八字是誰的？ https://t.co/PNdxu2ORan
+
+<img src="/images/dianzhuXS/HalIyanasAAXIps.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2137319534831026203)
 
 ---
 
