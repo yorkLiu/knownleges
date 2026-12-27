@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6903 条推文
+> 📊 推文存档 - 共 6912 条推文
 
 ---
 
@@ -197,7 +197,118 @@ As soon as possible, SpaceX will transfer 2 shares to every child in America who
 
 RT @BollFILMS: I had to write this down https://t.co/bmfqiTAGrw
 
-[查看原文](https://x.com/elonmusk/status/2137012610822520875)
+---
+
+## 2026-12-27 12:14:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial tran…
+
+[查看原文](https://x.com/elonmusk/status/2137039348721713168)
+
+---
+
+## 2026-12-27 12:14:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ReevesCanon: Finally picked up a model 3 and I gotta say FSD is under hyped
+
+[查看原文](https://x.com/elonmusk/status/2137039457601884165)
+
+---
+
+## 2026-12-27 12:15:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @petergyang: Best model of 2026: Gemini 4 Neon
+Best agent of 2026: Grok @bot
+
+[查看原文](https://x.com/elonmusk/status/2137039659901370442)
+
+---
+
+## 2026-12-27 12:15:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @gregbailey: The biggest shift moving from gas to my first Tesla is not the speed. It is realizing I am done standing at a freezing Iowa…
+
+[查看原文](https://x.com/elonmusk/status/2137039736057590042)
+
+---
+
+## 2026-12-27 12:16:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah!
+
+[查看原文](https://x.com/elonmusk/status/2137039826394497513)
+
+---
+
+## 2026-12-27 12:19:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: Stop testing Grok @Bot on easy prompts.
+
+Give it the hardest, most tedious multi-step job on your plate, the one you hav…
+
+[查看原文](https://x.com/elonmusk/status/2137040763770851711)
+
+---
+
+## 2026-12-27 12:20:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @agno_three: +1 ive made some amazing memories here since i left penn
+
+among my favorite are elon showing us @anabology Claudia music vi…
+
+[查看原文](https://x.com/elonmusk/status/2137040879592382920)
+
+---
+
+## 2026-12-27 12:21:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+27 more Starlink satellites added to the constellation
+
+[查看原文](https://x.com/elonmusk/status/2137041213614137374)
+
+---
+
+## 2026-12-27 12:22:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GoatMilkonTap: @alexandr_wang Maybe x really is the new LinkedIn.
+
+[查看原文](https://x.com/elonmusk/status/2137041310049558887)
 
 ---
 
