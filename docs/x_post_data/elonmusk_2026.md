@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6902 条推文
+> 📊 推文存档 - 共 6903 条推文
 
 ---
 
@@ -187,7 +187,17 @@ I used to have disengage to reverse…
 
 As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week
 
-[查看原文](https://x.com/elonmusk/status/2137009519335182585)
+---
+
+## 2026-12-27 10:28:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BollFILMS: I had to write this down https://t.co/bmfqiTAGrw
+
+[查看原文](https://x.com/elonmusk/status/2137012610822520875)
 
 ---
 
