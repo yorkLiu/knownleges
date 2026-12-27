@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1130 条推文
+> 📊 推文存档 - 共 1132 条推文
 
 ---
 
@@ -19,9 +19,50 @@ tags: ["2026"]
 
 你們越說是「天花板」，習近平就要給搞成「地板」，這就是牠的心理活動，不接受任何反駁😮‍💨😮‍💨😮‍💨 https://t.co/OAwNmFIIYc
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR3mswWj2Dsszw4IFJ4u0WF38YXkkRAAI-E2sbFNuBVQIVT0iCn7buAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2136977065853464826)
+## 2026-12-27 08:40:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+支持原創，都更新到21集了
+比洗稿二創強百倍
+
+傻逼們（或疑似大V小號）
+別來護主
+我本無意再踩那坨臭狗屎
+
+可這位博主寫的「小說」就是好看啊
+我就愛看追更，不行嗎？
+還得經過你們同意？
+
+再來「靈魂一問」
+「傷官見官」還自己去參選
+這叫會算命，還收費？
+
+[查看原文](https://x.com/dianzhuXS/status/2136985449453572441)
+
+---
+
+## 2026-12-27 08:50:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+據說原創作者開放版權了
+拿性教的別再來惹我
+要不我可就不懶了
+讓群眾們也體會一下
+什麼是真正的相聲評書
+我罵你們是你們的造化
+忍著！
+別激發我的二創欲
+understand?
+
+[查看原文](https://x.com/dianzhuXS/status/2136987966446903432)
 
 ---
 
