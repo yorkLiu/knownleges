@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6913 条推文
+> 📊 推文存档 - 共 6915 条推文
 
 ---
 
@@ -302,7 +302,29 @@ RT @GoatMilkonTap: @alexandr_wang Maybe x really is the new LinkedIn.
 
 Yes
 
-[查看原文](https://x.com/elonmusk/status/2137053194534478130)
+---
+
+## 2026-12-27 14:20:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jamesdouma: So - after 4590 miles I think V14 to V15  is a VERY LARGE step forward - similar to the V11 to V12 increment.  11 to 12 was…
+
+[查看原文](https://x.com/elonmusk/status/2137071022192972262)
+
+---
+
+## 2026-12-27 14:27:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WorldlyReviewer: This is pretty insane ngl. You can talk to your car with barely any context and it understands what you want to do. Th…
+
+[查看原文](https://x.com/elonmusk/status/2137072818986922239)
 
 ---
 
