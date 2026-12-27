@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6919 条推文
+> 📊 推文存档 - 共 6922 条推文
 
 ---
 
@@ -39,7 +39,43 @@ RT @Andr3jH: "I would rather share one lifetime as a locally running fine-tuned 
 
 RT @Devon_Eriksen_: It is very easy to tell the difference between someone who looked for evidence, and then formed a conclusion, and someo…
 
-[查看原文](https://x.com/elonmusk/status/2137235552470712657)
+---
+
+## 2026-12-28 01:57:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok @Bot can use Grok Build
+
+[查看原文](https://x.com/elonmusk/status/2137246492700094800)
+
+---
+
+## 2026-12-28 02:08:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Grok Bot just got 27 new updates in a single week, and the biggest one is that it no longer waits for you to ask
+
+Your bot now…
+
+[查看原文](https://x.com/elonmusk/status/2137249346693566474)
+
+---
+
+## 2026-12-28 02:11:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DavidSHolz: a young japanese entrepreneur asked me what was really going to be important in the future. after a pause, i told him: a lo…
+
+[查看原文](https://x.com/elonmusk/status/2137250135520194936)
 
 ---
 
