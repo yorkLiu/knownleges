@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6941 条推文
+> 📊 推文存档 - 共 6943 条推文
 
 ---
 
@@ -245,8 +245,6 @@ RT @elonmusk: @beffjezos @naval Even “locally” there will be many.
 
 Light only travels ~300km per millisecond in air or vacuum or just ove…
 
-[查看原文](https://x.com/elonmusk/status/2137529145970274526)
-
 ---
 
 ## 2026-12-28 20:41:56
@@ -256,8 +254,6 @@ Light only travels ~300km per millisecond in air or vacuum or just ove…
 **内容**:
 
 RT @intrinsicvalyou: JUST IN: We audited thousands of transgender and gender-studies papers from top U.S. universities and flagship journal…
-
-[查看原文](https://x.com/elonmusk/status/2137529482181333108)
 
 ---
 
@@ -269,7 +265,33 @@ RT @intrinsicvalyou: JUST IN: We audited thousands of transgender and gender-stu
 
 lol
 
-[查看原文](https://x.com/elonmusk/status/2137530157770404248)
+---
+
+## 2026-12-28 21:17:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Starship will enable radical breakthroughs in understanding the universe. 
+
+The instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space. 
+
+ https://t.co/47X6ClkQzU
+
+[查看原文](https://x.com/elonmusk/status/2137538405051535698)
+
+---
+
+## 2026-12-28 21:30:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @_sholtodouglas: In the near future, all fuel will be produced directly from solar panels, air, and water. It’ll solve climate change an…
+
+[查看原文](https://x.com/elonmusk/status/2137541623642796173)
 
 ---
 
