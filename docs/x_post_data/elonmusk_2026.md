@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6928 条推文
+> 📊 推文存档 - 共 6929 条推文
 
 ---
 
@@ -91,10 +91,6 @@ RT @amuse: INCONVENIENT TRUTH: The teachers' unions that control our nation's sc
 
 RT @dhh: Pretty bad ass. Full metal! https://t.co/UfrDvNAzf7
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR4WsxqHro9WyurhfLHdsuk4pUAehsAAJGFWsbFNuJVUVjHbIcGnVxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2137334943327936983)
-
 ---
 
 ## 2026-12-28 07:49:35
@@ -104,8 +100,6 @@ RT @dhh: Pretty bad ass. Full metal! https://t.co/UfrDvNAzf7
 **内容**:
 
 RT @TheRabbitHole: “I think our reverence for the truth might have become a bit of a distraction that is preventing us from finding consens…
-
-[查看原文](https://x.com/elonmusk/status/2137335114753573100)
 
 ---
 
@@ -117,8 +111,6 @@ RT @TheRabbitHole: “I think our reverence for the truth might have become a bi
 
 RT @ChrisWillx: More women had children over the age of 40 than under the age of 20 last year.
 
-[查看原文](https://x.com/elonmusk/status/2137335965702398181)
-
 ---
 
 ## 2026-12-28 07:55:11
@@ -128,8 +120,6 @@ RT @ChrisWillx: More women had children over the age of 40 than under the age of
 **内容**:
 
 Interesting
-
-[查看原文](https://x.com/elonmusk/status/2137336522651414540)
 
 ---
 
@@ -141,7 +131,17 @@ Interesting
 
 RT @teslaownersSV: Grok @bot isn’t a chatbot. It can literally automate and make you more productive in every aspect of your life.
 
-[查看原文](https://x.com/elonmusk/status/2137337128635797988)
+---
+
+## 2026-12-28 09:12:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GadSaad: This imbecile is covered in my book Suicidal Empathy.
+
+[查看原文](https://x.com/elonmusk/status/2137355964189650959)
 
 ---
 
