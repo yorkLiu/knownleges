@@ -7,7 +7,24 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 771 条推文
+> 📊 推文存档 - 共 772 条推文
+
+---
+
+## 2026-12-29 00:30:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Soo, while Trump is busy airstriking Cuba... optical demand from $COHR to $LITE continues to look like the early midst of a supercycle, with:
+
+- 800G optical transceiver ASPs hiked: +10%
+- 1.6T ASPs hiked: +25% to 30%
+
+from some module manufactures (source: Shanghai Securities
+
+[查看原文](https://x.com/aleabitoreddit/status/2137587009795621143)
 
 ---
 
