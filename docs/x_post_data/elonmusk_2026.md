@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6938 条推文
+> 📊 推文存档 - 共 6941 条推文
 
 ---
 
@@ -233,9 +233,43 @@ RT @Mihonarium: Here are eleven: https://t.co/8g8vPsEIS6
 
 RT @tstorm: Understand the universe https://t.co/5a44TNFDyV
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR7GsyVtsidShxhiDJ105ziApMZMWEAAIpGWsbu9-ZVfoG7f2UkrAqAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2137526634517602760)
+## 2026-12-28 20:40:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @beffjezos @naval Even “locally” there will be many. 
+
+Light only travels ~300km per millisecond in air or vacuum or just ove…
+
+[查看原文](https://x.com/elonmusk/status/2137529145970274526)
+
+---
+
+## 2026-12-28 20:41:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @intrinsicvalyou: JUST IN: We audited thousands of transgender and gender-studies papers from top U.S. universities and flagship journal…
+
+[查看原文](https://x.com/elonmusk/status/2137529482181333108)
+
+---
+
+## 2026-12-28 20:44:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+lol
+
+[查看原文](https://x.com/elonmusk/status/2137530157770404248)
 
 ---
 
