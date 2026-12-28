@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6954 条推文
+> 📊 推文存档 - 共 6956 条推文
 
 ---
 
@@ -96,9 +96,29 @@ Of course, they ar…
 
 RT @blueskykites: Jarred of Full Circle Garage says Tesla FSD is “next level sh*t” https://t.co/yrazO6tsPQ
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR72syvJagCX2s2Ch-9FDBT5DJRFEsAAKbGWsbu9-ZVWKk_hRW4M6fAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2137634214472499559)
+## 2026-12-29 07:38:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Important to claim your child’s account by Wednesday and let your friends &amp; family know too
+
+[查看原文](https://x.com/elonmusk/status/2137694661947044157)
+
+---
+
+## 2026-12-29 07:38:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SecScottBessent: .@elonmusk has an amazing gift for accelerating technological innovation for good. He also has demonstrated the same a…
+
+[查看原文](https://x.com/elonmusk/status/2137694677285695489)
 
 ---
 
