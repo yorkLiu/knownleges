@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 560 条推文
+> 📊 推文存档 - 共 561 条推文
 
 ---
 
@@ -32,11 +32,22 @@ Ai进化速度真是指数级，不过有一个不可能是指数级可以永远
 多用硅基视角看这个世界和思考未来。
 多和曾经的自己攀比。 https://t.co/Q4LnAtTp2x
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR5Gsx4poYRhKsDAaktPHeEBN8hJZDAALEFWsbFNuJVWTgV2zQkoL3AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR5Wsx4p2Y3fhr0N8Ou6qSgsyXnaWjAALFFWsbFNuJVVXtRaVdWQ57AQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+## 2026-12-28 12:19:48
 
-[查看原文](https://x.com/xiaomustock/status/2137401641875935694)
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+昨天在想一件事情，
+美国打古巴，是像委内瑞拉那样秒杀带走首脑，
+还是像打伊朗那样长期拉扯干扰到巴拿巴运河的航运。
+如果是第一个大宗可能毫无波澜，
+如果是第二个，全球股市和大宗会再次动荡。
+比较倾向第一个。
+
+[查看原文](https://x.com/xiaomustock/status/2137403116320645480)
 
 ---
 
