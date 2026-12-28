@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 770 条推文
+> 📊 推文存档 - 共 771 条推文
 
 ---
 
@@ -19,9 +19,22 @@ tags: ["2026"]
 
 Guess like the US is taking over Cuba now https://t.co/0Q92sg4NHE
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR6GsyFXbhaOpMp6AZuIiSGL3wjokmAALQF2sbu9-RVR03WjPd0ZEKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2137452446360457440)
+## 2026-12-28 16:57:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+So I'm sure everyone's wondering: Who benefits if US forces regime change in Cuba?
+
+1. $S.TO: "Cuba's largest foreign investor" with lot of distressed nickel, cobalt and electricity assets.
+2. $SEB (infrastructure serving Cuba) for shipping routes. And a few more... For example: https://t.co/PU1WKtzKl1
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR6WsyK0R2CBi9OnaC4MPWXPgYJlM6AALDGGsbu9-ZVZ6S1CN9IxJFAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2137472994540970371)
 
 ---
 
