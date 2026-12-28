@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1143 条推文
+> 📊 推文存档 - 共 1144 条推文
 
 ---
 
@@ -52,9 +52,20 @@ tags: ["2026"]
 藤蘿系甲可春可秋
 躺著吃，多氣人？ https://t.co/XR1e0A2fzh
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR4msxxYyiEiqEcJ_-YAUhTa-GQiikAAJbFWsbFNuJVadsZax5iMjkAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2137365861870833974)
+## 2026-12-28 16:09:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我的天
+上高科技與狠活了
+AI的正確用法
+大數據看「合訂本」
+
+[查看原文](https://x.com/dianzhuXS/status/2137461000848949592)
 
 ---
 
