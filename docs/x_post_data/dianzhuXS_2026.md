@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1148 条推文
+> 📊 推文存档 - 共 1149 条推文
 
 ---
 
@@ -117,9 +117,21 @@ AI的正確用法
 
 懂了，就是有福之人 https://t.co/mmiAoH6QBK
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR7WsyVuB-L_tesQOFU18rcLIlv09KAAIqGWsbu9-ZVVGrQWIEftxHAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2137522177000038707)
+## 2026-12-28 21:56:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+明晚Substack 答疑
+
+明晚Substack 答疑
+
+明晚Substack 答疑
+
+[查看原文](https://x.com/dianzhuXS/status/2137548348467171596)
 
 ---
 

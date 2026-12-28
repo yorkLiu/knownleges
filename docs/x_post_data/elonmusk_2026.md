@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6943 条推文
+> 📊 推文存档 - 共 6946 条推文
 
 ---
 
@@ -279,8 +279,6 @@ The instruments that we can build on Earth are tiny and muddied by the atmospher
 
  https://t.co/47X6ClkQzU
 
-[查看原文](https://x.com/elonmusk/status/2137538405051535698)
-
 ---
 
 ## 2026-12-28 21:30:11
@@ -291,7 +289,41 @@ The instruments that we can build on Earth are tiny and muddied by the atmospher
 
 RT @_sholtodouglas: In the near future, all fuel will be produced directly from solar panels, air, and water. It’ll solve climate change an…
 
-[查看原文](https://x.com/elonmusk/status/2137541623642796173)
+---
+
+## 2026-12-28 21:37:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Indian_Bronson: As of 2016, Tesla FSD was doing lane changes. The critics all called Musk a fraud, and said the entire idea was lunacy,…
+
+[查看原文](https://x.com/elonmusk/status/2137543397120389613)
+
+---
+
+## 2026-12-28 21:40:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @skedeschi: Yes, this is a real story. He got asylum, raped a 13 year old. We tried to deport him, but he claimed this infringed his hum…
+
+[查看原文](https://x.com/elonmusk/status/2137544172680999291)
+
+---
+
+## 2026-12-28 21:41:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok Bot
+
+[查看原文](https://x.com/elonmusk/status/2137544360115737053)
 
 ---
 
