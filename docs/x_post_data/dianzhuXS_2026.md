@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1146 条推文
+> 📊 推文存档 - 共 1147 条推文
 
 ---
 
@@ -85,9 +85,24 @@ AI的正確用法
 
 這幅字～真實不虛💪💪💪 https://t.co/0Jm5Goraoo
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR62syQRRQlhvc6aHXHHSAgxuvQ-3LAAL0GGsbu9-ZVRRH1Z7g8QfRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2137500211996209502)
+## 2026-12-28 19:38:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+川普活捉馬杜羅
+川普打伊朗
+川普這次打古巴⋯⋯
+
+凡是這種時候還假裝「理中客」
+為共產主義獨裁沮喪的
+
+都不算人！
+
+[查看原文](https://x.com/dianzhuXS/status/2137513610561872078)
 
 ---
 
