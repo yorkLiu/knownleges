@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 561 条推文
+> 📊 推文存档 - 共 562 条推文
 
 ---
 
@@ -47,7 +47,19 @@ Ai进化速度真是指数级，不过有一个不可能是指数级可以永远
 如果是第二个，全球股市和大宗会再次动荡。
 比较倾向第一个。
 
-[查看原文](https://x.com/xiaomustock/status/2137403116320645480)
+---
+
+## 2026-12-28 15:15:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+刚刚美国打古巴了，就是不知道具体打了啥。 https://t.co/MgyPgb1UTS
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR52syDjIWypc5toSib9SrPDdFQxxBAALAF2sbu9-RVZHSip6vR9BoAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2137447230844059671)
 
 ---
 
