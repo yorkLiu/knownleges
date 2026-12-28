@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6935 条推文
+> 📊 推文存档 - 共 6937 条推文
 
 ---
 
@@ -183,8 +183,6 @@ Starlink has 20x the ba…
 
 RT @elonmusk: @naval The speed of light guarantees a vast number of super intelligences
 
-[查看原文](https://x.com/elonmusk/status/2137415658962919822)
-
 ---
 
 ## 2026-12-28 13:13:35
@@ -194,8 +192,6 @@ RT @elonmusk: @naval The speed of light guarantees a vast number of super intell
 **内容**:
 
 Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot
-
-[查看原文](https://x.com/elonmusk/status/2137416651914317937)
 
 ---
 
@@ -207,9 +203,29 @@ Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a
 
 RT @SuperMariossss: No idea when this was filmed, I just know I've watched it like five times already 🤣 https://t.co/Xm4h06J0ku
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR5msx8SLo37vht_nJZGiAq5vy-jOgAAKoFWsbFNuRVQWcdOXDA7nvAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2137417780504756559)
+## 2026-12-28 13:28:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Souper Intelligence
+
+[查看原文](https://x.com/elonmusk/status/2137420498883756352)
+
+---
+
+## 2026-12-28 13:43:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Mihonarium: Here are eleven: https://t.co/8g8vPsEIS6
+
+[查看原文](https://x.com/elonmusk/status/2137424191162921260)
 
 ---
 
