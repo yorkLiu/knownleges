@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6929 条推文
+> 📊 推文存档 - 共 6932 条推文
 
 ---
 
@@ -141,7 +141,43 @@ RT @teslaownersSV: Grok @bot isn’t a chatbot. It can literally automate and ma
 
 RT @GadSaad: This imbecile is covered in my book Suicidal Empathy.
 
-[查看原文](https://x.com/elonmusk/status/2137355964189650959)
+---
+
+## 2026-12-28 11:55:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @anabology: SpaceXSI has the mandate of heaven
+
+[查看原文](https://x.com/elonmusk/status/2137396968959946843)
+
+---
+
+## 2026-12-28 12:06:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+grok
+
+[查看原文](https://x.com/elonmusk/status/2137399881270530067)
+
+---
+
+## 2026-12-28 12:10:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Big_Picture_89: Most people don’t have a clear picture of Starlink’s sheer scale and coverage vs. competitors.
+
+Starlink has 20x the ba…
+
+[查看原文](https://x.com/elonmusk/status/2137400792306913324)
 
 ---
 

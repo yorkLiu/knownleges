@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 559 条推文
+> 📊 推文存档 - 共 560 条推文
 
 ---
 
@@ -19,9 +19,24 @@ tags: ["2026"]
 
 Ai进化速度真是指数级，不过有一个不可能是指数级可以永远制约ai的速度，就是智能落地到硬件的过程，需要很长周期，原子的迁移速度远远不如电子，ai智能进化速度是电子的移动，但是制造的进化速度是原子的重构。 https://t.co/JgyEBGGsx5
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR42sx1BM7JqDFbfaO4HqtRhuVzmrCAAKRFWsbFNuJVUts07SJLQolAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2137384253688279362)
+## 2026-12-28 12:13:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+即将2027了，希望自己更加谨慎交易，
+只下注更确定的交易，
+多用硅基视角看这个世界和思考未来。
+多和曾经的自己攀比。 https://t.co/Q4LnAtTp2x
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR5Gsx4poYRhKsDAaktPHeEBN8hJZDAALEFWsbFNuJVWTgV2zQkoL3AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR5Wsx4p2Y3fhr0N8Ou6qSgsyXnaWjAALFFWsbFNuJVVXtRaVdWQ57AQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/xiaomustock/status/2137401641875935694)
 
 ---
 
