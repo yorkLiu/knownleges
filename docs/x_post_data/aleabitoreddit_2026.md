@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 769 条推文
+> 📊 推文存档 - 共 770 条推文
+
+---
+
+## 2026-12-28 15:35:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Guess like the US is taking over Cuba now https://t.co/0Q92sg4NHE
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR6GsyFXbhaOpMp6AZuIiSGL3wjokmAALQF2sbu9-RVR03WjPd0ZEKAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2137452446360457440)
 
 ---
 
