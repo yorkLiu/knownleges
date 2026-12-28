@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6953 条推文
+> 📊 推文存档 - 共 6954 条推文
 
 ---
 
@@ -42,8 +42,6 @@ RT @SawyerMerritt: Self-driving skeptic loves the Cybercab:
 
 "After several Cybercab robotaxi rides in Austin recently, I may be a convert.…
 
-[查看原文](https://x.com/elonmusk/status/2137581722019508548)
-
 ---
 
 ## 2026-12-29 00:09:49
@@ -53,10 +51,6 @@ RT @SawyerMerritt: Self-driving skeptic loves the Cybercab:
 **内容**:
 
 RT @teslaeurope: 🇸🇪 Rollout starts now https://t.co/wYbmasnJhV
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR7msykP_JouzgzLh6DhMTRzK2KSRUAAJ0GWsbu9-ZVWmPkWYg0a2DAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2137581798716535277)
 
 ---
 
@@ -70,8 +64,6 @@ RT @Rothmus: Minnesota's Child Care Assistance Program payments rose 65% from 20
 
 the number of children served…
 
-[查看原文](https://x.com/elonmusk/status/2137582333876212023)
-
 ---
 
 ## 2026-12-29 00:29:33
@@ -81,8 +73,6 @@ the number of children served…
 **内容**:
 
 There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year
-
-[查看原文](https://x.com/elonmusk/status/2137586762100748749)
 
 ---
 
@@ -96,7 +86,19 @@ RT @elonmusk: @JohnCleese Can’t wait for “Shaka Zulu” to be played by a Wh
 
 Of course, they ar…
 
-[查看原文](https://x.com/elonmusk/status/2137586866769539353)
+---
+
+## 2026-12-29 03:38:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @blueskykites: Jarred of Full Circle Garage says Tesla FSD is “next level sh*t” https://t.co/yrazO6tsPQ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR72syvJagCX2s2Ch-9FDBT5DJRFEsAAKbGWsbu9-ZVWKk_hRW4M6fAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2137634214472499559)
 
 ---
 
