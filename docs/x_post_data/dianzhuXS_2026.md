@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1166 条推文
+> 📊 推文存档 - 共 1167 条推文
 
 ---
 
@@ -229,7 +229,21 @@ RT @oldfrankman: 现在公开征集大老王各种涉嫌违法行为的证据材
 原來「拿性教」開盒是常態
 😱😱😱
 
-[查看原文](https://x.com/dianzhuXS/status/2137906822975811840)
+---
+
+## 2026-12-29 21:55:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+「大明白」們自己看 https://t.co/m8KLDcSErC
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR9Wszwi76kN1SpAKS59quCYvL_PRRAAKTHWsbu9-hVU_oSo0wlPbwAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR9mszwjKVLtgqxdbfmGRgo71B2ZQrAAKUHWsbu9-hVR5p25nWUeGEAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2137910381385527661)
 
 ---
 
