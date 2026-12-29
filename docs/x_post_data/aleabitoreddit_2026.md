@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 772 条推文
+> 📊 推文存档 - 共 773 条推文
 
 ---
 
@@ -24,7 +24,23 @@ Soo, while Trump is busy airstriking Cuba... optical demand from $COHR to $LITE 
 
 from some module manufactures (source: Shanghai Securities
 
-[查看原文](https://x.com/aleabitoreddit/status/2137587009795621143)
+---
+
+## 2026-12-29 20:29:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
++92.31% in 1 day for Sherritt is kinda wild.
+
+Not sure if ppl remember… but back in January, I shared my Gold Reserve thesis following Venezuela’s regime change.
+
+That one closed up +92.86% the next day too. So kinda feels very dejavu for Cuba this time. https://t.co/oYWaaJE9AN
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR9GszrGHOOAvONLDHVdyxdhy93sHEAAJiHWsbu9-hVVt8JujCHVi8AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2137888794242396297)
 
 ---
 
