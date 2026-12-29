@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1165 条推文
+> 📊 推文存档 - 共 1166 条推文
 
 ---
 
@@ -217,9 +217,19 @@ RT @oldfrankman: 现在公开征集大老王各种涉嫌违法行为的证据材
 其實不光是「傷官見官」跳出來競選，暴露了牠根本不懂八字。
 相面肯定也是外行，鬍子是瞎留的嗎？德彪一語道破「該有的沒有，不該有的瞎有了」，太貼切了🤭🤭🤭 https://t.co/8ntlXoAE4b
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR82szY7oMvTzsu8_ywXiZzaUTES6nAAJrGWsbu9-hVY7UnsVB9XAuAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2137810649468260797)
+## 2026-12-29 21:41:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+看完後我居然釋然了
+原來「拿性教」開盒是常態
+😱😱😱
+
+[查看原文](https://x.com/dianzhuXS/status/2137906822975811840)
 
 ---
 
