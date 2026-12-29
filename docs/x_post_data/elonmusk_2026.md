@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6996 条推文
+> 📊 推文存档 - 共 6997 条推文
 
 ---
 
@@ -20,8 +20,6 @@ tags: ["2026"]
 RT @levie: Been in software for 25 years and in less than 1 year the entire thing has flipped. 
 
 The entirety of creating software since th…
-
-[查看原文](https://x.com/elonmusk/status/2137951440077549711)
 
 ---
 
@@ -37,7 +35,19 @@ Either speed up so you still plan faster than you ship or slow down shipping
 
 Ship…
 
-[查看原文](https://x.com/elonmusk/status/2137951458255589472)
+---
+
+## 2026-12-30 01:42:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @paveliakovenko: We are hiring!
+
+In my humble opinion, @spacexai is the best place in the world if you’re a hardcore engineer and want t…
+
+[查看原文](https://x.com/elonmusk/status/2137967586050797784)
 
 ---
 
