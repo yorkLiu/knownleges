@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1158 条推文
+> 📊 推文存档 - 共 1160 条推文
 
 ---
 
@@ -122,7 +122,33 @@ RT @dianzhuXS: 你們大家拿列治文的事
 習近平開個帳號
 也是妥妥的簡中大V「習金表」
 
-[查看原文](https://x.com/dianzhuXS/status/2137758530094711077)
+---
+
+## 2026-12-29 12:37:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @dianzhuXS: 明晚Substack 答疑
+
+明晚Substack 答疑
+
+明晚Substack 答疑
+
+[查看原文](https://x.com/dianzhuXS/status/2137769836788977846)
+
+---
+
+## 2026-12-29 13:01:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+繼續吃瓜，法治國家，支持所有人拿起法律的武器，讓法官斷一斷孰是孰非，挺好👍
+
+[查看原文](https://x.com/dianzhuXS/status/2137776066534252656)
 
 ---
 

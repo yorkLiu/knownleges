@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6979 条推文
+> 📊 推文存档 - 共 6980 条推文
 
 ---
 
@@ -363,7 +363,17 @@ RT @Tesla: ⛄️
 
 RT @GadSaad: But George Clooney explained to all of you simpletons that Jesus was an "immigrant": https://t.co/bG4KTb4G1l
 
-[查看原文](https://x.com/elonmusk/status/2137759598560100776)
+---
+
+## 2026-12-29 12:48:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Best year ever
+
+[查看原文](https://x.com/elonmusk/status/2137772820138786909)
 
 ---
 
