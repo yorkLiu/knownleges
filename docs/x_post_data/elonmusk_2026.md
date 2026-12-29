@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6980 条推文
+> 📊 推文存档 - 共 6982 条推文
 
 ---
 
@@ -373,7 +373,33 @@ RT @GadSaad: But George Clooney explained to all of you simpletons that Jesus wa
 
 Best year ever
 
-[查看原文](https://x.com/elonmusk/status/2137772820138786909)
+---
+
+## 2026-12-29 13:34:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @visegrad24: French-Algerian writer Louisa Yousfi:
+
+“They [White people] are not connected to what we call generic humanity.”
+
+Following…
+
+[查看原文](https://x.com/elonmusk/status/2137784216859681048)
+
+---
+
+## 2026-12-29 13:35:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Back in September 2008, inside a cramped mission control trailer, Elon Musk watched Falcon 1 lift off after three consecutive…
+
+[查看原文](https://x.com/elonmusk/status/2137784431486373962)
 
 ---
 
