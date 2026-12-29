@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6972 条推文
+> 📊 推文存档 - 共 6974 条推文
 
 ---
 
@@ -181,8 +181,6 @@ she has n…
 
 RT @sapinker: We are wrong about humanity’s origins: "Out of Africa" seemed plausible at a time when (largely from the influence of Stephen…
 
-[查看原文](https://x.com/elonmusk/status/2137708447218950392)
-
 ---
 
 ## 2026-12-29 08:33:53
@@ -192,8 +190,6 @@ RT @sapinker: We are wrong about humanity’s origins: "Out of Africa" seemed pl
 **内容**:
 
 This is somehow not parody
-
-[查看原文](https://x.com/elonmusk/status/2137708650168992166)
 
 ---
 
@@ -207,8 +203,6 @@ RT @SawyerMerritt: Tesla FSD (Supervised) is officially launching in the Middle 
 
 Tesla just announced that FSD (Su…
 
-[查看原文](https://x.com/elonmusk/status/2137709172099817652)
-
 ---
 
 ## 2026-12-29 08:37:07
@@ -221,8 +215,6 @@ RT @cremieuxrecueil: It's true, the problem is the judges.
 
 In New York, judicial leniency is a strong predictor of re-offense: judges who…
 
-[查看原文](https://x.com/elonmusk/status/2137709463796625891)
-
 ---
 
 ## 2026-12-29 08:38:16
@@ -233,8 +225,6 @@ In New York, judicial leniency is a strong predictor of re-offense: judges who�
 
 RT @AustinJustice: In Austin you can have 11 prior criminal cases, break a woman's nose in front of a crowd, punch the elderly woman who tr…
 
-[查看原文](https://x.com/elonmusk/status/2137709751350046886)
-
 ---
 
 ## 2026-12-29 08:39:52
@@ -244,8 +234,6 @@ RT @AustinJustice: In Austin you can have 11 prior criminal cases, break a woman
 **内容**:
 
 This is the way to advertise
-
-[查看原文](https://x.com/elonmusk/status/2137710156620169245)
 
 ---
 
@@ -259,8 +247,6 @@ RT @ivan_ji_: We're transforming Ads Manager into an agentic ads manager: the si
 
 Just chat with Grok Bot.…
 
-[查看原文](https://x.com/elonmusk/status/2137710198357893279)
-
 ---
 
 ## 2026-12-29 08:48:10
@@ -270,8 +256,6 @@ Just chat with Grok Bot.…
 **内容**:
 
 RT @davidellison: Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series pre…
-
-[查看原文](https://x.com/elonmusk/status/2137712245526442212)
 
 ---
 
@@ -283,10 +267,6 @@ RT @davidellison: Congratulations to the @hbo and @hbomax teams on Harry Potter 
 
 RT @jack: https://t.co/8JFF5fsRMD
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR8WszBUVQeDUHW2EoMfWTVbh9uH_MAAK6GWsbu9-ZVUhJHrYJabmwAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2137712850537730135)
-
 ---
 
 ## 2026-12-29 08:53:13
@@ -296,8 +276,6 @@ RT @jack: https://t.co/8JFF5fsRMD
 **内容**:
 
 RT @teslaownersSV: NEWS: Tesla outsold all other automakers combined in the U.S. EV market in November 2026, recording 45,775 sales compare…
-
-[查看原文](https://x.com/elonmusk/status/2137713514945085520)
 
 ---
 
@@ -310,7 +288,31 @@ RT @teslaownersSV: NEWS: Tesla outsold all other automakers combined in the U.S.
 RT @Not_the_Bee: Canadian Space Agency Will Use Taxpayer Funds To Beam Land Acknowledgements Via Satellite
 https://t.co/FEwNroUKwv
 
-[查看原文](https://x.com/elonmusk/status/2137714116823306688)
+---
+
+## 2026-12-29 09:28:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: I toured Tesla Shinjuku, Tesla's flagship store in Japan, right in the heart of Shinjuku in Tokyo, home to the busiest t…
+
+[查看原文](https://x.com/elonmusk/status/2137722333976789066)
+
+---
+
+## 2026-12-29 09:33:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @rohanpaul_ai: In Dec-2025, Elon Musk gave the same 300 km per millisecond argument against a single AI mind.
+
+"The speed of light is wh…
+
+[查看原文](https://x.com/elonmusk/status/2137723553814581562)
 
 ---
 
