@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6993 条推文
+> 📊 推文存档 - 共 6994 条推文
 
 ---
 
@@ -517,7 +517,19 @@ RT @mattandjustus: When you dislike Elon https://t.co/ul2F9v1VqO
 
 RT @SawyerMerritt: SpaceX has asked the FCC for permission to launch and operate a new 605-satellite communications network for the Moon ca…
 
-[查看原文](https://x.com/elonmusk/status/2137933496748564501)
+---
+
+## 2026-12-29 23:58:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @FaraiMazhindu: After independence, the Zimbabwean government sold farms and pocketed the money.
+
+Twenty years later, they branded the b…
+
+[查看原文](https://x.com/elonmusk/status/2137941335806246999)
 
 ---
 
