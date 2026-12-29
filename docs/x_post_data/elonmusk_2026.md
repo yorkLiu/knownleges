@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6988 条推文
+> 📊 推文存档 - 共 6992 条推文
 
 ---
 
@@ -429,8 +429,6 @@ RT @pduan: Finalized the FSD v15.2.1 model tonight. Further improvements to spee
 
 Rolling out before the n…
 
-[查看原文](https://x.com/elonmusk/status/2137878554776109447)
-
 ---
 
 ## 2026-12-29 20:00:58
@@ -442,8 +440,6 @@ Rolling out before the n…
 RT @PeterSweden7: Close to 60% of women aged 30 years old in England are still childless.
 
 Meanwhile, around 1 in 3 pregnancies end in abor…
-
-[查看原文](https://x.com/elonmusk/status/2137881559034462392)
 
 ---
 
@@ -457,8 +453,6 @@ RT @CommentaryNat: A truth every young generation must know and be taught in sch
 
 Britain abolished the slave trade in 1807, slavery in…
 
-[查看原文](https://x.com/elonmusk/status/2137882465314439181)
-
 ---
 
 ## 2026-12-29 20:08:21
@@ -469,7 +463,59 @@ Britain abolished the slave trade in 1807, slavery in…
 
 RT @HumanProgress: George Washington woke up one morning at age 67 with a cough. Forty percent of the blood was drained from his body, and…
 
-[查看原文](https://x.com/elonmusk/status/2137883420240101854)
+---
+
+## 2026-12-29 23:02:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @skorusARK: I don’t think people fully appreciate the shape of the cost curve for a reusable rocket.
+
+The chart is crude numbers, but ju…
+
+[查看原文](https://x.com/elonmusk/status/2137927355851259990)
+
+---
+
+## 2026-12-29 23:03:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: SpaceX seeks FCC approval to bring high-speed connectivity to the Moon with 605 Lunarlink satellites.
+
+In a December…
+
+[查看原文](https://x.com/elonmusk/status/2137927401552355598)
+
+---
+
+## 2026-12-29 23:05:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+𝕏 is growing super fast!
+
+[查看原文](https://x.com/elonmusk/status/2137927938163269646)
+
+---
+
+## 2026-12-29 23:09:30
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mattandjustus: When you dislike Elon https://t.co/ul2F9v1VqO
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR92sz0LX2pbBgvoUgdpDuZtdkuGOqAALLHWsbu9-hVZG2pM-2_ENdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2137929005051625552)
 
 ---
 
