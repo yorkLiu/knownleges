@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6982 条推文
+> 📊 推文存档 - 共 6984 条推文
 
 ---
 
@@ -387,8 +387,6 @@ RT @visegrad24: French-Algerian writer Louisa Yousfi:
 
 Following…
 
-[查看原文](https://x.com/elonmusk/status/2137784216859681048)
-
 ---
 
 ## 2026-12-29 13:35:01
@@ -399,7 +397,29 @@ Following…
 
 RT @XFreeze: Back in September 2008, inside a cramped mission control trailer, Elon Musk watched Falcon 1 lift off after three consecutive…
 
-[查看原文](https://x.com/elonmusk/status/2137784431486373962)
+---
+
+## 2026-12-29 14:46:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @reborn_on_x: The Reason Slavery Ended Is Because the British Empire Ended It” — Konstantin Kisin Destroys the Audience at Doha Debates…
+
+[查看原文](https://x.com/elonmusk/status/2137802357207711806)
+
+---
+
+## 2026-12-29 14:46:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+True
+
+[查看原文](https://x.com/elonmusk/status/2137802452158263564)
 
 ---
 
