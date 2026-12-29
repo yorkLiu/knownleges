@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6992 条推文
+> 📊 推文存档 - 共 6993 条推文
 
 ---
 
@@ -475,8 +475,6 @@ RT @skorusARK: I don’t think people fully appreciate the shape of the cost cur
 
 The chart is crude numbers, but ju…
 
-[查看原文](https://x.com/elonmusk/status/2137927355851259990)
-
 ---
 
 ## 2026-12-29 23:03:07
@@ -489,8 +487,6 @@ RT @cb_doge: BREAKING: SpaceX seeks FCC approval to bring high-speed connectivit
 
 In a December…
 
-[查看原文](https://x.com/elonmusk/status/2137927401552355598)
-
 ---
 
 ## 2026-12-29 23:05:15
@@ -500,8 +496,6 @@ In a December…
 **内容**:
 
 𝕏 is growing super fast!
-
-[查看原文](https://x.com/elonmusk/status/2137927938163269646)
 
 ---
 
@@ -513,9 +507,17 @@ In a December…
 
 RT @mattandjustus: When you dislike Elon https://t.co/ul2F9v1VqO
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR92sz0LX2pbBgvoUgdpDuZtdkuGOqAALLHWsbu9-hVZG2pM-2_ENdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2137929005051625552)
+## 2026-12-29 23:27:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: SpaceX has asked the FCC for permission to launch and operate a new 605-satellite communications network for the Moon ca…
+
+[查看原文](https://x.com/elonmusk/status/2137933496748564501)
 
 ---
 

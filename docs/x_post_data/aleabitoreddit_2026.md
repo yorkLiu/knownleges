@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 773 条推文
+> 📊 推文存档 - 共 774 条推文
 
 ---
 
@@ -38,9 +38,25 @@ Not sure if ppl remember… but back in January, I shared my Gold Reserve thesis
 
 That one closed up +92.86% the next day too. So kinda feels very dejavu for Cuba this time. https://t.co/oYWaaJE9AN
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR9GszrGHOOAvONLDHVdyxdhy93sHEAAJiHWsbu9-hVVt8JujCHVi8AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2137888794242396297)
+## 2026-12-29 23:30:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+$SIVE and Ayar are my favorite public-private optical pair over a longer timeframe as well. 
+
+I think Western CW DFB laser + optical I/O companies will be a major theme for 2027. 
+
+As for a certain public laser company with a -80% drawdown past 6 months, my thesis involves a:
+
+1. https://t.co/YzcxB0lACc
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR-Gsz1_l7Ka7wDyc2S6gU3Q63WBlSAALaHWsbu9-hVcteGcth_ctgAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2137934273386860871)
 
 ---
 
