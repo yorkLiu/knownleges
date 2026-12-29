@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6956 条推文
+> 📊 推文存档 - 共 6961 条推文
 
 ---
 
@@ -106,8 +106,6 @@ RT @blueskykites: Jarred of Full Circle Garage says Tesla FSD is “next level s
 
 Important to claim your child’s account by Wednesday and let your friends &amp; family know too
 
-[查看原文](https://x.com/elonmusk/status/2137694661947044157)
-
 ---
 
 ## 2026-12-29 07:38:22
@@ -118,7 +116,72 @@ Important to claim your child’s account by Wednesday and let your friends &amp
 
 RT @SecScottBessent: .@elonmusk has an amazing gift for accelerating technological innovation for good. He also has demonstrated the same a…
 
-[查看原文](https://x.com/elonmusk/status/2137694677285695489)
+---
+
+## 2026-12-29 07:57:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+It is that good
+
+[查看原文](https://x.com/elonmusk/status/2137699559123918863)
+
+---
+
+## 2026-12-29 08:02:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @gregbailey: Before my Model Y L, I drove a diesel truck.
+
+I no longer needed the heavy towing, and FSD was the number one reason I boug…
+
+[查看原文](https://x.com/elonmusk/status/2137700704445710645)
+
+---
+
+## 2026-12-29 08:09:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shivon: What an absolutely wild chart https://t.co/HdFNHitbFD
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR8Gsy_gABC1oL9lOTtN04bIOQRZStiQACshlrG7vfmVXgNpmocUYiMQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2137702520017580543)
+
+---
+
+## 2026-12-29 08:17:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Motor Trend on Tesla FSD
+
+[查看原文](https://x.com/elonmusk/status/2137704620017512588)
+
+---
+
+## 2026-12-29 08:18:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @IterIntellectus: I think I made a mistake 
+
+I taught my wife how to use grok bot and how it could help her with her knitting 
+she has n…
+
+[查看原文](https://x.com/elonmusk/status/2137704755686175007)
 
 ---
 
