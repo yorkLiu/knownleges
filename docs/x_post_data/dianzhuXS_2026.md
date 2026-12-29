@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1169 条推文
+> 📊 推文存档 - 共 1170 条推文
 
 ---
 
@@ -23,8 +23,6 @@ tags: ["2026"]
 
 說到不懂裝懂，這位跟某教主比可是小巫見大巫嘍。去年大家在討論川普改建白宮，有黃左帶節奏說破壞了白宮的風水，我用專業知識反擊。
 
-[查看原文](https://x.com/dianzhuXS/status/2138049120149610525)
-
 ---
 
 ## 2026-12-30 07:07:29
@@ -35,9 +33,25 @@ tags: ["2026"]
 
 https://t.co/XuqXsOY7PR
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR-ms0PfSNOp0B1UK-zT5fU7eFs9jaAAItF2sbOeqhVf4GA2ldNXJYAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2138049295630929997)
+## 2026-12-30 07:29:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+粉絲多不代表就有什麼成就
+流量是把雙刃劍
+自己不懂裝懂到處散德行
+粉絲越多丟的臉越大
+牠又沒像馬保國一樣
+真放得開認頭就當個笑話
+又當又立連吃帶拿既要又要
+還想踩在大家頭上當人上人
+被反噬那是必須的
+
+[查看原文](https://x.com/dianzhuXS/status/2138054791393915350)
 
 ---
 
