@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6961 条推文
+> 📊 推文存档 - 共 6972 条推文
 
 ---
 
@@ -126,8 +126,6 @@ RT @SecScottBessent: .@elonmusk has an amazing gift for accelerating technologic
 
 It is that good
 
-[查看原文](https://x.com/elonmusk/status/2137699559123918863)
-
 ---
 
 ## 2026-12-29 08:02:19
@@ -140,8 +138,6 @@ RT @gregbailey: Before my Model Y L, I drove a diesel truck.
 
 I no longer needed the heavy towing, and FSD was the number one reason I boug…
 
-[查看原文](https://x.com/elonmusk/status/2137700704445710645)
-
 ---
 
 ## 2026-12-29 08:09:32
@@ -152,10 +148,6 @@ I no longer needed the heavy towing, and FSD was the number one reason I boug…
 
 RT @shivon: What an absolutely wild chart https://t.co/HdFNHitbFD
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR8Gsy_gABC1oL9lOTtN04bIOQRZStiQACshlrG7vfmVXgNpmocUYiMQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2137702520017580543)
-
 ---
 
 ## 2026-12-29 08:17:52
@@ -165,8 +157,6 @@ RT @shivon: What an absolutely wild chart https://t.co/HdFNHitbFD
 **内容**:
 
 Motor Trend on Tesla FSD
-
-[查看原文](https://x.com/elonmusk/status/2137704620017512588)
 
 ---
 
@@ -181,7 +171,146 @@ RT @IterIntellectus: I think I made a mistake
 I taught my wife how to use grok bot and how it could help her with her knitting 
 she has n…
 
-[查看原文](https://x.com/elonmusk/status/2137704755686175007)
+---
+
+## 2026-12-29 08:33:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sapinker: We are wrong about humanity’s origins: "Out of Africa" seemed plausible at a time when (largely from the influence of Stephen…
+
+[查看原文](https://x.com/elonmusk/status/2137708447218950392)
+
+---
+
+## 2026-12-29 08:33:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This is somehow not parody
+
+[查看原文](https://x.com/elonmusk/status/2137708650168992166)
+
+---
+
+## 2026-12-29 08:35:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Tesla FSD (Supervised) is officially launching in the Middle East for the first time!
+
+Tesla just announced that FSD (Su…
+
+[查看原文](https://x.com/elonmusk/status/2137709172099817652)
+
+---
+
+## 2026-12-29 08:37:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cremieuxrecueil: It's true, the problem is the judges.
+
+In New York, judicial leniency is a strong predictor of re-offense: judges who…
+
+[查看原文](https://x.com/elonmusk/status/2137709463796625891)
+
+---
+
+## 2026-12-29 08:38:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AustinJustice: In Austin you can have 11 prior criminal cases, break a woman's nose in front of a crowd, punch the elderly woman who tr…
+
+[查看原文](https://x.com/elonmusk/status/2137709751350046886)
+
+---
+
+## 2026-12-29 08:39:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This is the way to advertise
+
+[查看原文](https://x.com/elonmusk/status/2137710156620169245)
+
+---
+
+## 2026-12-29 08:40:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ivan_ji_: We're transforming Ads Manager into an agentic ads manager: the simplest way ever to run ads on X.
+
+Just chat with Grok Bot.…
+
+[查看原文](https://x.com/elonmusk/status/2137710198357893279)
+
+---
+
+## 2026-12-29 08:48:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @davidellison: Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series pre…
+
+[查看原文](https://x.com/elonmusk/status/2137712245526442212)
+
+---
+
+## 2026-12-29 08:50:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jack: https://t.co/8JFF5fsRMD
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR8WszBUVQeDUHW2EoMfWTVbh9uH_MAAK6GWsbu9-ZVUhJHrYJabmwAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2137712850537730135)
+
+---
+
+## 2026-12-29 08:53:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: NEWS: Tesla outsold all other automakers combined in the U.S. EV market in November 2026, recording 45,775 sales compare…
+
+[查看原文](https://x.com/elonmusk/status/2137713514945085520)
+
+---
+
+## 2026-12-29 08:55:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Not_the_Bee: Canadian Space Agency Will Use Taxpayer Funds To Beam Land Acknowledgements Via Satellite
+https://t.co/FEwNroUKwv
+
+[查看原文](https://x.com/elonmusk/status/2137714116823306688)
 
 ---
 
