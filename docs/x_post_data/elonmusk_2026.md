@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6984 条推文
+> 📊 推文存档 - 共 6988 条推文
 
 ---
 
@@ -407,8 +407,6 @@ RT @XFreeze: Back in September 2008, inside a cramped mission control trailer, E
 
 RT @reborn_on_x: The Reason Slavery Ended Is Because the British Empire Ended It” — Konstantin Kisin Destroys the Audience at Doha Debates…
 
-[查看原文](https://x.com/elonmusk/status/2137802357207711806)
-
 ---
 
 ## 2026-12-29 14:46:37
@@ -419,7 +417,59 @@ RT @reborn_on_x: The Reason Slavery Ended Is Because the British Empire Ended It
 
 True
 
-[查看原文](https://x.com/elonmusk/status/2137802452158263564)
+---
+
+## 2026-12-29 19:49:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @pduan: Finalized the FSD v15.2.1 model tonight. Further improvements to speed (especially on YL) and parking.
+
+Rolling out before the n…
+
+[查看原文](https://x.com/elonmusk/status/2137878554776109447)
+
+---
+
+## 2026-12-29 20:00:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PeterSweden7: Close to 60% of women aged 30 years old in England are still childless.
+
+Meanwhile, around 1 in 3 pregnancies end in abor…
+
+[查看原文](https://x.com/elonmusk/status/2137881559034462392)
+
+---
+
+## 2026-12-29 20:04:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @CommentaryNat: A truth every young generation must know and be taught in school
+
+Britain abolished the slave trade in 1807, slavery in…
+
+[查看原文](https://x.com/elonmusk/status/2137882465314439181)
+
+---
+
+## 2026-12-29 20:08:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @HumanProgress: George Washington woke up one morning at age 67 with a cough. Forty percent of the blood was drained from his body, and…
+
+[查看原文](https://x.com/elonmusk/status/2137883420240101854)
 
 ---
 
