@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6977 条推文
+> 📊 推文存档 - 共 6978 条推文
 
 ---
 
@@ -321,10 +321,6 @@ RT @rohanpaul_ai: In Dec-2025, Elon Musk gave the same 300 km per millisecond ar
 RT @teslaownersSV: Elon Musk handing over the last Model S and X ever made.
 Video: Tesla (2026) https://t.co/1TrejkT8S8
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR8mszIlZ6wR1PLI8dYLYTrQ8rudIjAAIDGWsbu9-hVYxUDoZMBaXxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2137741186710503452)
-
 ---
 
 ## 2026-12-29 10:46:22
@@ -334,8 +330,6 @@ Video: Tesla (2026) https://t.co/1TrejkT8S8
 **内容**:
 
 RT @TRobinsonNewEra: An Ethiopian invader hit a woman with a crowbar before raping her twice has been pictured enjoying life in Britain, de…
-
-[查看原文](https://x.com/elonmusk/status/2137741988493713633)
 
 ---
 
@@ -349,7 +343,17 @@ RT @FSDEurope: 🚨 BREAKING: Sweden 🇸🇪 just approved FSD (Tesla Assisted 
 
 Sweden didn't wait for the EU Commis…
 
-[查看原文](https://x.com/elonmusk/status/2137742229678760101)
+---
+
+## 2026-12-29 11:16:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: ⛄️
+
+[查看原文](https://x.com/elonmusk/status/2137749518611579330)
 
 ---
 
