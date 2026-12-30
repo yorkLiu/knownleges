@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @iiiinvest
 
-> 📊 推文存档 - 共 362 条推文
+> 📊 推文存档 - 共 363 条推文
 
 ---
 
@@ -19,9 +19,21 @@ tags: ["2026"]
 
 TQQQ先走掉了，赚25万美金。 https://t.co/EmbOIyHhuT
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR-2s0U78RoNgX5HBH45feEX988g94AAIkFWsbOeqpVRQb-mEf5WTtAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/iiiinvest/status/2138067092629037536)
+## 2026-12-30 11:59:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+说下行情变化
+
+1、美元昨晚突破了，美元经过几天的震荡，突破上涨到106.8了，说明资金成本还在变高，对风险资产是压制。
+
+2、美光，美光财报后一直在调整，这个龙头表现并没有带动半导体整体行情。
+
+[查看原文](https://x.com/iiiinvest/status/2138122680415228268)
 
 ---
 
