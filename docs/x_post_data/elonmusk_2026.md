@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7001 条推文
+> 📊 推文存档 - 共 7003 条推文
 
 ---
 
@@ -90,7 +90,31 @@ Just saw the post on Reddit. It's beautiful, isn't it?
 
 Join us!
 
-[查看原文](https://x.com/elonmusk/status/2138088310027563104)
+---
+
+## 2026-12-30 13:50:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BJolly10: Grok Bot did our entire payroll yesterday. 90 employees and $220k. It did it all and gave our accounting manager a report to…
+
+[查看原文](https://x.com/elonmusk/status/2138150672457695619)
+
+---
+
+## 2026-12-30 13:51:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EllieSelden: Had Grok Bot call my dentist to book a cleaning. The receptionist's first question: "Can she call herself?"
+
+They wouldn't…
+
+[查看原文](https://x.com/elonmusk/status/2138151048770715883)
 
 ---
 
