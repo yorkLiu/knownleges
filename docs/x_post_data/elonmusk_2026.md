@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7006 条推文
+> 📊 推文存档 - 共 7007 条推文
 
 ---
 
@@ -122,8 +122,6 @@ They wouldn't…
 
 RT @elonmusk: @sigaev @ylecun @Big_Picture_89 Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come alo…
 
-[查看原文](https://x.com/elonmusk/status/2138183826144948648)
-
 ---
 
 ## 2026-12-30 16:06:16
@@ -135,8 +133,6 @@ RT @elonmusk: @sigaev @ylecun @Big_Picture_89 Yeah, I obviously work with hundre
 RT @cb_doge: SpaceXSI President Michael Nicolls on Starlink’s plans to connect the Moon and Mars:
 
 “Our ambition extends beyond Earth. Our…
-
-[查看原文](https://x.com/elonmusk/status/2138184881683489250)
 
 ---
 
@@ -150,7 +146,19 @@ RT @PTrubey: Internet chaos in Aspen, saved by Starlink.
 
 90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber…
 
-[查看原文](https://x.com/elonmusk/status/2138187251700122054)
+---
+
+## 2026-12-30 21:42:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XBusiness: Less clicking. More launching.  
+
+Just tell your agent what you want, X Ads MCP does the rest.
+
+[查看原文](https://x.com/elonmusk/status/2138269371872985489)
 
 ---
 
