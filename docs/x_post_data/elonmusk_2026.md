@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7025 条推文
+> 📊 推文存档 - 共 7033 条推文
 
 ---
 
@@ -49,8 +49,6 @@ RT @teslaownersSV: Tony Fadell on Elon Musk: "You have to just be absolutely in 
 
 Exactly
 
-[查看原文](https://x.com/elonmusk/status/2138315942551863694)
-
 ---
 
 ## 2026-12-31 00:51:08
@@ -60,8 +58,6 @@ Exactly
 **内容**:
 
 Next few years will be big for Giga Berlin
-
-[查看原文](https://x.com/elonmusk/status/2138316972198932738)
 
 ---
 
@@ -77,8 +73,6 @@ Thank you, @elonmusk!
 
 She lov…
 
-[查看原文](https://x.com/elonmusk/status/2138318270130237853)
-
 ---
 
 ## 2026-12-31 00:57:16
@@ -89,8 +83,6 @@ She lov…
 
 Tesla Shanghai is incredible
 
-[查看原文](https://x.com/elonmusk/status/2138318512519029139)
-
 ---
 
 ## 2026-12-31 00:58:21
@@ -100,10 +92,6 @@ Tesla Shanghai is incredible
 **内容**:
 
 RT @gigafactories: 2026 at Giga Berlin https://t.co/0o1brrVnpx
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISAms1PDNlbbt6nRr2uGbLOLYwBnCIAAKDGGsbOeqpVYQQdXBWGPLfAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138318787443138696)
 
 ---
 
@@ -117,8 +105,6 @@ RT @kevinnbass: Men are now the minority of new law, medical and dental graduate
 
 In 1970 men earned 95% of the law degree…
 
-[查看原文](https://x.com/elonmusk/status/2138319366160896090)
-
 ---
 
 ## 2026-12-31 01:04:19
@@ -131,8 +117,6 @@ RT @teslaownersSV: If I had to give any advice today, it’s to download Grok @b
 
 I’m more productive…
 
-[查看原文](https://x.com/elonmusk/status/2138320286835707937)
-
 ---
 
 ## 2026-12-31 01:07:17
@@ -142,8 +126,6 @@ I’m more productive…
 **内容**:
 
 RT @Polymarket: JUST IN: Minnesota's top taxpayer-funded daycare reportedly reopened under a new name just weeks after closing over its own…
-
-[查看原文](https://x.com/elonmusk/status/2138321034449191198)
 
 ---
 
@@ -157,8 +139,6 @@ RT @XFreeze: You can now run an entire ad campaign on 𝕏 simply by telling Gro
 
 Just share your website…
 
-[查看原文](https://x.com/elonmusk/status/2138321536889037101)
-
 ---
 
 ## 2026-12-31 01:10:51
@@ -169,7 +149,111 @@ Just share your website…
 
 RT @Tesla_Asia: FSD Supervised v14 coming soon to Malaysia 🇲🇾 &amp; Thailand 🇹🇭
 
-[查看原文](https://x.com/elonmusk/status/2138321934698139808)
+---
+
+## 2026-12-31 01:17:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jasoncrandall96: Tesla vs. Rolls Royce https://t.co/h8ZwNIzT5l
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISA2s1Q3skNxAQ6P_txun2WtwgQLJAAAKREGsbOeqxVVDwVtHjosU0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138323624239284690)
+
+---
+
+## 2026-12-31 01:18:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla vs other cars is like smartphone vs flip phone
+
+[查看原文](https://x.com/elonmusk/status/2138323924622471443)
+
+---
+
+## 2026-12-31 01:33:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. 
+
+It deserves negative credibility.
+
+[查看原文](https://x.com/elonmusk/status/2138327597641601030)
+
+---
+
+## 2026-12-31 01:36:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Tesla owners are the happiest ❤️
+
+[查看原文](https://x.com/elonmusk/status/2138328384832942308)
+
+---
+
+## 2026-12-31 01:36:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GadSaad: BTW, neither Newton nor Darwin held a PhD.  They are probably both losers.
+
+[查看原文](https://x.com/elonmusk/status/2138328431783727484)
+
+---
+
+## 2026-12-31 01:38:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TRobinsonNewEra: The faces of 7 usual suspects sentenced for gang raping, torturing and pimping out British children in Rotherham.
+
+Ope…
+
+[查看原文](https://x.com/elonmusk/status/2138328868331339983)
+
+---
+
+## 2026-12-31 01:39:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @modo1979: Grok 又惹爭議了，這次是性別議題，一句話引爆 823 萬瀏覽。
+
+有人要求 Grok 更正說法，認為跨性別女性是女性。Grok 拒絕，說跨性別女性是生物學男性，性別是生物事實，跟性別認同不同，陳述這點不是恐懼症。
+
+這不是 Grok 第一次這樣。…
+
+[查看原文](https://x.com/elonmusk/status/2138329103325417532)
+
+---
+
+## 2026-12-31 01:40:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+💯
+
+[查看原文](https://x.com/elonmusk/status/2138329390882951476)
 
 ---
 
