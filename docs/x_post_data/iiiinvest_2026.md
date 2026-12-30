@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @iiiinvest
 
-> 📊 推文存档 - 共 361 条推文
+> 📊 推文存档 - 共 362 条推文
+
+---
+
+## 2026-12-30 08:18:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+TQQQ先走掉了，赚25万美金。 https://t.co/EmbOIyHhuT
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR-2s0U78RoNgX5HBH45feEX988g94AAIkFWsbOeqpVRQb-mEf5WTtAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/iiiinvest/status/2138067092629037536)
 
 ---
 
