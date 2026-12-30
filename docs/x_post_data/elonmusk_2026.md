@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6998 条推文
+> 📊 推文存档 - 共 6999 条推文
 
 ---
 
@@ -57,7 +57,17 @@ In my humble opinion, @spacexai is the best place in the world if you’re a har
 
 RT @patrickc: All the tweets are right: latest Tesla FSD is remarkable. Leaps and bounds (and smooth turns) better than it was a few years…
 
-[查看原文](https://x.com/elonmusk/status/2138048679399629035)
+---
+
+## 2026-12-30 07:54:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Important to have Internet &amp; GPS for the Moon civilization!
+
+[查看原文](https://x.com/elonmusk/status/2138061014746997185)
 
 ---
 
