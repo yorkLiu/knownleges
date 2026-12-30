@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7007 条推文
+> 📊 推文存档 - 共 7012 条推文
 
 ---
 
@@ -158,7 +158,67 @@ RT @XBusiness: Less clicking. More launching.
 
 Just tell your agent what you want, X Ads MCP does the rest.
 
-[查看原文](https://x.com/elonmusk/status/2138269371872985489)
+---
+
+## 2026-12-30 22:11:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. 
+
+People still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets.
+
+[查看原文](https://x.com/elonmusk/status/2138276671379890615)
+
+---
+
+## 2026-12-30 22:16:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Physics is simply discovering the compression/decompression formulas for the Universe
+
+[查看原文](https://x.com/elonmusk/status/2138278006237835643)
+
+---
+
+## 2026-12-30 22:17:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Solid state transformers are the future
+
+[查看原文](https://x.com/elonmusk/status/2138278341236985977)
+
+---
+
+## 2026-12-30 22:18:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @EvaVlaar: Ben (39), a Dutch father of five, was murdered last Sunday by three "teenage boys". On Saturday he had stood up for his daugh…
+
+[查看原文](https://x.com/elonmusk/status/2138278599060812208)
+
+---
+
+## 2026-12-30 22:20:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tesla_thailand: FSD(Supervised)* V14 เร็ว ๆ นี้ที่ประเทศไทย🇹🇭
+
+[查看原文](https://x.com/elonmusk/status/2138279051252957429)
 
 ---
 

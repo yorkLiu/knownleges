@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 775 条推文
+> 📊 推文存档 - 共 776 条推文
 
 ---
 
@@ -23,9 +23,25 @@ So the fun thing was: apparently 4 inch InP substrates quotes rose 52.8% this pa
 
 "3-inch and 4-inch substrate prices rise significantly as https://t.co/NSsRb8CXtL
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR_ms0-t5glJoGZcAdp-dMXyCjO_4sAAIdF2sbOeqpVT6WLO45CRk_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/aleabitoreddit/status/2138245236954448308)
+## 2026-12-30 22:12:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I always enjoy looking at $NBIS / Neocloud read throughs from other companies... 
+
+Today $SHAZ signs $920M GPU contract for 10.6 MW Over 4.75Y with AI customer. 
+
+Apparently this was recontacted at higher pricing... if I had to do some math from the leading candidate, maybe +21% https://t.co/FBb2Egb1wX
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR_2s1F-AuhJLJoM-CgoMo7s7FXGqCAAI0GGsbOeqpVbisai-zeqfyAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISAAFrNRfjTTvo4LfIv0bbeORLMhGlNQACNRhrGznqqVUgRa9750WvDQEAAwIAA3kAAz0E.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2138277133072126235)
 
 ---
 
