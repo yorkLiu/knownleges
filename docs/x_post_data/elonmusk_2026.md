@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7041 条推文
+> 📊 推文存档 - 共 7042 条推文
 
 ---
 
@@ -323,7 +323,17 @@ Yeah
 
 RT @GavinSBaker: Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s…
 
-[查看原文](https://x.com/elonmusk/status/2138383700958064700)
+---
+
+## 2026-12-31 05:31:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+💯
+
+[查看原文](https://x.com/elonmusk/status/2138387477874213348)
 
 ---
 
