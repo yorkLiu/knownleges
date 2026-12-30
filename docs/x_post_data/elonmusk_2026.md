@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 6999 条推文
+> 📊 推文存档 - 共 7000 条推文
 
 ---
 
@@ -67,7 +67,20 @@ RT @patrickc: All the tweets are right: latest Tesla FSD is remarkable. Leaps an
 
 Important to have Internet &amp; GPS for the Moon civilization!
 
-[查看原文](https://x.com/elonmusk/status/2138061014746997185)
+---
+
+## 2026-12-30 09:09:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @magiicmark95: FSD made this owner cry 😭 
+Just saw the post on Reddit. It's beautiful, isn't it?
+
+@elonmusk @TeslaSI @aelluswamy @Tesla…
+
+[查看原文](https://x.com/elonmusk/status/2138079925211181422)
 
 ---
 
