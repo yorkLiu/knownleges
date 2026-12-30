@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @xiaomustock
 
-> 📊 推文存档 - 共 563 条推文
+> 📊 推文存档 - 共 564 条推文
 
 ---
 
@@ -19,9 +19,17 @@ tags: ["2026"]
 
 谷歌闭源模型被盗，代码公开这不是给开源模型送福利么 https://t.co/HNjIEx0qdW
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR_Gs0YkgQ0k_nkZ0iRDeIi4zryieJAAI5FWsbOeqpVRvZ-mpS3CzBAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/xiaomustock/status/2138083344793604406)
+## 2026-12-30 11:47:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+每次亏大钱就想养老
+
+[查看原文](https://x.com/xiaomustock/status/2138119674126872872)
 
 ---
 
