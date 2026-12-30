@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7033 条推文
+> 📊 推文存档 - 共 7035 条推文
 
 ---
 
@@ -159,10 +159,6 @@ RT @Tesla_Asia: FSD Supervised v14 coming soon to Malaysia 🇲🇾 &amp; Thaila
 
 RT @jasoncrandall96: Tesla vs. Rolls Royce https://t.co/h8ZwNIzT5l
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISA2s1Q3skNxAQ6P_txun2WtwgQLJAAAKREGsbOeqxVVDwVtHjosU0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138323624239284690)
-
 ---
 
 ## 2026-12-31 01:18:46
@@ -172,8 +168,6 @@ RT @jasoncrandall96: Tesla vs. Rolls Royce https://t.co/h8ZwNIzT5l
 **内容**:
 
 Tesla vs other cars is like smartphone vs flip phone
-
-[查看原文](https://x.com/elonmusk/status/2138323924622471443)
 
 ---
 
@@ -187,8 +181,6 @@ NY Times is truly the worst piece of shit rag that has ever blighted the face of
 
 It deserves negative credibility.
 
-[查看原文](https://x.com/elonmusk/status/2138327597641601030)
-
 ---
 
 ## 2026-12-31 01:36:29
@@ -199,8 +191,6 @@ It deserves negative credibility.
 
 Tesla owners are the happiest ❤️
 
-[查看原文](https://x.com/elonmusk/status/2138328384832942308)
-
 ---
 
 ## 2026-12-31 01:36:41
@@ -210,8 +200,6 @@ Tesla owners are the happiest ❤️
 **内容**:
 
 RT @GadSaad: BTW, neither Newton nor Darwin held a PhD.  They are probably both losers.
-
-[查看原文](https://x.com/elonmusk/status/2138328431783727484)
 
 ---
 
@@ -224,8 +212,6 @@ RT @GadSaad: BTW, neither Newton nor Darwin held a PhD.  They are probably both 
 RT @TRobinsonNewEra: The faces of 7 usual suspects sentenced for gang raping, torturing and pimping out British children in Rotherham.
 
 Ope…
-
-[查看原文](https://x.com/elonmusk/status/2138328868331339983)
 
 ---
 
@@ -241,8 +227,6 @@ RT @modo1979: Grok 又惹爭議了，這次是性別議題，一句話引爆 823
 
 這不是 Grok 第一次這樣。…
 
-[查看原文](https://x.com/elonmusk/status/2138329103325417532)
-
 ---
 
 ## 2026-12-31 01:40:29
@@ -253,7 +237,29 @@ RT @modo1979: Grok 又惹爭議了，這次是性別議題，一句話引爆 823
 
 💯
 
-[查看原文](https://x.com/elonmusk/status/2138329390882951476)
+---
+
+## 2026-12-31 01:50:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?
+
+[查看原文](https://x.com/elonmusk/status/2138331916348661985)
+
+---
+
+## 2026-12-31 02:15:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Make sure to claim your child’s account!
+
+[查看原文](https://x.com/elonmusk/status/2138338241606565984)
 
 ---
 
