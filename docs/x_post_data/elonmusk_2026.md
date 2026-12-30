@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7040 条推文
+> 📊 推文存档 - 共 7041 条推文
 
 ---
 
@@ -271,8 +271,6 @@ The New York Times said 𝕏 was unlikely to survive under Elon Musk.
 2026:
 • New all-time usage records • #1 news app in…
 
-[查看原文](https://x.com/elonmusk/status/2138370175477170401)
-
 ---
 
 ## 2026-12-31 04:23:11
@@ -283,8 +281,6 @@ The New York Times said 𝕏 was unlikely to survive under Elon Musk.
 
 RT @cb_doge: Open your eyes, New York Times lies.
 
-[查看原文](https://x.com/elonmusk/status/2138370332847153632)
-
 ---
 
 ## 2026-12-31 04:46:33
@@ -294,10 +290,6 @@ RT @cb_doge: Open your eyes, New York Times lies.
 **内容**:
 
 RT @cb_doge: https://t.co/3KNC2sU72d
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISBGs1btv6FX3IwTYX4B-pl0lCYn0cAAK_EGsbOeqxVWMdMLkRLNWBAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138376216063123701)
 
 ---
 
@@ -311,8 +303,6 @@ RT @XFreeze: On December 30, 2019, Elon Musk shared this animation of SpaceX’s
 
 Exa…
 
-[查看原文](https://x.com/elonmusk/status/2138377239934992497)
-
 ---
 
 ## 2026-12-31 04:51:17
@@ -323,7 +313,17 @@ Exa…
 
 Yeah
 
-[查看原文](https://x.com/elonmusk/status/2138377405211246993)
+---
+
+## 2026-12-31 05:16:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GavinSBaker: Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s…
+
+[查看原文](https://x.com/elonmusk/status/2138383700958064700)
 
 ---
 
