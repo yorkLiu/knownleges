@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7035 条推文
+> 📊 推文存档 - 共 7040 条推文
 
 ---
 
@@ -247,8 +247,6 @@ RT @modo1979: Grok 又惹爭議了，這次是性別議題，一句話引爆 823
 
 I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?
 
-[查看原文](https://x.com/elonmusk/status/2138331916348661985)
-
 ---
 
 ## 2026-12-31 02:15:39
@@ -259,7 +257,73 @@ I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?
 
 Make sure to claim your child’s account!
 
-[查看原文](https://x.com/elonmusk/status/2138338241606565984)
+---
+
+## 2026-12-31 04:22:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: 2023:
+The New York Times said 𝕏 was unlikely to survive under Elon Musk.
+
+2026:
+• New all-time usage records • #1 news app in…
+
+[查看原文](https://x.com/elonmusk/status/2138370175477170401)
+
+---
+
+## 2026-12-31 04:23:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Open your eyes, New York Times lies.
+
+[查看原文](https://x.com/elonmusk/status/2138370332847153632)
+
+---
+
+## 2026-12-31 04:46:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: https://t.co/3KNC2sU72d
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISBGs1btv6FX3IwTYX4B-pl0lCYn0cAAK_EGsbOeqxVWMdMLkRLNWBAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138376216063123701)
+
+---
+
+## 2026-12-31 04:50:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: On December 30, 2019, Elon Musk shared this animation of SpaceX’s first crewed mission to the International Space Station
+
+Exa…
+
+[查看原文](https://x.com/elonmusk/status/2138377239934992497)
+
+---
+
+## 2026-12-31 04:51:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Yeah
+
+[查看原文](https://x.com/elonmusk/status/2138377405211246993)
 
 ---
 
