@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1176 条推文
+> 📊 推文存档 - 共 1177 条推文
 
 ---
 
@@ -144,7 +144,33 @@ No Zuo No Dai
 
 有道理🧐
 
-[查看原文](https://x.com/dianzhuXS/status/2138189989775286585)
+---
+
+## 2026-12-30 18:13:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+大家肯定很奇怪
+這幾天我怎麼
+就跟大老王過不去呢？
+請看圖！
+這貨太心虛了
+危機公關手伸得太長了
+
+本來我只是追更看看小說
+可牠非要建個小號
+上門來妄圖長臂管轄
+我這人有個毛病
+你越管我我越不聽
+所以就隨便翻翻「合訂本」
+我連你的主子共產黨都不怕
+還怕你這隻被拋棄的喪家犬？ https://t.co/vuTriEjtfX
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAIR_Ws03c13FtNZ9QABM8D9gKppKPKj0wACrxZrGznqqVXTs8Z2gd78_wEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2138216831676805464)
 
 ---
 
