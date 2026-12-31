@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7080 条推文
+> 📊 推文存档 - 共 7089 条推文
 
 ---
 
@@ -97,8 +97,6 @@ RT @aelluswamy: Optimus 3 is a huge step up from every prior generation at Tesla
 
 It has many more degrees of freedom in the torso and han…
 
-[查看原文](https://x.com/elonmusk/status/2138739152052998184)
-
 ---
 
 ## 2027-01-01 04:56:15
@@ -111,8 +109,6 @@ Grok 5 will continue to improve rapidly almost every day.
 
 There is now a clear path to #1.
 
-[查看原文](https://x.com/elonmusk/status/2138741044728733747)
-
 ---
 
 ## 2027-01-01 04:58:48
@@ -123,8 +119,6 @@ There is now a clear path to #1.
 
 RT @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Ant…
 
-[查看原文](https://x.com/elonmusk/status/2138741684707951046)
-
 ---
 
 ## 2027-01-01 05:00:40
@@ -134,8 +128,6 @@ RT @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence In
 **内容**:
 
 RT @spacexai: Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is on…
-
-[查看原文](https://x.com/elonmusk/status/2138742155451703787)
 
 ---
 
@@ -149,8 +141,6 @@ RT @shaunmmaguire: As @GavinSBaker said, this model has barely even been RL’ed
 
 Also, it…
 
-[查看原文](https://x.com/elonmusk/status/2138742937915895969)
-
 ---
 
 ## 2027-01-01 05:04:45
@@ -160,10 +150,6 @@ Also, it…
 **内容**:
 
 RT @spacexai: Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level https://t.co/RjH0GFfWIy
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISDGs2xGUuo9EKFi8nTwQJbbvTt676AAIIG2sb_Qe4VUwbpaz33nIHAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138743183966441662)
 
 ---
 
@@ -175,8 +161,6 @@ RT @spacexai: Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at ev
 
 RT @spacexai: Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks h…
 
-[查看原文](https://x.com/elonmusk/status/2138743211526934700)
-
 ---
 
 ## 2027-01-01 05:04:56
@@ -186,8 +170,6 @@ RT @spacexai: Grok 5 is also exceptional at creating games, 3D environments, pho
 **内容**:
 
 RT @spacexai: Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research…
-
-[查看原文](https://x.com/elonmusk/status/2138743231043015155)
 
 ---
 
@@ -199,7 +181,124 @@ RT @spacexai: Grok 5 is built for hard problems in engineering, math, and scienc
 
 We’re gonna need tougher evals!
 
-[查看原文](https://x.com/elonmusk/status/2138743852102287767)
+---
+
+## 2027-01-01 05:12:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @pduan: @theinformation 6 hours later…
+
+[查看原文](https://x.com/elonmusk/status/2138745050104299647)
+
+---
+
+## 2027-01-01 05:14:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @rauchg: I was able to test Grok 5 beta extensively pre-release on @fx.
+
+By a huge margin the best SpaceXSI model ever. It has taste, it…
+
+[查看原文](https://x.com/elonmusk/status/2138745588376359344)
+
+---
+
+## 2027-01-01 05:14:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DonRonnelly: Photons in, controls out.
+
+Join us.
+
+[查看原文](https://x.com/elonmusk/status/2138745704637956601)
+
+---
+
+## 2027-01-01 05:23:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. 
+
+Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model
+
+[查看原文](https://x.com/elonmusk/status/2138747821062861268)
+
+---
+
+## 2027-01-01 05:23:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training…
+
+[查看原文](https://x.com/elonmusk/status/2138747966642958442)
+
+---
+
+## 2027-01-01 05:32:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @veggie_eric: Amazing way to usher in the new year. Our team is just getting started. We continue to improve Grok every day based on rea…
+
+[查看原文](https://x.com/elonmusk/status/2138750242258391228)
+
+---
+
+## 2027-01-01 05:34:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @maciekmikula: We rebuilt the training from the ground up.
+Grok 5 is the first of many.
+
+[查看原文](https://x.com/elonmusk/status/2138750677765554388)
+
+---
+
+## 2027-01-01 05:39:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MalekiSaeed: the infra for grok 5 is truly phenomenal. the steps to get a big job run to the finish line:
+1. start the job
+2. watch the…
+
+[查看原文](https://x.com/elonmusk/status/2138751932504097067)
+
+---
+
+## 2027-01-01 05:39:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. 
+
+As with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields.
+
+[查看原文](https://x.com/elonmusk/status/2138751939575746665)
 
 ---
 
