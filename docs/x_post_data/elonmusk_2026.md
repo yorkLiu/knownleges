@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7123 条推文
+> 📊 推文存档 - 共 7126 条推文
 
 ---
 
@@ -558,8 +558,6 @@ When a Gundotra talks I listen.
 
 RT @Rothmus: I don’t believe false predictions which can only be known in the future are worse than reporting false news which can be verif…
 
-[查看原文](https://x.com/elonmusk/status/2138768344425828537)
-
 ---
 
 ## 2027-01-01 06:45:58
@@ -571,8 +569,6 @@ RT @Rothmus: I don’t believe false predictions which can only be known in the 
 RT @nettofarah: I built Grand Detour, a browser arcade racer inspired by Top Gear on the SNES, in a single Grok 5 session.
 
 It coordinated…
-
-[查看原文](https://x.com/elonmusk/status/2138768657094480066)
 
 ---
 
@@ -586,8 +582,6 @@ RT @fredrikalindh: grok 5 rebuilt the entire island where my great-grandfather g
 
 it found 14 photos online from old archives and reb…
 
-[查看原文](https://x.com/elonmusk/status/2138768927614533771)
-
 ---
 
 ## 2027-01-01 06:47:38
@@ -599,8 +593,6 @@ it found 14 photos online from old archives and reb…
 RT @jumperz: do you guys realise grok 5 literally made all of this without even touching blender..
 
 it casually wrote its own 3d engine fro…
-
-[查看原文](https://x.com/elonmusk/status/2138769075345952909)
 
 ---
 
@@ -614,8 +606,6 @@ RT @XFreeze: Even at Max, Grok 5 is significantly faster and cheaper than GPT-6.
 
 On the Artifici…
 
-[查看原文](https://x.com/elonmusk/status/2138769140672573897)
-
 ---
 
 ## 2027-01-01 06:48:06
@@ -625,10 +615,6 @@ On the Artifici…
 **内容**:
 
 RT @AdamHoltererer: Grok 5 has a very low hallucination rate on AA Omniscience https://t.co/b3e1Ezive8
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISEWs24XWbG9eJrf0sIm-hZCO6ph9vAAIYG2sb_Qe4VenetRZgBgbRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138769193684332617)
 
 ---
 
@@ -640,8 +626,6 @@ RT @AdamHoltererer: Grok 5 has a very low hallucination rate on AA Omniscience h
 
 RT @rawat_ritvik: Join Tesla AI, build the future!
 
-[查看原文](https://x.com/elonmusk/status/2138772688281759833)
-
 ---
 
 ## 2027-01-01 07:07:14
@@ -652,8 +636,6 @@ RT @rawat_ritvik: Join Tesla AI, build the future!
 
 Grok 5 only started training on Dec 12
 
-[查看原文](https://x.com/elonmusk/status/2138774005779755413)
-
 ---
 
 ## 2027-01-01 07:07:22
@@ -663,8 +645,6 @@ Grok 5 only started training on Dec 12
 **内容**:
 
 RT @marklhspace: It’s been amazing working with this team, and now we’re back on the podium!
-
-[查看原文](https://x.com/elonmusk/status/2138774039028003004)
 
 ---
 
@@ -678,7 +658,45 @@ RT @ashleevance: Happy New Year! Here's rocket god @lrocket on the Core Memory p
 
 Tom Mueller helped build @SpaceX and now he's mak…
 
-[查看原文](https://x.com/elonmusk/status/2138774872109310277)
+---
+
+## 2027-01-01 07:13:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @kmurakmi: EVERYBODY is missing the actual headline on Grok 5.
+
+it just scored 60 on Artificial Analysis for $6.97/task. 
+
+beating Gemin…
+
+[查看原文](https://x.com/elonmusk/status/2138775577318625604)
+
+---
+
+## 2027-01-01 07:16:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JasonBud: Just a single Grok 5 session of mine was able to launch over 29k+ agents on its own to fully reconstruct Manhattan down to ev…
+
+[查看原文](https://x.com/elonmusk/status/2138776380817170668)
+
+---
+
+## 2027-01-01 07:22:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @yunta_tsai: I had Grok 5 rebuild an entire Diablo-like game simply by watching publicly available gameplay videos—while simultaneously…
+
+[查看原文](https://x.com/elonmusk/status/2138777966830068061)
 
 ---
 
