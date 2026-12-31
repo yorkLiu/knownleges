@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7046 条推文
+> 📊 推文存档 - 共 7047 条推文
 
 ---
 
@@ -381,7 +381,19 @@ RT @mntruell: Allow @Bot to become a customer of your website with a few lines o
 
 Bots are legitimate, productive, profitable users…
 
-[查看原文](https://x.com/elonmusk/status/2138456388376379572)
+---
+
+## 2026-12-31 11:22:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Most people still don’t realize that Grok @Bot can both save and earn you money. 
+
+A friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂
+
+[查看原文](https://x.com/elonmusk/status/2138475914967330927)
 
 ---
 
