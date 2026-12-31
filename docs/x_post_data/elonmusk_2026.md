@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7045 条推文
+> 📊 推文存档 - 共 7046 条推文
 
 ---
 
@@ -359,8 +359,6 @@ Makes sense to call it Grok 5.
 
 We have opened up usage of Grok 5 beta to a select number of users for feedback on what
 
-[查看原文](https://x.com/elonmusk/status/2138440381725319215)
-
 ---
 
 ## 2026-12-31 09:02:19
@@ -371,7 +369,19 @@ We have opened up usage of Grok 5 beta to a select number of users for feedback 
 
 RT @ASGWoodward: @TheJusticeDept will hold accountable the "academics" and institutions that have defrauded the federal government and Amer…
 
-[查看原文](https://x.com/elonmusk/status/2138440582133629232)
+---
+
+## 2026-12-31 10:05:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mntruell: Allow @Bot to become a customer of your website with a few lines of code.
+
+Bots are legitimate, productive, profitable users…
+
+[查看原文](https://x.com/elonmusk/status/2138456388376379572)
 
 ---
 
