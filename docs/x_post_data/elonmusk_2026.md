@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7089 条推文
+> 📊 推文存档 - 共 7093 条推文
 
 ---
 
@@ -191,8 +191,6 @@ We’re gonna need tougher evals!
 
 RT @pduan: @theinformation 6 hours later…
 
-[查看原文](https://x.com/elonmusk/status/2138745050104299647)
-
 ---
 
 ## 2027-01-01 05:14:18
@@ -204,8 +202,6 @@ RT @pduan: @theinformation 6 hours later…
 RT @rauchg: I was able to test Grok 5 beta extensively pre-release on @fx.
 
 By a huge margin the best SpaceXSI model ever. It has taste, it…
-
-[查看原文](https://x.com/elonmusk/status/2138745588376359344)
 
 ---
 
@@ -219,8 +215,6 @@ RT @DonRonnelly: Photons in, controls out.
 
 Join us.
 
-[查看原文](https://x.com/elonmusk/status/2138745704637956601)
-
 ---
 
 ## 2027-01-01 05:23:11
@@ -233,8 +227,6 @@ This is all based on the 1.8T looped foundation model, which will improve signif
 
 Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model
 
-[查看原文](https://x.com/elonmusk/status/2138747821062861268)
-
 ---
 
 ## 2027-01-01 05:23:45
@@ -244,8 +236,6 @@ Our 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in t
 **内容**:
 
 RT @elonmusk: This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training…
-
-[查看原文](https://x.com/elonmusk/status/2138747966642958442)
 
 ---
 
@@ -257,8 +247,6 @@ RT @elonmusk: This is all based on the 1.8T looped foundation model, which will 
 
 RT @veggie_eric: Amazing way to usher in the new year. Our team is just getting started. We continue to improve Grok every day based on rea…
 
-[查看原文](https://x.com/elonmusk/status/2138750242258391228)
-
 ---
 
 ## 2027-01-01 05:34:32
@@ -269,8 +257,6 @@ RT @veggie_eric: Amazing way to usher in the new year. Our team is just getting 
 
 RT @maciekmikula: We rebuilt the training from the ground up.
 Grok 5 is the first of many.
-
-[查看原文](https://x.com/elonmusk/status/2138750677765554388)
 
 ---
 
@@ -284,8 +270,6 @@ RT @MalekiSaeed: the infra for grok 5 is truly phenomenal. the steps to get a bi
 1. start the job
 2. watch the…
 
-[查看原文](https://x.com/elonmusk/status/2138751932504097067)
-
 ---
 
 ## 2027-01-01 05:39:33
@@ -298,7 +282,57 @@ Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and score
 
 As with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields.
 
-[查看原文](https://x.com/elonmusk/status/2138751939575746665)
+---
+
+## 2027-01-01 05:45:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Beautiful
+
+[查看原文](https://x.com/elonmusk/status/2138753368541589924)
+
+---
+
+## 2027-01-01 05:49:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @poteto: 2027 is off to an exciting start! and it's only going to get better from here.
+
+you may be (un)surprised to note that i have al…
+
+[查看原文](https://x.com/elonmusk/status/2138754429222617168)
+
+---
+
+## 2027-01-01 05:50:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+https://t.co/oE0TkgJdPg
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISDWs20u5cXq6euGd19jPFYH6Xs_XRAAISG2sb_Qe4VVYAAWGU4uzEUQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138754646328123829)
+
+---
+
+## 2027-01-01 06:08:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Check out the Grok Manhattan Project
+
+[查看原文](https://x.com/elonmusk/status/2138759186758684739)
 
 ---
 
