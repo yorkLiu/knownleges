@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7071 条推文
+> 📊 推文存档 - 共 7080 条推文
 
 ---
 
@@ -51,8 +51,6 @@ RT @harleyf: “The test of friendship is who supports you when the chips are do
 
 These are not canned demos. Optimi do these tasks autonomously all day.
 
-[查看原文](https://x.com/elonmusk/status/2138723985147982294)
-
 ---
 
 ## 2027-01-01 03:48:32
@@ -64,8 +62,6 @@ These are not canned demos. Optimi do these tasks autonomously all day.
 RT @Tesla: Optimus Gen 3
 
 Everything you see is autonomous &amp; no teleop, running fully based on the cameras &amp; the AI compute on the bot itse…
-
-[查看原文](https://x.com/elonmusk/status/2138724004118610299)
 
 ---
 
@@ -79,8 +75,6 @@ RT @GavinSBaker: Grok 5 feels underappreciated by the market.
 
 First time Elon has said that any version of Grok is “exceeding all publicly…
 
-[查看原文](https://x.com/elonmusk/status/2138724133496078695)
-
 ---
 
 ## 2027-01-01 03:52:56
@@ -91,7 +85,121 @@ First time Elon has said that any version of Grok is “exceeding all publicly�
 
 RT @elonmusk: @GavinSBaker Exactly. This foundation model has a lot of headroom.
 
-[查看原文](https://x.com/elonmusk/status/2138725109640872058)
+---
+
+## 2027-01-01 04:48:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @aelluswamy: Optimus 3 is a huge step up from every prior generation at Tesla.
+
+It has many more degrees of freedom in the torso and han…
+
+[查看原文](https://x.com/elonmusk/status/2138739152052998184)
+
+---
+
+## 2027-01-01 04:56:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok 5 will continue to improve rapidly almost every day. 
+
+There is now a clear path to #1.
+
+[查看原文](https://x.com/elonmusk/status/2138741044728733747)
+
+---
+
+## 2027-01-01 04:58:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArtificialAnlys: Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Ant…
+
+[查看原文](https://x.com/elonmusk/status/2138741684707951046)
+
+---
+
+## 2027-01-01 05:00:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @spacexai: Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is on…
+
+[查看原文](https://x.com/elonmusk/status/2138742155451703787)
+
+---
+
+## 2027-01-01 05:03:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @shaunmmaguire: As @GavinSBaker said, this model has barely even been RL’ed, there’s a ton of room for this base model to run
+
+Also, it…
+
+[查看原文](https://x.com/elonmusk/status/2138742937915895969)
+
+---
+
+## 2027-01-01 05:04:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @spacexai: Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level https://t.co/RjH0GFfWIy
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISDGs2xGUuo9EKFi8nTwQJbbvTt676AAIIG2sb_Qe4VUwbpaz33nIHAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138743183966441662)
+
+---
+
+## 2027-01-01 05:04:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @spacexai: Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks h…
+
+[查看原文](https://x.com/elonmusk/status/2138743211526934700)
+
+---
+
+## 2027-01-01 05:04:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @spacexai: Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research…
+
+[查看原文](https://x.com/elonmusk/status/2138743231043015155)
+
+---
+
+## 2027-01-01 05:07:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+We’re gonna need tougher evals!
+
+[查看原文](https://x.com/elonmusk/status/2138743852102287767)
 
 ---
 
