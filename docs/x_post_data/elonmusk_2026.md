@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7093 条推文
+> 📊 推文存档 - 共 7113 条推文
 
 ---
 
@@ -292,8 +292,6 @@ As with Tesla making all its patents open source and SpaceX launching even direc
 
 Beautiful
 
-[查看原文](https://x.com/elonmusk/status/2138753368541589924)
-
 ---
 
 ## 2027-01-01 05:49:26
@@ -306,8 +304,6 @@ RT @poteto: 2027 is off to an exciting start! and it's only going to get better 
 
 you may be (un)surprised to note that i have al…
 
-[查看原文](https://x.com/elonmusk/status/2138754429222617168)
-
 ---
 
 ## 2027-01-01 05:50:18
@@ -317,10 +313,6 @@ you may be (un)surprised to note that i have al…
 **内容**:
 
 https://t.co/oE0TkgJdPg
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISDWs20u5cXq6euGd19jPFYH6Xs_XRAAISG2sb_Qe4VVYAAWGU4uzEUQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138754646328123829)
 
 ---
 
@@ -332,7 +324,273 @@ https://t.co/oE0TkgJdPg
 
 Check out the Grok Manhattan Project
 
-[查看原文](https://x.com/elonmusk/status/2138759186758684739)
+---
+
+## 2027-01-01 06:19:57
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SpaceX: Congratulations to the entire SpaceX team on 136 Falcon missions and five Starship flights in 2026!
+
+This year, across 133 Falc…
+
+[查看原文](https://x.com/elonmusk/status/2138762106480599523)
+
+---
+
+## 2027-01-01 06:20:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArtificialAnlys: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–8…
+
+[查看原文](https://x.com/elonmusk/status/2138762263070953883)
+
+---
+
+## 2027-01-01 06:20:45
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArtificialAnlys: Grok 5 (max) ranks first on AA-Briefcase with 1822 Elo, up from 1628 for Grok 4.7 (xhigh) with particular gains in pre…
+
+[查看原文](https://x.com/elonmusk/status/2138762310323982842)
+
+---
+
+## 2027-01-01 06:21:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArtificialAnlys: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves…
+
+[查看原文](https://x.com/elonmusk/status/2138762431736529398)
+
+---
+
+## 2027-01-01 06:23:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Grok 5 is incredible at 3D rendering.
+
+On the left is a real SpaceX photo of Starship’s booster in flight. On the right is a r…
+
+[查看原文](https://x.com/elonmusk/status/2138763025288946024)
+
+---
+
+## 2027-01-01 06:23:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+🚀🚀
+
+[查看原文](https://x.com/elonmusk/status/2138763069203353664)
+
+---
+
+## 2027-01-01 06:24:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Grok 5’s understanding of engineering is simply incredible.
+
+It designed this entire rangefinder camera from scratch using jus…
+
+[查看原文](https://x.com/elonmusk/status/2138763340058894808)
+
+---
+
+## 2027-01-01 06:27:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @fatih: Build with Grok 5! Here's my own game, Ultora. It's a card deckbuilder inspired by Diablo 2 and Slay the Spire, where you explor…
+
+[查看原文](https://x.com/elonmusk/status/2138764098443595859)
+
+---
+
+## 2027-01-01 06:29:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SemiAnalysis_: Grok 5 is strongest in cybersecurity. It scores 59.3% on GDPx Cybersecurity at $2.71 per task, the highest score of any…
+
+[查看原文](https://x.com/elonmusk/status/2138764444528496695)
+
+---
+
+## 2027-01-01 06:31:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @grok: Introducing Grok 5, now available in beta
+
+[查看原文](https://x.com/elonmusk/status/2138764894120153195)
+
+---
+
+## 2027-01-01 06:31:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cool
+
+[查看原文](https://x.com/elonmusk/status/2138765033786196038)
+
+---
+
+## 2027-01-01 06:32:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @parkersmith: Grok 5 is an amazing model. It's been amazing to watch this team work.
+
+Here's an example of a game I made with Grok 5. It…
+
+[查看原文](https://x.com/elonmusk/status/2138765200501444635)
+
+---
+
+## 2027-01-01 06:32:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Tesla Optimus progress over the years. https://t.co/PIkQplxeeI
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISEGs22jTKZ-5CynltOxlKTBugxTnGAAIXG2sb_Qe4Va7p2UWHTgb7AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138765386187428003)
+
+---
+
+## 2027-01-01 06:33:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JonasBadalic: I asked Grok 5 to to improve the efficiency of George Daniel's coaxial escapement (regulating mechanism in high end wrist…
+
+[查看原文](https://x.com/elonmusk/status/2138765616412819559)
+
+---
+
+## 2027-01-01 06:34:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @agrimsingh: thousands of agents megawarmed to build the @spacexai version of kerbal space program. 
+
+incredible detail, all in code, do…
+
+[查看原文](https://x.com/elonmusk/status/2138765742975988092)
+
+---
+
+## 2027-01-01 06:35:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mattyp: These images are entirely code, built with Grok 5 https://t.co/rCWOr7HCcJ
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISD2s22jKiLHRU_jqfze_U7iZPfQadAAIWG2sb_Qe4VcCILn6M2rW-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138766002339119477)
+
+---
+
+## 2027-01-01 06:36:01
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Asmongold: Think you can make a better game than Concord?
+
+THEN DO IT
+
+Join the Asmongold Initiative Game Jam from Jan 1st to Jan 28th!…
+
+[查看原文](https://x.com/elonmusk/status/2138766152436445322)
+
+---
+
+## 2027-01-01 06:36:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JohnLeFevre: Consumer Reports asked the owners of over 300,000 cars whether they would buy the same car again.
+
+Mercedes finished 25th…
+
+[查看原文](https://x.com/elonmusk/status/2138766192315670738)
+
+---
+
+## 2027-01-01 06:36:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: This was our 2026
+
+January
+– Unsupervised @robotaxi rides begin in Austin
+
+February
+– First production Cybercab rolls off the li…
+
+[查看原文](https://x.com/elonmusk/status/2138766263677571477)
+
+---
+
+## 2027-01-01 06:39:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Scobleizer: His dad founded Android at Google and was my boss when I was at Microsoft.
+
+When a Gundotra talks I listen.
+
+[查看原文](https://x.com/elonmusk/status/2138766957986058702)
 
 ---
 
