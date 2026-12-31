@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 777 条推文
+> 📊 推文存档 - 共 778 条推文
+
+---
+
+## 2026-12-31 19:35:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Happy new year, but FYI, InP substrate expansion plans take like 5 years to fully ramp from my discussions with JX engineers. 
+
+I don't see oversupply risk anytime soon, and see $AXTI maintaining tremendous economic leverage (as seen with 4in substrate price quotes raised 52.8%
+
+[查看原文](https://x.com/aleabitoreddit/status/2138599913999237257)
 
 ---
 
