@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7067 条推文
+> 📊 推文存档 - 共 7071 条推文
 
 ---
 
@@ -31,8 +31,6 @@ Alex Soros get…
 
 RT @Tesla: Try FSD!
 
-[查看原文](https://x.com/elonmusk/status/2138675025976635441)
-
 ---
 
 ## 2027-01-01 00:37:00
@@ -43,7 +41,57 @@ RT @Tesla: Try FSD!
 
 RT @harleyf: “The test of friendship is who supports you when the chips are down and the times are tough and everyone’s against you. That’s…
 
-[查看原文](https://x.com/elonmusk/status/2138675802698912212)
+---
+
+## 2027-01-01 03:48:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+These are not canned demos. Optimi do these tasks autonomously all day.
+
+[查看原文](https://x.com/elonmusk/status/2138723985147982294)
+
+---
+
+## 2027-01-01 03:48:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: Optimus Gen 3
+
+Everything you see is autonomous &amp; no teleop, running fully based on the cameras &amp; the AI compute on the bot itse…
+
+[查看原文](https://x.com/elonmusk/status/2138724004118610299)
+
+---
+
+## 2027-01-01 03:49:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GavinSBaker: Grok 5 feels underappreciated by the market.
+
+First time Elon has said that any version of Grok is “exceeding all publicly…
+
+[查看原文](https://x.com/elonmusk/status/2138724133496078695)
+
+---
+
+## 2027-01-01 03:52:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @GavinSBaker Exactly. This foundation model has a lot of headroom.
+
+[查看原文](https://x.com/elonmusk/status/2138725109640872058)
 
 ---
 
