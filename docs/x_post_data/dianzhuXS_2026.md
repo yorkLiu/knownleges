@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1181 条推文
+> 📊 推文存档 - 共 1182 条推文
 
 ---
 
@@ -63,9 +63,32 @@ tags: ["2026"]
 
 盧家門，「收徒不收錢，學藝先做人」，報名學員要求與大盧價值觀一致，遠離黃賭毒，且肉身必須已經離開中國大陸地區。（不符合條件者勿擾） https://t.co/mTVYJka23e
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISCms2HUfj-ubaJbe7qGB0pGo_1gqIAAJTH2sb_QewVSI8IORU6CidAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2138563463324819764)
+## 2026-12-31 17:45:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+我為什麼公開站出來發帖？
+因為你沈默
+牠就會說你支持牠
+
+這一點是要為老梁點讚的
+金文聲老先生的徒弟
+都是老江湖
+牠剛蹭了人家一張合影
+老梁就第一時間
+油管做節目表明立場
+
+有一種黑化的乙木
+打造的人設「自來熟」
+好像誰都是牠圈子裡的
+你不拉下臉嚴肅的說清楚
+就成牠的「肉盾」了
+
+[查看原文](https://x.com/dianzhuXS/status/2138572351541580239)
 
 ---
 
