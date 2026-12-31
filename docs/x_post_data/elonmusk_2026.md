@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7043 条推文
+> 📊 推文存档 - 共 7045 条推文
 
 ---
 
@@ -345,9 +345,33 @@ RT @cb_doge: Pedophilia is not a crime as per New York Times.
 
 Yes, that’s a real headline. https://t.co/9XPRVpSZbu
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISBWs1qPuEJEy-igMRqGs4SqRAz1UGAAI5EWsbOeqxVR4X46rR6lkuAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2138434971589017604)
+## 2026-12-31 09:01:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. 
+
+Makes sense to call it Grok 5. 
+
+We have opened up usage of Grok 5 beta to a select number of users for feedback on what
+
+[查看原文](https://x.com/elonmusk/status/2138440381725319215)
+
+---
+
+## 2026-12-31 09:02:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ASGWoodward: @TheJusticeDept will hold accountable the "academics" and institutions that have defrauded the federal government and Amer…
+
+[查看原文](https://x.com/elonmusk/status/2138440582133629232)
 
 ---
 
