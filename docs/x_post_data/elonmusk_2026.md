@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7047 条推文
+> 📊 推文存档 - 共 7056 条推文
 
 ---
 
@@ -393,7 +393,123 @@ Most people still don’t realize that Grok @Bot can both save and earn you mone
 
 A friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂
 
-[查看原文](https://x.com/elonmusk/status/2138475914967330927)
+---
+
+## 2026-12-31 11:39:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Scobleizer: Asher works for me. 
+
+He automated my business with Hermes and has made us all a nice living this year.
+
+And he made https:…
+
+[查看原文](https://x.com/elonmusk/status/2138480031227593123)
+
+---
+
+## 2026-12-31 11:39:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @hamilchin: I (and a few other members of our excellent team) were personally responsible for making sure our data was clean from other…
+
+[查看原文](https://x.com/elonmusk/status/2138480212983603428)
+
+---
+
+## 2026-12-31 11:40:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @0xgaut: grokbot over iMessage is goated https://t.co/fKpH0At7wm
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISCGs11J8MLLwoOMwrQ8bsM9GJb49AAAKnEWsbOeqxVeiZZ2_TDDV_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138480471814156425)
+
+---
+
+## 2026-12-31 11:42:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: David Sachs says the @Tesla Cybercab was the best new tech in 2026:
+
+"I think people are sleeping on the Cybercab. The p…
+
+[查看原文](https://x.com/elonmusk/status/2138480918427742473)
+
+---
+
+## 2026-12-31 11:43:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Cybercab is a gamechanger
+
+[查看原文](https://x.com/elonmusk/status/2138481029321310304)
+
+---
+
+## 2026-12-31 11:51:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WaitWhat: I love seeing people's first time in the driver's seat with FSD!  https://t.co/L9iMB0UyzL
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISB2s11JwJeHkizZRWVJSKzblHSoZNAAKmEWsbOeqxVQWPL5Xui4iqAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138483216373997809)
+
+---
+
+## 2026-12-31 11:58:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: Elon Musk personally donated an additional 4.11 million of his own @SpaceX shares on December 29th to fund Trump Account…
+
+[查看原文](https://x.com/elonmusk/status/2138484903130145128)
+
+---
+
+## 2026-12-31 11:59:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TrumpAccounts: Two shares of SpaceX stock from @elonmusk and @SpaceX have been deposited into an additional nearly 5 million Trump Acco…
+
+[查看原文](https://x.com/elonmusk/status/2138485147838107998)
+
+---
+
+## 2026-12-31 12:00:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @teslaownersSV: In 1920, The New York Times claimed rockets couldn't work in space and mocked Robert Goddard for lacking high school kno…
+
+[查看原文](https://x.com/elonmusk/status/2138485399827665168)
 
 ---
 
