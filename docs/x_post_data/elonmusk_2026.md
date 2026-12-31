@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7113 条推文
+> 📊 推文存档 - 共 7123 条推文
 
 ---
 
@@ -336,8 +336,6 @@ RT @SpaceX: Congratulations to the entire SpaceX team on 136 Falcon missions and
 
 This year, across 133 Falc…
 
-[查看原文](https://x.com/elonmusk/status/2138762106480599523)
-
 ---
 
 ## 2027-01-01 06:20:34
@@ -347,8 +345,6 @@ This year, across 133 Falc…
 **内容**:
 
 RT @ArtificialAnlys: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–8…
-
-[查看原文](https://x.com/elonmusk/status/2138762263070953883)
 
 ---
 
@@ -360,8 +356,6 @@ RT @ArtificialAnlys: At low, high, and each model’s top effort level, Grok 5 s
 
 RT @ArtificialAnlys: Grok 5 (max) ranks first on AA-Briefcase with 1822 Elo, up from 1628 for Grok 4.7 (xhigh) with particular gains in pre…
 
-[查看原文](https://x.com/elonmusk/status/2138762310323982842)
-
 ---
 
 ## 2027-01-01 06:21:14
@@ -371,8 +365,6 @@ RT @ArtificialAnlys: Grok 5 (max) ranks first on AA-Briefcase with 1822 Elo, up 
 **内容**:
 
 RT @ArtificialAnlys: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves…
-
-[查看原文](https://x.com/elonmusk/status/2138762431736529398)
 
 ---
 
@@ -386,8 +378,6 @@ RT @cb_doge: Grok 5 is incredible at 3D rendering.
 
 On the left is a real SpaceX photo of Starship’s booster in flight. On the right is a r…
 
-[查看原文](https://x.com/elonmusk/status/2138763025288946024)
-
 ---
 
 ## 2027-01-01 06:23:46
@@ -397,8 +387,6 @@ On the left is a real SpaceX photo of Starship’s booster in flight. On the rig
 **内容**:
 
 🚀🚀
-
-[查看原文](https://x.com/elonmusk/status/2138763069203353664)
 
 ---
 
@@ -412,8 +400,6 @@ RT @cb_doge: Grok 5’s understanding of engineering is simply incredible.
 
 It designed this entire rangefinder camera from scratch using jus…
 
-[查看原文](https://x.com/elonmusk/status/2138763340058894808)
-
 ---
 
 ## 2027-01-01 06:27:52
@@ -423,8 +409,6 @@ It designed this entire rangefinder camera from scratch using jus…
 **内容**:
 
 RT @fatih: Build with Grok 5! Here's my own game, Ultora. It's a card deckbuilder inspired by Diablo 2 and Slay the Spire, where you explor…
-
-[查看原文](https://x.com/elonmusk/status/2138764098443595859)
 
 ---
 
@@ -436,8 +420,6 @@ RT @fatih: Build with Grok 5! Here's my own game, Ultora. It's a card deckbuilde
 
 RT @SemiAnalysis_: Grok 5 is strongest in cybersecurity. It scores 59.3% on GDPx Cybersecurity at $2.71 per task, the highest score of any…
 
-[查看原文](https://x.com/elonmusk/status/2138764444528496695)
-
 ---
 
 ## 2027-01-01 06:31:01
@@ -448,8 +430,6 @@ RT @SemiAnalysis_: Grok 5 is strongest in cybersecurity. It scores 59.3% on GDPx
 
 RT @grok: Introducing Grok 5, now available in beta
 
-[查看原文](https://x.com/elonmusk/status/2138764894120153195)
-
 ---
 
 ## 2027-01-01 06:31:35
@@ -459,8 +439,6 @@ RT @grok: Introducing Grok 5, now available in beta
 **内容**:
 
 Cool
-
-[查看原文](https://x.com/elonmusk/status/2138765033786196038)
 
 ---
 
@@ -474,8 +452,6 @@ RT @parkersmith: Grok 5 is an amazing model. It's been amazing to watch this tea
 
 Here's an example of a game I made with Grok 5. It…
 
-[查看原文](https://x.com/elonmusk/status/2138765200501444635)
-
 ---
 
 ## 2027-01-01 06:32:59
@@ -486,10 +462,6 @@ Here's an example of a game I made with Grok 5. It…
 
 RT @cb_doge: Tesla Optimus progress over the years. https://t.co/PIkQplxeeI
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISEGs22jTKZ-5CynltOxlKTBugxTnGAAIXG2sb_Qe4Va7p2UWHTgb7AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138765386187428003)
-
 ---
 
 ## 2027-01-01 06:33:53
@@ -499,8 +471,6 @@ RT @cb_doge: Tesla Optimus progress over the years. https://t.co/PIkQplxeeI
 **内容**:
 
 RT @JonasBadalic: I asked Grok 5 to to improve the efficiency of George Daniel's coaxial escapement (regulating mechanism in high end wrist…
-
-[查看原文](https://x.com/elonmusk/status/2138765616412819559)
 
 ---
 
@@ -514,8 +484,6 @@ RT @agrimsingh: thousands of agents megawarmed to build the @spacexai version of
 
 incredible detail, all in code, do…
 
-[查看原文](https://x.com/elonmusk/status/2138765742975988092)
-
 ---
 
 ## 2027-01-01 06:35:25
@@ -525,10 +493,6 @@ incredible detail, all in code, do…
 **内容**:
 
 RT @mattyp: These images are entirely code, built with Grok 5 https://t.co/rCWOr7HCcJ
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISD2s22jKiLHRU_jqfze_U7iZPfQadAAIWG2sb_Qe4VcCILn6M2rW-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138766002339119477)
 
 ---
 
@@ -544,8 +508,6 @@ THEN DO IT
 
 Join the Asmongold Initiative Game Jam from Jan 1st to Jan 28th!…
 
-[查看原文](https://x.com/elonmusk/status/2138766152436445322)
-
 ---
 
 ## 2027-01-01 06:36:11
@@ -557,8 +519,6 @@ Join the Asmongold Initiative Game Jam from Jan 1st to Jan 28th!…
 RT @JohnLeFevre: Consumer Reports asked the owners of over 300,000 cars whether they would buy the same car again.
 
 Mercedes finished 25th…
-
-[查看原文](https://x.com/elonmusk/status/2138766192315670738)
 
 ---
 
@@ -576,8 +536,6 @@ January
 February
 – First production Cybercab rolls off the li…
 
-[查看原文](https://x.com/elonmusk/status/2138766263677571477)
-
 ---
 
 ## 2027-01-01 06:39:13
@@ -590,7 +548,137 @@ RT @Scobleizer: His dad founded Android at Google and was my boss when I was at 
 
 When a Gundotra talks I listen.
 
-[查看原文](https://x.com/elonmusk/status/2138766957986058702)
+---
+
+## 2027-01-01 06:44:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Rothmus: I don’t believe false predictions which can only be known in the future are worse than reporting false news which can be verif…
+
+[查看原文](https://x.com/elonmusk/status/2138768344425828537)
+
+---
+
+## 2027-01-01 06:45:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @nettofarah: I built Grand Detour, a browser arcade racer inspired by Top Gear on the SNES, in a single Grok 5 session.
+
+It coordinated…
+
+[查看原文](https://x.com/elonmusk/status/2138768657094480066)
+
+---
+
+## 2027-01-01 06:47:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @fredrikalindh: grok 5 rebuilt the entire island where my great-grandfather grew up
+
+it found 14 photos online from old archives and reb…
+
+[查看原文](https://x.com/elonmusk/status/2138768927614533771)
+
+---
+
+## 2027-01-01 06:47:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jumperz: do you guys realise grok 5 literally made all of this without even touching blender..
+
+it casually wrote its own 3d engine fro…
+
+[查看原文](https://x.com/elonmusk/status/2138769075345952909)
+
+---
+
+## 2027-01-01 06:47:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Even at Max, Grok 5 is significantly faster and cheaper than GPT-6.3 Astra, Gemini 4 Neon and Claude Opus 5.6
+
+On the Artifici…
+
+[查看原文](https://x.com/elonmusk/status/2138769140672573897)
+
+---
+
+## 2027-01-01 06:48:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AdamHoltererer: Grok 5 has a very low hallucination rate on AA Omniscience https://t.co/b3e1Ezive8
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISEWs24XWbG9eJrf0sIm-hZCO6ph9vAAIYG2sb_Qe4VenetRZgBgbRAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138769193684332617)
+
+---
+
+## 2027-01-01 07:02:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @rawat_ritvik: Join Tesla AI, build the future!
+
+[查看原文](https://x.com/elonmusk/status/2138772688281759833)
+
+---
+
+## 2027-01-01 07:07:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok 5 only started training on Dec 12
+
+[查看原文](https://x.com/elonmusk/status/2138774005779755413)
+
+---
+
+## 2027-01-01 07:07:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @marklhspace: It’s been amazing working with this team, and now we’re back on the podium!
+
+[查看原文](https://x.com/elonmusk/status/2138774039028003004)
+
+---
+
+## 2027-01-01 07:10:40
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ashleevance: Happy New Year! Here's rocket god @lrocket on the Core Memory podcast. 
+
+Tom Mueller helped build @SpaceX and now he's mak…
+
+[查看原文](https://x.com/elonmusk/status/2138774872109310277)
 
 ---
 
