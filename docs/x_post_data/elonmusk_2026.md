@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7063 条推文
+> 📊 推文存档 - 共 7064 条推文
 
 ---
 
@@ -549,8 +549,6 @@ RT @mayemusk: The NYT and most of MSM have been hateful and dishonest about Elon
 
 RT @firesidealpha: David Friedberg says Elon Musk took SpaceX from near bankruptcy to possibly the most important organization in human his…
 
-[查看原文](https://x.com/elonmusk/status/2138502400084521124)
-
 ---
 
 ## 2026-12-31 13:11:59
@@ -563,7 +561,17 @@ RT @TheRabbitHole: Elon Musk has given the world self driving cars, robots, rock
 
 What had the New York Times contribu…
 
-[查看原文](https://x.com/elonmusk/status/2138503410685227104)
+---
+
+## 2026-12-31 14:32:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+It’s that good
+
+[查看原文](https://x.com/elonmusk/status/2138523654501683429)
 
 ---
 
