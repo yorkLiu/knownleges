@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7061 条推文
+> 📊 推文存档 - 共 7063 条推文
 
 ---
 
@@ -529,10 +529,6 @@ RT @arctotherium42: Working self-driving makes trains and busses ~obsolete from 
 
 RT @TheRabbitHole: They have done immense damage to our discourse https://t.co/mxtRsByziI
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISCWs14yS9WPRFevaDPdL1_LKw0HRGAAIMEmsbOeqxVTaMXI4hEfX-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138501510350692588)
-
 ---
 
 ## 2026-12-31 13:06:03
@@ -543,7 +539,31 @@ RT @TheRabbitHole: They have done immense damage to our discourse https://t.co/m
 
 RT @mayemusk: The NYT and most of MSM have been hateful and dishonest about Elon and his companies for 20 years. I wrote about that in my r…
 
-[查看原文](https://x.com/elonmusk/status/2138501920532935153)
+---
+
+## 2026-12-31 13:07:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @firesidealpha: David Friedberg says Elon Musk took SpaceX from near bankruptcy to possibly the most important organization in human his…
+
+[查看原文](https://x.com/elonmusk/status/2138502400084521124)
+
+---
+
+## 2026-12-31 13:11:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheRabbitHole: Elon Musk has given the world self driving cars, robots, rockets, and free speech.
+
+What had the New York Times contribu…
+
+[查看原文](https://x.com/elonmusk/status/2138503410685227104)
 
 ---
 
