@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @aleabitoreddit
 
-> 📊 推文存档 - 共 778 条推文
+> 📊 推文存档 - 共 779 条推文
 
 ---
 
@@ -21,7 +21,23 @@ Happy new year, but FYI, InP substrate expansion plans take like 5 years to full
 
 I don't see oversupply risk anytime soon, and see $AXTI maintaining tremendous economic leverage (as seen with 4in substrate price quotes raised 52.8%
 
-[查看原文](https://x.com/aleabitoreddit/status/2138599913999237257)
+---
+
+## 2026-12-31 20:11:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+New optical shortage summary: 
+
+- Mid-range lasers of 100mW or more face greater technological barriers and relatively limited supply ($SIVE read through) 
+
+- $AVGO and $LITE  have hiked laser ASP by 8-9% for mid range, with 100mW now being priced at ~$4.4-$5 (also positive for https://t.co/cJPqHogWXw
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISC2s2SN1AQmhOpx-uoDvXFLjcCRvyAAIVIGsb_QewVaePwCetHewpAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/aleabitoreddit/status/2138609011805016134)
 
 ---
 
