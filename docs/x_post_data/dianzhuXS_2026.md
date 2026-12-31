@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1180 条推文
+> 📊 推文存档 - 共 1181 条推文
 
 ---
 
@@ -49,7 +49,23 @@ tags: ["2026"]
 
 以大老王為例，從玄學和現代量子物理學的角度說，牠這次是毀於「精緻利己」傻逼共振的那股「邪氣」，也就是低頻「惡」量子糾纏。外部精緻利己群體意識的惡，與其內心中的惡，相互勾動釀成惡果。
 
-[查看原文](https://x.com/dianzhuXS/status/2138501944897643002)
+---
+
+## 2026-12-31 17:10:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+【重要通知】
+
+明天元旦2027年1月1日，從中午11:00（東九區）開啓【盧家門八字免費收徒第九期】。
+
+盧家門，「收徒不收錢，學藝先做人」，報名學員要求與大盧價值觀一致，遠離黃賭毒，且肉身必須已經離開中國大陸地區。（不符合條件者勿擾） https://t.co/mTVYJka23e
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISCms2HUfj-ubaJbe7qGB0pGo_1gqIAAJTH2sb_QewVSI8IORU6CidAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2138563463324819764)
 
 ---
 
