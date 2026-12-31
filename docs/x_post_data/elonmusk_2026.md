@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7065 条推文
+> 📊 推文存档 - 共 7067 条推文
 
 ---
 
@@ -21,7 +21,29 @@ RT @WallStreetApes: BREAKING 🚨 George Soros is handing control of his $28 BIL
 
 Alex Soros get…
 
-[查看原文](https://x.com/elonmusk/status/2138673165933097340)
+---
+
+## 2027-01-01 00:33:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Tesla: Try FSD!
+
+[查看原文](https://x.com/elonmusk/status/2138675025976635441)
+
+---
+
+## 2027-01-01 00:37:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @harleyf: “The test of friendship is who supports you when the chips are down and the times are tough and everyone’s against you. That’s…
+
+[查看原文](https://x.com/elonmusk/status/2138675802698912212)
 
 ---
 
