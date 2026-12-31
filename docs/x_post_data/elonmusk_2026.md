@@ -7,7 +7,21 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7064 条推文
+> 📊 推文存档 - 共 7065 条推文
+
+---
+
+## 2027-01-01 00:26:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WallStreetApes: BREAKING 🚨 George Soros is handing control of his $28 BILLION family office to Open Society Foundations
+
+Alex Soros get…
+
+[查看原文](https://x.com/elonmusk/status/2138673165933097340)
 
 ---
 
