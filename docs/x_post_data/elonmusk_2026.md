@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7042 条推文
+> 📊 推文存档 - 共 7043 条推文
 
 ---
 
@@ -333,7 +333,21 @@ RT @GavinSBaker: Important context for the @nytimes article about SpaceX and Cla
 
 💯
 
-[查看原文](https://x.com/elonmusk/status/2138387477874213348)
+---
+
+## 2026-12-31 08:40:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Pedophilia is not a crime as per New York Times.
+
+Yes, that’s a real headline. https://t.co/9XPRVpSZbu
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISBWs1qPuEJEy-igMRqGs4SqRAz1UGAAI5EWsbOeqxVR4X46rR6lkuAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138434971589017604)
 
 ---
 
