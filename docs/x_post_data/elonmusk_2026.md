@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7059 条推文
+> 📊 推文存档 - 共 7061 条推文
 
 ---
 
@@ -499,8 +499,6 @@ RT @teslaownersSV: In 1920, The New York Times claimed rockets couldn't work in 
 
 RT @KatieMiller: 15 million American children now own two shares of a company that has fully recovered an orbital rocket.  https://t.co/hTC…
 
-[查看原文](https://x.com/elonmusk/status/2138489843030339943)
-
 ---
 
 ## 2026-12-31 12:19:07
@@ -510,8 +508,6 @@ RT @KatieMiller: 15 million American children now own two shares of a company th
 **内容**:
 
 RT @elonmusk: @TheRabbitHole NY Times is a depraved necrosis
-
-[查看原文](https://x.com/elonmusk/status/2138490105560023368)
 
 ---
 
@@ -523,7 +519,31 @@ RT @elonmusk: @TheRabbitHole NY Times is a depraved necrosis
 
 RT @arctotherium42: Working self-driving makes trains and busses ~obsolete from a convenience POV, and makes long commutes far more tolerab…
 
-[查看原文](https://x.com/elonmusk/status/2138492669060157498)
+---
+
+## 2026-12-31 13:04:26
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheRabbitHole: They have done immense damage to our discourse https://t.co/mxtRsByziI
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISCWs14yS9WPRFevaDPdL1_LKw0HRGAAIMEmsbOeqxVTaMXI4hEfX-AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138501510350692588)
+
+---
+
+## 2026-12-31 13:06:03
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mayemusk: The NYT and most of MSM have been hateful and dishonest about Elon and his companies for 20 years. I wrote about that in my r…
+
+[查看原文](https://x.com/elonmusk/status/2138501920532935153)
 
 ---
 

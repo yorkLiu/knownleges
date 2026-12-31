@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1179 条推文
+> 📊 推文存档 - 共 1180 条推文
 
 ---
 
@@ -35,9 +35,21 @@ tags: ["2026"]
 
 『豪豬法案』將台灣納入特定豁免條款的適用範圍，取消符合條件的移轉須取得美國總統同意的要求。 https://t.co/bVvQ0GTOJ5
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISBms1sE3cmTZmpWXoMHVVuXaJvxI8AAJKEWsbOeqxVQe2kqf6UNUNAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2138444643218178505)
+## 2026-12-31 13:06:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+【說兩句忠告，給所有簡中大中小V】
+
+大盧無數次地說過，吃牆人髒流量是一定會被反噬的！
+
+以大老王為例，從玄學和現代量子物理學的角度說，牠這次是毀於「精緻利己」傻逼共振的那股「邪氣」，也就是低頻「惡」量子糾纏。外部精緻利己群體意識的惡，與其內心中的惡，相互勾動釀成惡果。
+
+[查看原文](https://x.com/dianzhuXS/status/2138501944897643002)
 
 ---
 
