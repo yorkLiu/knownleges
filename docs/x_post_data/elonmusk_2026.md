@@ -7,7 +7,7 @@ tags: ["2026"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7056 条推文
+> 📊 推文存档 - 共 7059 条推文
 
 ---
 
@@ -407,8 +407,6 @@ He automated my business with Hermes and has made us all a nice living this year
 
 And he made https:…
 
-[查看原文](https://x.com/elonmusk/status/2138480031227593123)
-
 ---
 
 ## 2026-12-31 11:39:48
@@ -419,8 +417,6 @@ And he made https:…
 
 RT @hamilchin: I (and a few other members of our excellent team) were personally responsible for making sure our data was clean from other…
 
-[查看原文](https://x.com/elonmusk/status/2138480212983603428)
-
 ---
 
 ## 2026-12-31 11:40:50
@@ -430,10 +426,6 @@ RT @hamilchin: I (and a few other members of our excellent team) were personally
 **内容**:
 
 RT @0xgaut: grokbot over iMessage is goated https://t.co/fKpH0At7wm
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISCGs11J8MLLwoOMwrQ8bsM9GJb49AAAKnEWsbOeqxVeiZZ2_TDDV_AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138480471814156425)
 
 ---
 
@@ -447,8 +439,6 @@ RT @SawyerMerritt: David Sachs says the @Tesla Cybercab was the best new tech in
 
 "I think people are sleeping on the Cybercab. The p…
 
-[查看原文](https://x.com/elonmusk/status/2138480918427742473)
-
 ---
 
 ## 2026-12-31 11:43:03
@@ -458,8 +448,6 @@ RT @SawyerMerritt: David Sachs says the @Tesla Cybercab was the best new tech in
 **内容**:
 
 Cybercab is a gamechanger
-
-[查看原文](https://x.com/elonmusk/status/2138481029321310304)
 
 ---
 
@@ -471,10 +459,6 @@ Cybercab is a gamechanger
 
 RT @WaitWhat: I love seeing people's first time in the driver's seat with FSD!  https://t.co/L9iMB0UyzL
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISB2s11JwJeHkizZRWVJSKzblHSoZNAAKmEWsbOeqxVQWPL5Xui4iqAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138483216373997809)
-
 ---
 
 ## 2026-12-31 11:58:26
@@ -484,8 +468,6 @@ RT @WaitWhat: I love seeing people's first time in the driver's seat with FSD!  
 **内容**:
 
 RT @SawyerMerritt: Elon Musk personally donated an additional 4.11 million of his own @SpaceX shares on December 29th to fund Trump Account…
-
-[查看原文](https://x.com/elonmusk/status/2138484903130145128)
 
 ---
 
@@ -497,8 +479,6 @@ RT @SawyerMerritt: Elon Musk personally donated an additional 4.11 million of hi
 
 RT @TrumpAccounts: Two shares of SpaceX stock from @elonmusk and @SpaceX have been deposited into an additional nearly 5 million Trump Acco…
 
-[查看原文](https://x.com/elonmusk/status/2138485147838107998)
-
 ---
 
 ## 2026-12-31 12:00:25
@@ -509,7 +489,41 @@ RT @TrumpAccounts: Two shares of SpaceX stock from @elonmusk and @SpaceX have be
 
 RT @teslaownersSV: In 1920, The New York Times claimed rockets couldn't work in space and mocked Robert Goddard for lacking high school kno…
 
-[查看原文](https://x.com/elonmusk/status/2138485399827665168)
+---
+
+## 2026-12-31 12:18:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @KatieMiller: 15 million American children now own two shares of a company that has fully recovered an orbital rocket.  https://t.co/hTC…
+
+[查看原文](https://x.com/elonmusk/status/2138489843030339943)
+
+---
+
+## 2026-12-31 12:19:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @elonmusk: @TheRabbitHole NY Times is a depraved necrosis
+
+[查看原文](https://x.com/elonmusk/status/2138490105560023368)
+
+---
+
+## 2026-12-31 12:29:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @arctotherium42: Working self-driving makes trains and busses ~obsolete from a convenience POV, and makes long commutes far more tolerab…
+
+[查看原文](https://x.com/elonmusk/status/2138492669060157498)
 
 ---
 
