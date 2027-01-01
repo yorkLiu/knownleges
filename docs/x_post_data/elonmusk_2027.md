@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7133 条推文
+> 📊 推文存档 - 共 7134 条推文
 
 ---
 
@@ -761,8 +761,6 @@ RT @SawyerMerritt: SpaceX has just officially introduced Grok 5, its most powerf
 Highlights:
 • Scored 94.8% on SpaceX’…
 
-[查看原文](https://x.com/elonmusk/status/2138807211526627400)
-
 ---
 
 ## 2027-01-01 09:24:43
@@ -775,7 +773,19 @@ RT @chetaslua: Grok 5 beta rebuilt Manhattan and you can ride the subway in it.
 
 45,000 buildings from photos, lidar and city data, traffic…
 
-[查看原文](https://x.com/elonmusk/status/2138808604765684157)
+---
+
+## 2027-01-01 10:36:39
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @DannyLimanseta: Grok is back in the game.
+
+I got to play around with Grok 5 for the past 2 days and it's probably the best all-round mo…
+
+[查看原文](https://x.com/elonmusk/status/2138826707423695221)
 
 ---
 

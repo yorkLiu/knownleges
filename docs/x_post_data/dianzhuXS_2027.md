@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1184 条推文
+> 📊 推文存档 - 共 1185 条推文
 
 ---
 
@@ -34,9 +34,27 @@ tags: ["2027"]
 1.姓名
 2.所在國家 https://t.co/NFyX5bAuR3
 
+---
+
+## 2027-01-01 10:45:46
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+2027元旦【盧家門八字免費收徒第九期】圓滿成功。
+
+名額已滿報名郵箱自動作廢
+
+管理員在陸續回郵件發送X群連結，請大家24小時內進入「一年考查期群」。
+
+沒有趕上報名的朋友不要灰心，後面還有機會。
+
+感謝大家的關注🙏 https://t.co/wkb97KhWyy
+
 <img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISFGs3DQ8r4uwsvVZTuD9sCZ8uqn38AAIsG2sb_Qe4VcrlcSXJgvzaAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
 
-[查看原文](https://x.com/dianzhuXS/status/2138817523030372778)
+[查看原文](https://x.com/dianzhuXS/status/2138829001150124113)
 
 ---
 
