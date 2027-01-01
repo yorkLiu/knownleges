@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1186 条推文
+> 📊 推文存档 - 共 1187 条推文
 
 ---
 
@@ -68,9 +68,17 @@ tags: ["2027"]
 
 祝大。新年快樂，家和萬事興🎉🎉🎉 https://t.co/SBKUt55Ama
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISFms3Ittms3hulDJ3bFcFa827o52UAAI4G2sb_Qe4VS4epHjHW0F0AQADAgADeAADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/dianzhuXS/status/2138840035248287776)
+## 2027-01-01 14:52:07
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+川普牛逼👍
+
+[查看原文](https://x.com/dianzhuXS/status/2138890996960424179)
 
 ---
 

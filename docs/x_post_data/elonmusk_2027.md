@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7138 条推文
+> 📊 推文存档 - 共 7143 条推文
 
 ---
 
@@ -815,8 +815,6 @@ RT @aaronburnett: Best I can tell the “distilled from Claude” implication wa
 
 RT @poteto: One Prompt Man
 
-[查看原文](https://x.com/elonmusk/status/2138880263190888498)
-
 ---
 
 ## 2027-01-01 14:11:50
@@ -827,7 +825,69 @@ RT @poteto: One Prompt Man
 
 RT @SemiAnalysis_: Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.…
 
-[查看原文](https://x.com/elonmusk/status/2138880863404163108)
+---
+
+## 2027-01-01 14:32:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Grok 5 literally made this entire 67-second video of a futuristic city on Mars, with Cybertrucks driving through the streets a…
+
+[查看原文](https://x.com/elonmusk/status/2138886033399767275)
+
+---
+
+## 2027-01-01 14:37:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ProximalHQ: On FrontierSWE v2, Grok 5 ranks #1 beating Fable 5.2.
+
+On Performance Optimization tasks, Grok 5 scored 30% higher than any…
+
+[查看原文](https://x.com/elonmusk/status/2138887352307048471)
+
+---
+
+## 2027-01-01 14:40:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @0xdav1d_k: This is f*cking insane. Hours after Elon Musk officially named SpaceXSI's new frontier model Grok 5 across 3.58 million view…
+
+[查看原文](https://x.com/elonmusk/status/2138888130161737888)
+
+---
+
+## 2027-01-01 14:40:48
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @liurundotuotuo: Since building highly realistic games is known to be challenging, so we @abundant_labs  ask Grok 5 and Astra 6.3 to bui…
+
+[查看原文](https://x.com/elonmusk/status/2138888149996867938)
+
+---
+
+## 2027-01-01 14:41:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Grok 5 ranks #1 with a hallucination rate of just 6%, outperforming every other AI model tested. https://t.co/AwmeFjjpek
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISGGs3TnNivJ1He-yaWKNULx5srtdnAAKFG2sb_Qe4VTk4mgABS0NyIAEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138888446965875042)
 
 ---
 
