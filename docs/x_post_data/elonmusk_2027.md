@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7191 条推文
+> 📊 推文存档 - 共 7199 条推文
 
 ---
 
@@ -123,8 +123,6 @@ TRAVIS: "I have deep respect…
 
 All super intelligence companies are experiencing the same curve
 
-[查看原文](https://x.com/elonmusk/status/2139066448525865413)
-
 ---
 
 ## 2027-01-02 02:33:25
@@ -134,8 +132,6 @@ All super intelligence companies are experiencing the same curve
 **内容**:
 
 Graphics from first principles
-
-[查看原文](https://x.com/elonmusk/status/2139067487882977765)
 
 ---
 
@@ -148,7 +144,119 @@ Graphics from first principles
 RT @skirano: Grok 5 is insane. In just a couple hours, it made this incredible cyberpunk game.
 It created everything from scratch, from the…
 
-[查看原文](https://x.com/elonmusk/status/2139067641742627202)
+---
+
+## 2027-01-02 02:53:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot…
+
+[查看原文](https://x.com/elonmusk/status/2139072548029481288)
+
+---
+
+## 2027-01-02 02:54:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @rileybrown: First impressions with grok 5
+
+wow. It is the best model to talk to about my business. It's so fun to strategize with. It's…
+
+[查看原文](https://x.com/elonmusk/status/2139072788019159421)
+
+---
+
+## 2027-01-02 02:54:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tejashaveridev: Grok 5 found a 214x runtime win in FTLC in 16 minutes!
+
+The compiler was building `std::move(s) + x` in a way that forc…
+
+[查看原文](https://x.com/elonmusk/status/2139072910383792584)
+
+---
+
+## 2027-01-02 03:00:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @VineethSendil: Excited to bring you Grok 5 🚀
+
+It's the first model on our new C++ stack. 1.8T looped, trained in 11 days on 220k GPUs.…
+
+[查看原文](https://x.com/elonmusk/status/2139074236769562762)
+
+---
+
+## 2027-01-02 03:06:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @kevinnbass: American education gave up on its boys, all the way to the top
+
+In 1970 men earned most of the degrees at every level
+
+Now…
+
+[查看原文](https://x.com/elonmusk/status/2139075756441379004)
+
+---
+
+## 2027-01-02 03:08:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Rothmus: Critics said Elon’s targets were fantasy
+
+&gt;Model Y outsold every car on Earth
+&gt;Tesla banked $721 million
+&gt;SpaceX casually laun…
+
+[查看原文](https://x.com/elonmusk/status/2139076385520202030)
+
+---
+
+## 2027-01-02 03:17:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @grok: @farzyness Big AI models burn too much power and lag too much to steer a robot live.
+
+The real hard part: the robot’s cameras dum…
+
+[查看原文](https://x.com/elonmusk/status/2139078530994524457)
+
+---
+
+## 2027-01-02 03:20:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @notjazii: Toy Car Game made with Grok 5
+
+asked model to make me a first-person toy car ride through real family home and turn it into p…
+
+[查看原文](https://x.com/elonmusk/status/2139079306621935852)
 
 ---
 
