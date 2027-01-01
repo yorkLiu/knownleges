@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7149 条推文
+> 📊 推文存档 - 共 7153 条推文
 
 ---
 
@@ -887,8 +887,6 @@ RT @cb_doge: Grok 5 ranks #1 with a hallucination rate of just 6%, outperforming
 
 RT @konda4el0: This is f*cking insane. Right as Grok surged to 119.6 million monthly active users, X daily US time jumped 37%, and SpaceXSI…
 
-[查看原文](https://x.com/elonmusk/status/2138895342888222769)
-
 ---
 
 ## 2027-01-01 15:17:41
@@ -899,8 +897,6 @@ RT @konda4el0: This is f*cking insane. Right as Grok surged to 119.6 million mon
 
 RT @teslaownersSV: One developer built a Max Payne-style shooter in the browser with Grok 5 and ThreeJS.
 He says Grok 5 is "probably the be…
-
-[查看原文](https://x.com/elonmusk/status/2138897431504801971)
 
 ---
 
@@ -914,8 +910,6 @@ RT @cb_doge: BREAKING: Grok 5 takes the #1 spot on the Three.js benchmark for ge
 
 At just $0…
 
-[查看原文](https://x.com/elonmusk/status/2138897498634649836)
-
 ---
 
 ## 2027-01-01 15:20:56
@@ -928,8 +922,6 @@ RT @rayanabdulcader: None of this was filmed. It's all code.
 
 Grok 5 wrote programs that work out every wave, every shadow, even the foam o…
 
-[查看原文](https://x.com/elonmusk/status/2138898252649136453)
-
 ---
 
 ## 2027-01-01 15:23:02
@@ -941,8 +933,6 @@ Grok 5 wrote programs that work out every wave, every shadow, even the foam o…
 RT @skirano: Grok 5 is legitimately insane.
 I am going to post some videos tomorrow. Best model in the world by a wide margin.
 
-[查看原文](https://x.com/elonmusk/status/2138898781123096664)
-
 ---
 
 ## 2027-01-01 15:24:03
@@ -953,7 +943,61 @@ I am going to post some videos tomorrow. Best model in the world by a wide margi
 
 Happy 2027. This year will be a banger!
 
-[查看原文](https://x.com/elonmusk/status/2138899035448611061)
+---
+
+## 2027-01-01 22:27:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tetsuoai: I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game.
+
+You don't need a…
+
+[查看原文](https://x.com/elonmusk/status/2139005518161047758)
+
+---
+
+## 2027-01-01 22:27:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tetsuoai: Grok 5 made this video in just over an hour.
+
+I gave it a song, a few skills I wrote and almost no instructions.
+
+This would’…
+
+[查看原文](https://x.com/elonmusk/status/2139005586222338213)
+
+---
+
+## 2027-01-01 22:32:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mikepat711: Grok 5 takes a crack at the Grid explainer video test. 
+
+For this test, Grok 5 had access to my explainer pipeline with ren…
+
+[查看原文](https://x.com/elonmusk/status/2139006916059910450)
+
+---
+
+## 2027-01-01 22:34:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Grok 5 is crazy. After the Mars video, I asked it to show me what a Starship landing on the Moon would look like, and it liter…
+
+[查看原文](https://x.com/elonmusk/status/2139007383611527241)
 
 ---
 
