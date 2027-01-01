@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7128 条推文
+> 📊 推文存档 - 共 7129 条推文
 
 ---
 
@@ -702,10 +702,6 @@ RT @yunta_tsai: I had Grok 5 rebuild an entire Diablo-like game simply by watchi
 
 RT @AdamHoltererer: The crazy thing is that Grok 5 is actually *smaller* than 4.7 https://t.co/TmsVTaxIBu
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISEms27_5PQ6TY3VrCgS10Mp4PDRgyAAIcG2sb_Qe4VUKiZK85b7r3AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2138789744888664353)
-
 ---
 
 ## 2027-01-01 08:13:22
@@ -716,7 +712,23 @@ RT @AdamHoltererer: The crazy thing is that Grok 5 is actually *smaller* than 4.
 
 An important benchmark
 
-[查看原文](https://x.com/elonmusk/status/2138790650787061889)
+---
+
+## 2027-01-01 08:16:56
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+This has banger game potential. 
+
+We will keep working on it, make it multiplayer and all the NPCs will be like talking to real people!
+
+There will also be a lot of humor in the style of Mike Judge’s Silicon Valley.
+
+Community feedback and additions are most welcome.
+
+[查看原文](https://x.com/elonmusk/status/2138791546082505005)
 
 ---
 
