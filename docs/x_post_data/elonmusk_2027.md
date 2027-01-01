@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7208 条推文
+> 📊 推文存档 - 共 7218 条推文
 
 ---
 
@@ -288,8 +288,6 @@ Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical f
 
 Improvements are in work across the board. Better game graphics and sound landing later this week.
 
-[查看原文](https://x.com/elonmusk/status/2139127433043341772)
-
 ---
 
 ## 2027-01-02 06:41:27
@@ -299,8 +297,6 @@ Improvements are in work across the board. Better game graphics and sound landin
 **内容**:
 
 RT @michaelmalice: I am frankly giddy to start 2027 off with @anabology discussing how he created Claudia; what it was like when @elonmusk…
-
-[查看原文](https://x.com/elonmusk/status/2139129906655346968)
 
 ---
 
@@ -314,8 +310,6 @@ RT @mattshumer_: Grok 5 is shockingly good.
 
 Astra 6.3 has been struggling to break through to the next-level physics I want in Aftershock…
 
-[查看原文](https://x.com/elonmusk/status/2139130600976216155)
-
 ---
 
 ## 2027-01-02 06:45:02
@@ -325,8 +319,6 @@ Astra 6.3 has been struggling to break through to the next-level physics I want 
 **内容**:
 
 Great work by the Tesla Supercharger team!
-
-[查看原文](https://x.com/elonmusk/status/2139130809181254001)
 
 ---
 
@@ -341,8 +333,6 @@ RT @TimHaldorsson: elon musk just launched grok 5
 here's why marketers and builders love it:
 &gt; it ranked number one on agentic work, accor…
 
-[查看原文](https://x.com/elonmusk/status/2139133188232327186)
-
 ---
 
 ## 2027-01-02 06:55:36
@@ -353,9 +343,137 @@ here's why marketers and builders love it:
 
 RT @TeslaCharging: Christmas travel: busier stalls with fewer waiters https://t.co/GQvORtERsD
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISHms4L4YWiuZPGJr_jB2_sJ-IrgZQAALxFmsbI3_JVdAvnElw1XoOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2139133466847412296)
+## 2027-01-02 07:01:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TeslaCharging: https://t.co/S9n0CHjKKl
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISIGs4Ns1zB0HLEd4pNgl1Q3_QQmdLAALzFmsbI3_JVQ8bxLVS2BApAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139134836539294141)
+
+---
+
+## 2027-01-02 07:01:44
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Good advice re Grok 5
+
+[查看原文](https://x.com/elonmusk/status/2139135009378230724)
+
+---
+
+## 2027-01-02 07:02:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mweinbach: Neon vs Grok 5 here https://t.co/34UofMfDFo
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISH2s4NsrrF8S0IUT9LzNnLGCamCxYAALyFmsbI3_JVVIyNR8vG-BYAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139135218762002774)
+
+---
+
+## 2027-01-02 07:03:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Midnight_Captl: Guys, I’m starting to think Elon might be a fucking genius
+
+I convinced my best friend, someone I worked w at Apple, ov…
+
+[查看原文](https://x.com/elonmusk/status/2139135462518423584)
+
+---
+
+## 2027-01-02 07:05:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @PeterDiamandis: Everyone admires SpaceX at scale today. Fewer people remember that Falcon 1 failed three straight launches from 2006 to…
+
+[查看原文](https://x.com/elonmusk/status/2139135934444585201)
+
+---
+
+## 2027-01-02 07:09:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @yunta_tsai: Grok 5 self-played for 9 hours… then made the game multiplayer overnight.
+
+New dungeons and challenges just dropped. Come t…
+
+[查看原文](https://x.com/elonmusk/status/2139136910203465907)
+
+---
+
+## 2027-01-02 07:09:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Kalshi: 𝕏 recorded more screen time in a single day than The New York Times recorded in three months during 2026
+
+[查看原文](https://x.com/elonmusk/status/2139137013236244589)
+
+---
+
+## 2027-01-02 07:14:09
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BenchAudit: On clean, uncontaminated benchmarks, Grok 5 just debuted at #1 by the widest margin we've recorded.
+
+BenchAudit True Index…
+
+[查看原文](https://x.com/elonmusk/status/2139138136555012107)
+
+---
+
+## 2027-01-02 07:20:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @theo: Grok 5 just found a bunch of dumb mistakes Opus 5.6 made recently. I had no idea just how much stupid shit Opus was doing.
+
+Never…
+
+[查看原文](https://x.com/elonmusk/status/2139139703865848052)
+
+---
+
+## 2027-01-02 07:22:54
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @pocarles: I know it sounds too good to be true, but everything you read about Grok 5 is true. It is really that good, from coding to wr…
+
+[查看原文](https://x.com/elonmusk/status/2139140337230877019)
 
 ---
 
