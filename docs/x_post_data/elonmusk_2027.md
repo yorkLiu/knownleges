@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7136 条推文
+> 📊 推文存档 - 共 7138 条推文
 
 ---
 
@@ -805,7 +805,29 @@ RT @yunta_tsai: Play the game made by Grok 5 here: https://t.co/ytZ6xHS8Lr
 
 RT @aaronburnett: Best I can tell the “distilled from Claude” implication was very peculiarly timed. Makes far more sense that someone want…
 
-[查看原文](https://x.com/elonmusk/status/2138848634955239790)
+---
+
+## 2027-01-01 14:09:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @poteto: One Prompt Man
+
+[查看原文](https://x.com/elonmusk/status/2138880263190888498)
+
+---
+
+## 2027-01-01 14:11:50
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SemiAnalysis_: Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.…
+
+[查看原文](https://x.com/elonmusk/status/2138880863404163108)
 
 ---
 
