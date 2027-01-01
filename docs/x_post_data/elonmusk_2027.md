@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7162 条推文
+> 📊 推文存档 - 共 7171 条推文
 
 ---
 
@@ -1002,8 +1002,6 @@ RT @XFreeze: Grok 5 is crazy. After the Mars video, I asked it to show me what a
 RT @hddndoors: A shared moral center still matters to a lot of people.
 “And that's the reason why people need these religious or pseudo-rel…
 
-[查看原文](https://x.com/elonmusk/status/2139010731098198405)
-
 ---
 
 ## 2027-01-01 23:00:08
@@ -1016,8 +1014,6 @@ RT @tetsuoai: The Oskel Drift, a multiplayer space sandbox I'm building with Gro
 
 Mine it. Haul it. Try not to lose…
 
-[查看原文](https://x.com/elonmusk/status/2139013810967249367)
-
 ---
 
 ## 2027-01-01 23:04:38
@@ -1028,8 +1024,6 @@ Mine it. Haul it. Try not to lose…
 
 RT @GavinSBaker: Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and Front…
 
-[查看原文](https://x.com/elonmusk/status/2139014945052479604)
-
 ---
 
 ## 2027-01-01 23:04:47
@@ -1039,8 +1033,6 @@ RT @GavinSBaker: Grok 5 looks really strong, especially in the external evaluati
 **内容**:
 
 RT @ivanzhouyq: Grok 5 Beta stands out on our @databricks' benchmarks. It excels at the data reasoning and long-horizon tasks for enterpris…
-
-[查看原文](https://x.com/elonmusk/status/2139014982553800768)
 
 ---
 
@@ -1056,8 +1048,6 @@ Compared with Grok 4.7:
 
 APEX-Age…
 
-[查看原文](https://x.com/elonmusk/status/2139015027567026447)
-
 ---
 
 ## 2027-01-01 23:05:24
@@ -1067,8 +1057,6 @@ APEX-Age…
 **内容**:
 
 RT @asadovsky: Really strong performance by Grok 5 on LAB 2.0, a challenging eval of complex, real-world legal tasks. We only recently anno…
-
-[查看原文](https://x.com/elonmusk/status/2139015137646555321)
 
 ---
 
@@ -1080,10 +1068,6 @@ RT @asadovsky: Really strong performance by Grok 5 on LAB 2.0, a challenging eva
 
 RT @abundant_labs: Grok 5 is the new leader on FrontierRSI! Amazing work by @elonmusk and @spacexai team!! https://t.co/hTuJUdc2Vt
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISG2s3wrI9s9tjNjlwCclInO18bF38AAL8FGsb_QfAVb2wQSOhqtU0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2139015188904894931)
-
 ---
 
 ## 2027-01-01 23:09:06
@@ -1093,8 +1077,6 @@ RT @abundant_labs: Grok 5 is the new leader on FrontierRSI! Amazing work by @elo
 **内容**:
 
 Value for money
-
-[查看原文](https://x.com/elonmusk/status/2139016067909571067)
 
 ---
 
@@ -1108,7 +1090,122 @@ RT @arnabgho: Grok 5 built the 3D engine, built London, and caught the rocket.
 
 Simplicity is the ultimate sophistication. https://t.co/GC…
 
-[查看原文](https://x.com/elonmusk/status/2139016303579132110)
+---
+
+## 2027-01-01 23:32:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: Grok 5 is now #1 on threejseval for creating 3D scenes with code, outperforming Claude Opus 5.6 and GPT-6.3 Astra
+
+It ranks #1…
+
+[查看原文](https://x.com/elonmusk/status/2139022036210950630)
+
+---
+
+## 2027-01-01 23:33:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JonasBadalic: It is such a joy to use Grok 5, like it genuinely feels like the first model built for actual hard engineering problems.…
+
+[查看原文](https://x.com/elonmusk/status/2139022282055897323)
+
+---
+
+## 2027-01-01 23:34:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok 5
+
+[查看原文](https://x.com/elonmusk/status/2139022429091426707)
+
+---
+
+## 2027-01-01 23:36:18
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArtemisConsort: Happy New Year, the acceleration will continue, Grok is #1 at recursive self-improvement, patriots are in control, and…
+
+[查看原文](https://x.com/elonmusk/status/2139022912069775649)
+
+---
+
+## 2027-01-01 23:37:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Troubling
+
+[查看原文](https://x.com/elonmusk/status/2139023333794455703)
+
+---
+
+## 2027-01-01 23:39:51
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mustafaakin: I've had early access to @spacexai's Grok 5 Beta for a few days. Best model I've used: great UX taste, handles hard proble…
+
+[查看原文](https://x.com/elonmusk/status/2139023805620371896)
+
+---
+
+## 2027-01-01 23:41:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: The Tesla Model Y was the #1 bestselling car across all powertrains in France in December 2026.
+
+Tesla just had its best…
+
+[查看原文](https://x.com/elonmusk/status/2139024243589517753)
+
+---
+
+## 2027-01-01 23:42:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @Mr_Salio: Grok 5 is absolutely insane  
+
+The stuff this model is making is genuinely impressive I didn't expect Grok to be this good lm…
+
+[查看原文](https://x.com/elonmusk/status/2139024417258897637)
+
+---
+
+## 2027-01-01 23:44:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @libsoftiktok: Media: Trump’s DC crime crackdown is ridiculous and won’t stop crime! 😡😤
+
+Reality:
+- Second lowest m*rder rate in HISTORY…
+
+[查看原文](https://x.com/elonmusk/status/2139024908805972262)
 
 ---
 
