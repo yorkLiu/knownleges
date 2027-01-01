@@ -14,8 +14,8 @@ title: 推文数据
 |------|
 || [@JonathanDi3614](./JonathanDi3614_2027.md) | 102 |   | 102 | [查看](./JonathanDi3614_2027.md) |
 || [@xiaomustock](./xiaomustock_2027.md) | 565 |   | 476 | [查看](./xiaomustock_2027.md) |
-|| [@elonmusk](./elonmusk_2027.md) | 7201 | ✅ | 1382 | [查看](./elonmusk_2027.md) |
-|| [@karpathy](./karpathy_2027.md) | 53 |   | 19 | [查看](./karpathy_2027.md) |
+|| [@elonmusk](./elonmusk_2027.md) | 7202 | ✅ | 1381 | [查看](./elonmusk_2027.md) |
+|| [@karpathy](./karpathy_2027.md) | 54 | ✅ | 19 | [查看](./karpathy_2027.md) |
 || [@aleabitoreddit](./aleabitoreddit_2027.md) | 782 | ✅ | 599 | [查看](./aleabitoreddit_2027.md) |
 || [@dianzhuXS](./dianzhuXS_2027.md) | 1188 | ✅ | 290 | [查看](./dianzhuXS_2027.md) |
 || [@Mimiwftt](./Mimiwftt_2027.md) | 483 |   | 161 | [查看](./Mimiwftt_2027.md) |

@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7201 条推文
+> 📊 推文存档 - 共 7202 条推文
 
 ---
 
@@ -262,9 +262,21 @@ Neuralink
 
 𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025! https://t.co/X137s1cFF9
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISHWs4CzJk6OFhtZriXJubEzF-nJuFAAJdF2sbI3_BVTf-hUWLvg-FAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2139087627894603983)
+## 2027-01-02 06:11:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mattshumer_: Jfc Grok 5 is BY FAR the best model I’ve ever used to build games on @spawn.
+
+It’s fucking ridiculously good.
+
+I can’t wai…
+
+[查看原文](https://x.com/elonmusk/status/2139122288016675106)
 
 ---
 
