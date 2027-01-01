@@ -20,7 +20,7 @@ title: 推文数据
 || [@dianzhuXS](./dianzhuXS_2027.md) | 1188 | ✅ | 290 | [查看](./dianzhuXS_2027.md) |
 || [@Mimiwftt](./Mimiwftt_2027.md) | 483 |   | 161 | [查看](./Mimiwftt_2027.md) |
 || [@akohika1233](./akohika1233_2027.md) | 57 |   | 26 | [查看](./akohika1233_2027.md) |
-|| [@iiiinvest](./iiiinvest_2027.md) | 365 |   | 23 | [查看](./iiiinvest_2027.md) |
+|| [@iiiinvest](./iiiinvest_2027.md) | 366 | ✅ | 23 | [查看](./iiiinvest_2027.md) |
 ---
 
 ## 📅 [日期归档](./tags/index.md)
