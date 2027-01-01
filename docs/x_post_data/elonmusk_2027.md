@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7186 条推文
+> 📊 推文存档 - 共 7188 条推文
 
 ---
 
@@ -91,9 +91,31 @@ This is the way
 
 RT @UpdatingOnRome: I asked @bot to make a rise of Rome video. https://t.co/Zs4hwAlaO6
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISHGs35wVzz_9hM0jLSMQS_JyXsz3iAAIVFWsb_QfAVT1JAe9bVbWnAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2139056156383318182)
+## 2027-01-02 01:58:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TheAliceSmith: A slave is merely a person whose taxation rate has risen to 100% and whose private property has dropped to 0%.
+
+[查看原文](https://x.com/elonmusk/status/2139058626098823560)
+
+---
+
+## 2027-01-02 02:10:05
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @firesidealpha: Travis Kalanick says he uses Tesla’s Cybercab almost every day: "It's beautiful. Love it."
+
+TRAVIS: "I have deep respect…
+
+[查看原文](https://x.com/elonmusk/status/2139061614485889218)
 
 ---
 
