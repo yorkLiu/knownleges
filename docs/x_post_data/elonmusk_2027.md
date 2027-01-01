@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7202 条推文
+> 📊 推文存档 - 共 7208 条推文
 
 ---
 
@@ -276,7 +276,86 @@ It’s fucking ridiculously good.
 
 I can’t wai…
 
-[查看原文](https://x.com/elonmusk/status/2139122288016675106)
+---
+
+## 2027-01-02 06:31:37
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day. 
+
+Improvements are in work across the board. Better game graphics and sound landing later this week.
+
+[查看原文](https://x.com/elonmusk/status/2139127433043341772)
+
+---
+
+## 2027-01-02 06:41:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @michaelmalice: I am frankly giddy to start 2027 off with @anabology discussing how he created Claudia; what it was like when @elonmusk…
+
+[查看原文](https://x.com/elonmusk/status/2139129906655346968)
+
+---
+
+## 2027-01-02 06:44:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mattshumer_: Grok 5 is shockingly good.
+
+Astra 6.3 has been struggling to break through to the next-level physics I want in Aftershock…
+
+[查看原文](https://x.com/elonmusk/status/2139130600976216155)
+
+---
+
+## 2027-01-02 06:45:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Great work by the Tesla Supercharger team!
+
+[查看原文](https://x.com/elonmusk/status/2139130809181254001)
+
+---
+
+## 2027-01-02 06:54:29
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TimHaldorsson: elon musk just launched grok 5
+
+here's why marketers and builders love it:
+&gt; it ranked number one on agentic work, accor…
+
+[查看原文](https://x.com/elonmusk/status/2139133188232327186)
+
+---
+
+## 2027-01-02 06:55:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TeslaCharging: Christmas travel: busier stalls with fewer waiters https://t.co/GQvORtERsD
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISHms4L4YWiuZPGJr_jB2_sJ-IrgZQAALxFmsbI3_JVdAvnElw1XoOAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139133466847412296)
 
 ---
 
