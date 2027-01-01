@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7188 条推文
+> 📊 推文存档 - 共 7191 条推文
 
 ---
 
@@ -101,8 +101,6 @@ RT @UpdatingOnRome: I asked @bot to make a rise of Rome video. https://t.co/Zs4h
 
 RT @TheAliceSmith: A slave is merely a person whose taxation rate has risen to 100% and whose private property has dropped to 0%.
 
-[查看原文](https://x.com/elonmusk/status/2139058626098823560)
-
 ---
 
 ## 2027-01-02 02:10:05
@@ -115,7 +113,42 @@ RT @firesidealpha: Travis Kalanick says he uses Tesla’s Cybercab almost every 
 
 TRAVIS: "I have deep respect…
 
-[查看原文](https://x.com/elonmusk/status/2139061614485889218)
+---
+
+## 2027-01-02 02:29:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+All super intelligence companies are experiencing the same curve
+
+[查看原文](https://x.com/elonmusk/status/2139066448525865413)
+
+---
+
+## 2027-01-02 02:33:25
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Graphics from first principles
+
+[查看原文](https://x.com/elonmusk/status/2139067487882977765)
+
+---
+
+## 2027-01-02 02:34:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @skirano: Grok 5 is insane. In just a couple hours, it made this incredible cyberpunk game.
+It created everything from scratch, from the…
+
+[查看原文](https://x.com/elonmusk/status/2139067641742627202)
 
 ---
 
