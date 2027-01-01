@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7171 条推文
+> 📊 推文存档 - 共 7178 条推文
 
 ---
 
@@ -1102,8 +1102,6 @@ RT @XFreeze: Grok 5 is now #1 on threejseval for creating 3D scenes with code, o
 
 It ranks #1…
 
-[查看原文](https://x.com/elonmusk/status/2139022036210950630)
-
 ---
 
 ## 2027-01-01 23:33:47
@@ -1113,8 +1111,6 @@ It ranks #1…
 **内容**:
 
 RT @JonasBadalic: It is such a joy to use Grok 5, like it genuinely feels like the first model built for actual hard engineering problems.…
-
-[查看原文](https://x.com/elonmusk/status/2139022282055897323)
 
 ---
 
@@ -1126,8 +1122,6 @@ RT @JonasBadalic: It is such a joy to use Grok 5, like it genuinely feels like t
 
 Grok 5
 
-[查看原文](https://x.com/elonmusk/status/2139022429091426707)
-
 ---
 
 ## 2027-01-01 23:36:18
@@ -1137,8 +1131,6 @@ Grok 5
 **内容**:
 
 RT @ArtemisConsort: Happy New Year, the acceleration will continue, Grok is #1 at recursive self-improvement, patriots are in control, and…
-
-[查看原文](https://x.com/elonmusk/status/2139022912069775649)
 
 ---
 
@@ -1150,8 +1142,6 @@ RT @ArtemisConsort: Happy New Year, the acceleration will continue, Grok is #1 a
 
 Troubling
 
-[查看原文](https://x.com/elonmusk/status/2139023333794455703)
-
 ---
 
 ## 2027-01-01 23:39:51
@@ -1161,8 +1151,6 @@ Troubling
 **内容**:
 
 RT @mustafaakin: I've had early access to @spacexai's Grok 5 Beta for a few days. Best model I've used: great UX taste, handles hard proble…
-
-[查看原文](https://x.com/elonmusk/status/2139023805620371896)
 
 ---
 
@@ -1176,8 +1164,6 @@ RT @SawyerMerritt: The Tesla Model Y was the #1 bestselling car across all power
 
 Tesla just had its best…
 
-[查看原文](https://x.com/elonmusk/status/2139024243589517753)
-
 ---
 
 ## 2027-01-01 23:42:16
@@ -1189,8 +1175,6 @@ Tesla just had its best…
 RT @Mr_Salio: Grok 5 is absolutely insane  
 
 The stuff this model is making is genuinely impressive I didn't expect Grok to be this good lm…
-
-[查看原文](https://x.com/elonmusk/status/2139024417258897637)
 
 ---
 
@@ -1205,7 +1189,102 @@ RT @libsoftiktok: Media: Trump’s DC crime crackdown is ridiculous and won’t 
 Reality:
 - Second lowest m*rder rate in HISTORY…
 
-[查看原文](https://x.com/elonmusk/status/2139024908805972262)
+---
+
+## 2027-01-01 23:46:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @XFreeze: I needed a power bank, so I went to a local store, took a photo of the options and asked Grok Bot which one to buy
+
+It picked…
+
+[查看原文](https://x.com/elonmusk/status/2139025492363866352)
+
+---
+
+## 2027-01-01 23:46:59
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @wesbos: I regret to inform you that Grok 5 is really good 
+ 
+25 3D printable toys - each one run through hundreds to simulations and te…
+
+[查看原文](https://x.com/elonmusk/status/2139025604410224679)
+
+---
+
+## 2027-01-01 23:47:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mweinbach: I think all things considered, Grok 5 is my favorite model right now
+
+[查看原文](https://x.com/elonmusk/status/2139025824615739808)
+
+---
+
+## 2027-01-01 23:50:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AlexFinn: It's over. Grok 5 is the greatest AI model I've ever used
+
+This is the best one shot demo I've ever made
+
+I handed Grok 5 a v…
+
+[查看原文](https://x.com/elonmusk/status/2139026508559831089)
+
+---
+
+## 2027-01-01 23:51:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mvanhorn: Okay, Grok 5 might be as goat as the hype. I'd been rewriting a 200,000 line Rust project into Blood and my other agents had…
+
+[查看原文](https://x.com/elonmusk/status/2139026660196573493)
+
+---
+
+## 2027-01-01 23:51:49
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BrianRoemmele: GROK 5 IS THE MOST UNIVERSALLY POWERFUL AI I HAVE EVER SEEN AND USED!
+
+I don’t need a standard test, I have my own. I ra…
+
+[查看原文](https://x.com/elonmusk/status/2139026816895692960)
+
+---
+
+## 2027-01-01 23:52:21
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @robinebers: Grok 5 remastered Quake 3 in the browser
+
+- it massively upgraded the graphics
+- it made it super fast (120fps on my M5 Max…
+
+[查看原文](https://x.com/elonmusk/status/2139026951977181423)
 
 ---
 
