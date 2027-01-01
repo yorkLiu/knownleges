@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7131 条推文
+> 📊 推文存档 - 共 7133 条推文
 
 ---
 
@@ -738,8 +738,6 @@ Community feedback and additions are most welcome.
 
 Exactly
 
-[查看原文](https://x.com/elonmusk/status/2138801526424707371)
-
 ---
 
 ## 2027-01-01 08:58:15
@@ -750,9 +748,34 @@ Exactly
 
 RT @ChrisGPT: How did SpaceX achieve the lowest hallucination rate on AA-Omniscience. https://t.co/gaQNXYyj1W
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISE2s2_oXaxuN-MTGeEM31a0TCf9gpAAInG2sb_Qe4VX0RsuS6LaEdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+---
 
-[查看原文](https://x.com/elonmusk/status/2138801947625001243)
+## 2027-01-01 09:19:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @SawyerMerritt: SpaceX has just officially introduced Grok 5, its most powerful AI model to date.
+
+Highlights:
+• Scored 94.8% on SpaceX’…
+
+[查看原文](https://x.com/elonmusk/status/2138807211526627400)
+
+---
+
+## 2027-01-01 09:24:43
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @chetaslua: Grok 5 beta rebuilt Manhattan and you can ride the subway in it.
+
+45,000 buildings from photos, lidar and city data, traffic…
+
+[查看原文](https://x.com/elonmusk/status/2138808604765684157)
 
 ---
 
