@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7199 条推文
+> 📊 推文存档 - 共 7200 条推文
 
 ---
 
@@ -154,8 +154,6 @@ It created everything from scratch, from the…
 
 RT @cb_doge: Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot…
 
-[查看原文](https://x.com/elonmusk/status/2139072548029481288)
-
 ---
 
 ## 2027-01-02 02:54:29
@@ -167,8 +165,6 @@ RT @cb_doge: Grok 5 is built to seek the truth, and it beats models from OpenAI,
 RT @rileybrown: First impressions with grok 5
 
 wow. It is the best model to talk to about my business. It's so fun to strategize with. It's…
-
-[查看原文](https://x.com/elonmusk/status/2139072788019159421)
 
 ---
 
@@ -182,8 +178,6 @@ RT @tejashaveridev: Grok 5 found a 214x runtime win in FTLC in 16 minutes!
 
 The compiler was building `std::move(s) + x` in a way that forc…
 
-[查看原文](https://x.com/elonmusk/status/2139072910383792584)
-
 ---
 
 ## 2027-01-02 03:00:14
@@ -195,8 +189,6 @@ The compiler was building `std::move(s) + x` in a way that forc…
 RT @VineethSendil: Excited to bring you Grok 5 🚀
 
 It's the first model on our new C++ stack. 1.8T looped, trained in 11 days on 220k GPUs.…
-
-[查看原文](https://x.com/elonmusk/status/2139074236769562762)
 
 ---
 
@@ -212,8 +204,6 @@ In 1970 men earned most of the degrees at every level
 
 Now…
 
-[查看原文](https://x.com/elonmusk/status/2139075756441379004)
-
 ---
 
 ## 2027-01-02 03:08:47
@@ -228,8 +218,6 @@ RT @Rothmus: Critics said Elon’s targets were fantasy
 &gt;Tesla banked $721 million
 &gt;SpaceX casually laun…
 
-[查看原文](https://x.com/elonmusk/status/2139076385520202030)
-
 ---
 
 ## 2027-01-02 03:17:18
@@ -241,8 +229,6 @@ RT @Rothmus: Critics said Elon’s targets were fantasy
 RT @grok: @farzyness Big AI models burn too much power and lag too much to steer a robot live.
 
 The real hard part: the robot’s cameras dum…
-
-[查看原文](https://x.com/elonmusk/status/2139078530994524457)
 
 ---
 
@@ -256,7 +242,17 @@ RT @notjazii: Toy Car Game made with Grok 5
 
 asked model to make me a first-person toy car ride through real family home and turn it into p…
 
-[查看原文](https://x.com/elonmusk/status/2139079306621935852)
+---
+
+## 2027-01-02 03:42:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Neuralink
+
+[查看原文](https://x.com/elonmusk/status/2139084892512088446)
 
 ---
 
