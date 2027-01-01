@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7153 条推文
+> 📊 推文存档 - 共 7162 条推文
 
 ---
 
@@ -955,8 +955,6 @@ RT @tetsuoai: I gave Grok 5 a few sentences and it built me a full 3D game. Abou
 
 You don't need a…
 
-[查看原文](https://x.com/elonmusk/status/2139005518161047758)
-
 ---
 
 ## 2027-01-01 22:27:27
@@ -971,8 +969,6 @@ I gave it a song, a few skills I wrote and almost no instructions.
 
 This would’…
 
-[查看原文](https://x.com/elonmusk/status/2139005586222338213)
-
 ---
 
 ## 2027-01-01 22:32:44
@@ -985,8 +981,6 @@ RT @mikepat711: Grok 5 takes a crack at the Grid explainer video test.
 
 For this test, Grok 5 had access to my explainer pipeline with ren…
 
-[查看原文](https://x.com/elonmusk/status/2139006916059910450)
-
 ---
 
 ## 2027-01-01 22:34:35
@@ -997,7 +991,124 @@ For this test, Grok 5 had access to my explainer pipeline with ren…
 
 RT @XFreeze: Grok 5 is crazy. After the Mars video, I asked it to show me what a Starship landing on the Moon would look like, and it liter…
 
-[查看原文](https://x.com/elonmusk/status/2139007383611527241)
+---
+
+## 2027-01-01 22:47:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @hddndoors: A shared moral center still matters to a lot of people.
+“And that's the reason why people need these religious or pseudo-rel…
+
+[查看原文](https://x.com/elonmusk/status/2139010731098198405)
+
+---
+
+## 2027-01-01 23:00:08
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tetsuoai: The Oskel Drift, a multiplayer space sandbox I'm building with Grok 5 in Unreal Engine 5.
+
+Mine it. Haul it. Try not to lose…
+
+[查看原文](https://x.com/elonmusk/status/2139013810967249367)
+
+---
+
+## 2027-01-01 23:04:38
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @GavinSBaker: Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and Front…
+
+[查看原文](https://x.com/elonmusk/status/2139014945052479604)
+
+---
+
+## 2027-01-01 23:04:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ivanzhouyq: Grok 5 Beta stands out on our @databricks' benchmarks. It excels at the data reasoning and long-horizon tasks for enterpris…
+
+[查看原文](https://x.com/elonmusk/status/2139014982553800768)
+
+---
+
+## 2027-01-01 23:04:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mercor: Grok 5 from @spacexai improves on APEX-Agents 1.1 and its harder successor, APEX-Agents Pro.
+
+Compared with Grok 4.7:
+
+APEX-Age…
+
+[查看原文](https://x.com/elonmusk/status/2139015027567026447)
+
+---
+
+## 2027-01-01 23:05:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @asadovsky: Really strong performance by Grok 5 on LAB 2.0, a challenging eval of complex, real-world legal tasks. We only recently anno…
+
+[查看原文](https://x.com/elonmusk/status/2139015137646555321)
+
+---
+
+## 2027-01-01 23:05:36
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @abundant_labs: Grok 5 is the new leader on FrontierRSI! Amazing work by @elonmusk and @spacexai team!! https://t.co/hTuJUdc2Vt
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISG2s3wrI9s9tjNjlwCclInO18bF38AAL8FGsb_QfAVb2wQSOhqtU0AQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139015188904894931)
+
+---
+
+## 2027-01-01 23:09:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Value for money
+
+[查看原文](https://x.com/elonmusk/status/2139016067909571067)
+
+---
+
+## 2027-01-01 23:10:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @arnabgho: Grok 5 built the 3D engine, built London, and caught the rocket. 
+
+Simplicity is the ultimate sophistication. https://t.co/GC…
+
+[查看原文](https://x.com/elonmusk/status/2139016303579132110)
 
 ---
 
