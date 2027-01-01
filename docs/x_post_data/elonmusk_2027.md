@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7185 条推文
+> 📊 推文存档 - 共 7186 条推文
 
 ---
 
@@ -18,8 +18,6 @@ tags: ["2027"]
 **内容**:
 
 Only by rigorously pursuing the truth can you understand the Universe
-
-[查看原文](https://x.com/elonmusk/status/2139036354637955386)
 
 ---
 
@@ -33,8 +31,6 @@ RT @teslaownersSV: NEWS: Grok 5 takes the top spot on the FrontierRSI v1.2 Kerne
 
 Claude O…
 
-[查看原文](https://x.com/elonmusk/status/2139036423709929509)
-
 ---
 
 ## 2027-01-02 00:30:45
@@ -44,8 +40,6 @@ Claude O…
 **内容**:
 
 RT @PeterSweden7: Did anybody notice how the mainstream fact checking industry seems to have largely disappeared and is now irrelevant.
-
-[查看原文](https://x.com/elonmusk/status/2139036618518389065)
 
 ---
 
@@ -57,8 +51,6 @@ RT @PeterSweden7: Did anybody notice how the mainstream fact checking industry s
 
 Far more beautiful and complex audio coming soon
 
-[查看原文](https://x.com/elonmusk/status/2139037345634472127)
-
 ---
 
 ## 2027-01-02 00:35:46
@@ -68,8 +60,6 @@ Far more beautiful and complex audio coming soon
 **内容**:
 
 Grok 5
-
-[查看原文](https://x.com/elonmusk/status/2139037877510250866)
 
 ---
 
@@ -81,8 +71,6 @@ Grok 5
 
 RT @abundant_labs: Grok 5 is #1 on Abundant's SWE-Marathon v1.2! Congrats to @spacexai! 🚀
 
-[查看原文](https://x.com/elonmusk/status/2139037952399261757)
-
 ---
 
 ## 2027-01-02 00:36:22
@@ -93,7 +81,19 @@ RT @abundant_labs: Grok 5 is #1 on Abundant's SWE-Marathon v1.2! Congrats to @sp
 
 This is the way
 
-[查看原文](https://x.com/elonmusk/status/2139038028416823437)
+---
+
+## 2027-01-02 01:48:24
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @UpdatingOnRome: I asked @bot to make a rise of Rome video. https://t.co/Zs4hwAlaO6
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISHGs35wVzz_9hM0jLSMQS_JyXsz3iAAIVFWsb_QfAVT1JAe9bVbWnAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139056156383318182)
 
 ---
 
