@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7129 条推文
+> 📊 推文存档 - 共 7131 条推文
 
 ---
 
@@ -728,7 +728,31 @@ There will also be a lot of humor in the style of Mike Judge’s Silicon Valley.
 
 Community feedback and additions are most welcome.
 
-[查看原文](https://x.com/elonmusk/status/2138791546082505005)
+---
+
+## 2027-01-01 08:56:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Exactly
+
+[查看原文](https://x.com/elonmusk/status/2138801526424707371)
+
+---
+
+## 2027-01-01 08:58:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ChrisGPT: How did SpaceX achieve the lowest hallucination rate on AA-Omniscience. https://t.co/gaQNXYyj1W
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISE2s2_oXaxuN-MTGeEM31a0TCf9gpAAInG2sb_Qe4VX0RsuS6LaEdAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2138801947625001243)
 
 ---
 
