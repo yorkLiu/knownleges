@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7234 条推文
+> 📊 推文存档 - 共 7240 条推文
 
 ---
 
@@ -620,8 +620,6 @@ RT @MiaAI_lab: Grok 5 is the best model I've ever used
 
 Blows 6.3 Astra and Neon out of the water in gaming, and it does NOT say no to you.…
 
-[查看原文](https://x.com/elonmusk/status/2139233361595973696)
-
 ---
 
 ## 2027-01-02 13:33:24
@@ -632,7 +630,85 @@ Blows 6.3 Astra and Neon out of the water in gaming, and it does NOT say no to y
 
 RT @cstanley: I’m not gonna lie, grok 5 slaps
 
-[查看原文](https://x.com/elonmusk/status/2139233576839258243)
+---
+
+## 2027-01-02 13:46:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @MatthewBerman: Grok 5 Review https://t.co/ng3Brf2RiM
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISJms4lUDmajzv49RMAgABy4-xAsrJaAAC0hdrGyN_yVUIeIl-mR_ZNQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139236831719760282)
+
+---
+
+## 2027-01-02 13:48:04
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @wesbos: damn even the video slop from Grok 5 is good 
+
+it does roast me though https://t.co/wicmHFA8AK
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISJWs4lT5VFJDanoOT2TIk6yGsZdpmAALRF2sbI3_JVb-1SBHAwtMXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139237270137815052)
+
+---
+
+## 2027-01-02 13:49:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tetsuoai: When I posted the first version of my Grok 5 game, people said "Yes, but this lacks depth and isn't a full game."
+
+Fair enoug…
+
+[查看原文](https://x.com/elonmusk/status/2139237597553783227)
+
+---
+
+## 2027-01-02 13:51:17
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+❤️
+
+[查看原文](https://x.com/elonmusk/status/2139238075805175937)
+
+---
+
+## 2027-01-02 13:53:32
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @ArtificialAnlys: Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligen…
+
+[查看原文](https://x.com/elonmusk/status/2139238642644402453)
+
+---
+
+## 2027-01-02 14:08:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @yunta_tsai: Grok 5 just shipped a major gaming update: Torment mode, End-Game content, and full mobile support, refined through extensi…
+
+[查看原文](https://x.com/elonmusk/status/2139242349758927336)
 
 ---
 
