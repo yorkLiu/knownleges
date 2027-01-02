@@ -7,7 +7,23 @@ tags: ["2027"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1188 条推文
+> 📊 推文存档 - 共 1189 条推文
+
+---
+
+## 2027-01-02 08:51:00
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+【美國總統DONALD J. TRUMP的聲明】
+
+今晚，美國以導彈、空中和無人機襲擊伊朗伊斯蘭共和國，這種攻擊在現代軍事時代幾乎從未見過。這本應由前任總統們早些時候就採取，但沒有一個人有勇氣或決心這樣做！ https://t.co/8dQ7kMvEu1
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISIWs4TJiZhU009SBRV5ZifKIJLUw5AAIKF2sbI3_JVQ6j1gSRU6jxAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/dianzhuXS/status/2139162509408166205)
 
 ---
 
