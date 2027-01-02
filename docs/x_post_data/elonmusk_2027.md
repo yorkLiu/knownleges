@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7240 条推文
+> 📊 推文存档 - 共 7255 条推文
 
 ---
 
@@ -640,10 +640,6 @@ RT @cstanley: I’m not gonna lie, grok 5 slaps
 
 RT @MatthewBerman: Grok 5 Review https://t.co/ng3Brf2RiM
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISJms4lUDmajzv49RMAgABy4-xAsrJaAAC0hdrGyN_yVUIeIl-mR_ZNQEAAwIAA3kAAz0E.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2139236831719760282)
-
 ---
 
 ## 2027-01-02 13:48:04
@@ -655,10 +651,6 @@ RT @MatthewBerman: Grok 5 Review https://t.co/ng3Brf2RiM
 RT @wesbos: damn even the video slop from Grok 5 is good 
 
 it does roast me though https://t.co/wicmHFA8AK
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISJWs4lT5VFJDanoOT2TIk6yGsZdpmAALRF2sbI3_JVb-1SBHAwtMXAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/elonmusk/status/2139237270137815052)
 
 ---
 
@@ -672,8 +664,6 @@ RT @tetsuoai: When I posted the first version of my Grok 5 game, people said "Ye
 
 Fair enoug…
 
-[查看原文](https://x.com/elonmusk/status/2139237597553783227)
-
 ---
 
 ## 2027-01-02 13:51:17
@@ -683,8 +673,6 @@ Fair enoug…
 **内容**:
 
 ❤️
-
-[查看原文](https://x.com/elonmusk/status/2139238075805175937)
 
 ---
 
@@ -696,8 +684,6 @@ Fair enoug…
 
 RT @ArtificialAnlys: Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligen…
 
-[查看原文](https://x.com/elonmusk/status/2139238642644402453)
-
 ---
 
 ## 2027-01-02 14:08:16
@@ -708,7 +694,197 @@ RT @ArtificialAnlys: Grok 5's Cost per Task spans 15x between effort levels, and
 
 RT @yunta_tsai: Grok 5 just shipped a major gaming update: Torment mode, End-Game content, and full mobile support, refined through extensi…
 
-[查看原文](https://x.com/elonmusk/status/2139242349758927336)
+---
+
+## 2027-01-02 14:23:23
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok 5
+
+[查看原文](https://x.com/elonmusk/status/2139246154911248434)
+
+---
+
+## 2027-01-02 14:23:41
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @anabology: You guys are going to be blow away when Grok 5 runs Grok Bot..
+
+[查看原文](https://x.com/elonmusk/status/2139246232451342549)
+
+---
+
+## 2027-01-02 14:23:52
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @cb_doge: BREAKING: Tesla is Norway’s best-selling car brand for the sixth consecutive year! 🇳🇴
+
+• Model Y crowned Norway’s best-selling…
+
+[查看原文](https://x.com/elonmusk/status/2139246275694387204)
+
+---
+
+## 2027-01-02 14:24:11
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @sloandavis: Grok 5 is the most aligned model I’ve ever used. By far
+
+[查看原文](https://x.com/elonmusk/status/2139246355453485185)
+
+---
+
+## 2027-01-02 14:26:06
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @JamesMalsawm: Opus 5.6 is great, and I do think it is the best coding model. 
+
+But, truth is, Grok-5 is more intelligent. It is the onl…
+
+[查看原文](https://x.com/elonmusk/status/2139246839488721120)
+
+---
+
+## 2027-01-02 14:26:16
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @WillArvance: I’ve been at @SpaceX for under a month working on Terafab. I can say unequivocally that @Tesla and @SpaceX have the most d…
+
+[查看原文](https://x.com/elonmusk/status/2139246882459455849)
+
+---
+
+## 2027-01-02 14:26:53
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @kevin_t_ngo: dragon flight short film, made with Grok 5
+
+it wrote 50,000+ lines of code, including a custom rendering engine - it's a g…
+
+[查看原文](https://x.com/elonmusk/status/2139247037216403593)
+
+---
+
+## 2027-01-02 14:27:14
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @mweinbach: One thing I'm noticing about Grok 5 is it's much faster because it tends to make fewer mistakes on the first attempt, so les…
+
+[查看原文](https://x.com/elonmusk/status/2139247125506760928)
+
+---
+
+## 2027-01-02 14:29:10
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok 5
+
+[查看原文](https://x.com/elonmusk/status/2139247609579757598)
+
+---
+
+## 2027-01-02 14:30:22
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Jacob knows what he’s talking about
+
+[查看原文](https://x.com/elonmusk/status/2139247912454386114)
+
+---
+
+## 2027-01-02 14:31:02
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @jsnnsa: I frankly think @spacexai is not hyping Grok 5 enough. This is probably the right PR move but it's important you recognize this…
+
+[查看原文](https://x.com/elonmusk/status/2139248079739986342)
+
+---
+
+## 2027-01-02 14:33:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+You can play this even on your phone via the web browser
+
+[查看原文](https://x.com/elonmusk/status/2139248704855105693)
+
+---
+
+## 2027-01-02 14:34:35
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @yunta_tsai: Grok 5 still keeps updating the games as we speak. https://t.co/6qZC4jlKtj
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISJ2s4nIKO7DuThV5K1TDqaxvjvVb-AALkF2sbI3_JVQSzdR2njLRKAQADAgADeQADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139248974074909032)
+
+---
+
+## 2027-01-02 14:35:31
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @milichab: Grok 5 is rolling out to more Ultra subscribers and beta signups - please let us know your feedback
+
+[查看原文](https://x.com/elonmusk/status/2139249207756362044)
+
+---
+
+## 2027-01-02 14:35:47
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @_MaxBlade: Grok 5 built this entire game in a couple hours. 
+
+live on stream. 
+
+zero game engine, in the browser, people in chat were g…
+
+[查看原文](https://x.com/elonmusk/status/2139249276840501687)
 
 ---
 

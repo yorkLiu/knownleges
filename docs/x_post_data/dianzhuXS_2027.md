@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @dianzhuXS
 
-> 📊 推文存档 - 共 1192 条推文
+> 📊 推文存档 - 共 1193 条推文
 
 ---
 
@@ -50,12 +50,6 @@ tags: ["2027"]
 就說大盧準不準就完事了
 😂😂😂 https://t.co/HXeDjBsDHT
 
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISI2s4eDOnC2EI2x3aZU4puUgaskQ1AAJ4F2sbI3_JVcQsebM8ivdWAQADAgADeQADPQQ.jpg" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISJGs4eDYL8MHJUDZZHxQb1A-xKZ8oAAJ7F2sbI3_JVZnR4o_REX0gAQADAgADeQADPQQ.jpg" alt="图片 2" style="max-width:100%;border-radius:8px;margin:8px 0;">
-
-[查看原文](https://x.com/dianzhuXS/status/2139205661930234138)
-
 ---
 
 ## 2027-01-02 12:00:11
@@ -68,7 +62,17 @@ tags: ["2027"]
 
 「下陰法」這事有犯天合，傷敵一千自損八百，如果是真的，那當事人肯定沒少花錢。繼續吃瓜！
 
-[查看原文](https://x.com/dianzhuXS/status/2139210118638285243)
+---
+
+## 2027-01-02 14:15:19
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+完！伊朗要滅國了，普大喜奔👏👏👏
+
+[查看原文](https://x.com/dianzhuXS/status/2139244127929929971)
 
 ---
 
