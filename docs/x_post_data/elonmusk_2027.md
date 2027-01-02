@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7227 条推文
+> 📊 推文存档 - 共 7232 条推文
 
 ---
 
@@ -554,7 +554,71 @@ RT @tetsuoai: I had Grok 5 turn my bush plane simulator into a first-person surf
 
 It's a custom WebGPU engi…
 
-[查看原文](https://x.com/elonmusk/status/2139184013575135607)
+---
+
+## 2027-01-02 11:38:58
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @BrianDEvans: I think Grok 5 might be as goated as they say. I've been banging my head against the desk (sometimes literally) for 2 week…
+
+[查看原文](https://x.com/elonmusk/status/2139204780870242732)
+
+---
+
+## 2027-01-02 11:39:15
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @kevinnbass: In America's courts, a husband's life is worth less than a wife's.
+
+Husbands sent to prison for killing their wives got 16.…
+
+[查看原文](https://x.com/elonmusk/status/2139204851997536550)
+
+---
+
+## 2027-01-02 11:41:34
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @TimSweeneyEpic: Grok the Ultimate Explainer https://t.co/1qU7LR28eV
+
+<img src="https://telegraph-image-fork.pages.dev/file/AgACAgUAAxkDAAISIms4eC-dYw4bOwsHrYFXi6w4CNssAAJ3F2sbI3_JVUz7rwVVxwmPAQADAgADeQADPQQ.png" alt="图片 1" style="max-width:100%;border-radius:8px;margin:8px 0;">
+
+[查看原文](https://x.com/elonmusk/status/2139205433520742427)
+
+---
+
+## 2027-01-02 11:54:33
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @xenocosmography: Whatever you defer to, defer primarily to Truth. https://t.co/XqVKx43nQC
+
+[查看原文](https://x.com/elonmusk/status/2139208699558125745)
+
+---
+
+## 2027-01-02 11:54:55
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @AsherWeisberger: Another real thing I used @bot for.
+
+Delta split my girlfriend and me up on our flights to CES. I'm type 1 diabetic wi…
+
+[查看原文](https://x.com/elonmusk/status/2139208793229553979)
 
 ---
 
