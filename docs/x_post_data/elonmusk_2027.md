@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7224 条推文
+> 📊 推文存档 - 共 7226 条推文
 
 ---
 
@@ -509,8 +509,6 @@ RT @spacexai: Grok 5 is built to help with your SI/AI work. Our terms should say
 
 You’ll be able to…
 
-[查看原文](https://x.com/elonmusk/status/2139169136450117721)
-
 ---
 
 ## 2027-01-02 09:24:12
@@ -522,7 +520,31 @@ You’ll be able to…
 RT @hddndoors: Cuban Americans celebrating got called cattle for not putting their ethnicity ahead of their country.
 “The only thing and th…
 
-[查看原文](https://x.com/elonmusk/status/2139170865715585052)
+---
+
+## 2027-01-02 09:58:13
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+Grok 5
+
+[查看原文](https://x.com/elonmusk/status/2139179424780067309)
+
+---
+
+## 2027-01-02 09:58:28
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @venturetwins: Another Grok 5 test: turn an architectural sketch into a full 3D render (and video).
+
+It can simulate the scene from many…
+
+[查看原文](https://x.com/elonmusk/status/2139179487929766115)
 
 ---
 
