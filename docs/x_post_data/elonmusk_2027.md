@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7226 条推文
+> 📊 推文存档 - 共 7227 条推文
 
 ---
 
@@ -530,8 +530,6 @@ RT @hddndoors: Cuban Americans celebrating got called cattle for not putting the
 
 Grok 5
 
-[查看原文](https://x.com/elonmusk/status/2139179424780067309)
-
 ---
 
 ## 2027-01-02 09:58:28
@@ -544,7 +542,19 @@ RT @venturetwins: Another Grok 5 test: turn an architectural sketch into a full 
 
 It can simulate the scene from many…
 
-[查看原文](https://x.com/elonmusk/status/2139179487929766115)
+---
+
+## 2027-01-02 10:16:27
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @tetsuoai: I had Grok 5 turn my bush plane simulator into a first-person surfing game, using the same engine.
+
+It's a custom WebGPU engi…
+
+[查看原文](https://x.com/elonmusk/status/2139184013575135607)
 
 ---
 
