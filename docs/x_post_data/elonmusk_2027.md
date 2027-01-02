@@ -7,7 +7,7 @@ tags: ["2027"]
 
 # @elonmusk
 
-> 📊 推文存档 - 共 7222 条推文
+> 📊 推文存档 - 共 7224 条推文
 
 ---
 
@@ -473,8 +473,6 @@ RT @Elshayib: Grok 5 is not only a frontier model but also faster than flash mod
 
 Here's Grok 5 time per task and it's beating freaking…
 
-[查看原文](https://x.com/elonmusk/status/2139158637113160125)
-
 ---
 
 ## 2027-01-02 08:52:22
@@ -489,8 +487,6 @@ GrokBot now can unfollow accounts that are no longer active.
 
 This is huge, since GrokBot now can manage y…
 
-[查看原文](https://x.com/elonmusk/status/2139162851122073961)
-
 ---
 
 ## 2027-01-02 08:55:45
@@ -501,7 +497,32 @@ This is huge, since GrokBot now can manage y…
 
 RT @Mr_gorelik: Elon Musk built a rocket empire by landing and reusing boosters worth tens of millions of dollars, yet he still agreed to f…
 
-[查看原文](https://x.com/elonmusk/status/2139163704814195001)
+---
+
+## 2027-01-02 09:17:20
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @spacexai: Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them.
+
+You’ll be able to…
+
+[查看原文](https://x.com/elonmusk/status/2139169136450117721)
+
+---
+
+## 2027-01-02 09:24:12
+
+<a href="/tags.html?tag=今日关注" class="tag-badge tag-今日关注">🏷️ 今日关注</a>
+
+**内容**:
+
+RT @hddndoors: Cuban Americans celebrating got called cattle for not putting their ethnicity ahead of their country.
+“The only thing and th…
+
+[查看原文](https://x.com/elonmusk/status/2139170865715585052)
 
 ---
 
